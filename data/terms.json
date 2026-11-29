@@ -1,6 +1,23 @@
 {
  "terms": [
   {
+   "date": "2026-11-29",
+   "term": "Hedging",
+   "bangla": "হেজিং (দামের ঝুঁকি ঠেকানো)",
+   "definition": "ভবিষ্যতে দাম, সুদ বা বিনিময় হারের প্রতিকূল পরিবর্তন থেকে ক্ষতি এড়াতে আগে থেকেই futures, forward বা options-এর মতো চুক্তির মাধ্যমে দাম নির্দিষ্ট করে ফেলাকে hedging বলে। এতে সম্ভাব্য লাভ কিছুটা ছাড়তে হয়, বিনিময়ে অনিশ্চয়তা কমে।",
+   "example": "Norse Atlantic-এর fuel hedging ছিল না, তাই ইরান যুদ্ধে জেট ফুয়েলের দাম দ্বিগুণেরও বেশি হতেই পুরো ধাক্কা তাদের ওপর পড়ল। যে বিমান সংস্থা আগে থেকে জ্বালানি কেনার দাম বেঁধে রাখে, তারা এই ধাক্কা অনেকটা সামলাতে পারে।",
+   "formula": "Hedge Ratio = হেজ করা পরিমাণ ÷ মোট ঝুঁকিপূর্ণ পরিমাণ",
+   "tip": "ইন্টারভিউতে বলো: hedging হলো বিমা-র মতো, লাভের চেষ্টা নয়; এটি ঝুঁকি কমায়, ফলে লাভের ওঠানামাও কমে। speculation-এর সঙ্গে এর তফাত পরিষ্কার রাখো।",
+   "en": {
+    "term": "Hedging",
+    "bangla": "Locking in prices to reduce risk",
+    "definition": "Hedging means using contracts such as futures, forwards or options to fix a future price, interest rate or exchange rate in advance, so that adverse moves do not cause large losses. You give up some possible upside in return for certainty.",
+    "example": "Norse Atlantic had no fuel hedging, so when jet fuel more than doubled during the Iran war the whole shock landed on the airline. Carriers that lock in fuel prices in advance can absorb much of such a shock.",
+    "formula": "Hedge Ratio = Amount hedged ÷ Total exposure",
+    "tip": "In interviews say: hedging works like insurance, not a bet for profit; it reduces the swings in earnings. Keep the difference from speculation clear."
+   }
+  },
+  {
    "date": "2026-11-28",
    "term": "Collateral Risk",
    "bangla": "জামানত ঝুঁকি (Collateral Risk)",

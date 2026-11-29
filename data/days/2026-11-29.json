@@ -1,0 +1,779 @@
+{
+ "date": "2026-11-29",
+ "dateLabel": "২৯ নভেম্বর ২০২৬, রবিবার",
+ "edition": 1,
+ "updatedAt": "2026-11-29T07:30:00+05:30",
+ "caseStudy": {
+  "week": "2026-W48",
+  "weekLabel": "২৩ – ২৯ নভেম্বর ২০২৬",
+  "company": "Amul (GCMMF)",
+  "title": "Amul: কৃষকের সমবায়, যা ভারতের দুধ-বাজার বদলে দিল",
+  "concept": "Cooperative model আর Vertical Integration",
+  "intro": "1946 সালে গুজরাটের আনন্দ-এ দুধ উৎপাদক কৃষকরা মিলে একটি সমবায় গড়ে তোলেন। সেখান থেকেই জন্ম নেয় Amul, যা আজ ভারতের পরিচিত ব্র্যান্ডগুলোর একটি। এর পেছনের মূল চরিত্র ছিলেন Tribhuvandas Patel আর Verghese Kurien।",
+  "sections": [
+   {
+    "h": "কী করেছিল",
+    "p": "তখন কৃষকরা দুধ বেচতেন এক ব্যক্তিগত কোম্পানি Polson-এর কাছে, আর দাম আর শর্ত ঠিক করত মধ্যস্থতাকারীরা। কৃষকরা Kaira District Cooperative Milk Producers' Union গড়ে নিজেরাই দুধ সংগ্রহ, প্রক্রিয়াকরণ আর বিক্রি শুরু করলেন। পরে গুজরাটের জেলা সমবায়গুলো মিলে GCMMF তৈরি হয়, যা Amul ব্র্যান্ডে বিক্রি করে। 1970-এর দশকে জাতীয় স্তরে Operation Flood এই মডেল সারা দেশে ছড়ায়।"
+   },
+   {
+    "h": "ফলাফল",
+    "p": "Amul মাখন, চিজ, আইসক্রিম, দইয়ের মতো অনেক পণ্যের বড় ব্র্যান্ড হয়ে উঠেছে, আর ভারত বিশ্বের অন্যতম বৃহৎ দুধ উৎপাদক দেশ হয়েছে। Amul-এর নিজের দাবি, ভোক্তার দেওয়া প্রতি টাকার একটা বড় অংশ, প্রায় 80%-এর কাছাকাছি, কৃষকের কাছে যায়। এই সংখ্যা Amul-এর নিজের বক্তব্য, তাই আলাদা করে যাচাই করা ভালো।"
+   },
+   {
+    "h": "কেন কাজ করল",
+    "p": "প্রথমত, কৃষকই মালিক, তাই মধ্যস্থতাকারীর মুনাফা কমে যায়। দ্বিতীয়ত, সংগ্রহ থেকে বিপণন পর্যন্ত পুরো শৃঙ্খলা সমবায়ের হাতে, একে বলে vertical integration। তৃতীয়ত, Kurien-এর দলের প্রযুক্তিগত উদ্ভাবন, যেমন মহিষের দুধ থেকে গুঁড়ো দুধ বানানো, উদ্বৃত্ত দুধকে মূল্যবান পণ্যে বদলাল। চতুর্থত, 'Utterly Butterly Delicious' বিজ্ঞাপন-প্রচারণা সহজ, মনে-থাকা মেসেজ দিয়ে ব্র্যান্ডকে ঘরে ঘরে পৌঁছে দিল।"
+   },
+   {
+    "h": "ঝুঁকি আর সমালোচনা",
+    "p": "সমবায় কাঠামোতে সিদ্ধান্ত ধীরে হতে পারে, আর বেসরকারি প্রতিযোগীদের সঙ্গে দ্রুত বদলাতে হলে এটা বাধা হতে পারে। দুধের সরবরাহ আবহাওয়া আর পশুখাদ্যের দামের ওপর নির্ভরশীল। এছাড়া রাজনৈতিক প্রভাব ও পরিচালনার স্বচ্ছতা নিয়ে সমবায়গুলো কখনও সমালোচিত হয়েছে। বড় হতে হতে ব্র্যান্ডের একাধিক পণ্যে ছড়িয়ে পড়াও মনোযোগ ভাগ করে দেওয়ার ঝুঁকি তৈরি করে।"
+   }
+  ],
+  "lesson": "যে কাঠামোতে উৎপাদকই মালিক আর পুরো মূল্য-শৃঙ্খলা নিজের নিয়ন্ত্রণে, সেখানে মধ্যস্থতাকারীর অংশ কমে আর ব্র্যান্ডের ওপর আস্থা বাড়ে। Strategy আর ownership structure একসঙ্গে ভাবতে হয়।",
+  "question": "তুমি যদি Amul-এর পরিচালক হতে, তাহলে সমবায় কাঠামো ধরে রেখেই বেসরকারি প্রতিযোগীদের চেয়ে দ্রুত সিদ্ধান্ত নেওয়ার জন্য কী কী পরিবর্তন আনতে?"
+ },
+ "news": [
+  {
+   "id": "n1",
+   "category": "শেয়ারবাজার",
+   "title": "Thanksgiving-এর ছোট সপ্তাহে S&P 500 5.6% বেড়ে 2025-এর এপ্রিলের পর সেরা সপ্তাহ",
+   "summary": "শুক্রবার সংক্ষিপ্ত Black Friday সেশনে S&P 500 1.60% বেড়ে 7,297.49-এ, Dow 1.18% বেড়ে 50,774.94-এ এবং Nasdaq 2.31% বেড়ে 24,129.50-এ বন্ধ হয়েছে। সপ্তাহে S&P 500 বেড়েছে 5.6%, Nasdaq 6.7%; Dow-র সাপ্তাহিক লাভ 2022-এর অক্টোবরের পর সেরা। AI ও চিপ শেয়ার ঘুরে দাঁড়ায়: Micron 7.6%, Marvell 7.3% বেড়েছে। তবে নভেম্বর মাসে S&P 500 এখনও প্রায় 3.7% নিচে।",
+   "why": "বাজারের ওঠানামা (volatility), short-covering আর market correction থেকে ঘুরে দাঁড়ানোর ধারণা বুঝতে এটি ভালো উদাহরণ।",
+   "source": {
+    "name": "Fox Business",
+    "url": "https://www.foxbusiness.com/markets/wall-street-stages-major-comeback-thanksgiving-shortened-trading-week"
+   }
+  },
+  {
+   "id": "n2",
+   "category": "তেল",
+   "title": "Brent $95.44-এ বন্ধ, নভেম্বরের প্রথম সাপ্তাহিক লাভ; মধ্যপ্রাচ্যের হামলায় সরবরাহের আশঙ্কা",
+   "summary": "শুক্রবার Brent (জানুয়ারি চুক্তি) $95.44-এ settle করেছে, দিনে প্রায় 1.2% কম, কিন্তু সপ্তাহে প্রায় 3.1% বেশি। এটি নভেম্বরের প্রথম সাপ্তাহিক বৃদ্ধি এবং টানা তিন সপ্তাহের পতন থামিয়েছে। দিনের মধ্যে Brent $98.06 পর্যন্ত উঠেছিল। WTI 0.7% কমে $83.08। বিশ্লেষকরা মধ্যপ্রাচ্যে জ্বালানি স্থাপনা ও ট্যাঙ্কারে হামলাকে কারণ বলছেন।",
+   "why": "সরবরাহের ধাক্কা (supply shock) কীভাবে দাম বাড়ায় এবং সেটা ভারতের মতো তেল-আমদানিকারক দেশের মুদ্রাস্ফীতি ও চলতি খাতের ঘাটতিতে কী প্রভাব ফেলে, তা বোঝা যায়।",
+   "source": {
+    "name": "QNC News",
+    "url": "https://qncnews.com/2026/11/28/brent-settles-lower-at-95-44-dollars-but-posts-first-weekly-gain-of-november-ahead-of-opec-plus-meeting/"
+   }
+  },
+  {
+   "id": "n3",
+   "category": "তেল",
+   "title": "আজ OPEC+ বৈঠক: 2027-এর উৎপাদন কোটা নিয়ে সিদ্ধান্ত, বর্তমান কোটা বহাল থাকার সম্ভাবনা",
+   "summary": "21 সদস্যের OPEC+ আজ, 29 নভেম্বর বৈঠকে বসছে এবং 2027-এর কোটা ও উৎপাদন baseline নিয়ে আলোচনা হবে। বিশ্লেষকদের মতে বর্তমান কোটা বাড়ানো বা বহাল রাখাই সবচেয়ে সম্ভাব্য ফল, যদিও মন্ত্রীরা এখনও একমত হননি। সদস্যদের উৎপাদন-ক্ষমতার audit বছরের শেষে শেষ করার লক্ষ্য আছে। IEA-র পূর্বাভাস, 2026-এর চতুর্থ কোয়ার্টারে বিশ্বে সরবরাহ চাহিদার চেয়ে দৈনিক প্রায় 1.7 মিলিয়ন ব্যারেল বেশি হবে।",
+   "why": "OPEC+ হলো cartel-এর বাস্তব উদাহরণ; সরবরাহ নিয়ন্ত্রণ করে দাম প্রভাবিত করার ধারণা এবং oligopoly-র আচরণ এখান থেকে বোঝা যায়।",
+   "source": {
+    "name": "ICIS",
+    "url": "https://www.icis.com/explore/resources/news/2026/11/25/11243387/oil-falls-on-supply-glut-concerns-eyes-on-29-nov-opec-meeting/"
+   }
+  },
+  {
+   "id": "n4",
+   "category": "ভারতের বাজার",
+   "title": "Sensex 989 পয়েন্ট পড়ে 83,339-এ, Nifty 25,607-এ; অপরিশোধিত তেল আর ভারত-মার্কিন চুক্তির অনিশ্চয়তা",
+   "summary": "শুক্রবার Sensex 989.33 পয়েন্ট (প্রায় 1.17%) কমে 83,339.26-এ এবং Nifty 50 277.30 পয়েন্ট (প্রায় 1.07%) কমে 25,607.20-এ বন্ধ হয়েছে। IT ও ব্যাংকিং শেয়ার দুর্বল ছিল, আর Nifty Metal ও Nifty Chemical সবচেয়ে বেশি বেড়েছে। কারণ হিসেবে বলা হচ্ছে পশ্চিম এশিয়ার হামলায় অপরিশোধিত তেলের দাম বৃদ্ধি এবং ভারত-মার্কিন বাণিজ্যচুক্তি নিয়ে অনিশ্চয়তা। Business Standard-এর closing-auction রিপোর্টে সংখ্যা সামান্য আলাদা (83,322.29 ও 25,593.85)।",
+   "why": "তেলের দাম, বিদেশি বাণিজ্য-নীতি আর শেয়ারবাজারের সম্পর্ক বোঝার জন্য; এটি systematic (market-wide) risk-এর উদাহরণ।",
+   "source": {
+    "name": "Business Standard",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-november-27-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-mahanadi-coalfields-share-price-ipo-today-126112700100_1.html"
+   }
+  },
+  {
+   "id": "n5",
+   "category": "আমেরিকার অর্থনীতি",
+   "title": "আমেরিকার Q3 GDP বৃদ্ধি সংশোধিত হয়ে 4.3%; Fed-এর সুদ বাড়ানোর বাজি প্রায় 92%",
+   "summary": "BEA-র দ্বিতীয় অনুমানে 2026-এর তৃতীয় কোয়ার্টারে আমেরিকার GDP বৃদ্ধি বার্ষিক হারে 4.3%, প্রথম অনুমান ছিল 3.4% এবং বাজারের প্রত্যাশা প্রায় 3.5%। সংশোধনের মূল কারণ বিনিয়োগ ও ভোক্তা-ব্যয়। একই দিনে অক্টোবরের PCE মুদ্রাস্ফীতি প্রত্যাশার চেয়ে বেশি এসেছে (headline 3.8%, core 3.3% বছর-ভিত্তিক, এক সূত্র অনুযায়ী)। ফলে ডিসেম্বরে Fed-এর সুদ বাড়ানোর সম্ভাবনা প্রায় 92% ধরা হচ্ছে।",
+   "why": "GDP growth, PCE inflation আর monetary policy-র সম্পর্ক বোঝার জন্য: বেশি বৃদ্ধি ও বেশি মুদ্রাস্ফীতি একসঙ্গে এলে কেন্দ্রীয় ব্যাংক সুদ বাড়ায়।",
+   "source": {
+    "name": "Kitco",
+    "url": "https://www.kitco.com/news/article/2026-11-25/gold-prices-drop-another-1-us-q3-gdp-revised-43-contained-pce-inflation"
+   }
+  },
+  {
+   "id": "n6",
+   "category": "ভোক্তা বাজার",
+   "title": "Black Friday-তে আমেরিকায় অনলাইন খরচ 11% বেড়ে রেকর্ড $13.1 বিলিয়ন",
+   "summary": "Adobe Analytics-এর তথ্য অনুযায়ী Black Friday-তে আমেরিকায় অনলাইন খরচ 11% বেড়ে রেকর্ড $13.1 বিলিয়ন হয়েছে, যা Adobe-র পূর্বাভাস (প্রায় $12.9 বিলিয়ন) ছাড়িয়েছে। গতবছর এই অঙ্ক ছিল $11.8 বিলিয়ন। জনপ্রিয় ছিল খেলনা ও AI-চালিত গ্যাজেট। Adobe আশা করছে Cyber Monday-তে খরচ $15.1 বিলিয়নে পৌঁছাবে। এই সংখ্যায় দোকানে কেনাকাটা ধরা হয়নি।",
+   "why": "Consumer spending, seasonal demand আর e-commerce-এর বৃদ্ধি বোঝার জন্য; GDP-র বড় অংশ ভোক্তা-ব্যয় থেকে আসে।",
+   "source": {
+    "name": "The Detroit News",
+    "url": "https://www.detroitnews.com/story/business/retail/2026/11/28/black-friday-online-shopping-rises-to-13-1-billion-in-u-s/92992601007/"
+   }
+  },
+  {
+   "id": "n7",
+   "category": "বিমান শিল্প",
+   "title": "জ্বালানির খরচের ধাক্কায় Norse Atlantic দেউলিয়া আবেদন করে সব ফ্লাইট বাতিল করল",
+   "summary": "নরওয়ের দীর্ঘ-পথের বিমান সংস্থা Norse Atlantic তার প্রধান পরিচালন ইউনিটের জন্য দেউলিয়া আবেদন করেছে এবং সব ফ্লাইট বাতিল করেছে। প্রতিবেদন অনুযায়ী ইরান যুদ্ধের কারণে জেট ফুয়েলের দাম অনেক বেড়েছে; ইউরোপে জেট ফুয়েল মার্চের পর দ্বিগুণেরও বেশি হয়েছে। সংস্থাটির fuel hedging না থাকায় বাজার-দামের ঝুঁকি পুরোটা তাদের ওপরই এসে পড়ে। Pakistan International Airlines-এর wet-lease করা বিমানও এতে প্রভাবিত হয়েছে।",
+   "why": "Cost structure, hedging ও operating leverage বোঝার জন্য: জ্বালানি বিমান সংস্থার বড় ব্যয়, আর দাম বাড়লে hedge না থাকলে লোকসান দ্রুত বাড়ে।",
+   "source": {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation"
+   }
+  }
+ ],
+ "market": {
+  "asOf": "২৭ নভেম্বর ২০২৬, শুক্রবারের ক্লোজিং",
+  "items": [
+   {
+    "name": "S&P 500",
+    "region": "US",
+    "value": "7,297.49",
+    "change": "+1.60%",
+    "dir": "up"
+   },
+   {
+    "name": "Dow Jones",
+    "region": "US",
+    "value": "50,774.94",
+    "change": "+1.18%",
+    "dir": "up"
+   },
+   {
+    "name": "Nasdaq",
+    "region": "US",
+    "value": "24,129.50",
+    "change": "+2.31%",
+    "dir": "up"
+   },
+   {
+    "name": "Sensex",
+    "region": "ভারত",
+    "value": "83,339.26",
+    "change": "-1.17%",
+    "dir": "down"
+   },
+   {
+    "name": "Nifty 50",
+    "region": "ভারত",
+    "value": "25,607.20",
+    "change": "-1.07%",
+    "dir": "down"
+   },
+   {
+    "name": "Brent Crude",
+    "region": "$ প্রতি ব্যারেল",
+    "value": "95.44",
+    "change": "-1.2%",
+    "dir": "down"
+   }
+  ]
+ },
+ "term": {
+  "term": "Hedging",
+  "bangla": "হেজিং (দামের ঝুঁকি ঠেকানো)",
+  "definition": "ভবিষ্যতে দাম, সুদ বা বিনিময় হারের প্রতিকূল পরিবর্তন থেকে ক্ষতি এড়াতে আগে থেকেই futures, forward বা options-এর মতো চুক্তির মাধ্যমে দাম নির্দিষ্ট করে ফেলাকে hedging বলে। এতে সম্ভাব্য লাভ কিছুটা ছাড়তে হয়, বিনিময়ে অনিশ্চয়তা কমে।",
+  "example": "Norse Atlantic-এর fuel hedging ছিল না, তাই ইরান যুদ্ধে জেট ফুয়েলের দাম দ্বিগুণেরও বেশি হতেই পুরো ধাক্কা তাদের ওপর পড়ল। যে বিমান সংস্থা আগে থেকে জ্বালানি কেনার দাম বেঁধে রাখে, তারা এই ধাক্কা অনেকটা সামলাতে পারে।",
+  "formula": "Hedge Ratio = হেজ করা পরিমাণ ÷ মোট ঝুঁকিপূর্ণ পরিমাণ",
+  "tip": "ইন্টারভিউতে বলো: hedging হলো বিমা-র মতো, লাভের চেষ্টা নয়; এটি ঝুঁকি কমায়, ফলে লাভের ওঠানামাও কমে। speculation-এর সঙ্গে এর তফাত পরিষ্কার রাখো।"
+ },
+ "gd": {
+  "topic": "বিমান সংস্থার কি সব সময় জ্বালানির দাম hedge করা উচিত, নাকি এতে খরচ বেড়ে প্রতিযোগিতা কমে?",
+  "context": "Norse Atlantic fuel hedging ছাড়া ছিল এবং জেট ফুয়েলের দাম বাড়তেই দেউলিয়া আবেদন করেছে।",
+  "for": [
+   "Hedging আগে থেকে খরচ নির্দিষ্ট করে, ফলে বাজেট ও ভাড়া নির্ধারণ সহজ হয়।",
+   "দাম হঠাৎ দ্বিগুণ হলে hedge থাকা সংস্থা বেঁচে যায়, না থাকলে দেউলিয়া হওয়ার ঝুঁকি থাকে।",
+   "ঋণদাতা ও বিনিয়োগকারীরা স্থিতিশীল আয়ের সংস্থায় বেশি আস্থা রাখে।"
+  ],
+  "against": [
+   "দাম কমে গেলে hedge করা সংস্থা বেশি দামে কিনে প্রতিযোগীদের চেয়ে পিছিয়ে পড়ে।",
+   "Hedging-এর নিজস্ব খরচ ও জটিলতা আছে, ভুল কৌশলে লোকসানও হতে পারে।",
+   "ছোট সংস্থার পক্ষে hedging-এর জন্য দরকারি মূলধন ও দক্ষতা জোগাড় করা কঠিন।"
+  ]
+ },
+ "blog": {
+  "title": "Hedging: কেন Norse Atlantic-এর মতো সংস্থা জ্বালানির দামের ধাক্কায় ডুবে যায়",
+  "topic": "Hedging ও ঝুঁকি ব্যবস্থাপনা",
+  "readMin": 5,
+  "body": [
+   "এই সপ্তাহের একটি বড় খবর Norse Atlantic-এর দেউলিয়া আবেদন। নরওয়ের এই দীর্ঘ-পথের বিমান সংস্থা সব ফ্লাইট বাতিল করেছে। প্রতিবেদন অনুযায়ী ইরান যুদ্ধে জেট ফুয়েলের দাম অনেক বেড়েছে, আর সংস্থাটির কোনো fuel hedging ছিল না। আজ এই hedging ধারণাটাই গোড়া থেকে বুঝে নেব।",
+   "## Hedging আসলে কী?",
+   "ধরো তুমি একটি ছোট বিমান সংস্থা চালাও। আগামী ছয় মাসে তোমার লাখ লাখ ব্যারেল জ্বালানি লাগবে। আজ দাম ঠিক আছে, কিন্তু ছয় মাস পর কী হবে কেউ জানে না। দাম অর্ধেক হতে পারে, দ্বিগুণও হতে পারে। এই অনিশ্চয়তার নাম price risk। Hedging হলো এই ঝুঁকি কমানোর কৌশল: আজই একটি চুক্তি করে ভবিষ্যতের দাম নির্দিষ্ট করে ফেলা।",
+   "সবচেয়ে সহজ উদাহরণ forward বা futures চুক্তি। তুমি সরবরাহকারীর সঙ্গে চুক্তি করলে, ছয় মাস পর প্রতি ব্যারেল একটি নির্দিষ্ট দামে জ্বালানি কিনবে। তখন বাজারে দাম যা-ই হোক, তোমার খরচ ঠিক করা। দাম বাড়লে তুমি বেঁচে গেলে; দাম কমলে তুমি হয়তো বাজারের চেয়ে বেশি দিলে। এই হিসাবটাই hedging-এর মূল কথা: লাভ বাড়ানো নয়, অনিশ্চয়তা কমানো।",
+   "## Hedging আর Speculation এক নয়",
+   "অনেকে মনে করেন hedging মানে বাজি ধরা। বাস্তবে উল্টোটা। যে বিমান সংস্থার জ্বালানি লাগেই, সে hedge করে নিজের বিদ্যমান ঝুঁকি কমায়। Speculator-এর আগে কোনো ঝুঁকি নেই; সে লাভের আশায় নতুন ঝুঁকি নেয়। তাই বিমার সঙ্গে তুলনা করা যায়: তুমি প্রিমিয়াম দাও যাতে খারাপ দিনে বড় ক্ষতি না হয়।",
+   "## Norse Atlantic-এর ঘটনা থেকে কী শিখব",
+   "প্রতিবেদন অনুযায়ী ইউরোপে জেট ফুয়েলের দাম মার্চের পর দ্বিগুণেরও বেশি হয়েছে। জ্বালানি বিমান সংস্থার সবচেয়ে বড় ব্যয়গুলোর একটি, আর টিকিটের দাম সঙ্গে সঙ্গে সেই হারে বাড়ানো যায় না। ফলে hedge না থাকলে খরচের ধাক্কা সরাসরি লাভ-লোকসানে এসে পড়ে। এখানে operating leverage-ও কাজ করে: স্থির খরচ (বিমানের লিজ, কর্মী) বেশি থাকলে আয় একটু কমলেই বা খরচ একটু বাড়লেই লোকসান অনেক বড় হয়ে যায়।",
+   "## Hedge Ratio কী?",
+   "সবটা ঝুঁকি hedge করা জরুরি নয়। Hedge Ratio = হেজ করা পরিমাণ ÷ মোট ঝুঁকিপূর্ণ পরিমাণ। যেমন, তোমার ছয় মাসে 100 ইউনিট জ্বালানি লাগবে এবং তুমি 60 ইউনিটের দাম বেঁধে রাখলে hedge ratio 60%। বেশি hedge করলে নিরাপত্তা বাড়ে, কিন্তু দাম কমলে সুবিধা পাওয়ার সুযোগ কমে। তাই সংস্থাগুলো নিজেদের ঝুঁকি সহ্যের ক্ষমতা অনুযায়ী অনুপাত ঠিক করে।",
+   "## Hedging-এর খরচ ও সীমা",
+   "Hedging বিনামূল্যে নয়। Options কিনলে প্রিমিয়াম দিতে হয়, আর futures-এ দাম উল্টো দিকে গেলে সুযোগ-ব্যয় (opportunity cost) তৈরি হয়। যে সংস্থা hedge করেছে অথচ বাজারে দাম কমেছে, সে প্রতিযোগীর চেয়ে বেশি দামে জ্বালানি কেনে। এছাড়া ভুল পরিমাণে বা ভুল সময়ে hedge করলে সেটাও ক্ষতির কারণ হতে পারে। তাই hedging একটি কৌশল, গ্যারান্টি নয়।",
+   "## Hedging-এর প্রচলিত হাতিয়ার",
+   "Futures চুক্তি এক্সচেঞ্জে লেনদেন হয় এবং মানসম্মত থাকে। Forward চুক্তি দুই পক্ষ নিজেদের মধ্যে করে, তাই শর্ত নিজের মতো বদলানো যায়। Options-এ কেনার অধিকার থাকে, বাধ্যবাধকতা থাকে না; দাম বাড়লে সুরক্ষা মেলে, দাম কমলে সুবিধাও নেওয়া যায়, তবে প্রিমিয়াম দিতে হয়। Swap-এ দুই পক্ষ নগদ প্রবাহ অদলবদল করে, যেমন ভাসমান সুদের বদলে স্থির সুদ। বিমান সংস্থা সাধারণত জ্বালানির জন্য futures বা swap ব্যবহার করে, আর আমদানিকারক মুদ্রার ঝুঁকির জন্য forward নেয়। কোন হাতিয়ার ভালো, তা নির্ভর করে খরচ, নমনীয়তা এবং কতটা ঝুঁকি ঠেকাতে চাও তার ওপর।",
+   "## ভারতের প্রেক্ষাপট",
+   "ভারত বেশিরভাগ অপরিশোধিত তেল আমদানি করে, তাই Brent-এর দাম এখানে গুরুত্বপূর্ণ। আজকের খবরেই আছে Brent $95.44-এ বন্ধ হয়েছে এবং নভেম্বরের প্রথম সাপ্তাহিক লাভ করেছে; একই সঙ্গে Sensex পড়েছে। আমদানিকারক, বিমান ও পরিবহন সংস্থা, এমনকি যারা বিদেশি ঋণ নিয়েছে, সবাই দাম বা বিনিময় হারের ঝুঁকিতে থাকে এবং hedging সেখানে কাজে লাগে।",
+   "## BBA ছাত্রের জন্য ব্যবহারিক শিক্ষা",
+   "কোনো কোম্পানির আর্থিক বিবরণ পড়ার সময় দেখো তার বড় খরচ কী (জ্বালানি, কাঁচামাল, মুদ্রা) এবং সেই ঝুঁকি hedge করা আছে কি না। ইন্টারভিউতে প্রশ্ন এলে বলো: hedging বিমার মতো, এর লক্ষ্য আয়ের ওঠানামা কমানো। আর কেস-স্টাডিতে যুক্তি দিতে হলে দুই দিকই বলো: নিরাপত্তা বনাম সুযোগ-ব্যয়।"
+  ],
+  "takeaways": [
+   "Hedging মানে ভবিষ্যতের দাম আগে থেকে বেঁধে ফেলে অনিশ্চয়তা কমানো; এটি লাভের বাজি নয়।",
+   "Hedge না থাকলে খরচের ধাক্কা সরাসরি লাভ-লোকসানে পড়ে, আর বেশি স্থির খরচ (operating leverage) থাকলে লোকসান আরও বড় হয়।",
+   "Hedging-এর খরচ ও opportunity cost আছে, তাই hedge ratio ঝুঁকি-সহ্যের ক্ষমতা দেখে ঠিক করতে হয়।"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Norse Atlantic দেউলিয়া আবেদনের একটি প্রধান কারণ হিসেবে প্রতিবেদনে কী বলা হয়েছে?",
+   "options": [
+    "রেকর্ড যাত্রীসংখ্যা",
+    "জেট ফুয়েলের দাম বৃদ্ধি ও fuel hedging না থাকা",
+    "মুদ্রা-মূল্য বৃদ্ধি",
+    "কর্মী ধর্মঘট"
+   ],
+   "answer": 1,
+   "explain": "প্রতিবেদন অনুযায়ী ইরান যুদ্ধে জেট ফুয়েলের দাম বেড়েছে এবং সংস্থাটির fuel hedging ছিল না।"
+  },
+  {
+   "q": "Hedging-এর মূল উদ্দেশ্য কোনটি?",
+   "options": [
+    "সর্বোচ্চ লাভের জন্য ঝুঁকি নেওয়া",
+    "ভবিষ্যৎ দামের অনিশ্চয়তা কমানো",
+    "কর কমানো",
+    "শেয়ারের দাম বাড়ানো"
+   ],
+   "answer": 1,
+   "explain": "Hedging আগে থেকে দাম নির্দিষ্ট করে অনিশ্চয়তা কমায়।"
+  },
+  {
+   "q": "100 ইউনিট জ্বালানির মধ্যে 60 ইউনিটের দাম hedge করা হলে Hedge Ratio কত?",
+   "options": [
+    "40%",
+    "50%",
+    "60%",
+    "100%"
+   ],
+   "answer": 2,
+   "explain": "Hedge Ratio = 60 ÷ 100 = 60%।"
+  },
+  {
+   "q": "শুক্রবারের শেষে S&P 500 কত পয়েন্টে বন্ধ হয়েছে?",
+   "options": [
+    "7,182.78",
+    "7,297.49",
+    "7,000.00",
+    "7,412.10"
+   ],
+   "answer": 1,
+   "explain": "S&P 500 1.60% বেড়ে 7,297.49-এ বন্ধ হয়েছে।"
+  },
+  {
+   "q": "আমেরিকার Q3 GDP বৃদ্ধি সংশোধিত হয়ে কত হয়েছে?",
+   "options": [
+    "3.4%",
+    "3.5%",
+    "4.3%",
+    "5.6%"
+   ],
+   "answer": 2,
+   "explain": "BEA-র দ্বিতীয় অনুমানে বার্ষিক বৃদ্ধি 4.3%।"
+  }
+ ],
+ "weekly": {
+  "title": "এই সপ্তাহের সারকথা: Nvidia-র নাটক, Wall Street-এর ঘুরে দাঁড়ানো আর ঝুঁকি ব্যবস্থাপনা",
+  "summary": [
+   "Nvidia-র accounting নিয়ে SEC-র খবরে শেয়ার 14% পড়ে, পরে Huang ফেরায় একদিনে প্রায় 31% বাড়ে: key-person risk আর revenue recognition-এর শিক্ষা।",
+   "CrowdStrike-এর $43.9 বিলিয়নের all-stock চুক্তি দেখিয়েছে exchange ratio কীভাবে কাজ করে; Best Buy-র comparable sales 6.1% বেড়েছে।",
+   "S&P Nvidia-র AA রেটিং watch-এ রেখেছে (Credit Rating Watch); RBI সোনার দরপতনে গোল্ড লোনের collateral risk নিয়ে সতর্ক।",
+   "ভারত-মার্কিন বাণিজ্যচুক্তি (FTA) নিয়ে আলোচনা এগোলেও অনিশ্চয়তা বাজারে প্রভাব ফেলছে; শুক্রবার Sensex 989 পয়েন্ট পড়ে।",
+   "সপ্তাহ শেষে S&P 500 5.6% বেড়েছে, Brent $95.44-এ; আর Norse Atlantic-এর পতন hedging-এর গুরুত্ব দেখাল।"
+  ],
+  "quiz": [
+   {
+    "q": "23 নভেম্বর Nvidia-র শেয়ার 14% পড়েছিল কোন খবরে?",
+    "options": [
+     "নতুন CEO নিয়োগ",
+     "SEC তাদের accounting খতিয়ে দেখছে বলে প্রতিবেদন",
+     "লভ্যাংশ বাতিল",
+     "কারখানা বন্ধ"
+    ],
+    "answer": 1,
+    "explain": "Revenue recognition ও accounting নিয়ে SEC-র পর্যালোচনার খবরে শেয়ার পড়ে।"
+   },
+   {
+    "q": "Jensen Huang CEO হিসেবে ফেরায় Nvidia-র শেয়ার একদিনে কত বেড়েছিল?",
+    "options": [
+     "5%",
+     "14%",
+     "31%",
+     "50%"
+    ],
+    "answer": 2,
+    "explain": "শেয়ার একদিনে প্রায় 31% বেড়েছিল; এটি key-person risk-এর উদাহরণ।"
+   },
+   {
+    "q": "CrowdStrike-এর Zscaler কেনার $43.9 বিলিয়নের চুক্তিতে exchange ratio কেন গুরুত্বপূর্ণ?",
+    "options": [
+     "চুক্তি all-stock হওয়ায় ক্রেতার কত শেয়ার বিক্রেতার প্রতি শেয়ারের বদলে যাবে তা নির্ধারণ করে",
+     "এটি ঋণের সুদের হার",
+     "এটি ডলার-রুপির হার",
+     "এটি কর্মীসংখ্যার অনুপাত"
+    ],
+    "answer": 0,
+    "explain": "All-stock চুক্তিতে exchange ratio ঠিক করে বিক্রেতার একটি শেয়ারের বদলে ক্রেতার কতগুলো শেয়ার দেওয়া হবে।"
+   },
+   {
+    "q": "Best Buy-র comparable sales কত বেড়েছিল?",
+    "options": [
+     "2.1%",
+     "3.5%",
+     "4.8%",
+     "6.1%"
+    ],
+    "answer": 3,
+    "explain": "Best Buy-র comparable sales 6.1% বেড়েছিল এবং তারা বছরের পূর্বাভাস বাড়িয়েছিল।"
+   },
+   {
+    "q": "S&P-র Nvidia-র AA রেটিংকে downgrade watch-এ রাখার অর্থ কী?",
+    "options": [
+     "রেটিং ইতিমধ্যে কমানো হয়েছে",
+     "রেটিং বাড়ানো হবে",
+     "রেটিং কমার সম্ভাবনা পর্যালোচনায় আছে",
+     "রেটিং বাতিল"
+    ],
+    "answer": 2,
+    "explain": "Credit Rating Watch মানে রেটিং কমতে (বা বাড়তে) পারে এবং সংস্থা পর্যালোচনা করছে।"
+   },
+   {
+    "q": "ভারত-মার্কিন বাণিজ্য আলোচনার প্রসঙ্গে Free Trade Agreement (FTA) কী?",
+    "options": [
+     "শুধু রপ্তানি নিষিদ্ধ করার চুক্তি",
+     "দুই বা বেশি দেশের মধ্যে শুল্ক ও বাণিজ্য-বাধা কমানোর চুক্তি",
+     "কর্মী পাঠানোর চুক্তি",
+     "মুদ্রা বিনিময় চুক্তি"
+    ],
+    "answer": 1,
+    "explain": "FTA-তে অংশীদার দেশগুলো পরস্পরের পণ্যে শুল্ক ও বাণিজ্য-বাধা কমায় বা তুলে দেয়।"
+   },
+   {
+    "q": "সোনার দর পড়ায় RBI গোল্ড লোনে কোন ঝুঁকি নিয়ে নজরদারি বাড়িয়েছে?",
+    "options": [
+     "Collateral Risk",
+     "Inflation Risk",
+     "Political Risk",
+     "Liquidity Trap"
+    ],
+    "answer": 0,
+    "explain": "বন্ধক রাখা সোনার দাম কমলে জামানতের মূল্য ঋণের চেয়ে কম হতে পারে, এটি collateral risk।"
+   },
+   {
+    "q": "Thanksgiving-এর সপ্তাহে S&P 500 সাপ্তাহিক কত বেড়েছে?",
+    "options": [
+     "1.6%",
+     "2.3%",
+     "3.7%",
+     "5.6%"
+    ],
+    "answer": 3,
+    "explain": "S&P 500 সপ্তাহে প্রায় 5.6% বেড়েছে, যা 2025-এর এপ্রিলের পর সেরা।"
+   },
+   {
+    "q": "শুক্রবার Brent কত ডলারে settle করেছে?",
+    "options": [
+     "$83.08",
+     "$95.44",
+     "$98.06",
+     "$92.57"
+    ],
+    "answer": 1,
+    "explain": "Brent $95.44-এ settle করেছে, নভেম্বরের প্রথম সাপ্তাহিক লাভ নিয়ে।"
+   },
+   {
+    "q": "Hedge ratio 60% মানে কী?",
+    "options": [
+     "60% ঝুঁকিপূর্ণ পরিমাণ hedge করা হয়েছে",
+     "লাভ 60%",
+     "60% দাম বাড়বে",
+     "60% ঋণ শোধ"
+    ],
+    "answer": 0,
+    "explain": "Hedge Ratio = হেজ করা পরিমাণ ÷ মোট ঝুঁকিপূর্ণ পরিমাণ।"
+   }
+  ]
+ },
+ "en": {
+  "dateLabel": "Sunday, 29 November 2026",
+  "caseStudy": {
+   "week": "2026-W48",
+   "weekLabel": "23 – 29 November 2026",
+   "company": "Amul (GCMMF)",
+   "title": "Amul: The Farmers' Cooperative That Reshaped India's Dairy Market",
+   "concept": "Cooperative model and Vertical Integration",
+   "intro": "In 1946 milk-producing farmers in Anand, Gujarat came together to form a cooperative. From it was born Amul, today one of India's best-known brands. Key figures behind it were Tribhuvandas Patel and Verghese Kurien.",
+   "sections": [
+    {
+     "h": "What it did",
+     "p": "Farmers then sold milk to a private company, Polson, and middlemen set prices and terms. The farmers formed the Kaira District Cooperative Milk Producers' Union and began collecting, processing and selling milk themselves. Later the district cooperatives of Gujarat joined to form GCMMF, which sells under the Amul brand. In the 1970s Operation Flood spread the model nationwide."
+    },
+    {
+     "h": "The result",
+     "p": "Amul became a major brand in butter, cheese, ice cream and curd, and India became one of the world's largest milk producers. Amul itself claims that a large share of each rupee paid by the consumer, close to 80%, reaches farmers. That figure is Amul's own claim, so it is worth verifying separately."
+    },
+    {
+     "h": "Why it worked",
+     "p": "First, farmers are the owners, so middlemen's profit shrinks. Second, the whole chain from collection to marketing is in the cooperative's hands, which is vertical integration. Third, technical innovation by Kurien's team, such as making milk powder from buffalo milk, turned surplus milk into valuable products. Fourth, the 'Utterly Butterly Delicious' campaign took the brand into homes with a simple, memorable message."
+    },
+    {
+     "h": "Risks and criticism",
+     "p": "Decisions in a cooperative structure can be slow, which can be a handicap against fast-moving private rivals. Milk supply depends on weather and cattle feed prices. Cooperatives have also at times been criticised over political influence and transparency in governance. As a brand spreads across many products, there is also a risk of divided focus."
+    }
+   ],
+   "lesson": "Where producers own the business and control the whole value chain, the middleman's share shrinks and trust in the brand grows. Strategy and ownership structure must be thought about together.",
+   "question": "If you were a director of Amul, what changes would you make to decide faster than private competitors while keeping the cooperative structure?"
+  },
+  "news": [
+   {
+    "id": "n1",
+    "category": "Stock Markets",
+    "title": "S&P 500 gains 5.6% in Thanksgiving-shortened week, best since April 2025",
+    "summary": "In Friday's shortened Black Friday session, the S&P 500 rose 1.60% to 7,297.49, the Dow rose 1.18% to 50,774.94 and the Nasdaq rose 2.31% to 24,129.50. For the week the S&P 500 gained 5.6% and the Nasdaq 6.7%; the Dow's weekly gain was its best since October 2022. Battered AI and chip stocks led the rebound, with Micron up 7.6% and Marvell up 7.3%. Even so, the S&P 500 is still down about 3.7% for November.",
+    "why": "A good case study in volatility, short-covering and how markets recover from a correction.",
+    "source": {
+     "name": "Fox Business",
+     "url": "https://www.foxbusiness.com/markets/wall-street-stages-major-comeback-thanksgiving-shortened-trading-week"
+    }
+   },
+   {
+    "id": "n2",
+    "category": "Oil",
+    "title": "Brent settles at $95.44, first weekly gain of November, as Middle East attacks revive supply fears",
+    "summary": "Brent (January contract) settled at $95.44 on Friday, down about 1.2% on the day but up about 3.1% on the week. That is its first weekly rise in November and ends a three-week losing streak. It touched $98.06 intraday. WTI slipped 0.7% to $83.08. Analysts blame attacks on Middle East energy facilities and tankers.",
+    "why": "Shows how a supply shock lifts prices and what that means for an oil-importing country like India: higher inflation and a wider current-account deficit.",
+    "source": {
+     "name": "QNC News",
+     "url": "https://qncnews.com/2026/11/28/brent-settles-lower-at-95-44-dollars-but-posts-first-weekly-gain-of-november-ahead-of-opec-plus-meeting/"
+    }
+   },
+   {
+    "id": "n3",
+    "category": "Oil",
+    "title": "OPEC+ meets today on 2027 quotas; current quotas likely to stay",
+    "summary": "The 21-member OPEC+ group meets on 29 November to discuss 2027 quotas and production baselines. Analysts see keeping or rolling over current quotas as the most likely result, though ministers had not yet agreed. The group aims to finish an audit of members' capacity by year-end. The IEA expects global supply to exceed demand by about 1.7 million barrels a day in Q4 2026.",
+    "why": "OPEC+ is a real-world cartel: a clear example of supply control, pricing power and oligopoly behaviour.",
+    "source": {
+     "name": "ICIS",
+     "url": "https://www.icis.com/explore/resources/news/2026/11/25/11243387/oil-falls-on-supply-glut-concerns-eyes-on-29-nov-opec-meeting/"
+    }
+   },
+   {
+    "id": "n4",
+    "category": "India Markets",
+    "title": "Sensex falls 989 points to 83,339, Nifty ends at 25,607 on crude and India-US trade-deal uncertainty",
+    "summary": "On Friday the Sensex fell 989.33 points (about 1.17%) to 83,339.26 and the Nifty 50 fell 277.30 points (about 1.07%) to 25,607.20. IT and banking stocks were weak, while Nifty Metal and Nifty Chemical gained the most. Reports cite higher crude after attacks in West Asia and uncertainty over an India-US trade agreement. Business Standard's closing-auction report gives slightly different levels (83,322.29 and 25,593.85).",
+    "why": "Links oil prices, foreign trade policy and equity markets; an example of systematic (market-wide) risk.",
+    "source": {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-november-27-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-mahanadi-coalfields-share-price-ipo-today-126112700100_1.html"
+    }
+   },
+   {
+    "id": "n5",
+    "category": "US Economy",
+    "title": "US Q3 GDP growth revised up to 4.3%; Fed hike bets near 92%",
+    "summary": "The BEA's second estimate puts US third-quarter 2026 GDP growth at an annualised 4.3%, up from 3.4% in the first estimate and above the roughly 3.5% expected. Investment and consumer spending drove the revision. The October PCE inflation data released the same day was hotter than expected (headline 3.8%, core 3.3% year on year, per one source). Markets now price about a 92% chance of a Fed rate hike in December.",
+    "why": "Shows how GDP growth, PCE inflation and monetary policy connect: strong growth plus rising inflation pushes a central bank to raise rates.",
+    "source": {
+     "name": "Kitco",
+     "url": "https://www.kitco.com/news/article/2026-11-25/gold-prices-drop-another-1-us-q3-gdp-revised-43-contained-pce-inflation"
+    }
+   },
+   {
+    "id": "n6",
+    "category": "Consumer Markets",
+    "title": "US Black Friday online spending rises 11% to a record $13.1 billion",
+    "summary": "Adobe Analytics says US online spending on Black Friday rose 11% to a record $13.1 billion, beating its forecast of about $12.9 billion. Last year's figure was $11.8 billion. Toys and AI-powered gadgets sold well. Adobe expects Cyber Monday to reach $15.1 billion. The figures exclude in-store purchases.",
+    "why": "Illustrates consumer spending, seasonal demand and e-commerce growth; household spending is the largest part of GDP.",
+    "source": {
+     "name": "The Detroit News",
+     "url": "https://www.detroitnews.com/story/business/retail/2026/11/28/black-friday-online-shopping-rises-to-13-1-billion-in-u-s/92992601007/"
+    }
+   },
+   {
+    "id": "n7",
+    "category": "Airlines",
+    "title": "Norse Atlantic files for bankruptcy and cancels all flights as fuel costs bite",
+    "summary": "Norway's long-haul carrier Norse Atlantic has filed for bankruptcy for its main operating unit and cancelled all flights. Reports link the collapse to jet fuel prices surging during the Iran war; in Europe jet fuel has more than doubled since March. The airline had no fuel hedging, leaving it fully exposed to market prices. Pakistan International Airlines, which wet-leases Norse aircraft, was also hit.",
+    "why": "Explains cost structure, hedging and operating leverage: fuel is a major airline cost, and without a hedge a price spike turns quickly into losses.",
+    "source": {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation"
+    }
+   }
+  ],
+  "market": {
+   "asOf": "Close of Friday, 27 November 2026",
+   "items": [
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": "7,297.49",
+     "change": "+1.60%",
+     "dir": "up"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": "50,774.94",
+     "change": "+1.18%",
+     "dir": "up"
+    },
+    {
+     "name": "Nasdaq",
+     "region": "US",
+     "value": "24,129.50",
+     "change": "+2.31%",
+     "dir": "up"
+    },
+    {
+     "name": "Sensex",
+     "region": "India",
+     "value": "83,339.26",
+     "change": "-1.17%",
+     "dir": "down"
+    },
+    {
+     "name": "Nifty 50",
+     "region": "India",
+     "value": "25,607.20",
+     "change": "-1.07%",
+     "dir": "down"
+    },
+    {
+     "name": "Brent Crude",
+     "region": "$ per barrel",
+     "value": "95.44",
+     "change": "-1.2%",
+     "dir": "down"
+    }
+   ]
+  },
+  "term": {
+   "term": "Hedging",
+   "bangla": "Locking in prices to reduce risk",
+   "definition": "Hedging means using contracts such as futures, forwards or options to fix a future price, interest rate or exchange rate in advance, so that adverse moves do not cause large losses. You give up some possible upside in return for certainty.",
+   "example": "Norse Atlantic had no fuel hedging, so when jet fuel more than doubled during the Iran war the whole shock landed on the airline. Carriers that lock in fuel prices in advance can absorb much of such a shock.",
+   "formula": "Hedge Ratio = Amount hedged ÷ Total exposure",
+   "tip": "In interviews say: hedging works like insurance, not a bet for profit; it reduces the swings in earnings. Keep the difference from speculation clear."
+  },
+  "gd": {
+   "topic": "Should airlines always hedge fuel prices, or does hedging raise costs and weaken competitiveness?",
+   "context": "Norse Atlantic had no fuel hedging and filed for bankruptcy once jet fuel prices spiked.",
+   "for": [
+    "Hedging fixes costs in advance, making budgeting and fare-setting easier.",
+    "If fuel doubles overnight, a hedged airline survives while an unhedged one risks collapse.",
+    "Lenders and investors trust firms with stable earnings more."
+   ],
+   "against": [
+    "If prices fall, a hedged airline pays above market and falls behind rivals.",
+    "Hedging has its own cost and complexity, and a poor strategy can itself lose money.",
+    "Small carriers may lack the capital and expertise to hedge well."
+   ]
+  },
+  "blog": {
+   "title": "Hedging: why airlines like Norse Atlantic sink when fuel prices spike",
+   "topic": "Hedging and risk management",
+   "readMin": 5,
+   "body": [
+    "One of this week's big stories is Norse Atlantic's bankruptcy filing. The Norwegian long-haul carrier cancelled all its flights. Reports say jet fuel prices have surged during the Iran war and that the airline had no fuel hedging. Today we learn the idea of hedging from scratch.",
+    "## What is hedging?",
+    "Suppose you run a small airline that needs millions of barrels of fuel over the next six months. Prices are fine today, but nobody knows what happens in six months. They could halve or double. This uncertainty is called price risk. Hedging reduces it: you sign a contract today that fixes the future price.",
+    "The simplest example is a forward or futures contract. You agree with a supplier to buy fuel in six months at a set price per barrel. Whatever the market price then, your cost is fixed. If prices rise you are protected; if they fall you may pay more than the market. That is the heart of hedging: it does not raise profit, it reduces uncertainty.",
+    "## Hedging is not speculation",
+    "Many people think hedging means gambling. It is the opposite. An airline that needs fuel hedges to reduce a risk it already has. A speculator has no prior exposure and takes on new risk hoping for profit. Think of insurance: you pay a premium so that a bad day does not cause a huge loss.",
+    "## What the Norse Atlantic case teaches",
+    "Reports say jet fuel in Europe has more than doubled since March. Fuel is one of an airline's biggest costs, and ticket prices cannot rise at the same pace immediately. Without a hedge, the cost shock hits profit directly. Operating leverage plays a role too: when fixed costs (aircraft leases, crew) are high, a small fall in revenue or rise in cost can turn into a large loss.",
+    "## What is the hedge ratio?",
+    "You do not need to hedge everything. Hedge Ratio = Amount hedged ÷ Total exposure. If you need 100 units of fuel and lock in the price of 60 units, your hedge ratio is 60%. Hedging more increases safety but reduces the benefit if prices fall. Firms choose the ratio according to how much risk they can tolerate.",
+    "## The cost and limits of hedging",
+    "Hedging is not free. Options require a premium, and futures can create opportunity cost if prices move the other way. A hedged firm may buy fuel above market when prices fall, putting it behind rivals. Hedging in the wrong amount or at the wrong time can also cause losses. So hedging is a strategy, not a guarantee.",
+    "## Common hedging tools",
+    "Futures contracts trade on exchanges and are standardised. Forward contracts are private deals between two parties, so terms can be tailored. Options give the right to buy without the obligation: you are protected if prices rise and can still benefit if they fall, but you pay a premium. In a swap two parties exchange cash flows, for example floating-rate interest for fixed. Airlines usually use futures or swaps for fuel, and importers use forwards for currency risk. The best tool depends on cost, flexibility and how much risk you want to cover.",
+    "## The Indian context",
+    "India imports most of its crude oil, so Brent prices matter. Today's news shows Brent closed at $95.44, its first weekly gain of November, while the Sensex fell. Importers, airlines and transport firms, and even companies with foreign loans, all face price or exchange-rate risk, and hedging helps there.",
+    "## Practical lesson for BBA students",
+    "When reading a company's financial statements, look at its big costs (fuel, raw materials, currency) and check whether the risk is hedged. In interviews, say that hedging works like insurance and aims to reduce earnings volatility. In case studies, argue both sides: safety versus opportunity cost."
+   ],
+   "takeaways": [
+    "Hedging fixes a future price in advance to reduce uncertainty; it is not a bet for profit.",
+    "Without a hedge the cost shock hits profit directly, and high fixed costs (operating leverage) make the loss larger.",
+    "Hedging has costs and opportunity cost, so the hedge ratio should match the firm's risk tolerance."
+   ]
+  },
+  "quiz": [
+   {
+    "q": "What did reports cite as a main reason for Norse Atlantic's bankruptcy filing?",
+    "options": [
+     "Record passenger numbers",
+     "Higher jet fuel prices and no fuel hedging",
+     "A stronger currency",
+     "A staff strike"
+    ],
+    "answer": 1,
+    "explain": "Reports say jet fuel rose during the Iran war and the airline had no fuel hedging."
+   },
+   {
+    "q": "What is the main purpose of hedging?",
+    "options": [
+     "Taking risk for maximum profit",
+     "Reducing uncertainty about future prices",
+     "Cutting taxes",
+     "Raising the share price"
+    ],
+    "answer": 1,
+    "explain": "Hedging fixes a price in advance to reduce uncertainty."
+   },
+   {
+    "q": "If 60 of 100 units of fuel are hedged, what is the Hedge Ratio?",
+    "options": [
+     "40%",
+     "50%",
+     "60%",
+     "100%"
+    ],
+    "answer": 2,
+    "explain": "Hedge Ratio = 60 ÷ 100 = 60%."
+   },
+   {
+    "q": "At what level did the S&P 500 close on Friday?",
+    "options": [
+     "7,182.78",
+     "7,297.49",
+     "7,000.00",
+     "7,412.10"
+    ],
+    "answer": 1,
+    "explain": "The S&P 500 rose 1.60% to 7,297.49."
+   },
+   {
+    "q": "To what figure was US Q3 GDP growth revised?",
+    "options": [
+     "3.4%",
+     "3.5%",
+     "4.3%",
+     "5.6%"
+    ],
+    "answer": 2,
+    "explain": "The BEA's second estimate put annualised growth at 4.3%."
+   }
+  ],
+  "weekly": {
+   "title": "The week in review: Nvidia drama, Wall Street's rebound and risk management",
+   "summary": [
+    "Nvidia fell 14% on an SEC accounting report, then jumped about 31% in a day when Huang returned: lessons in key-person risk and revenue recognition.",
+    "CrowdStrike's $43.9 billion all-stock deal showed how an exchange ratio works; Best Buy's comparable sales rose 6.1%.",
+    "S&P put Nvidia's AA rating on watch (Credit Rating Watch); the RBI is wary of collateral risk in gold loans after the bullion slump.",
+    "India-US trade-deal (FTA) talks progress but uncertainty weighs on markets; the Sensex fell 989 points on Friday.",
+    "The week ended with the S&P 500 up 5.6% and Brent at $95.44, while Norse Atlantic's collapse showed why hedging matters."
+   ],
+   "quiz": [
+    {
+     "q": "What news sent Nvidia shares down 14% on 23 November?",
+     "options": [
+      "A new CEO hire",
+      "A report that the SEC is examining its accounting",
+      "A dividend cut",
+      "A factory closure"
+     ],
+     "answer": 1,
+     "explain": "A report of an SEC review of revenue recognition and accounting."
+    },
+    {
+     "q": "How much did Nvidia shares jump in a day when Jensen Huang returned as CEO?",
+     "options": [
+      "5%",
+      "14%",
+      "31%",
+      "50%"
+     ],
+     "answer": 2,
+     "explain": "About 31% in one day, an example of key-person risk."
+    },
+    {
+     "q": "Why does the exchange ratio matter in CrowdStrike's $43.9 billion all-stock deal for Zscaler?",
+     "options": [
+      "It sets how many acquirer shares are given per target share",
+      "It is the loan interest rate",
+      "It is the dollar-rupee rate",
+      "It is a staff ratio"
+     ],
+     "answer": 0,
+     "explain": "In all-stock deals the exchange ratio fixes how many acquirer shares each target share receives."
+    },
+    {
+     "q": "By how much did Best Buy's comparable sales rise?",
+     "options": [
+      "2.1%",
+      "3.5%",
+      "4.8%",
+      "6.1%"
+     ],
+     "answer": 3,
+     "explain": "Comparable sales rose 6.1% and Best Buy raised its full-year outlook."
+    },
+    {
+     "q": "What does it mean that S&P put Nvidia's AA rating on downgrade watch?",
+     "options": [
+      "The rating has already been cut",
+      "The rating will be raised",
+      "A possible cut is under review",
+      "The rating is withdrawn"
+     ],
+     "answer": 2,
+     "explain": "A credit rating watch means the rating may change and is under review."
+    },
+    {
+     "q": "In the context of India-US trade talks, what is a Free Trade Agreement (FTA)?",
+     "options": [
+      "A ban on exports",
+      "A pact to reduce tariffs and trade barriers between countries",
+      "A labour exchange deal",
+      "A currency swap"
+     ],
+     "answer": 1,
+     "explain": "Partners cut or remove tariffs and trade barriers on each other's goods."
+    },
+    {
+     "q": "Which risk led the RBI to step up scrutiny of gold loans after the bullion price slump?",
+     "options": [
+      "Collateral Risk",
+      "Inflation Risk",
+      "Political Risk",
+      "Liquidity Trap"
+     ],
+     "answer": 0,
+     "explain": "If pledged gold loses value, collateral can fall below the loan: collateral risk."
+    },
+    {
+     "q": "By how much did the S&P 500 rise in the Thanksgiving week?",
+     "options": [
+      "1.6%",
+      "2.3%",
+      "3.7%",
+      "5.6%"
+     ],
+     "answer": 3,
+     "explain": "About 5.6%, its best week since April 2025."
+    },
+    {
+     "q": "At what price did Brent settle on Friday?",
+     "options": [
+      "$83.08",
+      "$95.44",
+      "$98.06",
+      "$92.57"
+     ],
+     "answer": 1,
+     "explain": "Brent settled at $95.44, with its first weekly gain of November."
+    },
+    {
+     "q": "What does a 60% hedge ratio mean?",
+     "options": [
+      "60% of the risky amount is hedged",
+      "Profit is 60%",
+      "Prices will rise 60%",
+      "60% of debt repaid"
+     ],
+     "answer": 0,
+     "explain": "Hedge Ratio = Amount hedged ÷ Total exposure."
+    }
+   ]
+  }
+ }
+}
