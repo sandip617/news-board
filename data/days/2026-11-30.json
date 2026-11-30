@@ -1,0 +1,543 @@
+{
+ "date": "2026-11-30",
+ "dateLabel": "৩০ নভেম্বর ২০২৬, সোমবার",
+ "edition": 1,
+ "updatedAt": "2026-11-30T07:30:00+05:30",
+ "caseStudy": {
+  "week": "2026-W49",
+  "weekLabel": "৩০ নভেম্বর – ৬ ডিসেম্বর ২০২৬",
+  "company": "Zerodha",
+  "title": "Zerodha: কম দামের মডেলে ভারতের বৃহত্তম ব্রোকার",
+  "concept": "Low-cost strategy ও disruptive pricing",
+  "intro": "2010 সালে Nithin Kamath ও Nikhil Kamath-এর প্রতিষ্ঠিত Zerodha ভারতের শেয়ার ব্রোকিং শিল্পে প্রচলিত উচ্চ কমিশনের ধারণা পাল্টে দিয়েছে। বাইরের venture capital না নিয়ে নিজস্ব আয়ে বেড়ে ওঠা এই সংস্থা আজ গ্রাহকসংখ্যায় দেশের শীর্ষ ব্রোকারদের একটি।",
+  "sections": [
+   {
+    "h": "কী করেছিল",
+    "p": "Zerodha ঐতিহ্যবাহী ব্রোকারদের শতাংশ-ভিত্তিক কমিশনের বদলে flat fee মডেল আনে: ইক্যুইটি delivery লেনদেনে কোনো ব্রোকারেজ নেই, আর intraday ও F&O-তে প্রতি অর্ডারে সর্বোচ্চ ₹20 ধার্য। সঙ্গে সহজ অ্যাপ (Kite) ও শিক্ষামূলক কনটেন্ট (Varsity) দিয়ে নতুন বিনিয়োগকারীদের টানে।"
+   },
+   {
+    "h": "ফলাফল",
+    "p": "কম খরচ আর সরল অভিজ্ঞতার কারণে গ্রাহক দ্রুত বাড়ে, এবং সংস্থাটি ভারতের সবচেয়ে বেশি active client-এর ব্রোকারদের মধ্যে জায়গা করে নেয়। প্রতিযোগীরাও তাদের মূল্য কাঠামো বদলাতে বাধ্য হয়।"
+   },
+   {
+    "h": "কেন কাজ করল",
+    "p": "তারা খরচ কমাতে প্রযুক্তিতে জোর দেয়, ব্যয়বহুল বিজ্ঞাপনের বদলে word-of-mouth ও কনটেন্টে ভরসা রাখে, এবং ছোট দল দিয়ে বিপুল সংখ্যক গ্রাহক সামলায়। কম দাম আর scale একে অপরকে শক্তিশালী করে (economies of scale)।"
+   },
+   {
+    "h": "ঝুঁকি আর সমালোচনা",
+    "p": "আয়ের বড় অংশ লেনদেনের পরিমাণের ওপর নির্ভর করে, তাই বাজার মন্দা বা নিয়ন্ত্রক বদলে (যেমন F&O নিয়ম কড়া হলে) আয় ধাক্কা খেতে পারে। কম ফি-র মডেলে প্রতিযোগীরা দাম কমালে পার্থক্য ধরে রাখা কঠিন হয়। তাছাড়া সহজ ট্রেডিংয়ের ফলে নতুনদের ঝুঁকিপূর্ণ ট্রেডিংয়ের প্রবণতা নিয়েও প্রশ্ন ওঠে।"
+   }
+  ],
+  "lesson": "কম দামের কৌশল তখনই টেকে যখন খরচের কাঠামোও সত্যিই কম, শুধু দাম কমালে নয়। Scale, প্রযুক্তি ও গ্রাহকের বিশ্বাস একসঙ্গে লাগে।",
+  "question": "তুমি যদি Zerodha-র প্রতিযোগী হতে, তাহলে শুধু দাম না কমিয়ে কোন কোন দিকে পার্থক্য (differentiation) তৈরি করতে?"
+ },
+ "news": [
+  {
+   "id": "n1",
+   "category": "তেল",
+   "title": "OPEC+ বৈঠক শেষ হল 2027-এর উৎপাদন লক্ষ্যমাত্রা ঘোষণা ছাড়াই; ইরাকের আপত্তি",
+   "summary": "রবিবারের OPEC+ বৈঠকে 2027-এর কোনো উৎপাদন কোটা ঘোষণা হয়নি। বর্তমান লক্ষ্যমাত্রা 2027-এর প্রথম কোয়ার্টার পর্যন্ত বহাল থাকবে, আর পরবর্তী সময়ের কোটা ঠিক হবে 2027-এর জুনের বৈঠকে বা প্রয়োজনে তার আগে। ইরাক তাদের উৎপাদন সক্ষমতার প্রাথমিক মূল্যায়ন (4.9 মিলিয়ন ব্যারেল/দিন) মানতে নারাজ এবং কোটা না বাড়লে গোষ্ঠী ছাড়ার হুঁশিয়ারি দিয়েছে। Hormuz প্রণালী দিয়ে জাহাজ চলাচল এখনও স্বাভাবিক হয়নি।",
+   "why": "Cartel, supply management আর কোটা নিয়ে সদস্যদের স্বার্থের সংঘাত বোঝার জন্য এটি ভালো উদাহরণ।",
+   "source": {
+    "name": "AP / Local10",
+    "url": "https://www.clickondetroit.com/business/2026/11/29/major-opec-members-end-meeting-without-disclosing-2027-production-targets/"
+   }
+  },
+  {
+   "id": "n2",
+   "category": "ভারত",
+   "title": "RBI ডিসেম্বরে 50 bps সুদ বাড়াতে পারে: SBI Research; আজ Q2 GDP-র ফল",
+   "summary": "SBI Research ডিসেম্বরের RBI নীতিতে সুদের হার বৃদ্ধির পূর্বাভাস 25 bps থেকে বাড়িয়ে 50 bps করেছে। অক্টোবরে ভারতের CPI মূল্যবৃদ্ধি 6.1%-এ পৌঁছে RBI-র সহনসীমার ঊর্ধ্বসীমা ছাড়িয়েছে, আর খাদ্যদ্রব্যের মূল্যবৃদ্ধি 8.5%। MPC-র সিদ্ধান্ত 4 ডিসেম্বর। আজ সোমবার জুলাই-সেপ্টেম্বর কোয়ার্টারের GDP তথ্য প্রকাশ হওয়ার কথা; DBS প্রায় 7.7% প্রবৃদ্ধি আশা করছে।",
+   "why": "Monetary policy, repo rate আর inflation targeting-এর সরাসরি প্রয়োগ; সুদ বাড়লে ঋণ ও শেয়ারবাজারে কী প্রভাব পড়ে তা বোঝা যায়।",
+   "source": {
+    "name": "Business Standard",
+    "url": "https://www.business-standard.com/amp/finance/news/sbi-raises-december-rbi-rate-hike-forecast-to-50-bps-from-25-bps-earlier-126112900501_1.html"
+   }
+  },
+  {
+   "id": "n3",
+   "category": "মার্কিন অর্থনীতি",
+   "title": "Fed-এর ডিসেম্বরে সুদ বাড়ানোর সম্ভাবনা প্রায় 92%; শুক্রবার চাকরির রিপোর্ট, Huang-এর Senate শুনানি",
+   "summary": "Prediction market অনুযায়ী 9 ডিসেম্বরের Fed বৈঠকে 25 bps সুদ বাড়ার সম্ভাবনা প্রায় 91–95%। নভেম্বরের চাকরির রিপোর্ট 4 ডিসেম্বর; পূর্বাভাস প্রায় 90,000 নতুন চাকরি ও 4.1% বেকারত্ব। Nvidia-র Jensen Huang 1 ডিসেম্বর আইনপ্রণেতাদের সঙ্গে দেখা করবেন এবং 3 ডিসেম্বর Senate Banking Committee-র শুনানিতে হাজির হবেন। রবিবার সন্ধ্যায় খোলা futures-এ সামান্য ঊর্ধ্বমুখী প্রবণতা ছিল।",
+   "why": "Interest rate expectations কীভাবে শেয়ার ও বন্ডের দাম প্রভাবিত করে এবং corporate governance-এর গুরুত্ব বোঝা যায়।",
+   "source": {
+    "name": "The Company Chronicle",
+    "url": "https://thecompanychronicle.com/story/week-ahead-for-futures-traders-november-29-2026"
+   }
+  },
+  {
+   "id": "n4",
+   "category": "ভারতের বাজার",
+   "title": "Sensex 989 পয়েন্ট পড়ে 83,339-এ, Nifty 25,607-এ; অপরিশোধিত তেল আর বাণিজ্য চুক্তির অনিশ্চয়তা",
+   "summary": "শুক্রবার টানা দ্বিতীয় দিন ভারতীয় সূচক নেমেছে: Sensex 989.33 পয়েন্ট (প্রায় 1.17%) কমে 83,339.26-এ এবং Nifty 50 277.30 পয়েন্ট (1.07%) কমে 25,607.20-এ বন্ধ হয়েছে। IT, বেসরকারি ব্যাংক, অটো ও রিয়েলটি শেয়ার পিছিয়ে ছিল, আর ধাতু ও রাসায়নিক শেয়ার বেড়েছে। পশ্চিম এশিয়ার হামলায় অপরিশোধিত তেলের দাম বাড়া এবং ভারত-মার্কিন বাণিজ্য চুক্তি নিয়ে অনিশ্চয়তাকে কারণ হিসেবে দেখানো হয়েছে।",
+   "why": "তেলের দাম, বাণিজ্য নীতি আর বিদেশি বিনিয়োগকারীদের মনোভাব কীভাবে একসঙ্গে বাজারকে প্রভাবিত করে (market sentiment) তা শেখার সুযোগ।",
+   "source": {
+    "name": "Business Standard",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-november-27-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-mahanadi-coalfields-share-price-ipo-today-126112700100_1.html"
+   }
+  },
+  {
+   "id": "n5",
+   "category": "খুচরা বাজার",
+   "title": "Black Friday-তে আমেরিকায় অনলাইন বিক্রি $13.1 বিলিয়ন, গতবারের চেয়ে 11.1% বেশি; আজ Cyber Monday",
+   "summary": "প্রাথমিক তথ্য অনুযায়ী Black Friday-তে মার্কিন ক্রেতারা অনলাইনে $13.1 বিলিয়ন খরচ করেছেন, যা গত বছরের তুলনায় 11.1% বেশি। Adobe আজ Cyber Monday-তে রেকর্ড $15.1 বিলিয়নের অনলাইন বিক্রির পূর্বাভাস দিয়েছে (6.2% বৃদ্ধি); 1 নভেম্বর–31 ডিসেম্বরের পুরো মৌসুমে পূর্বাভাস $275.1 বিলিয়ন। Cyber Week-এর খরচের রেকর্ড 63% আসবে মোবাইল থেকে। কিছু সংস্থা বলছে ক্রেতার সংখ্যা কমলেও মাথাপিছু খরচ বেড়েছে।",
+   "why": "Consumer spending GDP-র বড় অংশ, তাই retail data থেকে অর্থনীতির স্বাস্থ্য আর e-commerce-এর প্রবণতা বোঝা যায়।",
+   "source": {
+    "name": "The Washington Post",
+    "url": "https://www.washingtonpost.com/business/2026/11/29/black-friday-online-spending-climbs-131-billion-data-shows/"
+   }
+  },
+  {
+   "id": "n6",
+   "category": "তেল",
+   "title": "Brent শুক্রবার $95.44-এ, নভেম্বরের প্রথম সাপ্তাহিক লাভ; Houthi হামলার খবরে সরবরাহের ভয়",
+   "summary": "Brent crude শুক্রবার 1.2% কমে $95.44-এ বন্ধ হয়েছে, তবে সপ্তাহে প্রায় 3% বেড়ে টানা তিন সপ্তাহের পতনের ধারা থামিয়েছে। WTI বন্ধ হয়েছে $83.08-এ। Houthi-রা সৌদি আরবের Ras Tanura শোধনাগারে হামলার দাবি করেছে এবং Hormuz-এর কাছে একটি container জাহাজকে লক্ষ্য করার কথা জানিয়েছে। দিনের মধ্যে Brent $98.06 ছুঁয়েছিল, যা 9 নভেম্বরের পর সর্বোচ্চ।",
+   "why": "Geopolitical risk কীভাবে commodity দাম ও মূল্যবৃদ্ধি (cost-push inflation) চালায়, তা বোঝার জন্য জরুরি।",
+   "source": {
+    "name": "CNBC",
+    "url": "https://cnbc.com/2026/11/27/brent-oil-wti-hormuz-middle-east.html"
+   }
+  },
+  {
+   "id": "n7",
+   "category": "সোনা",
+   "title": "সোনা শুক্রবার প্রায় 2.4% বেড়ে প্রায় $3,650-এ, সপ্তাহে 3%-এর বেশি লাভ",
+   "summary": "Goldprice.com-এর তথ্যে শুক্রবার সোনা প্রতি আউন্স $3,652.33-এ বন্ধ হয়েছে, আগের ক্লোজিং $3,566.30 থেকে 2.41% বেশি। অন্য সূত্র অনুযায়ী সপ্তাহে লাভ প্রায় 3.45%। তবে সূত্রভেদে দামে সামান্য পার্থক্য আছে (প্রায় $3,637–$3,655)। India-তে IBJA-র 24 ক্যারেটের দর ছিল ₹1,26,299 প্রতি 10 গ্রাম।",
+   "why": "Safe-haven asset হিসেবে সোনার আচরণ, সুদের হার আর ডলারের সঙ্গে তার সম্পর্ক portfolio diversification-এর অংশ।",
+   "source": {
+    "name": "Goldprice.com",
+    "url": "https://goldprice.com/gold-price-today"
+   }
+  }
+ ],
+ "market": {
+  "asOf": "২৭ নভেম্বর ২০২৬, শুক্রবারের ক্লোজিং",
+  "items": [
+   {
+    "name": "S&P 500",
+    "region": "US",
+    "value": "7,297.49",
+    "change": "+1.60%",
+    "dir": "up"
+   },
+   {
+    "name": "Dow Jones",
+    "region": "US",
+    "value": "50,774.94",
+    "change": "+1.18%",
+    "dir": "up"
+   },
+   {
+    "name": "Nasdaq",
+    "region": "US",
+    "value": "24,129.50",
+    "change": "+2.31%",
+    "dir": "up"
+   },
+   {
+    "name": "Sensex",
+    "region": "ভারত",
+    "value": "83,339.26",
+    "change": "-1.17%",
+    "dir": "down"
+   },
+   {
+    "name": "Nifty 50",
+    "region": "ভারত",
+    "value": "25,607.20",
+    "change": "-1.07%",
+    "dir": "down"
+   },
+   {
+    "name": "Brent Crude",
+    "region": "$ প্রতি ব্যারেল",
+    "value": "95.44",
+    "change": "-1.2%",
+    "dir": "down"
+   },
+   {
+    "name": "Gold",
+    "region": "$ প্রতি আউন্স",
+    "value": "3,652.33",
+    "change": "+2.41%",
+    "dir": "up"
+   }
+  ]
+ },
+ "term": {
+  "term": "Repo Rate",
+  "bangla": "রেপো রেট (RBI-র ঋণের সুদ)",
+  "definition": "Repo rate হলো সেই সুদের হার, যে হারে RBI স্বল্পমেয়াদে ব্যাংকগুলিকে ঋণ দেয়। এটি বাড়লে ব্যাংকের ঋণ ও গৃহঋণের সুদ সাধারণত বাড়ে, চাহিদা কমে এবং মূল্যবৃদ্ধি নিয়ন্ত্রণে থাকে; কমলে উল্টোটা হয়।",
+  "example": "অক্টোবরে ভারতে CPI মূল্যবৃদ্ধি 6.1%-এ পৌঁছেছে, তাই SBI Research ডিসেম্বরে RBI-র repo rate 50 bps বাড়ার পূর্বাভাস দিয়েছে। 4 ডিসেম্বর MPC-র সিদ্ধান্তে তা বোঝা যাবে।",
+  "formula": "Real Interest Rate ≈ Repo Rate − Inflation Rate",
+  "tip": "ইন্টারভিউতে বলো: repo rate হলো RBI-র প্রধান policy tool; এটি reverse repo বা MSF-এর থেকে আলাদা। সুদ বাড়লে inflation কমে কিন্তু growth-ও ধীর হয়, এই trade-off-টা উল্লেখ করো।"
+ },
+ "gd": {
+  "topic": "মূল্যবৃদ্ধি ঠেকাতে RBI-র কি এখনই বড় (50 bps) সুদ বৃদ্ধি করা উচিত?",
+  "context": "অক্টোবরে CPI 6.1%, খাদ্য মূল্যবৃদ্ধি 8.5%; SBI Research 50 bps বৃদ্ধির কথা বলছে, অন্যরা 25 bps।",
+  "for": [
+   "বড় বৃদ্ধি দ্রুত inflation expectations নিয়ন্ত্রণে আনে এবং RBI-র বিশ্বাসযোগ্যতা বাড়ায়।",
+   "মূল্যবৃদ্ধি 6%-এর বেশি থাকলে দেরি করলে পরে আরও বড় ধাক্কা দিতে হতে পারে।",
+   "Fed সুদ বাড়ালে ভারত পিছিয়ে থাকলে মূলধন বেরিয়ে গিয়ে টাকার ওপর চাপ বাড়তে পারে।"
+  ],
+  "against": [
+   "তেল ও খাদ্যের দামজনিত মূল্যবৃদ্ধি supply-side সমস্যা, সুদ বাড়িয়ে তা পুরো ঠেকানো যায় না।",
+   "বড় বৃদ্ধিতে ঋণের খরচ বেড়ে বিনিয়োগ ও প্রবৃদ্ধি ধীর হতে পারে।",
+   "25 bps ধাপে ধাপে বাড়ালে বাজার ও ঋণগ্রহীতা মানিয়ে নেওয়ার সময় পায়।"
+  ]
+ },
+ "blog": {
+  "title": "Repo Rate: RBI সুদ বাড়ালে তোমার ঋণ, সঞ্চয় ও শেয়ারে কী হয়",
+  "topic": "Monetary policy ও repo rate",
+  "readMin": 6,
+  "body": [
+   "## রেপো রেট আসলে কী?",
+   "ধরো তোমার কাছে টাকা কম পড়েছে, তাই বন্ধুর কাছ থেকে ধার নিলে এবং তাকে সুদ দিতে হল। ব্যাংকগুলিরও মাঝে মাঝে টাকার প্রয়োজন হয়, আর তারা সেই ধার নেয় দেশের কেন্দ্রীয় ব্যাংক RBI-র কাছ থেকে। RBI যে সুদের হারে ব্যাংকগুলিকে স্বল্পমেয়াদে ঋণ দেয়, তার নাম repo rate (রেপো রেট)। Repo-র পুরো নাম repurchase agreement: ব্যাংক সরকারি সিকিউরিটি বন্ধক রেখে টাকা নেয় এবং পরে তা কিনে ফেরত নেয়।",
+   "এটি এত গুরুত্বপূর্ণ কারণ ব্যাংকের খরচ বাড়লে বা কমলে তার প্রভাব পড়ে সাধারণ মানুষের ঋণে। Repo rate বাড়লে ব্যাংকের টাকা জোগাড়ের খরচ বাড়ে, ফলে গৃহঋণ, গাড়ির ঋণ ও ব্যবসায়িক ঋণের সুদও বাড়ে। এতে মানুষ ও কোম্পানি কম ধার নেয়, খরচ কমে, চাহিদা কমে। চাহিদা কমলে দামের ওপর চাপও কমে।",
+   "## কেন সুদ বাড়ানো হয়?",
+   "মূল্যবৃদ্ধি (inflation) মানে জিনিসপত্রের দাম সামগ্রিকভাবে বাড়া। ভারতে RBI-র লক্ষ্য হল CPI মূল্যবৃদ্ধি 4% এর কাছাকাছি রাখা, 2% থেকে 6%-এর সহনসীমার মধ্যে। অক্টোবরে CPI মূল্যবৃদ্ধি 6.1%-এ পৌঁছে এই সহনসীমার ঊর্ধ্বসীমা ছাড়িয়েছে, আর খাদ্যদ্রব্যের মূল্যবৃদ্ধি 8.5%। এই অবস্থায় RBI-র হাতে প্রধান অস্ত্র হল repo rate বাড়ানো।",
+   "আজকের খবরে দেখা যাচ্ছে, SBI Research ডিসেম্বরের MPC বৈঠকে 50 bps বৃদ্ধির পূর্বাভাস দিয়েছে। Bps মানে basis point; 100 bps = 1%। অর্থাৎ 50 bps বাড়লে repo rate আধ শতাংশ বিন্দু বাড়ে। অন্য অর্থনীতিবিদরা 25 bps-এর কথা বলছেন। চূড়ান্ত সিদ্ধান্ত 4 ডিসেম্বর MPC (Monetary Policy Committee) ঘোষণা করবে।",
+   "## বাস্তবে কী প্রভাব পড়ে?",
+   "প্রথমত, ঋণগ্রহীতারা: floating rate গৃহঋণ সাধারণত repo rate-এর সঙ্গে যুক্ত, তাই EMI বাড়তে পারে। দ্বিতীয়ত, সঞ্চয়কারীরা: ব্যাংক FD-র সুদ বাড়াতে পারে, ফলে সঞ্চয়ের আয় বাড়ে। তৃতীয়ত, শেয়ারবাজার: সুদ বাড়লে কোম্পানির ঋণের খরচ বাড়ে এবং ভবিষ্যৎ মুনাফার বর্তমান মূল্য (present value) কমে, তাই বাজার অনেক সময় চাপে পড়ে। বিশেষ করে ব্যাংক, রিয়েলটি ও অটো খাত সুদের হারের প্রতি সংবেদনশীল। শুক্রবার Sensex-এর পতনে এই খাতগুলি পিছিয়ে ছিল, যদিও সেদিনের কারণ হিসেবে তেলের দাম ও বাণিজ্য চুক্তির অনিশ্চয়তাও দেখানো হয়েছে।",
+   "চতুর্থত, মুদ্রা: যদি আমেরিকার Fed ডিসেম্বরে সুদ বাড়ায় (বাজার এর সম্ভাবনা প্রায় 92% ধরছে) আর ভারত না বাড়ায়, তবে বিদেশি বিনিয়োগকারীরা ভারত থেকে টাকা তুলে নিতে পারে, যা টাকার ওপর চাপ ফেলে। তাই RBI শুধু দেশের মূল্যবৃদ্ধি নয়, বিশ্বের সুদের হারও নজরে রাখে।",
+   "## real interest rate: আসল হিসাব",
+   "শুধু সুদের হার দেখলে হবে না, মূল্যবৃদ্ধি বাদ দিয়ে দেখতে হবে। Real Interest Rate ≈ Repo Rate − Inflation Rate। ধরো repo rate 5.25% আর মূল্যবৃদ্ধি 6.1%, তাহলে real rate ঋণাত্মক (প্রায় −0.85%)। এর মানে টাকা ধার নেওয়া 'সস্তা', যা চাহিদাকে আরও উস্কে দেয়। তাই অর্থনীতিবিদরা বলছেন real rate ধনাত্মক করতে বড় বৃদ্ধি দরকার। (এখানে 5.25% একটি উদাহরণ মাত্র; সঠিক বর্তমান হার RBI-র ওয়েবসাইটে দেখে নিও।)",
+   "## সীমাবদ্ধতা: trade-off",
+   "সুদ বাড়ালে সব সমস্যা মেটে না। আজকের মূল্যবৃদ্ধির বড় কারণ তেল ও খাদ্যের দাম, যা সরবরাহের সমস্যা (supply shock)। Brent শুক্রবার $95.44-এ বন্ধ হয়েছে আর OPEC+ 2027-এর কোটা ঘোষণা করেনি। সুদ বাড়িয়ে তেলের দাম কমানো যায় না, কিন্তু মানুষের মূল্যবৃদ্ধির প্রত্যাশা (inflation expectations) বশে রাখা যায়। এর বিনিময়ে প্রবৃদ্ধি কিছুটা ধীর হতে পারে। আজ প্রকাশিত Q2 GDP-র তথ্য (DBS-র পূর্বাভাস প্রায় 7.7%) দেখাবে, অর্থনীতি এই ধাক্কা কতটা সামলাতে পারে।",
+   "## BBA ছাত্রের জন্য শিক্ষা",
+   "পরীক্ষা ও ইন্টারভিউয়ে শুধু সংজ্ঞা লিখো না; কারণ ও ফল দুটোই লেখো: মূল্যবৃদ্ধি বেড়েছে, তাই repo rate বাড়ে, তাই ঋণ ব্যয়বহুল হয়, তাই চাহিদা কমে, তাই দাম নিয়ন্ত্রণে আসে। একই সঙ্গে সীমাবদ্ধতাও বলো: supply-side মূল্যবৃদ্ধিতে সুদ কম কার্যকর। 4 ডিসেম্বরের ঘোষণা নিজে দেখে মিলিয়ে নাও আজকের পূর্বাভাসের সঙ্গে, এটাই সবচেয়ে ভালো অনুশীলন।"
+  ],
+  "takeaways": [
+   "Repo rate হলো RBI-র প্রধান policy rate; বাড়লে ঋণ ব্যয়বহুল হয় ও মূল্যবৃদ্ধি কমে।",
+   "Real rate = repo rate − inflation; তা ঋণাত্মক হলে চাহিদা বাড়ে, তাই বড় বৃদ্ধির যুক্তি আসে।",
+   "Supply-side মূল্যবৃদ্ধি (তেল, খাদ্য) সুদ বাড়িয়ে পুরো ঠেকানো যায় না; এতে প্রবৃদ্ধির সঙ্গে trade-off থাকে।"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "OPEC+ রবিবারের বৈঠকে কী ঘটেছে?",
+   "options": [
+    "2027-এর জন্য উৎপাদন 10% বাড়ানো হয়েছে",
+    "2027-এর কোটা ঘোষণা হয়নি, বর্তমান লক্ষ্য 2027-এর Q1 পর্যন্ত বহাল",
+    "ইরাককে গোষ্ঠী থেকে বের করা হয়েছে",
+    "উৎপাদন শূন্যে নামানো হয়েছে"
+   ],
+   "answer": 1,
+   "explain": "বৈঠক 2027-এর কোনো কোটা ঘোষণা ছাড়াই শেষ হয়; বর্তমান লক্ষ্য 2027-এর প্রথম কোয়ার্টার পর্যন্ত থাকবে।"
+  },
+  {
+   "q": "Repo rate বাড়লে সাধারণত কী হয়?",
+   "options": [
+    "ঋণ সস্তা হয়",
+    "ঋণ ব্যয়বহুল হয় ও চাহিদা কমে",
+    "মূল্যবৃদ্ধি বাড়ে",
+    "ব্যাংকের খরচ কমে"
+   ],
+   "answer": 1,
+   "explain": "Repo rate বাড়লে ব্যাংকের খরচ বাড়ে, ঋণের সুদ বাড়ে, চাহিদা কমে।"
+  },
+  {
+   "q": "অক্টোবরে ভারতের CPI মূল্যবৃদ্ধি কত ছিল?",
+   "options": [
+    "4.1%",
+    "5.2%",
+    "6.1%",
+    "8.5%"
+   ],
+   "answer": 2,
+   "explain": "CPI মূল্যবৃদ্ধি 6.1%; 8.5% ছিল খাদ্যের মূল্যবৃদ্ধি।"
+  },
+  {
+   "q": "Real Interest Rate-এর আনুমানিক সূত্র কোনটি?",
+   "options": [
+    "Repo Rate + Inflation",
+    "Repo Rate − Inflation",
+    "Inflation − GDP",
+    "Repo Rate × Inflation"
+   ],
+   "answer": 1,
+   "explain": "Real rate ≈ Repo Rate − Inflation Rate।"
+  },
+  {
+   "q": "শুক্রবার Brent crude কত দামে বন্ধ হয়েছিল?",
+   "options": [
+    "$83.08",
+    "$98.06",
+    "$92.57",
+    "$95.44"
+   ],
+   "answer": 3,
+   "explain": "Brent $95.44-এ বন্ধ হয়; $83.08 ছিল WTI, $98.06 ছিল দিনের সর্বোচ্চ।"
+  }
+ ],
+ "en": {
+  "dateLabel": "Monday, 30 November 2026",
+  "caseStudy": {
+   "week": "2026-W49",
+   "weekLabel": "30 November – 6 December 2026",
+   "company": "Zerodha",
+   "title": "Zerodha: India's largest broker built on a low-cost model",
+   "concept": "Low-cost strategy and disruptive pricing",
+   "intro": "Founded in 2010 by Nithin Kamath and Nikhil Kamath, Zerodha overturned the high-commission model of Indian stock broking. Growing without outside venture capital, it is now among the country's leading brokers by customers.",
+   "sections": [
+    {
+     "h": "What it did",
+     "p": "Instead of percentage-based commissions, Zerodha introduced flat fees: no brokerage on equity delivery trades, and a cap of ₹20 per order for intraday and F&O. A simple app (Kite) and educational content (Varsity) drew in new investors."
+    },
+    {
+     "h": "The result",
+     "p": "Low cost and a simple experience grew its customer base quickly, placing it among India's brokers with the most active clients. Rivals were forced to rework their own pricing."
+    },
+    {
+     "h": "Why it worked",
+     "p": "It focused on technology to cut costs, relied on word of mouth and content rather than expensive advertising, and served a huge customer base with a small team. Low prices and scale reinforced each other (economies of scale)."
+    },
+    {
+     "h": "Risks and criticism",
+     "p": "Revenue depends heavily on trading volume, so a market slump or regulatory change (such as tighter F&O rules) can hurt. If rivals cut prices, a low-fee advantage is hard to hold. Easy trading also raises questions about risky behaviour by beginners."
+    }
+   ],
+   "lesson": "A low-price strategy lasts only when the cost structure is truly low, not just the price tag. Scale, technology and customer trust must work together.",
+   "question": "If you were a Zerodha competitor, what would you differentiate on besides cutting prices?"
+  },
+  "news": [
+   {
+    "id": "n1",
+    "category": "Oil",
+    "title": "OPEC+ meeting ends without 2027 output targets as Iraq objects",
+    "summary": "Sunday's OPEC+ meeting announced no 2027 production quotas. Current targets stay through the first quarter of 2027, and later quotas will be set at the June 2027 meeting, or earlier if needed. Iraq rejects the preliminary assessment of its capacity (4.9 million barrels a day) and has warned it may leave the group if its quota is not raised. Shipping through the Strait of Hormuz has still not returned to normal.",
+    "why": "A live example of how a cartel manages supply and how members' conflicting interests strain it.",
+    "source": {
+     "name": "AP / Local10",
+     "url": "https://www.clickondetroit.com/business/2026/11/29/major-opec-members-end-meeting-without-disclosing-2027-production-targets/"
+    }
+   },
+   {
+    "id": "n2",
+    "category": "India",
+    "title": "RBI may hike rates by 50 bps in December, says SBI Research; Q2 GDP due today",
+    "summary": "SBI Research has raised its December forecast from a 25 bps to a 50 bps RBI rate hike. India's October CPI inflation hit 6.1%, above the upper end of the RBI's tolerance band, with food inflation at 8.5%. The MPC decides on 4 December. July–September GDP data is due today; DBS expects growth of about 7.7%.",
+    "why": "Monetary policy, the repo rate and inflation targeting in action: higher rates affect loans and equity markets.",
+    "source": {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/amp/finance/news/sbi-raises-december-rbi-rate-hike-forecast-to-50-bps-from-25-bps-earlier-126112900501_1.html"
+    }
+   },
+   {
+    "id": "n3",
+    "category": "US economy",
+    "title": "Fed December hike odds around 92%; jobs report Friday, Huang faces Senate hearing",
+    "summary": "Prediction markets put the odds of a 25 bps Fed hike at the 9 December meeting at roughly 91–95%. The November jobs report arrives on 4 December, with forecasts of about 90,000 new jobs and 4.1% unemployment. Nvidia's Jensen Huang meets lawmakers on 1 December and appears before the Senate Banking Committee on 3 December. Futures reopened Sunday evening slightly higher.",
+    "why": "Shows how rate expectations move stocks and bonds, and why corporate governance matters to investors.",
+    "source": {
+     "name": "The Company Chronicle",
+     "url": "https://thecompanychronicle.com/story/week-ahead-for-futures-traders-november-29-2026"
+    }
+   },
+   {
+    "id": "n4",
+    "category": "India markets",
+    "title": "Sensex falls 989 points to 83,339, Nifty to 25,607 on crude and trade-deal worries",
+    "summary": "Indian benchmarks fell for a second straight session on Friday: the Sensex dropped 989.33 points (about 1.17%) to 83,339.26 and the Nifty 50 lost 277.30 points (1.07%) to 25,607.20. IT, private banks, autos and realty lagged while metals and chemicals rose. Higher crude after attacks in West Asia and uncertainty over the India–US trade agreement were cited as reasons.",
+    "why": "A chance to see how oil prices, trade policy and foreign investor sentiment combine to move a market.",
+    "source": {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-november-27-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-mahanadi-coalfields-share-price-ipo-today-126112700100_1.html"
+    }
+   },
+   {
+    "id": "n5",
+    "category": "Retail",
+    "title": "US Black Friday online spending hits $13.1 billion, up 11.1%; Cyber Monday today",
+    "summary": "Preliminary data show US shoppers spent $13.1 billion online on Black Friday, 11.1% more than last year. Adobe forecasts a record $15.1 billion for Cyber Monday today (up 6.2%) and $275.1 billion for the whole 1 November–31 December season. A record 63% of Cyber Week spending is expected to come via mobile. Some groups note fewer shoppers, even as spending per shopper rises.",
+    "why": "Consumer spending is a large part of GDP, so retail data signals the economy's health and e-commerce trends.",
+    "source": {
+     "name": "The Washington Post",
+     "url": "https://www.washingtonpost.com/business/2026/11/29/black-friday-online-spending-climbs-131-billion-data-shows/"
+    }
+   },
+   {
+    "id": "n6",
+    "category": "Oil",
+    "title": "Brent settles at $95.44, first weekly gain of November, on Houthi attack reports",
+    "summary": "Brent crude fell 1.2% on Friday to settle at $95.44, but gained about 3% on the week, ending a three-week losing streak. WTI settled at $83.08. The Houthis claimed an attack on Saudi Arabia's Ras Tanura refinery and Iran's Revolutionary Guards said a container ship was targeted near Hormuz. Brent touched $98.06 intraday, its highest since 9 November.",
+    "why": "Geopolitical risk drives commodity prices and cost-push inflation, a core macro idea.",
+    "source": {
+     "name": "CNBC",
+     "url": "https://cnbc.com/2026/11/27/brent-oil-wti-hormuz-middle-east.html"
+    }
+   },
+   {
+    "id": "n7",
+    "category": "Gold",
+    "title": "Gold rises about 2.4% to around $3,650 on Friday, over 3% up on the week",
+    "summary": "Goldprice.com shows gold closing at $3,652.33 an ounce on Friday, up 2.41% from $3,566.30. Another source puts the weekly gain near 3.45%. Prices differ slightly by source (about $3,637–$3,655). In India, the IBJA 24-carat rate was ₹1,26,299 per 10 grams.",
+    "why": "Gold as a safe-haven asset and its link with interest rates and the dollar are part of portfolio diversification.",
+    "source": {
+     "name": "Goldprice.com",
+     "url": "https://goldprice.com/gold-price-today"
+    }
+   }
+  ],
+  "market": {
+   "asOf": "Close of Friday, 27 November 2026",
+   "items": [
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": "7,297.49",
+     "change": "+1.60%",
+     "dir": "up"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": "50,774.94",
+     "change": "+1.18%",
+     "dir": "up"
+    },
+    {
+     "name": "Nasdaq",
+     "region": "US",
+     "value": "24,129.50",
+     "change": "+2.31%",
+     "dir": "up"
+    },
+    {
+     "name": "Sensex",
+     "region": "India",
+     "value": "83,339.26",
+     "change": "-1.17%",
+     "dir": "down"
+    },
+    {
+     "name": "Nifty 50",
+     "region": "India",
+     "value": "25,607.20",
+     "change": "-1.07%",
+     "dir": "down"
+    },
+    {
+     "name": "Brent Crude",
+     "region": "$ per barrel",
+     "value": "95.44",
+     "change": "-1.2%",
+     "dir": "down"
+    },
+    {
+     "name": "Gold",
+     "region": "$ per ounce",
+     "value": "3,652.33",
+     "change": "+2.41%",
+     "dir": "up"
+    }
+   ]
+  },
+  "term": {
+   "term": "Repo Rate",
+   "bangla": "The rate at which RBI lends to banks",
+   "definition": "The repo rate is the interest rate at which the RBI lends short-term money to banks. A higher repo rate usually raises bank and home-loan rates, cools demand and helps control inflation; a lower rate does the opposite.",
+   "example": "India's CPI inflation reached 6.1% in October, so SBI Research expects the RBI to raise the repo rate by 50 bps in December. The MPC decision on 4 December will show what happens.",
+   "formula": "Real Interest Rate ≈ Repo Rate − Inflation Rate",
+   "tip": "In interviews, say the repo rate is the RBI's main policy tool and differs from the reverse repo or MSF. Mention the trade-off: higher rates cut inflation but also slow growth."
+  },
+  "gd": {
+   "topic": "Should the RBI raise rates by a big 50 bps now to fight inflation?",
+   "context": "October CPI was 6.1% and food inflation 8.5%; SBI Research expects 50 bps while others expect 25 bps.",
+   "for": [
+    "A large hike anchors inflation expectations quickly and strengthens RBI credibility.",
+    "With inflation above 6%, delay may force even bigger hikes later.",
+    "If the Fed hikes, lagging behind could trigger capital outflows and pressure the rupee."
+   ],
+   "against": [
+    "Oil- and food-driven inflation is supply-side, and rate hikes cannot fully tame it.",
+    "A big hike raises borrowing costs and could slow investment and growth.",
+    "Smaller 25 bps steps give markets and borrowers time to adjust."
+   ]
+  },
+  "blog": {
+   "title": "Repo Rate: What an RBI hike means for your loans, savings and stocks",
+   "topic": "Monetary policy and the repo rate",
+   "readMin": 6,
+   "body": [
+    "## What is the repo rate?",
+    "Suppose you run short of money and borrow from a friend, paying interest. Banks also need cash at times, and they borrow from the central bank, the RBI. The interest rate at which the RBI lends short-term money to banks is the repo rate. 'Repo' stands for repurchase agreement: the bank pledges government securities to get cash and buys them back later.",
+    "It matters because a change in banks' costs reaches ordinary borrowers. When the repo rate rises, banks pay more for funds, so home, car and business loans get costlier. People and firms borrow and spend less, demand falls, and pressure on prices eases.",
+    "## Why raise rates?",
+    "Inflation means prices rising across the economy. The RBI aims to keep CPI inflation near 4%, within a 2%–6% band. October CPI inflation reached 6.1%, above the top of the band, with food inflation at 8.5%. The RBI's main tool in this situation is raising the repo rate.",
+    "In today's news, SBI Research expects a 50 bps hike at the December MPC meeting. A basis point is one-hundredth of a percent, so 50 bps is half a percentage point. Other economists expect 25 bps. The Monetary Policy Committee (MPC) announces its decision on 4 December.",
+    "## What changes in practice?",
+    "First, borrowers: floating-rate home loans are usually linked to the repo rate, so EMIs may rise. Second, savers: banks may raise FD rates, increasing savings income. Third, stock markets: higher rates raise companies' borrowing costs and lower the present value of future profits, so markets often come under pressure. Banks, realty and autos are especially rate-sensitive. They lagged in Friday's Sensex fall, although oil prices and trade-deal uncertainty were also cited that day.",
+    "Fourth, the currency: if the US Fed hikes in December (markets price about 92%) and India does not, foreign investors may pull money out, pressuring the rupee. So the RBI watches global rates as well as domestic inflation.",
+    "## The real interest rate",
+    "Looking only at the nominal rate is not enough. Real Interest Rate ≈ Repo Rate − Inflation Rate. If the repo rate were 5.25% and inflation 6.1%, the real rate would be negative (about −0.85%). Borrowing is then effectively cheap, which fuels demand. That is why economists argue a bigger hike may be needed to push the real rate positive. (5.25% here is only an illustration; check the current rate on the RBI website.)",
+    "## The limits: a trade-off",
+    "Raising rates does not fix everything. Much of today's inflation comes from oil and food prices, which are supply shocks. Brent closed at $95.44 on Friday and OPEC+ announced no 2027 quotas. Higher rates cannot cut oil prices, but they can keep inflation expectations in check, at the cost of slower growth. Today's Q2 GDP release (DBS expects about 7.7%) will show how well the economy is absorbing the shock.",
+    "## Lesson for BBA students",
+    "In exams and interviews, don't just define; give cause and effect: inflation rises, so the repo rate rises, so loans get costlier, so demand falls, so prices cool. Then add the limit: rate hikes are less effective against supply-side inflation. Finally, compare today's forecasts with the actual 4 December decision, which is the best practice."
+   ],
+   "takeaways": [
+    "The repo rate is the RBI's main policy rate; raising it makes loans costlier and cools inflation.",
+    "Real rate = repo rate − inflation; if negative, demand is fuelled, which builds the case for a bigger hike.",
+    "Supply-side inflation (oil, food) cannot be fully stopped by rate hikes, and there is a growth trade-off."
+   ]
+  },
+  "quiz": [
+   {
+    "q": "What happened at Sunday's OPEC+ meeting?",
+    "options": [
+     "2027 output was raised by 10%",
+     "No 2027 quotas announced; current targets stay through Q1 2027",
+     "Iraq was expelled from the group",
+     "Output was cut to zero"
+    ],
+    "answer": 1,
+    "explain": "The meeting ended with no 2027 quotas; current targets continue through the first quarter of 2027."
+   },
+   {
+    "q": "What usually happens when the repo rate rises?",
+    "options": [
+     "Loans get cheaper",
+     "Loans get costlier and demand falls",
+     "Inflation rises",
+     "Banks' costs fall"
+    ],
+    "answer": 1,
+    "explain": "A higher repo rate raises banks' costs and loan rates, and reduces demand."
+   },
+   {
+    "q": "What was India's CPI inflation in October?",
+    "options": [
+     "4.1%",
+     "5.2%",
+     "6.1%",
+     "8.5%"
+    ],
+    "answer": 2,
+    "explain": "CPI inflation was 6.1%; 8.5% was food inflation."
+   },
+   {
+    "q": "Which is the approximate formula for the real interest rate?",
+    "options": [
+     "Repo Rate + Inflation",
+     "Repo Rate − Inflation",
+     "Inflation − GDP",
+     "Repo Rate × Inflation"
+    ],
+    "answer": 1,
+    "explain": "Real rate ≈ Repo Rate − Inflation Rate."
+   },
+   {
+    "q": "At what price did Brent crude close on Friday?",
+    "options": [
+     "$83.08",
+     "$98.06",
+     "$92.57",
+     "$95.44"
+    ],
+    "answer": 3,
+    "explain": "Brent closed at $95.44; $83.08 was WTI and $98.06 the intraday high."
+   }
+  ]
+ }
+}

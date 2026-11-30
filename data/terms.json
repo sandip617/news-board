@@ -1,6 +1,23 @@
 {
  "terms": [
   {
+   "date": "2026-11-30",
+   "term": "Repo Rate",
+   "bangla": "রেপো রেট (RBI-র ঋণের সুদ)",
+   "definition": "Repo rate হলো সেই সুদের হার, যে হারে RBI স্বল্পমেয়াদে ব্যাংকগুলিকে ঋণ দেয়। এটি বাড়লে ব্যাংকের ঋণ ও গৃহঋণের সুদ সাধারণত বাড়ে, চাহিদা কমে এবং মূল্যবৃদ্ধি নিয়ন্ত্রণে থাকে; কমলে উল্টোটা হয়।",
+   "example": "অক্টোবরে ভারতে CPI মূল্যবৃদ্ধি 6.1%-এ পৌঁছেছে, তাই SBI Research ডিসেম্বরে RBI-র repo rate 50 bps বাড়ার পূর্বাভাস দিয়েছে। 4 ডিসেম্বর MPC-র সিদ্ধান্তে তা বোঝা যাবে।",
+   "formula": "Real Interest Rate ≈ Repo Rate − Inflation Rate",
+   "tip": "ইন্টারভিউতে বলো: repo rate হলো RBI-র প্রধান policy tool; এটি reverse repo বা MSF-এর থেকে আলাদা। সুদ বাড়লে inflation কমে কিন্তু growth-ও ধীর হয়, এই trade-off-টা উল্লেখ করো।",
+   "en": {
+    "term": "Repo Rate",
+    "bangla": "The rate at which RBI lends to banks",
+    "definition": "The repo rate is the interest rate at which the RBI lends short-term money to banks. A higher repo rate usually raises bank and home-loan rates, cools demand and helps control inflation; a lower rate does the opposite.",
+    "example": "India's CPI inflation reached 6.1% in October, so SBI Research expects the RBI to raise the repo rate by 50 bps in December. The MPC decision on 4 December will show what happens.",
+    "formula": "Real Interest Rate ≈ Repo Rate − Inflation Rate",
+    "tip": "In interviews, say the repo rate is the RBI's main policy tool and differs from the reverse repo or MSF. Mention the trade-off: higher rates cut inflation but also slow growth."
+   }
+  },
+  {
    "date": "2026-11-29",
    "term": "Hedging",
    "bangla": "হেজিং (দামের ঝুঁকি ঠেকানো)",
