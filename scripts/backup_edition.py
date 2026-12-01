@@ -7,6 +7,9 @@ Otherwise it collects the day's headlines from business RSS feeds
 and market closes from Yahoo Finance, has Gemini write the edition from them,
 updates data/index.json and data/terms.json, and emails subscribers via
 MailerLite (once a day, skipped if a campaign for DATE already exists).
+Like Claude's routine it also writes a new weekly case study on the first
+edition of each ISO week, and the weekly revision (summary + 10 MCQs) on
+Sundays. If either extra fails, the edition still goes out without it.
 
 Env: GEMINI_API_KEY (required), MAILERLITE_API_KEY (optional, no email
 without it), GEMINI_MODEL (optional), FORCE_DATE (optional, YYYY-MM-DD).
@@ -298,6 +301,169 @@ def validate(ed, used_terms, urls):
     return errs
 
 
+# ---------------------------------------------------------------- weekly extras
+
+CS_HEADS_BN = ["কী করেছিল", "ফলাফল", "কেন কাজ করল", "ঝুঁকি আর সমালোচনা"]
+CS_HEADS_EN = ["What it did", "The result", "Why it worked", "Risks and criticism"]
+
+
+def iso_week(day):
+    y, w, _ = day.isocalendar()
+    return f"{y}-W{w:02d}"
+
+
+def week_labels(day):
+    mon = day - dt.timedelta(days=day.weekday())
+    sun = mon + dt.timedelta(days=6)
+    if mon.month == sun.month:
+        bn = f"{mon.day} – {sun.day} {BN_MONTHS[sun.month - 1]} {sun.year}"
+        en = f"{mon.day} – {sun.day} {sun.strftime('%B')} {sun.year}"
+    else:
+        y_bn = f" {mon.year}" if mon.year != sun.year else ""
+        bn = f"{mon.day} {BN_MONTHS[mon.month - 1]}{y_bn} – {sun.day} {BN_MONTHS[sun.month - 1]} {sun.year}"
+        en = f"{mon.day} {mon.strftime('%B')}{y_bn} – {sun.day} {sun.strftime('%B')} {sun.year}"
+    return bn.translate(BN_DIGITS), en
+
+
+def load_day(date):
+    f = DATA / "days" / f"{date}.json"
+    try:
+        return json.loads(f.read_text())
+    except (OSError, ValueError):
+        return None
+
+
+def recent_companies(index, weeks=8):
+    """Case-study companies used in the last WEEKS weeks (no repeats)."""
+    seen = []
+    for d in index["days"][: weeks * 7 + 7]:
+        cs = (load_day(d["date"]) or {}).get("caseStudy") or {}
+        if cs.get("company") and cs["company"] not in seen:
+            seen.append(cs["company"])
+    return seen[:weeks]
+
+
+def gemini_json(prompt, key, check, what):
+    """Ask Gemini for one JSON object; CHECK returns a list of problems.
+    Returns the object, or None if it never came out right."""
+    problems = []
+    for _ in range(2):
+        if time.time() > DEADLINE:
+            break
+        try:
+            model, text = call_gemini(prompt + ("\n\nYour previous answer had problems: " + "; ".join(problems) if problems else ""), key)
+            obj = parse_json(text)
+            problems = check(obj)
+            if not problems:
+                log(f"{what} written by", model)
+                return obj
+            log(f"invalid {what}:", problems)
+        except RuntimeError as e:
+            log(f"{what} failed:", e)
+            return None
+        except (ValueError, KeyError, TypeError, AttributeError) as e:
+            problems = [f"answer was not valid JSON ({e})"]
+    log(f"{what}: giving up", problems)
+    return None
+
+
+def make_case_study(day, index, template, key):
+    used = recent_companies(index)
+    example = {"bn": {k: v for k, v in (template.get("caseStudy") or {}).items() if k not in ("week", "weekLabel")},
+               "en": {k: v for k, v in (template.get("en", {}).get("caseStudy") or {}).items() if k not in ("week", "weekLabel")}}
+    prompt = f"""You write the weekly case study for "Sandip's Board", a bilingual (Bangla + English) business newspaper for BBA students in India.
+Pick ONE real company (Indian or global) with a famous, well-documented business strategy that BBA students study, and write a case study about that strategy.
+Do NOT use any of these companies (used in the last 8 weeks): {json.dumps(used, ensure_ascii=False)}
+
+ACCURACY RULES (most important): use only widely known, well-documented facts you are sure of (textbook / annual-report level). Prefer qualitative description; give a number or year only if you are certain of it, otherwise leave it out. Never invent quotes, figures or events.
+
+Write natural, simple standard Bangla (West Bengal style); keep English business terms in English inside sentences, e.g. "economies of scale". Use Western digits 0-9.
+Fields (Bangla in "bn", a clear English version with the same facts in "en"):
+- company (name), title (one line), concept (the syllabus concept, e.g. "Low-cost strategy ও disruptive pricing"), intro (2-3 sentences),
+- sections: exactly 4 items {{h, p}} in this order, h exactly: bn {json.dumps(CS_HEADS_BN, ensure_ascii=False)}, en {json.dumps(CS_HEADS_EN)}; each p 3-5 sentences,
+- lesson (2-3 sentences: the practical lesson for a BBA student), question (one discussion question for the student).
+
+OUTPUT: only one JSON object {{"bn": {{...}}, "en": {{...}}}}, no markdown fences, no commentary.
+Example of the shape (from an earlier week; copy the field names, NOT the content or company):
+{json.dumps(example, ensure_ascii=False)[:7000]}
+"""
+    used_l = [u.lower() for u in used]
+
+    def check(o):
+        errs = []
+        for side, heads in (("bn", CS_HEADS_BN), ("en", CS_HEADS_EN)):
+            c = o.get(side) or {}
+            for k in ("company", "title", "concept", "intro", "lesson", "question"):
+                if not str(c.get(k, "")).strip():
+                    errs.append(f"{side}: missing {k}")
+            secs = c.get("sections") or []
+            if len(secs) != 4 or any(not str(x.get("p", "")).strip() for x in secs):
+                errs.append(f"{side}: sections must be 4 items with h and p")
+            else:
+                for x, h in zip(secs, heads):
+                    x["h"] = h
+        comp = str((o.get("bn") or {}).get("company", "")).lower()
+        if comp and any(u and (u in comp or comp in u) for u in used_l):
+            errs.append(f"company {comp!r} was used in the last 8 weeks; pick another")
+        return errs
+
+    o = gemini_json(prompt, key, check, "case study")
+    if not o:
+        return None
+    wk = iso_week(day)
+    lb, le = week_labels(day)
+    keys = ("week", "weekLabel", "company", "title", "concept", "intro", "sections", "lesson", "question")
+    bn = {**o["bn"], "week": wk, "weekLabel": lb}
+    en = {**o["en"], "week": wk, "weekLabel": le}
+    return {k: bn[k] for k in keys}, {k: en[k] for k in keys}
+
+
+def make_weekly(ed, date, index, key):
+    eds = [ed] + [x for x in (load_day(d["date"]) for d in index["days"] if d["date"] < date)][:6]
+    eds = [x for x in eds if x]
+
+    def brief(x):
+        return {"date": x.get("date"),
+                "news": [{"title": n.get("title"), "summary": n.get("summary")} for n in x.get("news", [])],
+                "term": {k: (x.get("term") or {}).get(k) for k in ("term", "bangla", "definition")},
+                "blog": {"title": (x.get("blog") or {}).get("title"), "takeaways": (x.get("blog") or {}).get("takeaways")}}
+
+    prompt = f"""You write the Sunday weekly revision for "Sandip's Board", a bilingual (Bangla + English) business newspaper for BBA students in India.
+Below are this week's editions (newest first). Using ONLY facts and numbers from them (never from memory), write:
+- title: one Bangla line naming the week's main themes,
+- summary: exactly 5 short bullets, the week's most important ideas, each linking a story to the BBA concept it teaches,
+- quiz: exactly 10 MCQs {{q, options:[4], answer (0-based), explain}} covering the whole week (news, terms, blogs); vary the correct answer's position.
+Write natural, simple standard Bangla (West Bengal style), English business terms kept in English, Western digits 0-9.
+Also give a clear English version with the same facts and the SAME quiz answer indexes.
+
+OUTPUT: only one JSON object {{"bn": {{"title", "summary", "quiz"}}, "en": {{"title", "summary", "quiz"}}}}, no markdown fences, no commentary.
+
+THIS WEEK'S EDITIONS:
+{json.dumps([brief(x) for x in eds], ensure_ascii=False)}
+"""
+
+    def check(o):
+        errs = []
+        for side in ("bn", "en"):
+            w = o.get(side) or {}
+            if not str(w.get("title", "")).strip():
+                errs.append(f"{side}: missing title")
+            if len(w.get("summary") or []) != 5:
+                errs.append(f"{side}: summary must have 5 bullets")
+            q = w.get("quiz") or []
+            if len(q) != 10 or any(x.get("answer") not in (0, 1, 2, 3) or len(x.get("options") or []) != 4 for x in q):
+                errs.append(f"{side}: quiz must be 10 items with 4 options and answer 0-3")
+        return errs
+
+    o = gemini_json(prompt, key, check, "weekly revision")
+    if not o:
+        return None
+    bn = {k: o["bn"][k] for k in ("title", "summary", "quiz")}
+    en = {k: o["en"][k] for k in ("title", "summary", "quiz")}
+    en["quiz"] = [dict(q, answer=b["answer"]) for q, b in zip(en["quiz"], bn["quiz"])]
+    return bn, en
+
+
 # ---------------------------------------------------------------- MailerLite
 
 ML = "https://connect.mailerlite.com/api"
@@ -432,7 +598,13 @@ def main():
         ed["market"], ed["en"]["market"] = market_bn, market_en
     else:  # no live prices: keep the last known ones, clearly dated by their asOf
         ed["market"], ed["en"]["market"] = template["market"], template["en"]["market"]
-    if template.get("caseStudy"):
+    # weekly case study: new on the first edition of an ISO week, otherwise the latest one
+    cs = None
+    if (template.get("caseStudy") or {}).get("week") != iso_week(day):
+        cs = make_case_study(day, index, template, gkey)
+    if cs:
+        ed["caseStudy"], ed["en"]["caseStudy"] = cs
+    elif template.get("caseStudy"):
         ed["caseStudy"] = template["caseStudy"]
         if template.get("en", {}).get("caseStudy"):
             ed["en"]["caseStudy"] = template["en"]["caseStudy"]
@@ -440,6 +612,10 @@ def main():
         ed[key] = ed.pop(key)
     for key in ("news", "market", "term", "gd", "blog", "quiz"):
         ed["en"][key] = ed["en"].pop(key)
+    if day.weekday() == 6:  # Sunday: weekly revision
+        wk = make_weekly(ed, date, index, gkey)
+        if wk:
+            ed["weekly"], ed["en"]["weekly"] = wk
     en = ed.pop("en")
     ed["en"] = en
 
