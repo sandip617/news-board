@@ -337,6 +337,7 @@ def email_html(ed, date):
 <p style="margin:0 0 22px;padding:10px 12px;border-left:4px solid #b0241c;background:#fff">আজকের শব্দ: <b>{e(t["term"])}</b> — {e(t["bangla"])}</p>
 <p style="text-align:center;margin:0 0 26px"><a href="{e(link)}" style="display:inline-block;background:#b0241c;color:#fff;text-decoration:none;padding:13px 26px;border-radius:6px;font-weight:bold">পুরো সংস্করণ পড়ো</a></p>
 <p style="font-size:12px;color:#6b645a;text-align:center;margin:0">Sandip's Board · বিনিয়োগের পরামর্শ নয় · <a href="{{$unsubscribe}}" style="color:#6b645a">আনসাবস্ক্রাইব</a></p>
+<p style="font-size:11px;color:#6b645a;text-align:center;margin:8px 0 0;line-height:1.5">Sandip Pal · Radhanagr, Akhaura, Brahmanbaria, Dhaka, Bangladesh<br>তুমি Sandip's Board-এ subscribe করেছ বলে এই ইমেইল পাচ্ছ।</p>
 </div></body></html>"""
 
 
