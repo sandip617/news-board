@@ -1,0 +1,547 @@
+{
+ "date": "2026-12-01",
+ "dateLabel": "১ ডিসেম্বর ২০২৬, মঙ্গলবার",
+ "edition": 1,
+ "updatedAt": "2026-12-01T07:20:00+05:30",
+ "caseStudy": {
+  "week": "2026-W49",
+  "weekLabel": "৩০ নভেম্বর – ৬ ডিসেম্বর ২০২৬",
+  "company": "Zerodha",
+  "title": "Zerodha: কম দামের মডেলে ভারতের বৃহত্তম ব্রোকার",
+  "concept": "Low-cost strategy ও disruptive pricing",
+  "intro": "2010 সালে Nithin Kamath ও Nikhil Kamath-এর প্রতিষ্ঠিত Zerodha ভারতের শেয়ার ব্রোকিং শিল্পে প্রচলিত উচ্চ কমিশনের ধারণা পাল্টে দিয়েছে। বাইরের venture capital না নিয়ে নিজস্ব আয়ে বেড়ে ওঠা এই সংস্থা আজ গ্রাহকসংখ্যায় দেশের শীর্ষ ব্রোকারদের একটি।",
+  "sections": [
+   {
+    "h": "কী করেছিল",
+    "p": "Zerodha ঐতিহ্যবাহী ব্রোকারদের শতাংশ-ভিত্তিক কমিশনের বদলে flat fee মডেল আনে: ইক্যুইটি delivery লেনদেনে কোনো ব্রোকারেজ নেই, আর intraday ও F&O-তে প্রতি অর্ডারে সর্বোচ্চ ₹20 ধার্য। সঙ্গে সহজ অ্যাপ (Kite) ও শিক্ষামূলক কনটেন্ট (Varsity) দিয়ে নতুন বিনিয়োগকারীদের টানে।"
+   },
+   {
+    "h": "ফলাফল",
+    "p": "কম খরচ আর সরল অভিজ্ঞতার কারণে গ্রাহক দ্রুত বাড়ে, এবং সংস্থাটি ভারতের সবচেয়ে বেশি active client-এর ব্রোকারদের মধ্যে জায়গা করে নেয়। প্রতিযোগীরাও তাদের মূল্য কাঠামো বদলাতে বাধ্য হয়।"
+   },
+   {
+    "h": "কেন কাজ করল",
+    "p": "তারা খরচ কমাতে প্রযুক্তিতে জোর দেয়, ব্যয়বহুল বিজ্ঞাপনের বদলে word-of-mouth ও কনটেন্টে ভরসা রাখে, এবং ছোট দল দিয়ে বিপুল সংখ্যক গ্রাহক সামলায়। কম দাম আর scale একে অপরকে শক্তিশালী করে (economies of scale)।"
+   },
+   {
+    "h": "ঝুঁকি আর সমালোচনা",
+    "p": "আয়ের বড় অংশ লেনদেনের পরিমাণের ওপর নির্ভর করে, তাই বাজার মন্দা বা নিয়ন্ত্রক বদলে (যেমন F&O নিয়ম কড়া হলে) আয় ধাক্কা খেতে পারে। কম ফি-র মডেলে প্রতিযোগীরা দাম কমালে পার্থক্য ধরে রাখা কঠিন হয়। তাছাড়া সহজ ট্রেডিংয়ের ফলে নতুনদের ঝুঁকিপূর্ণ ট্রেডিংয়ের প্রবণতা নিয়েও প্রশ্ন ওঠে।"
+   }
+  ],
+  "lesson": "কম দামের কৌশল তখনই টেকে যখন খরচের কাঠামোও সত্যিই কম, শুধু দাম কমালে নয়। Scale, প্রযুক্তি ও গ্রাহকের বিশ্বাস একসঙ্গে লাগে।",
+  "question": "তুমি যদি Zerodha-র প্রতিযোগী হতে, তাহলে শুধু দাম না কমিয়ে কোন কোন দিকে পার্থক্য (differentiation) তৈরি করতে?"
+ },
+ "news": [
+  {
+   "id": "n1",
+   "category": "শেয়ারবাজার",
+   "title": "নভেম্বরে S&P 500 ও Nasdaq-এর 2008-এর পর সবচেয়ে খারাপ মাস, তবে শেষ দিনে AI শেয়ারে উত্থান",
+   "summary": "সোমবার মাসের শেষ লেনদেনের দিনে S&P 500 0.65% বেড়ে 7,344.73-এ, Nasdaq 1.45% বেড়ে 24,479.21-এ এবং Dow 0.10% বেড়ে 50,823.73-এ বন্ধ হয়েছে। তবু পুরো নভেম্বরে S&P 500 প্রায় 3.1% নেমেছে, যা টানা তৃতীয় মাসিক পতন এবং 2008-এর পর সবচেয়ে খারাপ নভেম্বর। Nvidia-র শেয়ার মাসে প্রায় 24.5% পড়েছে। শেষ দিনে Alphabet-সহ AI-সংশ্লিষ্ট শেয়ার আগের ধাক্কা থেকে কিছুটা ফিরেছে।",
+   "why": "Market correction, volatility আর monthly return পড়ার সময় একদিনের উত্থানকে বড় ছবির পাশে রেখে বিচার করতে শেখায়।",
+   "source": {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-30-215805349.html"
+   }
+  },
+  {
+   "id": "n2",
+   "category": "ভারত",
+   "title": "জুলাই–সেপ্টেম্বরে ভারতের GDP 7.9% বেড়েছে, প্রত্যাশার চেয়ে বেশি",
+   "summary": "MoSPI-র তথ্য অনুযায়ী 2026-27 অর্থবর্ষের দ্বিতীয় কোয়ার্টারে ভারতের real GDP 7.9% বেড়েছে, যেখানে বাজারের প্রত্যাশা ছিল প্রায় 7.4–7.6%। আগের কোয়ার্টারে প্রবৃদ্ধি ছিল 7.8%। Manufacturing GVA বেড়েছে 9.3%, construction 9.8%, আর আর্থিক, রিয়েল এস্টেট ও পেশাদার পরিষেবা 11.8%। Private final consumption expenditure বেড়েছে 7.1%। অর্থবর্ষের প্রথম ছয় মাসে প্রবৃদ্ধি 7.9%।",
+   "why": "GDP-র উপাদান (consumption, investment) আর real বনাম nominal GDP-র পার্থক্য বোঝার সরাসরি উদাহরণ।",
+   "source": {
+    "name": "DD News",
+    "url": "https://ddnews.gov.in/en/indias-gdp-grows-7-9-in-july-september-quarter-beats-estimates-pm-modi-calls-country-a-global-bright-spot/"
+   }
+  },
+  {
+   "id": "n3",
+   "category": "ভারতের বাজার",
+   "title": "Sensex 1,681 পয়েন্ট লাফিয়ে 85,021-এ, Nifty 26,150-এ; নভেম্বরে প্রায় 12% বৃদ্ধি",
+   "summary": "সোমবার Sensex 1,681.76 পয়েন্ট (2.02%) বেড়ে 85,021.02-এ এবং Nifty 50 543.35 পয়েন্ট (2.12%) বেড়ে 26,150.55-এ বন্ধ হয়েছে। Bank Nifty 2.77% বেড়ে 64,787.15-এ পৌঁছেছে, Nifty IT বেড়েছে 2.09%। বেশ কয়েকটি সংবাদমাধ্যম লিখেছে, মাসে দুই সূচকই প্রায় 12% বেড়েছে, যা 21 বছরে সেরা নভেম্বর। অপরিশোধিত তেলের দাম কমা এবং GDP-র তথ্য বাজারের মনোভাব চাঙ্গা করেছে বলে ধরা হচ্ছে।",
+   "why": "Index return, sector rotation আর market sentiment-এর ওপর macro খবরের প্রভাব বোঝা যায়।",
+   "source": {
+    "name": "Finology Ticker",
+    "url": "https://ticker.finology.in/discover/market-update/stock-market-today-30-november-2026"
+   }
+  },
+  {
+   "id": "n4",
+   "category": "প্রযুক্তি",
+   "title": "IPO-র দামের চেয়ে ওপরে Anthropic: শেয়ার প্রায় 16% বেড়ে $106.45-এ বন্ধ",
+   "summary": "Anthropic (ANT)-এর শেয়ার সোমবার প্রায় 15.9% বেড়ে $106.45-এ বন্ধ হয়েছে, যা $83 IPO দামের অনেক ওপরে এবং তালিকাভুক্তির পর সর্বোচ্চ ক্লোজিং। গত সপ্তাহে শেয়ার নেমেছিল $73.85 পর্যন্ত। প্রতিবেদনে কারণ হিসেবে বলা হয়েছে CEO Dario Amodei-র পরের মডেলের pretraining অন্তত ছয় সপ্তাহ পিছিয়ে দেওয়ার ঘোষণা এবং MSCI Global Standard Indexes-এ অন্তর্ভুক্তি, যা 1 ডিসেম্বর থেকে কার্যকর। 15 ডিসেম্বর প্রায় 30.3 কোটি শেয়ারের lock-up শেষ হওয়ার কথা।",
+   "why": "IPO pricing, index inclusion আর lock-up expiry কীভাবে নতুন শেয়ারের দামকে নাড়ায় তা বোঝার ভালো কেস।",
+   "source": {
+    "name": "The Motley Fool",
+    "url": "https://www.fool.com/investing/2026/11/30/why-anthropic-stock-is-up-today/"
+   }
+  },
+  {
+   "id": "n5",
+   "category": "তেল",
+   "title": "নভেম্বরে Brent প্রায় 19% পড়েছে, ছয় মাসের মধ্যে প্রথম মাসিক পতন",
+   "summary": "Reuters-এর তথ্য অনুযায়ী নভেম্বরে Brent প্রায় 19% এবং WTI প্রায় 21% কমেছে, অক্টোবরের $110-এর ওপরের উচ্চতার পর। সোমবার মেয়াদ শেষ হওয়া জানুয়ারি চুক্তি 22 সেন্ট বেড়ে $95.66-এ থেমেছে, আর বেশি সক্রিয় ফেব্রুয়ারি চুক্তি প্রায় 40 সেন্ট কমে $90.44-এ। বিভিন্ন সংবাদমাধ্যমে দাম আলাদা দেখানো হয়েছে, কারণ কেউ মেয়াদোত্তীর্ণ চুক্তি, কেউ দিনের মাঝের দাম উদ্ধৃত করেছে। রবিবার OPEC+ 2027-এর কোটা ঘোষণা করেনি।",
+   "why": "Futures contract, supply shock আর cartel-এর ভূমিকা বোঝা যায়; একই পণ্যের দাম উৎসভেদে আলাদা হতে পারে, তাই contract কোনটা দেখে নিতে হয়।",
+   "source": {
+    "name": "Yahoo Finance (Reuters)",
+    "url": "https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html"
+   }
+  },
+  {
+   "id": "n6",
+   "category": "খুচরা বাজার",
+   "title": "Cyber Monday-তে মার্কিন অনলাইন বিক্রি প্রায় $15.2–15.6 বিলিয়নের পূর্বাভাস, দিনের মাঝেই 8.7% বৃদ্ধি",
+   "summary": "Adobe Analytics জানিয়েছে, বিকেল 5টা (ET) পর্যন্ত Cyber Monday-তে মার্কিন অনলাইন বিক্রি গত বছরের চেয়ে 8.7% বেড়ে $8.7 বিলিয়ন হয়েছে। পুরো দিনের অনুমান $15.2–15.6 বিলিয়ন, যা আগের $15.1 বিলিয়নের পূর্বাভাসের চেয়ে বেশি। Buy now, pay later-এর ব্যবহার প্রথমবার $1 বিলিয়ন ছাড়াতে পারে বলে অনুমান। চূড়ান্ত সংখ্যা প্রকাশের আগে এগুলো প্রাথমিক হিসাব।",
+   "why": "Consumer spending, e-commerce আর BNPL (credit-এর নতুন রূপ) বোঝার জন্য প্রাসঙ্গিক।",
+   "source": {
+    "name": "New Straits Times",
+    "url": "https://www.nst.com.my/business/corporate/2026/12/1589714/cyber-monday-sales-reach-us156bil-us-despite-inflation-woes"
+   }
+  },
+  {
+   "id": "n7",
+   "category": "প্রযুক্তি ও নীতি",
+   "title": "Nvidia-র Jensen Huang 3 ডিসেম্বর Senate Banking Committee-র সামনে, বিষয় chip export control",
+   "summary": "Huang 3 ডিসেম্বর সকাল 10টায় Senate Banking Committee-র শুনানিতে একমাত্র সাক্ষী হিসেবে হাজির হবেন, বিষয় \"Protecting America's AI Advantage: Oversight of U.S. Export Controls\"। তার আগে 1 ও 2 ডিসেম্বর তিনটি House committee-র সঙ্গে বন্ধ দরজার বৈঠক। আলোচ্য বিষয় উন্নত Nvidia chip চীনে পৌঁছেছে কি না। বোর্ড তাঁকে 23 নভেম্বর পুনর্বহাল করেছে, যদিও বোর্ডের নিজস্ব তদন্ত শেষ হয়নি।",
+   "why": "Export controls, corporate governance আর key-person risk-এর বাস্তব উদাহরণ।",
+   "source": {
+    "name": "The Motley Fool",
+    "url": "https://www.fool.com/investing/2026/11/30/nvidia-s-jensen-huang-is-about-to-testify-before-congress-here-s-what-investors-need-to-know/"
+   }
+  }
+ ],
+ "market": {
+  "asOf": "৩০ নভেম্বর ২০২৬, সোমবারের ক্লোজিং",
+  "items": [
+   {
+    "name": "S&P 500",
+    "region": "US",
+    "value": "7,344.73",
+    "change": "+0.65%",
+    "dir": "up"
+   },
+   {
+    "name": "Dow Jones",
+    "region": "US",
+    "value": "50,823.73",
+    "change": "+0.10%",
+    "dir": "up"
+   },
+   {
+    "name": "Nasdaq",
+    "region": "US",
+    "value": "24,479.21",
+    "change": "+1.45%",
+    "dir": "up"
+   },
+   {
+    "name": "Sensex",
+    "region": "ভারত",
+    "value": "85,021.02",
+    "change": "+2.02%",
+    "dir": "up"
+   },
+   {
+    "name": "Nifty 50",
+    "region": "ভারত",
+    "value": "26,150.55",
+    "change": "+2.12%",
+    "dir": "up"
+   },
+   {
+    "name": "Brent (Feb)",
+    "region": "$ প্রতি ব্যারেল",
+    "value": "90.44",
+    "change": "-0.4%",
+    "dir": "down"
+   },
+   {
+    "name": "USD/INR",
+    "region": "টাকা",
+    "value": "92.35",
+    "change": "-0.7%",
+    "dir": "down"
+   }
+  ]
+ },
+ "term": {
+  "term": "Lock-up Period",
+  "bangla": "লক-আপ পিরিয়ড (শেয়ার বিক্রিতে নিষেধাজ্ঞার সময়)",
+  "definition": "IPO-র পর একটি নির্দিষ্ট সময় পর্যন্ত কোম্পানির প্রবর্তক, কর্মী ও আগের বিনিয়োগকারীরা তাদের শেয়ার বেচতে পারেন না। এই সময়কে lock-up period বলে। মেয়াদ শেষ হলে হঠাৎ অনেক শেয়ার বাজারে আসতে পারে, তাই দামে চাপ পড়তে পারে।",
+  "example": "Anthropic-এর প্রায় 30.3 কোটি শেয়ারের lock-up 15 ডিসেম্বর শেষ হওয়ার কথা। শেয়ার $83 IPO দামের ওপরে $106.45-এ বন্ধ হওয়ায় সেদিকে বিনিয়োগকারীদের নজর থাকবে।",
+  "formula": "",
+  "tip": "ইন্টারভিউতে বলো: lock-up IPO-র পরে দাম স্থিতিশীল রাখতে সাহায্য করে, কিন্তু মেয়াদ শেষের কাছাকাছি supply বাড়ার আশঙ্কায় দাম নড়তে পারে।"
+ },
+ "gd": {
+  "topic": "নতুন IPO-র শেয়ারে lock-up শেষ হওয়ার আগে বিনিয়োগ করা কি বুদ্ধিমানের কাজ?",
+  "context": "Anthropic শেয়ার $83 IPO দাম থেকে $106.45-এ উঠেছে, অথচ গত সপ্তাহে $73.85-এ নেমেছিল; 15 ডিসেম্বর lock-up শেষ।",
+  "for": [
+   "দাম বাড়ার গতি আর MSCI index-এ অন্তর্ভুক্তি চাহিদা বাড়াতে পারে।",
+   "Lock-up শেষের খবর আগেই বাজারের দামে ধরা পড়ে (priced in) থাকতে পারে।",
+   "দীর্ঘমেয়াদে কোম্পানির ব্যবসা ভালো হলে স্বল্পমেয়াদি ওঠানামা গুরুত্বহীন হয়।"
+  ],
+  "against": [
+   "Lock-up শেষে একসঙ্গে অনেক শেয়ার বিক্রি হলে দাম পড়তে পারে।",
+   "এক সপ্তাহের মধ্যে দাম বড় ওঠানামা করেছে, অর্থাৎ ঝুঁকি বেশি।",
+   "নতুন তালিকাভুক্ত কোম্পানির ইতিহাস কম, তাই মূল্যায়ন করা কঠিন।"
+  ]
+ },
+ "blog": {
+  "title": "Lock-up Period: IPO-র পরেও কেন ভেতরের মানুষ শেয়ার বেচতে পারেন না",
+  "topic": "IPO ও শেয়ারের জোগান",
+  "readMin": 6,
+  "body": [
+   "## IPO-র পরেও কেন সবাই শেয়ার বেচতে পারে না?",
+   "ধরো তোমার বন্ধুরা মিলে একটা স্টার্টআপ বানিয়েছে। কোম্পানি যেদিন শেয়ারবাজারে নাম লেখায়, সেদিন সাধারণ মানুষ শেয়ার কিনতে পারে। কিন্তু প্রথম থেকে যারা কোম্পানির সঙ্গে আছেন, যেমন প্রবর্তক, কর্মী আর আগের বিনিয়োগকারী, তারা সঙ্গে সঙ্গে নিজের শেয়ার বেচতে পারেন না। কিছুদিন তাদের শেয়ার আটকে রাখা হয়। এই সময়টার নাম lock-up period (লক-আপ পিরিয়ড)।",
+   "সাধারণত এই সময় কয়েক মাস হয়, আর শর্তগুলো লেখা থাকে কোম্পানির ও underwriter ব্যাংকের চুক্তিতে। ধরা যাক সেই চুক্তি 180 দিনের। তখন এই 180 দিনের মধ্যে ভেতরের মানুষরা শেয়ার বিক্রি করতে পারবেন না।",
+   "## কেন lock-up দরকার?",
+   "IPO-র সময় কোম্পানির শেয়ারের দাম ঠিক হয় চাহিদা আর জোগানের হিসাবে। যদি প্রথম দিন থেকেই প্রবর্তক ও আগের বিনিয়োগকারীরা বিপুল শেয়ার বেচতে শুরু করেন, তাহলে বাজারে জোগান হঠাৎ বেড়ে যায় আর দাম পড়ে। সাধারণ বিনিয়োগকারীর মনেও প্রশ্ন জাগে: যারা কোম্পানিকে সবচেয়ে ভালো চেনেন, তারাই কেন বেচে দিচ্ছেন?",
+   "Lock-up এই ভয় কমায়। এটা একরকম বার্তা দেয় যে ভেতরের মানুষরা কোম্পানির ভবিষ্যতে বিশ্বাস রাখেন এবং অন্তত কিছুদিন তাঁরা সঙ্গে থাকবেন। এতে IPO-র পরের দিনগুলোতে দাম তুলনামূলক স্থিতিশীল থাকে। এটাকে বলা যায় ভেতরের মানুষ আর বাইরের বিনিয়োগকারীর স্বার্থ মেলানোর একটা ব্যবস্থা।",
+   "## মেয়াদ শেষ হলে কী হতে পারে?",
+   "Lock-up শেষ হলে হঠাৎ অনেক শেয়ার বিক্রির জন্য বৈধ হয়ে যায়। এতে supply বাড়ে। চাহিদা একই থাকলে supply বাড়লে দাম কমার চাপ তৈরি হয়। সেজন্য অনেক বিশ্লেষক lock-up শেষের তারিখ আগে থেকেই নজরে রাখেন। তবে সবসময় দাম পড়বে এমন নয়। বাজার যদি আগে থেকেই খবরটা ধরে নেয় (priced in), তাহলে সেদিন বড় নড়াচড়া নাও হতে পারে। আর কোম্পানির ব্যবসা ভালো চললে অনেকে শেয়ার ধরেও রাখেন।",
+   "## আজকের খবরের সঙ্গে সম্পর্ক",
+   "আজকের খবরে Anthropic (ANT)-এর কথা আছে। শেয়ারটি $83 IPO দামে তালিকাভুক্ত হয়েছিল, গত সপ্তাহে নেমেছিল $73.85 পর্যন্ত, আর সোমবার প্রায় 15.9% বেড়ে $106.45-এ বন্ধ হয়েছে। সংবাদে বলা হয়েছে, 15 ডিসেম্বর প্রায় 30.3 কোটি শেয়ারের lock-up শেষ হওয়ার কথা। একই সঙ্গে MSCI-এর index-এ অন্তর্ভুক্তি 1 ডিসেম্বর থেকে কার্যকর।",
+   "এখানে দুটো জিনিস একসঙ্গে কাজ করছে। Index-এ ঢুকলে index fund-গুলোকে সেই শেয়ার কিনতে হয়, তাই চাহিদা বাড়ে। আবার lock-up শেষ হলে জোগান বাড়ার সম্ভাবনা। চাহিদা আর জোগানের এই টানাপোড়েন থেকেই দাম ঠিক হয়। এই কারণেই একই শেয়ারের দাম এক সপ্তাহে $73.85 থেকে $106.45-এ পৌঁছতে পারে।",
+   "## ভারতের উদাহরণ ও বিনিয়োগকারীর শিক্ষা",
+   "ভারতেও IPO-র পর lock-in-এর নিয়ম আছে। প্রবর্তকদের শেয়ারের একটা অংশ নির্দিষ্ট সময় বিক্রি করা যায় না, আর anchor investor-দেরও নির্দিষ্ট সময় পর্যন্ত শেয়ার ধরে রাখতে হয়। নিয়মের খুঁটিনাটি সময়ের সঙ্গে বদলায়, তাই কোনো IPO নিয়ে পড়লে সংশ্লিষ্ট প্রসপেক্টাস (offer document) থেকে সঠিক মেয়াদ দেখে নেওয়া উচিত।",
+   "## BBA ছাত্রছাত্রীর জন্য ব্যবহারিক শিক্ষা",
+   "প্রথমত, নতুন শেয়ারের দাম পড়ার সময় শুধু দামের লাইন দেখো না, কত শেয়ার কবে বিক্রির জন্য খুলছে সেই তারিখও দেখো। দ্বিতীয়ত, চাহিদা (index inclusion, ভালো খবর) আর জোগান (lock-up expiry, নতুন শেয়ার ইস্যু) দুটোকে একসঙ্গে ভাবো। তৃতীয়ত, কেস স্টাডি বা পরীক্ষায় লেখার সময় lock-up-কে insider আর outsider-এর স্বার্থ মেলানোর উপায় হিসেবে ব্যাখ্যা করো। এটা বিনিয়োগের পরামর্শ নয়, শুধু ধারণাটা বোঝার চেষ্টা।",
+   "একটা সহজ উদাহরণ ভাবো। ধরো একটি কোম্পানির মোট 100 কোটি শেয়ারের মধ্যে বাজারে হাতবদল হচ্ছে মাত্র 10 কোটি, বাকি 90 কোটি lock-up-এ আটকে আছে। মেয়াদ শেষে যদি তার অর্ধেকও বিক্রির জন্য খুলে যায়, তাহলে বাজারে বিক্রির মতো শেয়ারের সংখ্যা একলাফে কয়েকগুণ হয়ে যায়। একে বলা হয় float বেড়ে যাওয়া। Float হলো সেই শেয়ারের সংখ্যা যা সাধারণ বিনিয়োগকারী আসলে কিনতে-বেচতে পারেন। Float যত বাড়ে, শেয়ার তত সহজে হাতবদল হয় এবং দামের ওঠানামার ধরনও বদলে যেতে পারে। এই কারণে বিশ্লেষকরা শুধু মোট শেয়ার নয়, float আর lock-up-এর সময়সূচিও খুঁটিয়ে দেখেন।",
+   "শেষ কথা: শেয়ারবাজারে খবর শুধু কোম্পানির ভালো-মন্দ নয়, কখন কত শেয়ার হাতবদল হতে পারে সেটাও দামের ওপর বড় প্রভাব ফেলে। Lock-up সেই সময়সূচির একটা গুরুত্বপূর্ণ অংশ।"
+  ],
+  "takeaways": [
+   "Lock-up period-এ ভেতরের মানুষরা IPO-র পর নির্দিষ্ট সময় শেয়ার বেচতে পারেন না।",
+   "মেয়াদ শেষে supply বাড়ার আশঙ্কায় দামে চাপ আসতে পারে, তবে সেটা আগে থেকে priced in-ও থাকতে পারে।",
+   "শেয়ারের দাম বোঝতে চাহিদা (index inclusion) আর জোগান (lock-up expiry) একসঙ্গে দেখো।"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Lock-up period কী?",
+   "options": [
+    "শেয়ারবাজার বন্ধ থাকার সময়",
+    "IPO-র পর নির্দিষ্ট সময় ভেতরের শেয়ারহোল্ডাররা শেয়ার বেচতে পারেন না",
+    "কোম্পানির ঋণ শোধের সময়",
+    "শেয়ার ফেরত দেওয়ার সময়সীমা"
+   ],
+   "answer": 1,
+   "explain": "IPO-র পর একটি নির্দিষ্ট সময় প্রবর্তক, কর্মী ও আগের বিনিয়োগকারীদের শেয়ার বিক্রিতে নিষেধাজ্ঞা থাকে, একে lock-up period বলে।"
+  },
+  {
+   "q": "জুলাই–সেপ্টেম্বর কোয়ার্টারে ভারতের real GDP কত শতাংশ বেড়েছে?",
+   "options": [
+    "6.1%",
+    "7.4%",
+    "7.9%",
+    "8.5%"
+   ],
+   "answer": 2,
+   "explain": "MoSPI-র তথ্য অনুযায়ী Q2 FY27-এ real GDP 7.9% বেড়েছে, প্রত্যাশার চেয়ে বেশি।"
+  },
+  {
+   "q": "সোমবার Sensex কত পয়েন্ট বেড়ে বন্ধ হয়েছে?",
+   "options": [
+    "প্রায় 639",
+    "প্রায় 989",
+    "প্রায় 1,100",
+    "প্রায় 1,682"
+   ],
+   "answer": 3,
+   "explain": "Sensex 1,681.76 পয়েন্ট (2.02%) বেড়ে 85,021.02-এ বন্ধ হয়েছে।"
+  },
+  {
+   "q": "নভেম্বরে S&P 500 সম্পর্কে কোনটি সঠিক?",
+   "options": [
+    "রেকর্ড উচ্চতায় মাস শেষ",
+    "2008-এর পর সবচেয়ে খারাপ নভেম্বর, প্রায় 3.1% পতন",
+    "প্রায় 12% বৃদ্ধি",
+    "কোনো পরিবর্তন হয়নি"
+   ],
+   "answer": 1,
+   "explain": "S&P 500 নভেম্বরে প্রায় 3.1% কমেছে, 2008-এর পর সবচেয়ে খারাপ নভেম্বর।"
+  },
+  {
+   "q": "Anthropic-এর শেয়ার সোমবার কত ডলারে বন্ধ হয়েছে (IPO দাম $83)?",
+   "options": [
+    "$73.85",
+    "$90.44",
+    "$106.45",
+    "$115.80"
+   ],
+   "answer": 2,
+   "explain": "ANT প্রায় 15.9% বেড়ে $106.45-এ বন্ধ হয়েছে, যা IPO দামের ওপরে।"
+  }
+ ],
+ "en": {
+  "dateLabel": "Tuesday, 1 December 2026",
+  "caseStudy": {
+   "week": "2026-W49",
+   "weekLabel": "30 November – 6 December 2026",
+   "company": "Zerodha",
+   "title": "Zerodha: India's largest broker built on a low-cost model",
+   "concept": "Low-cost strategy and disruptive pricing",
+   "intro": "Founded in 2010 by Nithin Kamath and Nikhil Kamath, Zerodha overturned the high-commission model of Indian stock broking. Growing without outside venture capital, it is now among the country's leading brokers by customers.",
+   "sections": [
+    {
+     "h": "What it did",
+     "p": "Instead of percentage-based commissions, Zerodha introduced flat fees: no brokerage on equity delivery trades, and a cap of ₹20 per order for intraday and F&O. A simple app (Kite) and educational content (Varsity) drew in new investors."
+    },
+    {
+     "h": "The result",
+     "p": "Low cost and a simple experience grew its customer base quickly, placing it among India's brokers with the most active clients. Rivals were forced to rework their own pricing."
+    },
+    {
+     "h": "Why it worked",
+     "p": "It focused on technology to cut costs, relied on word of mouth and content rather than expensive advertising, and served a huge customer base with a small team. Low prices and scale reinforced each other (economies of scale)."
+    },
+    {
+     "h": "Risks and criticism",
+     "p": "Revenue depends heavily on trading volume, so a market slump or regulatory change (such as tighter F&O rules) can hurt. If rivals cut prices, a low-fee advantage is hard to hold. Easy trading also raises questions about risky behaviour by beginners."
+    }
+   ],
+   "lesson": "A low-price strategy lasts only when the cost structure is truly low, not just the price tag. Scale, technology and customer trust must work together.",
+   "question": "If you were a Zerodha competitor, what would you differentiate on besides cutting prices?"
+  },
+  "news": [
+   {
+    "id": "n1",
+    "category": "Stock markets",
+    "title": "Worst November for S&P 500 and Nasdaq since 2008, though AI stocks rally on the final day",
+    "summary": "On Monday, the last session of the month, the S&P 500 rose 0.65% to 7,344.73, the Nasdaq gained 1.45% to 24,479.21 and the Dow added 0.10% to 50,823.73. Even so, the S&P 500 lost about 3.1% in November, its third straight monthly fall and its worst November since 2008. Nvidia shares fell about 24.5% over the month. On the last day, AI-linked stocks including Alphabet recovered part of the earlier selloff.",
+    "why": "It teaches you to judge a one-day bounce against the bigger picture: market correction, volatility and monthly returns.",
+    "source": {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-30-215805349.html"
+    }
+   },
+   {
+    "id": "n2",
+    "category": "India",
+    "title": "India's GDP grows 7.9% in July–September, beating expectations",
+    "summary": "According to MoSPI data, India's real GDP grew 7.9% in the second quarter of 2026-27, against market expectations of about 7.4–7.6%. Growth in the previous quarter was 7.8%. Manufacturing GVA grew 9.3%, construction 9.8% and financial, real estate and professional services 11.8%. Private final consumption expenditure rose 7.1%. Growth in the first half of the fiscal year was 7.9%.",
+    "why": "A direct example of GDP components (consumption, investment) and the difference between real and nominal GDP.",
+    "source": {
+     "name": "DD News",
+     "url": "https://ddnews.gov.in/en/indias-gdp-grows-7-9-in-july-september-quarter-beats-estimates-pm-modi-calls-country-a-global-bright-spot/"
+    }
+   },
+   {
+    "id": "n3",
+    "category": "Indian markets",
+    "title": "Sensex jumps 1,681 points to 85,021 and Nifty to 26,150; about 12% gain in November",
+    "summary": "On Monday the Sensex closed at 85,021.02, up 1,681.76 points (2.02%), and the Nifty 50 at 26,150.55, up 543.35 points (2.12%). Bank Nifty rose 2.77% to 64,787.15 and Nifty IT gained 2.09%. Several outlets reported that both indices gained about 12% in the month, their best November in 21 years. Falling crude prices and the GDP data are said to have lifted sentiment.",
+    "why": "Shows index returns, sector rotation and how macro news moves market sentiment.",
+    "source": {
+     "name": "Finology Ticker",
+     "url": "https://ticker.finology.in/discover/market-update/stock-market-today-30-november-2026"
+    }
+   },
+   {
+    "id": "n4",
+    "category": "Technology",
+    "title": "Anthropic trades well above its IPO price: shares close up nearly 16% at $106.45",
+    "summary": "Anthropic (ANT) shares closed up about 15.9% at $106.45 on Monday, far above the $83 IPO price and the highest close since listing. Last week they had dropped as low as $73.85. Reports cited CEO Dario Amodei saying the pretraining of the next model would be delayed by at least six weeks, and inclusion in MSCI's Global Standard Indexes, effective 1 December. A lock-up on about 303 million shares is due to expire on 15 December.",
+    "why": "A good case on how IPO pricing, index inclusion and lock-up expiry move a newly listed share.",
+    "source": {
+     "name": "The Motley Fool",
+     "url": "https://www.fool.com/investing/2026/11/30/why-anthropic-stock-is-up-today/"
+    }
+   },
+   {
+    "id": "n5",
+    "category": "Oil",
+    "title": "Brent falls about 19% in November, its first monthly loss in six months",
+    "summary": "Reuters data shows Brent fell about 19% and WTI about 21% in November, after highs above $110 in October. The expiring January contract rose 22 cents to $95.66 on Monday, while the more active February contract settled about 40 cents lower at $90.44. Outlets quote different prices because some used the expiring contract and others mid-day prices. On Sunday OPEC+ announced no 2027 quotas.",
+    "why": "Explains futures contracts, supply shocks and the role of a cartel; the same commodity can show different prices depending on the contract, so always check which one.",
+    "source": {
+     "name": "Yahoo Finance (Reuters)",
+     "url": "https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html"
+    }
+   },
+   {
+    "id": "n6",
+    "category": "Retail",
+    "title": "US Cyber Monday online sales forecast at about $15.2–15.6 billion, up 8.7% by mid-day",
+    "summary": "Adobe Analytics said US online spending on Cyber Monday was up 8.7% from last year at $8.7 billion through 5 p.m. ET. The full-day estimate is $15.2–15.6 billion, above the earlier $15.1 billion forecast. Buy-now-pay-later use is expected to top $1 billion for the first time. These are preliminary figures until final numbers are published.",
+    "why": "Relevant for consumer spending, e-commerce and BNPL, a new form of credit.",
+    "source": {
+     "name": "New Straits Times",
+     "url": "https://www.nst.com.my/business/corporate/2026/12/1589714/cyber-monday-sales-reach-us156bil-us-despite-inflation-woes"
+    }
+   },
+   {
+    "id": "n7",
+    "category": "Tech and policy",
+    "title": "Nvidia's Jensen Huang to face the Senate Banking Committee on 3 December over chip export controls",
+    "summary": "Huang will be the only witness at the Senate Banking Committee hearing at 10 a.m. on 3 December, titled \"Protecting America's AI Advantage: Oversight of U.S. Export Controls\". Before that he meets three House committees behind closed doors on 1 and 2 December. The question is whether advanced Nvidia chips reached China. The board reinstated him on 23 November, though its own investigation is not finished.",
+    "why": "A live example of export controls, corporate governance and key-person risk.",
+    "source": {
+     "name": "The Motley Fool",
+     "url": "https://www.fool.com/investing/2026/11/30/nvidia-s-jensen-huang-is-about-to-testify-before-congress-here-s-what-investors-need-to-know/"
+    }
+   }
+  ],
+  "market": {
+   "asOf": "Close of Monday, 30 November 2026",
+   "items": [
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": "7,344.73",
+     "change": "+0.65%",
+     "dir": "up"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": "50,823.73",
+     "change": "+0.10%",
+     "dir": "up"
+    },
+    {
+     "name": "Nasdaq",
+     "region": "US",
+     "value": "24,479.21",
+     "change": "+1.45%",
+     "dir": "up"
+    },
+    {
+     "name": "Sensex",
+     "region": "India",
+     "value": "85,021.02",
+     "change": "+2.02%",
+     "dir": "up"
+    },
+    {
+     "name": "Nifty 50",
+     "region": "India",
+     "value": "26,150.55",
+     "change": "+2.12%",
+     "dir": "up"
+    },
+    {
+     "name": "Brent (Feb)",
+     "region": "$ per barrel",
+     "value": "90.44",
+     "change": "-0.4%",
+     "dir": "down"
+    },
+    {
+     "name": "USD/INR",
+     "region": "₹ per $",
+     "value": "92.35",
+     "change": "-0.7%",
+     "dir": "down"
+    }
+   ]
+  },
+  "term": {
+   "term": "Lock-up Period",
+   "bangla": "The time insiders can't sell their shares",
+   "definition": "For a set time after an IPO, promoters, employees and early investors are barred from selling their shares. This is the lock-up period. When it ends, many shares can suddenly reach the market, which can put pressure on the price.",
+   "example": "A lock-up on about 303 million Anthropic shares is due to end on 15 December. With the stock at $106.45, above the $83 IPO price, investors will be watching that date.",
+   "formula": "",
+   "tip": "In interviews, say a lock-up helps keep the price stable after an IPO, but fear of extra supply near expiry can move the price."
+  },
+  "gd": {
+   "topic": "Is it wise to buy a newly listed share before its lock-up expires?",
+   "context": "Anthropic rose from the $83 IPO price to $106.45 after dipping to $73.85 last week; the lock-up ends on 15 December.",
+   "for": [
+    "Momentum and MSCI index inclusion can raise demand.",
+    "News of the lock-up expiry may already be priced in.",
+    "If the business does well, short-term swings matter little over the long run."
+   ],
+   "against": [
+    "Heavy selling when the lock-up ends can push the price down.",
+    "The price swung sharply within a week, so risk is high.",
+    "A newly listed company has little track record, which makes valuation hard."
+   ]
+  },
+  "blog": {
+   "title": "Lock-up Period: Why Insiders Can't Sell Right After an IPO",
+   "topic": "IPOs and share supply",
+   "readMin": 6,
+   "body": [
+    "## Why can't everyone sell shares right after an IPO?",
+    "Imagine your friends build a startup. On the day the company lists, ordinary people can buy its shares. But the people who were there from the start, such as promoters, employees and early investors, cannot sell their shares straight away. Their shares are held back for a while. This period is called the lock-up period.",
+    "It usually lasts a few months, and the terms are written into the agreement between the company and its underwriting banks. Say the agreement is for 180 days. Then insiders cannot sell during those 180 days.",
+    "## Why is a lock-up needed?",
+    "At an IPO the share price is set by demand and supply. If promoters and early investors started selling large amounts from day one, supply would jump and the price would fall. Ordinary investors would also ask: why are the people who know the company best selling?",
+    "A lock-up reduces that fear. It sends a signal that insiders believe in the company's future and will stay on for some time. This keeps the price relatively stable in the days after the IPO. It is a way of aligning the interests of insiders and outside investors.",
+    "## What can happen when it ends?",
+    "When the lock-up ends, many shares suddenly become eligible for sale. Supply rises. If demand stays the same, higher supply puts downward pressure on the price. That is why many analysts mark lock-up expiry dates in advance. But the price does not always fall. If the market has already expected the news (priced in), there may be no big move that day. And if the business is doing well, many holders keep their shares.",
+    "## The link with today's news",
+    "Today's news includes Anthropic (ANT). The share listed at an $83 IPO price, dropped as low as $73.85 last week, and on Monday closed up about 15.9% at $106.45. Reports say a lock-up on about 303 million shares is due to end on 15 December. Separately, its inclusion in MSCI's indexes takes effect on 1 December.",
+    "Two forces are at work here. When a stock joins an index, index funds must buy it, so demand rises. When a lock-up ends, supply may rise. The tug of war between demand and supply sets the price. That is how the same share can go from $73.85 to $106.45 in a week.",
+    "## An Indian example and the investor's lesson",
+    "India also has lock-in rules after an IPO. A part of the promoters' shares cannot be sold for a set time, and anchor investors must hold their shares for a fixed period. The details change over time, so when you study an IPO, check the exact periods in its offer document.",
+    "## Practical lessons for BBA students",
+    "First, when a new share falls, do not only watch the price line; also check the dates when more shares become free to sell. Second, think of demand (index inclusion, good news) and supply (lock-up expiry, new issues) together. Third, in a case study or exam, explain a lock-up as a way to align insiders' and outsiders' interests. This is not investment advice, only a way to understand the idea.",
+    "Consider a simple example. Say a company has 1 billion shares in total, of which only 100 million trade in the market while 900 million are locked up. If even half of the locked shares are freed when the period ends, the number of shares available to trade multiplies in one go. This is called a rise in the float. The float is the number of shares ordinary investors can actually buy and sell. As the float grows, the share changes hands more easily and the pattern of price swings can change. That is why analysts study the float and the lock-up calendar, not just the total share count.",
+    "In short: in the stock market, news is not only about how good a company is; when and how many shares can change hands also affects the price. The lock-up is an important part of that timetable."
+   ],
+   "takeaways": [
+    "During a lock-up, insiders cannot sell shares for a set time after the IPO.",
+    "When it ends, fear of extra supply can pressure the price, though it may already be priced in.",
+    "To understand a share price, look at demand (index inclusion) and supply (lock-up expiry) together."
+   ]
+  },
+  "quiz": [
+   {
+    "q": "What is a lock-up period?",
+    "options": [
+     "A time when the stock market is closed",
+     "A set time after an IPO when insiders cannot sell their shares",
+     "The time for a company to repay debt",
+     "A deadline to return shares"
+    ],
+    "answer": 1,
+    "explain": "Insiders such as promoters, employees and early investors are barred from selling for a set time after an IPO."
+   },
+   {
+    "q": "By what percentage did India's real GDP grow in July–September?",
+    "options": [
+     "6.1%",
+     "7.4%",
+     "7.9%",
+     "8.5%"
+    ],
+    "answer": 2,
+    "explain": "MoSPI data shows real GDP grew 7.9% in Q2 FY27, above expectations."
+   },
+   {
+    "q": "By how many points did the Sensex rise on Monday?",
+    "options": [
+     "About 639",
+     "About 989",
+     "About 1,100",
+     "About 1,682"
+    ],
+    "answer": 3,
+    "explain": "The Sensex gained 1,681.76 points (2.02%) to close at 85,021.02."
+   },
+   {
+    "q": "Which statement about the S&P 500 in November is correct?",
+    "options": [
+     "It ended the month at a record high",
+     "Its worst November since 2008, down about 3.1%",
+     "It gained about 12%",
+     "It was unchanged"
+    ],
+    "answer": 1,
+    "explain": "The S&P 500 fell about 3.1% in November, its worst November since 2008."
+   },
+   {
+    "q": "At what price did Anthropic shares close on Monday (IPO price $83)?",
+    "options": [
+     "$73.85",
+     "$90.44",
+     "$106.45",
+     "$115.80"
+    ],
+    "answer": 2,
+    "explain": "ANT rose about 15.9% to close at $106.45, above its IPO price."
+   }
+  ]
+ }
+}

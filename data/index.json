@@ -1,6 +1,13 @@
 {
- "latest": "2026-11-30",
+ "latest": "2026-12-01",
  "days": [
+  {
+   "date": "2026-12-01",
+   "label": "১ ডিসেম্বর ২০২৬, মঙ্গলবার",
+   "labelEn": "Tuesday, 1 December 2026",
+   "headline": "নভেম্বরে S&P 500 2008-এর পর সবচেয়ে খারাপ মাসে; ভারতের GDP 7.9%, Sensex 1,681 পয়েন্ট লাফাল",
+   "headlineEn": "S&P 500 ends worst November since 2008; India GDP grows 7.9%, Sensex jumps 1,681 points"
+  },
   {
    "date": "2026-11-30",
    "label": "৩০ নভেম্বর ২০২৬, সোমবার",

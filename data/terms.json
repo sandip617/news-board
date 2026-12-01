@@ -1,6 +1,23 @@
 {
  "terms": [
   {
+   "date": "2026-12-01",
+   "term": "Lock-up Period",
+   "bangla": "লক-আপ পিরিয়ড (শেয়ার বিক্রিতে নিষেধাজ্ঞার সময়)",
+   "definition": "IPO-র পর একটি নির্দিষ্ট সময় পর্যন্ত কোম্পানির প্রবর্তক, কর্মী ও আগের বিনিয়োগকারীরা তাদের শেয়ার বেচতে পারেন না। এই সময়কে lock-up period বলে। মেয়াদ শেষ হলে হঠাৎ অনেক শেয়ার বাজারে আসতে পারে, তাই দামে চাপ পড়তে পারে।",
+   "example": "Anthropic-এর প্রায় 30.3 কোটি শেয়ারের lock-up 15 ডিসেম্বর শেষ হওয়ার কথা। শেয়ার $83 IPO দামের ওপরে $106.45-এ বন্ধ হওয়ায় সেদিকে বিনিয়োগকারীদের নজর থাকবে।",
+   "formula": "",
+   "tip": "ইন্টারভিউতে বলো: lock-up IPO-র পরে দাম স্থিতিশীল রাখতে সাহায্য করে, কিন্তু মেয়াদ শেষের কাছাকাছি supply বাড়ার আশঙ্কায় দাম নড়তে পারে।",
+   "en": {
+    "term": "Lock-up Period",
+    "bangla": "The time insiders can't sell their shares",
+    "definition": "For a set time after an IPO, promoters, employees and early investors are barred from selling their shares. This is the lock-up period. When it ends, many shares can suddenly reach the market, which can put pressure on the price.",
+    "example": "A lock-up on about 303 million Anthropic shares is due to end on 15 December. With the stock at $106.45, above the $83 IPO price, investors will be watching that date.",
+    "formula": "",
+    "tip": "In interviews, say a lock-up helps keep the price stable after an IPO, but fear of extra supply near expiry can move the price."
+   }
+  },
+  {
    "date": "2026-11-30",
    "term": "Repo Rate",
    "bangla": "রেপো রেট (RBI-র ঋণের সুদ)",
