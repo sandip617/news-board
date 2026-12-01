@@ -182,6 +182,7 @@ Today (India time) is {date} ({label_en}).
 Below are today's headlines collected from business news feeds (Economic Times, Mint, Business Standard, CNBC, BBC, The Guardian). From ONLY these items, pick the 7-8 most important GLOBAL business/economy stories a BBA student should know (M&A, central banks, inflation/GDP, oil/gold, big company results, startups/tech, Indian markets, policy/trade). Mix global and India; don't pick two items about the same story.
 
 ACCURACY RULES (most important): use only facts and numbers that appear in the items below; never add facts, numbers or quotes from memory. If an item has few details, write a shorter summary rather than inventing. Each news item's source.url must be exactly the url of the item you used, and source.name its source.
+HEADLINE CHECK: every claim in a title (especially news[0].title, which becomes the email subject) must match its source item exactly: the same time span (day/week/month, e.g. "worst November since 2008" is NOT "worst month since 2008"), the same index or company, and the same comparison. Write a superlative or record ("সবচেয়ে", "record", "highest/lowest since") only if the source item says it in those terms; otherwise leave it out. A title never claims more than its summary.
 
 WRITE: natural, simple standard Bangla (West Bengal style). Keep English business terms in English inside sentences, e.g. "সুদের হার (interest rate)". Use Western digits 0-9 inside text.
 Fields:
@@ -323,7 +324,10 @@ def email_html(ed, date):
     more = "".join(f'<li style="margin:0 0 8px">{e(n["title"])}</li>' for n in ed["news"][1:4])
     t = ed["term"]
     link = f"{PUBLIC_URL}#{date}"
+    first = re.split(r"(?<=[।.!?])\s+", lead["summary"])[0]
+    preheader = first if len(first) <= 120 else first[:117].rsplit(" ", 1)[0].rstrip(",") + "…"
     return f"""<!DOCTYPE html><html><body style="margin:0;background:#f5f1e8">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:#f5f1e8;font-size:1px;line-height:1px">{e(preheader)}{"&#847;&zwnj;&nbsp;" * 40}</div>
 <div style="max-width:600px;margin:0 auto;padding:24px 18px;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:#1b1814;background:#f5f1e8">
 <p style="margin:0;color:#b0241c;font-size:13px">{e(ed["dateLabel"])}</p>
 <h1 style="margin:4px 0 18px;font-size:28px;border-bottom:3px solid #1b1814;padding-bottom:8px">Sandip's Board</h1>
@@ -347,9 +351,12 @@ def send_email(ed, date, key):
     groups = [g["id"] for g in res.get("data", []) if not re.search(r"test|demo", g.get("name", ""), re.I)]
     if not groups:
         raise RuntimeError("no MailerLite groups to send to")
-    subject = f"আজকের Sandip's Board: {ed['news'][0]['title']}"
-    if len(subject) > 90:
-        subject = subject[:87].rstrip() + "…"
+    title = ed['news'][0]['title']
+    if len(title) > 70:
+        # shorten at a clause break so a qualifier (month, index, "since") is never cut in half
+        parts = re.split(r"\s*[,;:—–]\s*", title)
+        title = parts[0] if len(parts[0]) >= 20 else title[:67].rsplit(" ", 1)[0] + "…"
+    subject = f"আজকের Sandip's Board: {title}"
     code, res = ml("/campaigns", key, {
         "name": name, "type": "regular", "groups": groups,
         "emails": [{"subject": subject, "from_name": SENDER_NAME, "from": SENDER,
