@@ -1,11 +1,13 @@
 name: Backup edition (Gemini)
 
 # Claude's routine publishes the edition at 7:00 AM India time.
-# At 8:00 AM India time this checks the repo: if today's edition is missing
+# From 8:00 AM India time this checks the repo: if today's edition is missing
 # (Claude limit reached or the run failed), Gemini writes it and MailerLite emails it.
+# GitHub often starts scheduled runs hours late, so it is scheduled 5 times
+# (8, 9, 10, 11 AM and 12 noon IST). Once the edition exists, later runs do nothing.
 on:
   schedule:
-    - cron: "30 2 * * *"   # 02:30 UTC = 8:00 AM IST
+    - cron: "30 2-6 * * *"   # 02:30-06:30 UTC hourly = 8:00 AM-12:00 noon IST
   workflow_dispatch:
     inputs:
       date:
