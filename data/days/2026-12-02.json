@@ -1,0 +1,569 @@
+{
+ "date": "2026-12-02",
+ "dateLabel": "২ ডিসেম্বর ২০২৬, বুধবার",
+ "edition": 1,
+ "updatedAt": "2026-12-02T07:15:00+05:30",
+ "caseStudy": {
+  "week": "2026-W49",
+  "weekLabel": "৩০ নভেম্বর – ৬ ডিসেম্বর ২০২৬",
+  "company": "Zerodha",
+  "title": "Zerodha: কম দামের মডেলে ভারতের বৃহত্তম ব্রোকার",
+  "concept": "Low-cost strategy ও disruptive pricing",
+  "intro": "2010 সালে Nithin Kamath ও Nikhil Kamath-এর প্রতিষ্ঠিত Zerodha ভারতের শেয়ার ব্রোকিং শিল্পে প্রচলিত উচ্চ কমিশনের ধারণা পাল্টে দিয়েছে। বাইরের venture capital না নিয়ে নিজস্ব আয়ে বেড়ে ওঠা এই সংস্থা আজ গ্রাহকসংখ্যায় দেশের শীর্ষ ব্রোকারদের একটি।",
+  "sections": [
+   {
+    "h": "কী করেছিল",
+    "p": "Zerodha ঐতিহ্যবাহী ব্রোকারদের শতাংশ-ভিত্তিক কমিশনের বদলে flat fee মডেল আনে: ইক্যুইটি delivery লেনদেনে কোনো ব্রোকারেজ নেই, আর intraday ও F&O-তে প্রতি অর্ডারে সর্বোচ্চ ₹20 ধার্য। সঙ্গে সহজ অ্যাপ (Kite) ও শিক্ষামূলক কনটেন্ট (Varsity) দিয়ে নতুন বিনিয়োগকারীদের টানে।"
+   },
+   {
+    "h": "ফলাফল",
+    "p": "কম খরচ আর সরল অভিজ্ঞতার কারণে গ্রাহক দ্রুত বাড়ে, এবং সংস্থাটি ভারতের সবচেয়ে বেশি active client-এর ব্রোকারদের মধ্যে জায়গা করে নেয়। প্রতিযোগীরাও তাদের মূল্য কাঠামো বদলাতে বাধ্য হয়।"
+   },
+   {
+    "h": "কেন কাজ করল",
+    "p": "তারা খরচ কমাতে প্রযুক্তিতে জোর দেয়, ব্যয়বহুল বিজ্ঞাপনের বদলে word-of-mouth ও কনটেন্টে ভরসা রাখে, এবং ছোট দল দিয়ে বিপুল সংখ্যক গ্রাহক সামলায়। কম দাম আর scale একে অপরকে শক্তিশালী করে (economies of scale)।"
+   },
+   {
+    "h": "ঝুঁকি আর সমালোচনা",
+    "p": "আয়ের বড় অংশ লেনদেনের পরিমাণের ওপর নির্ভর করে, তাই বাজার মন্দা বা নিয়ন্ত্রক বদলে (যেমন F&O নিয়ম কড়া হলে) আয় ধাক্কা খেতে পারে। কম ফি-র মডেলে প্রতিযোগীরা দাম কমালে পার্থক্য ধরে রাখা কঠিন হয়। তাছাড়া সহজ ট্রেডিংয়ের ফলে নতুনদের ঝুঁকিপূর্ণ ট্রেডিংয়ের প্রবণতা নিয়েও প্রশ্ন ওঠে।"
+   }
+  ],
+  "lesson": "কম দামের কৌশল তখনই টেকে যখন খরচের কাঠামোও সত্যিই কম, শুধু দাম কমালে নয়। Scale, প্রযুক্তি ও গ্রাহকের বিশ্বাস একসঙ্গে লাগে।",
+  "question": "তুমি যদি Zerodha-র প্রতিযোগী হতে, তাহলে শুধু দাম না কমিয়ে কোন কোন দিকে পার্থক্য (differentiation) তৈরি করতে?"
+ },
+ "news": [
+  {
+   "id": "n1",
+   "category": "ব্যক্তিত্ব",
+   "title": "Warren Buffett মারা গেলেন, বয়স 96; Berkshire Hathaway ঘোষণা করেছে",
+   "summary": "Berkshire Hathaway মঙ্গলবার জানিয়েছে, তাদের Chairman Emeritus Warren Buffett 96 বছর বয়সে শান্তভাবে মারা গেছেন। CEO Greg Abel শোকবার্তায় লিখেছেন, Berkshire-এর সবাই তাঁকে মিস করবে। Berkshire-এর বিবৃতি অনুযায়ী Buffett তাঁর Berkshire শেয়ার সন্তান Susie, Howard ও Peter-এর হাতে অর্পণ করে গেছেন। Yahoo Finance জানিয়েছে, খবরের পর after-hours ট্রেডিংয়ে Berkshire-এর B শেয়ার প্রায় 1% নেমেছে। Abel আগে থেকেই CEO, তাই কোম্পানি চালানোয় আকস্মিক বদল আসছে না।",
+   "why": "Succession planning, key-person risk আর শেয়ারহোল্ডার মূল্যের ওপর নেতৃত্ব বদলের প্রভাব বোঝার বাস্তব উদাহরণ।",
+   "source": {
+    "name": "Business Wire (Berkshire Hathaway)",
+    "url": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus"
+   }
+  },
+  {
+   "id": "n2",
+   "category": "শেয়ারবাজার",
+   "title": "Wall Street-এ ডিসেম্বরের ভালো শুরু: S&P 500 0.81%, Nasdaq 1.31% বেড়ে",
+   "summary": "মঙ্গলবার S&P 500 0.81% (59.47 পয়েন্ট) বেড়ে 7,404.20-এ, Nasdaq 1.31% বেড়ে 24,800.05-এ এবং Dow 0.22% (111.60 পয়েন্ট) বেড়ে 50,935.33-এ বন্ধ হয়েছে। AI ও চিপ শেয়ার বাজারকে টেনেছে, আর প্রেসিডেন্ট Trump মার্কিন সরকারের Nvidia-তে শেয়ার নেওয়ার কথা ভাসানোয় সেই চাহিদা আরও বেড়েছে। নভেম্বরে S&P 500 প্রায় 3.1% নেমেছিল। 10-year Treasury yield প্রায় 5%-এর কাছাকাছি, আর Fed-এর পরের সুদের সিদ্ধান্ত 9 ডিসেম্বর।",
+   "why": "মাসের পতনের পর পরের মাসের শুরুর উত্থান, আর সুদের হার ও bond yield-এর সঙ্গে শেয়ারের সম্পর্ক বোঝায়।",
+   "source": {
+    "name": "The Motley Fool",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+   }
+  },
+  {
+   "id": "n3",
+   "category": "কর্পোরেট",
+   "title": "Nvidia-তে সরকারি শেয়ার নেওয়ার কথা ভাসালেন Trump, তবে কোম্পানির সঙ্গে আলোচনা হয়নি",
+   "summary": "Bloomberg-এর রিপোর্ট (Semafor-এর সূত্রে) বলছে, Trump প্রশাসন Nvidia-তে সরকারের ইক্যুইটি শেয়ার নেওয়ার কথা ভাবছে। White House-এর সিনিয়র কর্মকর্তারা বলেছেন ভাবনাটা গুরুত্ব দিয়ে দেখা উচিত, তবে কোম্পানির সঙ্গে এখনও আলোচনা হয়নি। উদাহরণ হিসেবে Intel-এর ঘটনা টানা হয়েছে, যেখানে সরকার $8.9 বিলিয়ন দিয়ে 9.9% মালিকানা নিয়েছিল। একটি বিশ্লেষণ অনুযায়ী Nvidia-র 10% কিনতে প্রায় $375 বিলিয়ন লাগবে। বাজার খোলার সময় Nvidia-র শেয়ার 3.19% বেড়ে $157.42-এ পৌঁছেছিল।",
+   "why": "সরকারি মালিকানা বনাম বেসরকারি মালিকানা, conflict of interest আর corporate governance বোঝার ভালো কেস।",
+   "source": {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/trump-administration-weighs-taking-nvidia-stake"
+   }
+  },
+  {
+   "id": "n4",
+   "category": "তেল",
+   "title": "Hormuz-এ ট্যাংকার হামলার দাবিতে Brent প্রায় 4.8% বেড়ে $94.79-এ",
+   "summary": "মঙ্গলবার Brent $94.79 এবং WTI $86.41 প্রতি ব্যারেলে বন্ধ হয়েছে, Brent বেড়েছে প্রায় 4.8%। Iran-এর Revolutionary Guards দাবি করেছে, Hormuz প্রণালীর কাছে তিনটি ট্যাংকার mine-এ আঘাত পেয়েছে, তবে কোনো জাহাজের নাম বা স্বাধীন নিশ্চিতকরণ মেলেনি। সৌদি আরবের অবকাঠামোয় Houthi হামলাও দামে ঝুঁকির premium যোগ করেছে। এর আগে নভেম্বরে Brent ও WTI দুটোই মাসিক হিসাবে নেমেছিল।",
+   "why": "Supply shock, risk premium আর ভারতের মতো তেল-আমদানিকারক দেশে মূল্যস্ফীতি ও চলতি খাতের ঘাটতির যোগ বোঝায়।",
+   "source": {
+    "name": "US News America",
+    "url": "https://usnewsamerica.com/brent-settles-at-94-79-and-wti-at-86-41-as-hormuz-tanker-attacks-lift-oil-nearly-5/"
+   }
+  },
+  {
+   "id": "n5",
+   "category": "ভারতের বাজার",
+   "title": "Sensex 538 পয়েন্ট নেমে 84,483-এ, Nifty 25,893-এ; অটো ও রিয়েল্টি দুর্বল",
+   "summary": "মঙ্গলবার Sensex 537.94 পয়েন্ট (0.63%) কমে 84,483.08-এ এবং Nifty 50 257.30 পয়েন্ট (0.98%) কমে 25,893.25-এ বন্ধ হয়েছে। Nifty Auto ও Nifty Realty সবচেয়ে বেশি নেমেছে, ব্যাংক শেয়ারও বাজারকে নিচে টেনেছে। বেড়ে যাওয়া তেলের দাম বাজারে চাপ ফেলেছে বলে Business Standard জানিয়েছে। আগের দিন Sensex 1,681.76 পয়েন্ট লাফিয়েছিল।",
+   "why": "একদিনের বড় উত্থানের পর profit booking, sector-wise পার্থক্য আর তেলের দামের সঙ্গে সূচকের সম্পর্ক বোঝায়।",
+   "source": {
+    "name": "Business Standard",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
+   }
+  },
+  {
+   "id": "n6",
+   "category": "ভারত",
+   "title": "RBI-র MPC বৈঠক শুরু, ৪ ডিসেম্বর সিদ্ধান্ত; বেশিরভাগ অর্থনীতিবিদ 25 bps হারবৃদ্ধি দেখছেন",
+   "summary": "RBI-র Monetary Policy Committee 2 থেকে 4 ডিসেম্বর বসছে, সিদ্ধান্ত আসবে 4 ডিসেম্বর। বর্তমান repo rate 5.50%। অক্টোবরে খুচরা মূল্যস্ফীতি 6.09%-এ উঠে RBI-র 6% ঊর্ধ্বসীমা পেরিয়েছে। Reuters-এর এক সমীক্ষায় 61 জন অর্থনীতিবিদের মধ্যে 56 জন repo rate 25 bps বেড়ে 5.75% হওয়ার কথা বলেছেন। HSBC অবশ্য 50 bps বাড়িয়ে 6% হওয়ার পূর্বাভাস দিয়েছে।",
+   "why": "Monetary policy, repo rate আর inflation targeting কীভাবে ঋণের খরচ ও EMI-তে প্রভাব ফেলে তা বোঝায়।",
+   "source": {
+    "name": "ETV Bharat",
+    "url": "https://www.etvbharat.com/en/business/rbi-expected-to-hike-repo-rate-by-25-bps-amid-rising-inflation-concerns-putting-housing-sector-under-pressure-enn26120104360"
+   }
+  },
+  {
+   "id": "n7",
+   "category": "ইউরোপ",
+   "title": "নভেম্বরে ইউরো অঞ্চলের মূল্যস্ফীতি 4.0% থেকে কমে 3.7%, ডিসেম্বরে ECB-র হারবৃদ্ধির সম্ভাবনা এখনও জোরালো",
+   "summary": "Eurostat-এর flash estimate অনুযায়ী নভেম্বরে ইউরো অঞ্চলের বার্ষিক মূল্যস্ফীতি 3.7%, অক্টোবরে ছিল 4.0%। অর্থনীতিবিদদের প্রত্যাশা ছিল প্রায় 3.8–3.9%, অর্থাৎ ফল প্রত্যাশার চেয়ে কম। জ্বালানি মূল্যস্ফীতি 21.0% থেকে কমে 18.1% এবং core inflation 2.6% থেকে কমে 2.4%। তবু বাজার ধরে নিচ্ছে ECB 17 ডিসেম্বর সুদ বাড়াবে।",
+   "why": "Headline বনাম core inflation-এর পার্থক্য আর কেন্দ্রীয় ব্যাংক কোন সংখ্যা দেখে সিদ্ধান্ত নেয়, তা বোঝায়।",
+   "source": {
+    "name": "Eurostat",
+    "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
+   }
+  },
+  {
+   "id": "n8",
+   "category": "M&A",
+   "title": "Lindblad Expeditions কিনছে Condé Nast-এর মালিক Advance, শেয়ারপ্রতি $41 নগদ",
+   "summary": "Condé Nast-এর মালিক Advance Lindblad Expeditions-কে শেয়ারপ্রতি $41 নগদে কিনতে রাজি হয়েছে, যা 27 নভেম্বরের ক্লোজিং দামের চেয়ে 26% বেশি। Debt ধরে enterprise value প্রায় $3.2 বিলিয়ন, আর equity value প্রায় $2.7 বিলিয়ন। চুক্তিতে financing contingency নেই এবং 2027-এর বসন্তে শেষ হওয়ার আশা, তবে শেয়ারহোল্ডার ও নিয়ন্ত্রক অনুমোদন লাগবে। Lindblad-এর বোর্ড সর্বসম্মতিতে অনুমোদন দিয়েছে এবং কোম্পানি আলাদা ব্যবসা হিসেবেই চলবে বলে আশা।",
+   "why": "M&A-তে acquisition premium, take-private আর enterprise value বনাম equity value-র পার্থক্য বোঝায়।",
+   "source": {
+    "name": "Skift",
+    "url": "https://skift.com/2026/11/30/breaking-lindblad-goes-private-in-3-2-billion-deal-with-conde-nast-owner/"
+   }
+  }
+ ],
+ "market": {
+  "asOf": "১ ডিসেম্বর ২০২৬, মঙ্গলবারের ক্লোজিং",
+  "items": [
+   {
+    "name": "S&P 500",
+    "region": "US",
+    "value": "7,404.20",
+    "change": "+0.81%",
+    "dir": "up"
+   },
+   {
+    "name": "Dow Jones",
+    "region": "US",
+    "value": "50,935.33",
+    "change": "+0.22%",
+    "dir": "up"
+   },
+   {
+    "name": "Nasdaq",
+    "region": "US",
+    "value": "24,800.05",
+    "change": "+1.31%",
+    "dir": "up"
+   },
+   {
+    "name": "Sensex",
+    "region": "ভারত",
+    "value": "84,483.08",
+    "change": "-0.63%",
+    "dir": "down"
+   },
+   {
+    "name": "Nifty 50",
+    "region": "ভারত",
+    "value": "25,893.25",
+    "change": "-0.98%",
+    "dir": "down"
+   },
+   {
+    "name": "Brent (Feb)",
+    "region": "$ প্রতি ব্যারেল",
+    "value": "94.79",
+    "change": "+4.8%",
+    "dir": "up"
+   },
+   {
+    "name": "USD/INR",
+    "region": "টাকা",
+    "value": "92.42",
+    "change": "+0.02%",
+    "dir": "up"
+   }
+  ]
+ },
+ "term": {
+  "term": "Acquisition Premium",
+  "bangla": "অধিগ্রহণ প্রিমিয়াম (বাজারদামের ওপরে বাড়তি দাম)",
+  "definition": "কোনো কোম্পানি কেনার সময় ক্রেতা শেয়ারের চলতি বাজারদামের চেয়ে যতটা বেশি দাম দেয়, সেটাই acquisition premium। এটা সাধারণত শতাংশে বলা হয়। শেয়ারহোল্ডারদের বেচতে রাজি করাতে, আর ক্রেতা নিয়ন্ত্রণ পাচ্ছে বলে এই বাড়তি দাম দেওয়া হয়।",
+  "example": "Advance Lindblad Expeditions-কে শেয়ারপ্রতি $41 নগদে কিনছে, যা 27 নভেম্বরের ক্লোজিং দামের চেয়ে 26% বেশি। এই 26%-ই acquisition premium।",
+  "formula": "Premium % = (অফার দাম − আগের বাজারদাম) ÷ আগের বাজারদাম × 100",
+  "tip": "ইন্টারভিউতে বলো: premium-এর পেছনে থাকে synergy আর control পাওয়ার মূল্য। তবে বেশি premium দিলে ক্রেতা কোম্পানি overpay করার ঝুঁকিতে পড়ে।"
+ },
+ "gd": {
+  "topic": "তেলের দাম ভূরাজনৈতিক কারণে বাড়লেও কি কেন্দ্রীয় ব্যাংকের সুদ বাড়ানো চালিয়ে যাওয়া উচিত?",
+  "context": "Brent এক দিনে প্রায় 4.8% বেড়ে $94.79-এ। অন্যদিকে RBI 4 ডিসেম্বর, ECB 17 ডিসেম্বর আর Fed 9 ডিসেম্বর সিদ্ধান্ত নেবে, আর বাজার তিন জায়গাতেই হারবৃদ্ধি ধরে নিচ্ছে।",
+  "for": [
+   "তেলের দাম বাড়লে মূল্যস্ফীতির প্রত্যাশা বাড়ে, তাই আগেভাগে সুদ বাড়ালে সেটা আটকানো যায়।",
+   "RBI-র ক্ষেত্রে অক্টোবরের 6.09% মূল্যস্ফীতি ইতিমধ্যে 6% সীমার ওপরে।",
+   "সুদ না বাড়ালে কেন্দ্রীয় ব্যাংকের বিশ্বাসযোগ্যতা কমতে পারে।"
+  ],
+  "against": [
+   "Supply-জনিত তেলের ধাক্কা সুদ বাড়িয়ে সামলানো যায় না, উল্টে প্রবৃদ্ধি কমে।",
+   "ইউরো অঞ্চলে মূল্যস্ফীতি ইতিমধ্যে 4.0% থেকে 3.7%-এ নেমেছে, অর্থাৎ চাপ কমছে।",
+   "সুদ বাড়লে ঋণ ও EMI-র খরচ বাড়ে, যা ভোগ ও বিনিয়োগ দুটোকেই চাপে ফেলে।"
+  ]
+ },
+ "blog": {
+  "title": "Acquisition Premium: কেন কেউ বাজারদামের চেয়ে বেশি দিয়ে কোম্পানি কেনে?",
+  "topic": "M&A ও take-private",
+  "readMin": 6,
+  "body": [
+   "## বাজারদামের চেয়ে বেশি দিয়ে কেন কেউ কোম্পানি কেনে?",
+   "ধরো তোমার একটা শেয়ারের বাজারদাম ৳100। হঠাৎ কেউ এসে বলল, আমি ৳126 দিয়ে কিনব। তুমি কি বেচবে? বেশিরভাগ মানুষ বেচবে। এই বাড়তি ৳26-ই acquisition premium (অধিগ্রহণ প্রিমিয়াম)। অর্থাৎ কোনো কোম্পানি কেনার সময় ক্রেতা বাজারদামের ওপরে যতটা বাড়তি দেয়, সেটাই premium।",
+   "আজকের খবরেই এর উদাহরণ আছে। Condé Nast-এর মালিক Advance জাহাজ-ভ্রমণ কোম্পানি Lindblad Expeditions-কে শেয়ারপ্রতি $41 নগদে কিনছে। এই দাম 27 নভেম্বরের ক্লোজিং দামের চেয়ে 26% বেশি। Debt ধরে কোম্পানির enterprise value প্রায় $3.2 বিলিয়ন, আর শুধু শেয়ারহোল্ডারদের হিসাবে equity value প্রায় $2.7 বিলিয়ন।",
+   "## Premium কীভাবে হিসাব করে?",
+   "সূত্রটা সহজ: premium শতাংশ = (অফার দাম − আগের বাজারদাম) ÷ আগের বাজারদাম × 100। এখানে আগের বাজারদাম মানে সেই দাম, যখন চুক্তির খবর বাজারে আসেনি। খবর আসার পর শেয়ারের দাম সাধারণত অফারের কাছাকাছি চলে যায়, তাই খবরের পরের দাম ধরলে premium ভুল আসবে। এই কারণেই Lindblad-এর ক্ষেত্রে 27 নভেম্বরের ক্লোজিং দাম ধরা হয়েছে।",
+   "## Enterprise value আর equity value কেন আলাদা?",
+   "Equity value হলো শেয়ারহোল্ডারদের প্রাপ্য মূল্য, অর্থাৎ শেয়ারের দাম গুণ শেয়ার সংখ্যা। Enterprise value ধরে পুরো ব্যবসার মূল্য: equity value-র সঙ্গে কোম্পানির ঋণ যোগ হয়, আর হাতে থাকা নগদ বাদ যায়। Lindblad-এর ক্ষেত্রে $3.2 বিলিয়ন আর $2.7 বিলিয়নের পার্থক্য প্রায় $0.5 বিলিয়ন, যা মোটামুটি কোম্পানির নিট ঋণের ইঙ্গিত দেয়। ক্রেতা শুধু শেয়ারহোল্ডারদের টাকা মেটায় না, ঋণের দায়ও কাঁধে নেয়। তাই চুক্তির আসল আকার বোঝার জন্য enterprise value দেখা জরুরি। পরীক্ষায় এই দুটোকে গুলিয়ে ফেললে নম্বর কাটা যায়।",
+   "## ক্রেতা কেন বেশি দেয়?",
+   "প্রথম কারণ, শেয়ারহোল্ডারদের রাজি করানো। ধরো কেউ নিজের টাকা কোম্পানিতে রেখেছে, তাকে বেচতে বললে সে অন্তত বাজারদামের চেয়ে ভালো কিছু চাইবে। দ্বিতীয় কারণ, control। কোম্পানি কিনলে ক্রেতা সিদ্ধান্ত নেওয়ার ক্ষমতা পায়: ব্যবস্থাপনা বদলানো, খরচ কমানো, নতুন ব্যবসায় ঢোকানো। এই ক্ষমতার একটা মূল্য আছে। তৃতীয় কারণ, synergy। দুই ব্যবসা একসঙ্গে হলে আলাদা থাকার চেয়ে বেশি আয় বা কম খরচ হতে পারে, আর ক্রেতা সেই সম্ভাব্য লাভের একটা অংশ শেয়ারহোল্ডারদের দিয়ে দেয়।",
+   "## Take-private কী?",
+   "Lindblad এখন শেয়ারবাজারে তালিকাভুক্ত। চুক্তি শেষ হলে শেয়ার কিনে নেওয়া হবে এবং কোম্পানি private হয়ে যাবে। একে take-private বলে। Private হলে কোম্পানিকে প্রতি কোয়ার্টারে বাজারকে ফল দেখাতে হয় না, তাই দীর্ঘমেয়াদি পরিকল্পনা করা সহজ হয়। বিনিময়ে সাধারণ শেয়ারহোল্ডাররা নগদ টাকা পেয়ে বেরিয়ে যান, আর ভবিষ্যতে কোম্পানি বাড়লে সেই লাভের ভাগ তাঁরা পান না।",
+   "## বেশি premium মানেই ভালো চুক্তি নয়",
+   "শেয়ারহোল্ডারের চোখে বড় premium ভালো। কিন্তু ক্রেতার চোখে এটা ঝুঁকি। যদি আশা করা synergy না আসে, তাহলে ক্রেতা overpay করেছে বলে ধরা হয়। আবার বিক্রেতার পক্ষেও প্রশ্ন ওঠে, দাম কি ন্যায্য ছিল? খবর অনুযায়ী দুটি আইনি প্রতিষ্ঠান Lindblad-এর বোর্ডের প্রক্রিয়া আর $41 দাম নিয়ে তদন্ত শুরু করেছে। এটা এখনও শুধুই তদন্ত, কোনো রায় নয়। তবু এটা মনে করিয়ে দেয়, বোর্ডের দায়িত্ব শেয়ারহোল্ডারদের জন্য সেরা দাম খোঁজা।",
+   "## BBA স্টুডেন্টের জন্য কাজের শিক্ষা",
+   "কেস পড়ার সময় চারটা প্রশ্ন করো। এক, premium কত শতাংশ আর কোন দামের সঙ্গে তুলনা করা হয়েছে? দুই, enterprise value আর equity value-র ফারাক কত, অর্থাৎ কোম্পানির ঋণ কত? তিন, ক্রেতা কীভাবে টাকা দিচ্ছে, নগদে নাকি শেয়ারে? Lindblad-এর চুক্তি নগদে এবং financing contingency ছাড়া। চার, কেন কিনছে, synergy আছে কি, নাকি শুধু control? পরীক্ষায় বা ইন্টারভিউতে এই চার প্রশ্নের উত্তর গুছিয়ে দিলে M&A নিয়ে তোমার বোঝাপড়া স্পষ্ট বোঝা যাবে।",
+   "একটা ছোট অনুশীলন করো। ধরো কোনো কোম্পানির শেয়ারের আগের দাম ৳80 আর ক্রেতা ৳100 দিতে চায়। তাহলে premium = (100 − 80) ÷ 80 × 100 = 25%। এবার ভাবো, ক্রেতা ৳20 বাড়তি দিয়ে কী পাচ্ছে? যদি synergy থেকে প্রতি শেয়ারে ৳20-র বেশি লাভ আসে, তাহলে চুক্তি ক্রেতার জন্য লাভজনক। না এলে সে ক্ষতিতে। প্রতিটি M&A খবর এভাবে পড়লে সংখ্যার পেছনের যুক্তি ধরা সহজ হয়।",
+   "মনে রাখো, বাজারদাম একটা গড় মত। কেউ যখন তার চেয়ে বেশি দিতে রাজি হয়, তখন সে এমন কিছু দেখছে যা বাজার এখনও দামে ধরেনি, অথবা সে ভুল করছে। বিশ্লেষকের কাজ হলো কোনটা সত্যি তা আলাদা করা।"
+  ],
+  "takeaways": [
+   "Acquisition premium হলো বাজারদামের ওপরে ক্রেতার দেওয়া বাড়তি দাম, শতাংশে বলা হয় আর চুক্তির খবরের আগের দামের সঙ্গে তুলনা করা হয়।",
+   "Premium-এর পেছনে থাকে শেয়ারহোল্ডারকে রাজি করানো, control পাওয়ার মূল্য আর synergy।",
+   "বেশি premium মানে ক্রেতার overpay-এর ঝুঁকি; M&A পড়ার সময় enterprise value ও equity value-র ফারাকও দেখো।"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Acquisition premium কী?",
+   "options": [
+    "কোম্পানির বছরের শেষে দেওয়া বোনাস",
+    "ক্রেতার কোম্পানি কেনার সময় ব্যাংককে দেওয়া ফি",
+    "বাজারদামের ওপরে ক্রেতার দেওয়া বাড়তি দাম",
+    "শেয়ার ভাগ করার পর বাড়া শেয়ার সংখ্যা"
+   ],
+   "answer": 2,
+   "explain": "Premium হলো অফার দাম আর আগের বাজারদামের পার্থক্য, যা সাধারণত শতাংশে বলা হয়।"
+  },
+  {
+   "q": "Advance Lindblad-কে শেয়ারপ্রতি $41 দিচ্ছে। এই দাম কোন দামের চেয়ে 26% বেশি?",
+   "options": [
+    "27 নভেম্বরের ক্লোজিং দামের",
+    "IPO-র দামের",
+    "গত বছরের সর্বোচ্চ দামের",
+    "বইয়ের মূল্যের (book value)"
+   ],
+   "answer": 0,
+   "explain": "খবর অনুযায়ী $41 হলো 27 নভেম্বরের ক্লোজিং দামের চেয়ে 26% বেশি, অর্থাৎ চুক্তির খবরের আগের দাম।"
+  },
+  {
+   "q": "মঙ্গলবার Brent প্রায় 4.8% বেড়ে $94.79-এ উঠল কেন?",
+   "options": [
+    "OPEC উৎপাদন সীমা তুলে দিয়েছে",
+    "মার্কিন চাহিদা হঠাৎ কমেছে",
+    "ভারত তেল কেনা বন্ধ করেছে",
+    "Hormuz-এ ট্যাংকার হামলার দাবি ও Houthi হামলায় ঝুঁকির premium বেড়েছে"
+   ],
+   "answer": 3,
+   "explain": "Iran-এর ট্যাংকারে mine-আঘাতের দাবি (অনিশ্চিত) আর সৌদি অবকাঠামোয় Houthi হামলা তেলের দামে ঝুঁকির premium যোগ করেছে।"
+  },
+  {
+   "q": "নভেম্বরে ইউরো অঞ্চলের মূল্যস্ফীতি কত ছিল (Eurostat flash estimate)?",
+   "options": [
+    "4.0%",
+    "3.7%",
+    "2.4%",
+    "18.1%"
+   ],
+   "answer": 1,
+   "explain": "মূল্যস্ফীতি অক্টোবরের 4.0% থেকে কমে 3.7% হয়েছে। 2.4% হলো core inflation আর 18.1% জ্বালানি মূল্যস্ফীতি।"
+  },
+  {
+   "q": "RBI-র repo rate এখন 5.50%। Reuters সমীক্ষায় বেশিরভাগ অর্থনীতিবিদ 25 bps বাড়ানোর পর কত হবে বলছেন?",
+   "options": [
+    "5.25%",
+    "5.50%",
+    "5.75%",
+    "6.00%"
+   ],
+   "answer": 2,
+   "explain": "5.50% + 0.25 = 5.75%। 6% হতো 50 bps বাড়ালে, যা HSBC-র পূর্বাভাস।"
+  }
+ ],
+ "en": {
+  "dateLabel": "Wednesday, 2 December 2026",
+  "caseStudy": {
+   "week": "2026-W49",
+   "weekLabel": "30 November – 6 December 2026",
+   "company": "Zerodha",
+   "title": "Zerodha: India's largest broker built on a low-cost model",
+   "concept": "Low-cost strategy and disruptive pricing",
+   "intro": "Founded in 2010 by Nithin Kamath and Nikhil Kamath, Zerodha overturned the high-commission model of Indian stock broking. Growing without outside venture capital, it is now among the country's leading brokers by customers.",
+   "sections": [
+    {
+     "h": "What it did",
+     "p": "Instead of percentage-based commissions, Zerodha introduced flat fees: no brokerage on equity delivery trades, and a cap of ₹20 per order for intraday and F&O. A simple app (Kite) and educational content (Varsity) drew in new investors."
+    },
+    {
+     "h": "The result",
+     "p": "Low cost and a simple experience grew its customer base quickly, placing it among India's brokers with the most active clients. Rivals were forced to rework their own pricing."
+    },
+    {
+     "h": "Why it worked",
+     "p": "It focused on technology to cut costs, relied on word of mouth and content rather than expensive advertising, and served a huge customer base with a small team. Low prices and scale reinforced each other (economies of scale)."
+    },
+    {
+     "h": "Risks and criticism",
+     "p": "Revenue depends heavily on trading volume, so a market slump or regulatory change (such as tighter F&O rules) can hurt. If rivals cut prices, a low-fee advantage is hard to hold. Easy trading also raises questions about risky behaviour by beginners."
+    }
+   ],
+   "lesson": "A low-price strategy lasts only when the cost structure is truly low, not just the price tag. Scale, technology and customer trust must work together.",
+   "question": "If you were a Zerodha competitor, what would you differentiate on besides cutting prices?"
+  },
+  "news": [
+   {
+    "id": "n1",
+    "category": "People",
+    "title": "Warren Buffett dies at 96, Berkshire Hathaway announces",
+    "summary": "Berkshire Hathaway said on Tuesday that its Chairman Emeritus Warren Buffett died peacefully at the age of 96. CEO Greg Abel wrote in a tribute that everyone at Berkshire will miss him. According to Berkshire's statement, Buffett entrusted his Berkshire shares to his children Susie, Howard and Peter. Yahoo Finance reported that Berkshire's B shares slipped about 1% in after-hours trading after the news. Abel was already CEO, so there is no sudden change in how the company is run.",
+    "why": "A real example of succession planning, key-person risk and how a leadership change can affect shareholder value.",
+    "source": {
+     "name": "Business Wire (Berkshire Hathaway)",
+     "url": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus"
+    }
+   },
+   {
+    "id": "n2",
+    "category": "Stock market",
+    "title": "Wall Street starts December higher: S&P 500 up 0.81%, Nasdaq up 1.31%",
+    "summary": "On Tuesday the S&P 500 rose 0.81% (59.47 points) to close at 7,404.20, the Nasdaq rose 1.31% to 24,800.05 and the Dow rose 0.22% (111.60 points) to 50,935.33. AI and chip stocks led the gains, and President Trump floating a US government stake in Nvidia added to that demand. The S&P 500 had fallen about 3.1% in November. The 10-year Treasury yield is close to 5%, and the Fed's next rate decision is on 9 December.",
+    "why": "Shows a bounce after a weak month, and how interest rates and bond yields link to share prices.",
+    "source": {
+     "name": "The Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+    }
+   },
+   {
+    "id": "n3",
+    "category": "Corporate",
+    "title": "Trump floats a US government stake in Nvidia, but no talks with the company yet",
+    "summary": "Bloomberg, citing Semafor, reports that the Trump administration is weighing an equity stake in Nvidia. Senior White House officials said the idea should be taken seriously, but no talks with the company have been held. The Intel deal is being cited as a precedent, where the government paid $8.9 billion for a 9.9% stake. One analysis estimates that a 10% Nvidia stake would cost about $375 billion. Nvidia shares were up 3.19% at $157.42 at the market open.",
+    "why": "A good case on state versus private ownership, conflict of interest and corporate governance.",
+    "source": {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-01/trump-administration-weighs-taking-nvidia-stake"
+    }
+   },
+   {
+    "id": "n4",
+    "category": "Oil",
+    "title": "Brent jumps about 4.8% to $94.79 on claims of tanker attacks near Hormuz",
+    "summary": "On Tuesday Brent settled at $94.79 and WTI at $86.41 a barrel, with Brent up about 4.8%. Iran's Revolutionary Guards claimed three tankers struck mines near the Strait of Hormuz, but no ship was named and there was no independent confirmation. Houthi attacks on Saudi infrastructure also added a risk premium. Earlier, both Brent and WTI had fallen over the month of November.",
+    "why": "Explains supply shocks, risk premium and how oil prices link to inflation and the current account deficit in an oil-importing country like India.",
+    "source": {
+     "name": "US News America",
+     "url": "https://usnewsamerica.com/brent-settles-at-94-79-and-wti-at-86-41-as-hormuz-tanker-attacks-lift-oil-nearly-5/"
+    }
+   },
+   {
+    "id": "n5",
+    "category": "India markets",
+    "title": "Sensex falls 538 points to 84,483 and Nifty ends at 25,893; autos and realty weak",
+    "summary": "On Tuesday the Sensex fell 537.94 points (0.63%) to close at 84,483.08 and the Nifty 50 fell 257.30 points (0.98%) to 25,893.25. Nifty Auto and Nifty Realty fell the most, and bank stocks also weighed on the market. Business Standard said higher oil prices pressured sentiment. The day before, the Sensex had jumped 1,681.76 points.",
+    "why": "Shows profit booking after a big one-day rise, differences between sectors, and how oil prices link to index moves.",
+    "source": {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
+    }
+   },
+   {
+    "id": "n6",
+    "category": "India",
+    "title": "RBI's MPC meets, decision on 4 December; most economists expect a 25 bps hike",
+    "summary": "The RBI's Monetary Policy Committee meets from 2 to 4 December, with the decision due on 4 December. The current repo rate is 5.50%. Retail inflation rose to 6.09% in October, above the RBI's 6% upper limit. In a Reuters poll, 56 of 61 economists expect the repo rate to rise 25 bps to 5.75%. HSBC, however, forecasts a 50 bps hike to 6%.",
+    "why": "Shows how monetary policy, the repo rate and inflation targeting affect borrowing costs and EMIs.",
+    "source": {
+     "name": "ETV Bharat",
+     "url": "https://www.etvbharat.com/en/business/rbi-expected-to-hike-repo-rate-by-25-bps-amid-rising-inflation-concerns-putting-housing-sector-under-pressure-enn26120104360"
+    }
+   },
+   {
+    "id": "n7",
+    "category": "Europe",
+    "title": "Euro zone inflation eases to 3.7% in November from 4.0%, but an ECB hike in December is still widely expected",
+    "summary": "Eurostat's flash estimate puts euro zone annual inflation at 3.7% in November, down from 4.0% in October. Economists had expected about 3.8–3.9%, so the reading came in below forecasts. Energy inflation eased to 18.1% from 21.0% and core inflation to 2.4% from 2.6%. Markets still expect the ECB to raise rates on 17 December.",
+    "why": "Shows the difference between headline and core inflation, and which number central banks look at when deciding.",
+    "source": {
+     "name": "Eurostat",
+     "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
+    }
+   },
+   {
+    "id": "n8",
+    "category": "M&A",
+    "title": "Condé Nast owner Advance to buy Lindblad Expeditions for $41 a share in cash",
+    "summary": "Advance, the owner of Condé Nast, has agreed to buy Lindblad Expeditions for $41 a share in cash, a 26% premium to the closing price on 27 November. Including debt the enterprise value is about $3.2 billion, and the equity value is about $2.7 billion. The deal has no financing contingency and is expected to close in spring 2027, subject to shareholder and regulatory approval. Lindblad's board approved it unanimously, and the company is expected to run as a separate business.",
+    "why": "Shows the acquisition premium, take-private deals and the difference between enterprise value and equity value in M&A.",
+    "source": {
+     "name": "Skift",
+     "url": "https://skift.com/2026/11/30/breaking-lindblad-goes-private-in-3-2-billion-deal-with-conde-nast-owner/"
+    }
+   }
+  ],
+  "market": {
+   "asOf": "Close of Tuesday, 1 December 2026",
+   "items": [
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": "7,404.20",
+     "change": "+0.81%",
+     "dir": "up"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": "50,935.33",
+     "change": "+0.22%",
+     "dir": "up"
+    },
+    {
+     "name": "Nasdaq",
+     "region": "US",
+     "value": "24,800.05",
+     "change": "+1.31%",
+     "dir": "up"
+    },
+    {
+     "name": "Sensex",
+     "region": "India",
+     "value": "84,483.08",
+     "change": "-0.63%",
+     "dir": "down"
+    },
+    {
+     "name": "Nifty 50",
+     "region": "India",
+     "value": "25,893.25",
+     "change": "-0.98%",
+     "dir": "down"
+    },
+    {
+     "name": "Brent (Feb)",
+     "region": "$ per barrel",
+     "value": "94.79",
+     "change": "+4.8%",
+     "dir": "up"
+    },
+    {
+     "name": "USD/INR",
+     "region": "₹ per $",
+     "value": "92.42",
+     "change": "+0.02%",
+     "dir": "up"
+    }
+   ]
+  },
+  "term": {
+   "term": "Acquisition Premium",
+   "bangla": "The extra paid over the market price",
+   "definition": "The acquisition premium is how much more than the current market price a buyer pays for a company's shares. It is usually quoted as a percentage. It is paid to persuade shareholders to sell, and because the buyer gets control.",
+   "example": "Advance is buying Lindblad Expeditions for $41 a share in cash, 26% above the closing price on 27 November. That 26% is the acquisition premium.",
+   "formula": "Premium % = (Offer price − Earlier market price) ÷ Earlier market price × 100",
+   "tip": "In interviews, say a premium reflects synergy and the value of control, but paying too much premium risks overpaying."
+  },
+  "gd": {
+   "topic": "Should central banks keep raising rates when oil prices rise because of geopolitics?",
+   "context": "Brent jumped about 4.8% in a day to $94.79. Meanwhile the RBI decides on 4 December, the Fed on 9 December and the ECB on 17 December, and markets expect hikes at all three.",
+   "for": [
+    "Higher oil lifts inflation expectations, so raising rates early can head that off.",
+    "For the RBI, October inflation of 6.09% is already above the 6% limit.",
+    "Not raising rates could damage the central bank's credibility."
+   ],
+   "against": [
+    "A supply-driven oil shock can't be fixed with higher rates, which just slow growth.",
+    "Euro zone inflation has already eased from 4.0% to 3.7%, so pressure is fading.",
+    "Higher rates raise loan and EMI costs, which hurts both spending and investment."
+   ]
+  },
+  "blog": {
+   "title": "Acquisition Premium: Why Would Anyone Pay More Than the Market Price for a Company?",
+   "topic": "M&A and take-privates",
+   "readMin": 6,
+   "body": [
+    "## Why would anyone pay more than the market price for a company?",
+    "Say your share trades at ৳100. Suddenly someone says, I'll buy it for ৳126. Would you sell? Most people would. That extra ৳26 is the acquisition premium. When a buyer purchases a company, the amount it pays above the market price is the premium.",
+    "Today's news has an example. Advance, the owner of Condé Nast, is buying the expedition-cruise company Lindblad Expeditions for $41 a share in cash. That price is 26% above the closing price on 27 November. Counting debt, the company's enterprise value is about $3.2 billion, while the equity value, counting only shareholders, is about $2.7 billion.",
+    "## How is the premium calculated?",
+    "The formula is simple: premium % = (offer price − earlier market price) ÷ earlier market price × 100. The earlier market price is the price before news of the deal reached the market. After the news, the share price usually moves close to the offer, so using the post-news price would give the wrong premium. That is why the 27 November closing price was used for Lindblad.",
+    "## Why do enterprise value and equity value differ?",
+    "Equity value is what belongs to shareholders: share price times the number of shares. Enterprise value covers the whole business: equity value plus the company's debt, minus the cash it holds. For Lindblad, the gap between $3.2 billion and $2.7 billion is about $0.5 billion, which roughly points to the company's net debt. The buyer doesn't just pay the shareholders; it also takes on the debt. That is why enterprise value matters for seeing the true size of a deal. Mixing the two up in an exam costs marks.",
+    "## Why does the buyer pay more?",
+    "The first reason is to persuade shareholders. Someone who has money in a company will want something better than the market price to sell. The second is control. By buying the company, the buyer gets decision-making power: changing management, cutting costs, moving into new businesses. That power has a value. The third is synergy. Two businesses together can earn more or cost less than they would apart, and the buyer hands part of that expected gain to the shareholders.",
+    "## What is a take-private?",
+    "Lindblad is currently listed on the stock market. When the deal closes, its shares will be bought out and the company will become private. This is called a take-private. A private company doesn't have to show results to the market every quarter, so long-term planning gets easier. In return, ordinary shareholders leave with cash and don't share in any later growth.",
+    "## A bigger premium isn't always a better deal",
+    "For a shareholder a big premium is good. For the buyer it is a risk. If the expected synergy doesn't arrive, the buyer is said to have overpaid. The seller's side faces questions too: was the price fair? According to reports, two law firms have opened investigations into the Lindblad board's process and the $41 price. That is only an investigation, not a ruling. Still, it reminds us that a board's duty is to look for the best price for shareholders.",
+    "## A practical lesson for BBA students",
+    "When you read a case, ask four questions. One, what is the premium in percent, and against which price? Two, what is the gap between enterprise value and equity value, that is, how much debt does the company have? Three, how is the buyer paying, in cash or in shares? Lindblad's deal is all cash and has no financing contingency. Four, why is the buyer buying: is there synergy, or just control? If you answer these four neatly in an exam or interview, your grip on M&A will show.",
+    "Try a short exercise. Say a company's earlier share price is ৳80 and the buyer offers ৳100. Then premium = (100 − 80) ÷ 80 × 100 = 25%. Now ask what the buyer gets for the extra ৳20. If synergy brings more than ৳20 of gain per share, the deal pays off for the buyer. If not, it loses. Reading every M&A story this way makes it easier to see the logic behind the numbers.",
+    "Remember that the market price is an average opinion. When someone is willing to pay more than that, either they see something the market hasn't priced yet, or they are making a mistake. The analyst's job is to tell which."
+   ],
+   "takeaways": [
+    "The acquisition premium is the extra a buyer pays over the market price, quoted in percent and measured against the price before the deal news.",
+    "Behind a premium lie persuading shareholders, the value of control and synergy.",
+    "A bigger premium means more risk of overpaying for the buyer; when reading M&A, also check the gap between enterprise value and equity value."
+   ]
+  },
+  "quiz": [
+   {
+    "q": "What is an acquisition premium?",
+    "options": [
+     "A year-end bonus paid by a company",
+     "A fee the buyer pays the bank when buying a company",
+     "The extra a buyer pays above the market price",
+     "The extra shares created after a share split"
+    ],
+    "answer": 2,
+    "explain": "The premium is the gap between the offer price and the earlier market price, usually quoted in percent."
+   },
+   {
+    "q": "Advance is paying $41 a share for Lindblad. That price is 26% above which price?",
+    "options": [
+     "The 27 November closing price",
+     "The IPO price",
+     "Last year's highest price",
+     "Book value"
+    ],
+    "answer": 0,
+    "explain": "According to the reports, $41 is 26% above the 27 November closing price, that is, the price before the deal news."
+   },
+   {
+    "q": "Why did Brent jump about 4.8% to $94.79 on Tuesday?",
+    "options": [
+     "OPEC lifted its output cap",
+     "US demand suddenly fell",
+     "India stopped buying oil",
+     "Claims of tanker attacks near Hormuz and Houthi strikes added a risk premium"
+    ],
+    "answer": 3,
+    "explain": "Iran's claim of tankers hitting mines (unconfirmed) and Houthi attacks on Saudi infrastructure added a risk premium to oil."
+   },
+   {
+    "q": "What was euro zone inflation in November (Eurostat flash estimate)?",
+    "options": [
+     "4.0%",
+     "3.7%",
+     "2.4%",
+     "18.1%"
+    ],
+    "answer": 1,
+    "explain": "Inflation eased from 4.0% in October to 3.7%. 2.4% is core inflation and 18.1% is energy inflation."
+   },
+   {
+    "q": "The RBI's repo rate is 5.50%. After a 25 bps hike, which most economists in the Reuters poll expect, what would it be?",
+    "options": [
+     "5.25%",
+     "5.50%",
+     "5.75%",
+     "6.00%"
+    ],
+    "answer": 2,
+    "explain": "5.50% + 0.25 = 5.75%. 6% would need a 50 bps hike, which is HSBC's forecast."
+   }
+  ]
+ }
+}

@@ -1,6 +1,23 @@
 {
  "terms": [
   {
+   "date": "2026-12-02",
+   "term": "Acquisition Premium",
+   "bangla": "অধিগ্রহণ প্রিমিয়াম (বাজারদামের ওপরে বাড়তি দাম)",
+   "definition": "কোনো কোম্পানি কেনার সময় ক্রেতা শেয়ারের চলতি বাজারদামের চেয়ে যতটা বেশি দাম দেয়, সেটাই acquisition premium। এটা সাধারণত শতাংশে বলা হয়। শেয়ারহোল্ডারদের বেচতে রাজি করাতে, আর ক্রেতা নিয়ন্ত্রণ পাচ্ছে বলে এই বাড়তি দাম দেওয়া হয়।",
+   "example": "Advance Lindblad Expeditions-কে শেয়ারপ্রতি $41 নগদে কিনছে, যা 27 নভেম্বরের ক্লোজিং দামের চেয়ে 26% বেশি। এই 26%-ই acquisition premium।",
+   "formula": "Premium % = (অফার দাম − আগের বাজারদাম) ÷ আগের বাজারদাম × 100",
+   "tip": "ইন্টারভিউতে বলো: premium-এর পেছনে থাকে synergy আর control পাওয়ার মূল্য। তবে বেশি premium দিলে ক্রেতা কোম্পানি overpay করার ঝুঁকিতে পড়ে।",
+   "en": {
+    "term": "Acquisition Premium",
+    "bangla": "The extra paid over the market price",
+    "definition": "The acquisition premium is how much more than the current market price a buyer pays for a company's shares. It is usually quoted as a percentage. It is paid to persuade shareholders to sell, and because the buyer gets control.",
+    "example": "Advance is buying Lindblad Expeditions for $41 a share in cash, 26% above the closing price on 27 November. That 26% is the acquisition premium.",
+    "formula": "Premium % = (Offer price − Earlier market price) ÷ Earlier market price × 100",
+    "tip": "In interviews, say a premium reflects synergy and the value of control, but paying too much premium risks overpaying."
+   }
+  },
+  {
    "date": "2026-12-01",
    "term": "Lock-up Period",
    "bangla": "লক-আপ পিরিয়ড (শেয়ার বিক্রিতে নিষেধাজ্ঞার সময়)",
