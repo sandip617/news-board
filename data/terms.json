@@ -2,19 +2,19 @@
  "terms": [
   {
    "date": "2026-12-03",
-   "term": "Buffett Indicator",
-   "bangla": "বাফেট ইন্ডিকেটর (মার্কেট ক্যাপ টু জিডিপি রেশিও)",
-   "definition": "বাফেট ইন্ডিকেটর হলো একটি সামগ্রিক মূল্যায়ন মেট্রিক, যা কোনো দেশের মোট স্টক মার্কেটের বাজার মূলধনকে (Market Capitalization) সেই দেশের মোট দেশজ উৎপাদন (GDP) দিয়ে ভাগ করে নির্ণয় করা হয়। এটি পরিমাপ করে সামগ্রিক শেয়ারবাজার অর্থনীতির বাস্তব আকারের তুলনায় সস্তা নাকি অতিরিক্ত মূল্যায়িত (overvalued)।",
-   "example": "আজকের রিপোর্টে দেখা গেছে ভারতের বাফেট ইন্ডিকেটর 134%-এ উঠেছে, যা তার দীর্ঘমেয়াদী গড়ের চেয়ে অনেক বেশি, অর্থাৎ শেয়ারের মূল্যায়ন তুলনামূলক ব্যয়বহুল।",
-   "formula": "Buffett Indicator (%) = (Total Market Capitalization ÷ Gross Domestic Product) × 100",
-   "tip": "ইন্টারভিউতে বলো: সাধারণত 100%-এর বেশি মান বাজারকে ওভারভ্যালুড ইঙ্গিত করে। তবে দ্রুত বর্ধনশীল অর্থনীতিতে কর্পোরেট করপোরেটাইজেশন ও বিদেশি আয়ের কারণে এই অনুপাত স্বাভাবিকভাবেই উঁচু থাকতে পারে।",
+   "term": "Open Offer",
+   "bangla": "ওপেন অফার (সাধারণ শেয়ারহোল্ডারদের কাছে শেয়ার কেনার বাধ্যতামূলক প্রস্তাব)",
+   "definition": "কোনো ক্রেতা listed কোম্পানির নিয়ন্ত্রণ নিলে বা নির্দিষ্ট সীমার বেশি শেয়ার কিনলে, সাধারণ (public) শেয়ারহোল্ডারদের কাছ থেকেও একটি নির্দিষ্ট শতাংশ শেয়ার কেনার প্রস্তাব দিতে হয়। এটাই open offer। এতে ছোট শেয়ারহোল্ডাররা চাইলে নতুন মালিকের কাছে শেয়ার বেচে বেরিয়ে আসার সুযোগ পান।",
+   "example": "Tata Steel APL Apollo-র promoter-এর কাছ থেকে শেয়ারপ্রতি ₹2,100 দরে 26.60% কিনছে, আর public শেয়ারহোল্ডারদের জন্য 7.28 কোটি শেয়ার (26%) শেয়ারপ্রতি ₹2,301.40 দরে open offer দিচ্ছে, যার সর্বোচ্চ খরচ ₹16,755.66 কোটি।",
+   "formula": "Open offer-এর সর্বোচ্চ খরচ = offer-এ কেনা শেয়ারের সংখ্যা × offer price",
+   "tip": "ইন্টারভিউতে বলো: open offer ছোট শেয়ারহোল্ডারকে exit-এর সুযোগ দেয় এবং নিয়ন্ত্রণ-বদলের মূল্যে তাদেরও ভাগ দেয়। সংখ্যা মনে রাখতে উদাহরণ হিসেবে Tata Steel–APL Apollo বলতে পারো।",
    "en": {
-    "term": "Buffett Indicator",
-    "bangla": "Market Capitalization-to-GDP Ratio",
-    "definition": "The Buffett Indicator is a macroeconomic valuation metric calculated by dividing a country's aggregate public equity market capitalization by its gross domestic product (GDP). It gauges whether national stock markets are undervalued, fairly priced, or overvalued relative to total economic output.",
-    "example": "With India's Buffett Indicator climbing to 134%, analysts noted that market valuations stand well above historical medians, flashing caution for broad index buyers.",
-    "formula": "Buffett Indicator (%) = (Total Market Capitalization ÷ Gross Domestic Product) × 100",
-    "tip": "In corporate finance interviews, mention that while >100% historically flagged overvaluation, rapid formalization and multinational earnings can structurally lift this ratio in emerging economies."
+    "term": "Open Offer",
+    "bangla": "A mandatory offer to buy shares from public shareholders",
+    "definition": "When a buyer takes control of a listed company, or crosses a set ownership limit, it must also offer to buy a fixed percentage of shares from public shareholders. This is an open offer. It gives small shareholders a chance to sell and exit under the new owner.",
+    "example": "Tata Steel is buying 26.60% of APL Apollo from the promoter at ₹2,100 a share, and is making an open offer for 7.28 crore shares (26%) at ₹2,301.40 a share, costing up to ₹16,755.66 crore.",
+    "formula": "Maximum cost of an open offer = number of shares offered for × offer price",
+    "tip": "In an interview say: an open offer gives small shareholders an exit and a share in the price paid for control. Use Tata Steel–APL Apollo as your example."
    }
   },
   {

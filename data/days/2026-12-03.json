@@ -1,9 +1,8 @@
 {
  "date": "2026-12-03",
  "dateLabel": "৩ ডিসেম্বর ২০২৬, বৃহস্পতিবার",
- "edition": 1,
- "updatedAt": "2026-12-03T06:38:11+05:30",
- "generatedBy": "gemini-backup",
+ "edition": 2,
+ "updatedAt": "2026-12-03T07:20:00+05:30",
  "caseStudy": {
   "week": "2026-W49",
   "weekLabel": "৩০ নভেম্বর – ৬ ডিসেম্বর ২০২৬",
@@ -35,90 +34,79 @@
  "news": [
   {
    "id": "n1",
-   "category": "শেয়ারবাজার",
-   "title": "তেলের দাম বৃদ্ধি ও RBI বৈঠকের আগে সেনসেক্স 850 পয়েন্ট বা 1% পতন",
-   "summary": "বুধবার ভারতের শেয়ারবাজারের প্রধান সূচকগুলোতে বড় পতন হয়েছে। অপরিশোধিত তেলের দাম বৃদ্ধি এবং রিজার্ভ ব্যাংকের (RBI) আসন্ন পলিসি সিদ্ধান্তের আগে আইটি, ব্যাংকিং ও হেভিওয়েট শেয়ার বিক্রির চাপে সেনসেক্স 1.01% (প্রায় 850 পয়েন্ট) এবং নিফটি 50 0.86% কমে বন্ধ হয়েছে।",
-   "why": "সুদের হারের সিদ্ধান্ত এবং জ্বালানি মূল্যের ওঠানামা কীভাবে ইকুইটি মার্কেটের লিকুইডিটি ও সেন্টিমেন্টে প্রভাব ফেলে, তা বোঝার ক্লাসিক উদাহরণ।",
+   "category": "ভারতের বাজার",
+   "title": "RBI-র সিদ্ধান্তের আগে টানা দ্বিতীয় দিনে পতন: Sensex 852 পয়েন্ট (1.01%) কমে 83,630.69-এ",
+   "summary": "বুধবার Sensex 852.39 পয়েন্ট বা 1.01% কমে 83,630.69-এ এবং Nifty 50 223.25 পয়েন্ট বা 0.86% কমে 25,670.00-এ বন্ধ হয়েছে। Nifty IT 2.24% এবং Nifty Bank 0.60% নেমেছে। দুই সেশনে Sensex 1.64% এবং Nifty 1.84% হারিয়েছে। কারণ হিসেবে বলা হচ্ছে অপরিশোধিত তেলের দাম বৃদ্ধি, দুর্বল রুপি এবং 4 ডিসেম্বরের RBI পলিসি ঘোষণার আগে সতর্কতা। অর্থনীতিবিদদের প্রত্যাশা 25 থেকে 50 bps সুদ বৃদ্ধি; HSBC-র অর্থনীতিবিদ 50 bps আশা করছেন।",
+   "why": "সুদ বাড়ার আশঙ্কায় শেয়ারের valuation কেন চাপে পড়ে, সেই monetary policy-র সম্পর্ক এখানে সরাসরি দেখা যায়।",
    "source": {
     "name": "Business Standard",
-    "url": "https://www.business-standard.com/markets/news/benchmarks-slide-nearly-1-amid-rising-oil-prices-sensex-declines-850-pts-126120201326_1.html"
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
    }
   },
   {
    "id": "n2",
-   "category": "বাণিজ্য নীতি",
-   "title": "মার্কিন শুল্ক হুমকির প্রেক্ষাপটে ভারত-আমেরিকা বাণিজ্য চুক্তির প্রথম দফার আলোচনা সম্পন্ন",
-   "summary": "ভারত ও যুক্তরাষ্ট্র দ্বিপাক্ষিক বাণিজ্য চুক্তি (Bilateral Trade Agreement)-র প্রথম পর্বের তিন দিনের আলোচনা শেষ করেছে। গত মাসে ট্রাম্প প্রশাসনের ভারতীয় পণ্যের ওপর 25% পর্যন্ত শুল্ক বসানোর প্রস্তাবের পর এই জরুরি আলোচনা শুরু হয়। ভারতীয় প্রতিনিধিরা শুল্কের সম্ভাব্য ক্ষতি এড়ানো ও বাণিজ্য ধারাবাহিকতা বজায় রাখার ওপর জোর দিচ্ছেন।",
-   "why": "আন্তর্জাতিক বাণিজ্য, ট্যারিফ ব্যারিয়ার এবং দ্বিপাক্ষিক বাণিজ্য আলোচনা (bilateral trade negotiations) কীভাবে দেশীয় রপ্তানিকারকদের মুনাফায় প্রভাব ফেলে, তা বোঝায়।",
+   "category": "বিশ্ব শেয়ারবাজার",
+   "title": "Dow টানা সপ্তম দিনে বেড়ে 51,257.32-এ; চিপ শেয়ারের চাপে Nasdaq 0.45% কমল",
+   "summary": "বুধবার Dow 321.99 পয়েন্ট বা 0.63% বেড়ে 51,257.32-এ বন্ধ হয়েছে, যা টানা সপ্তম দিনের লাভ। S&P 500 2.94 পয়েন্ট বা 0.04% কমে 7,401.26-এ এবং Nasdaq 111.03 পয়েন্ট বা 0.45% কমে 24,689.01-এ বন্ধ হয়েছে, ফলে Nasdaq-এর তিন দিনের উত্থান থামল। স্বাস্থ্যসেবা খাত লাভে নেতৃত্ব দিয়েছে, আর Nvidia প্রায় 3% পড়েছে। 10-year Treasury yield 5%-এর ওপরে থেকেছে, কারণ বিনিয়োগকারীরা শুক্রবারের কর্মসংস্থান রিপোর্ট আর আগামী সপ্তাহের Fed সিদ্ধান্তের দিকে তাকিয়ে আছেন।",
+   "why": "Sector rotation কী, আর bond yield বেশি থাকলে কেন tech শেয়ার চাপে পড়ে, তা বোঝায়।",
    "source": {
-    "name": "Economic Times",
-    "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-wrap-up-three-day-talks-on-first-phase-of-trade-pact/articleshow/136385466.cms"
+    "name": "N環球",
+    "url": "https://nglobenews.com/en/article/us-stocks-close-dec2-dow-nasdaq-split-2026-12-02"
    }
   },
   {
    "id": "n3",
-   "category": "বাজার মূল্যায়ন",
-   "title": "বাফেট ইন্ডিকেটর 134%-এ ওঠায় ভারতীয় শেয়ারের মূল্যায়ন চড়া দেখাচ্ছে: রিপোর্ট",
-   "summary": "ভারতে মার্কেট ক্যাপিটালাইজেশন ও জিডিপির অনুপাত বা বাফেট ইন্ডিকেটর (Buffett Indicator) 134%-এ পৌঁছেছে, যা দেশের দীর্ঘমেয়াদী গড় সূচকের চেয়ে অনেক বেশি। বাজার বিশ্লেষকরা সতর্ক করে জানিয়েছেন, এই উচ্চ মূল্যায়নের কারণে সামগ্রিক বাজারের বদলে নির্দিষ্ট স্টক বাছাই করা জরুরি। তবে বৈশ্বিক অনেক বাজারের তুলনায় এটি এখনও কিছুটা কম দামী।",
-   "why": "ম্যাক্রো-ইকোনমিক ভ্যালুয়েশন মেট্রিক ও মার্কেট ক্যাপ বনাম জিডিপি অনুপাতের মাধ্যমে ইকুইটি ওভারভ্যালুয়েশন নির্ধারণের ধারণা ব্যাখ্যা করে।",
+   "category": "তেল ও জ্বালানি",
+   "title": "Hormuz-এর ঘটনা EIA মজুত-বৃদ্ধিকে ছাপিয়ে গেল: Brent প্রায় $95.4-এ",
+   "summary": "বুধবার তেলের দাম আবার বেড়েছে। একটি প্রতিবেদনে Reuters-এর সূত্রে বলা হয়েছে Brent $95.43 এবং WTI $86.99-এ settle করেছে, যদিও অন্য সূত্রে Brent-এর ক্লোজিং $95.33-এর কাছাকাছি বলা হয়েছে। Hormuz প্রণালীর কাছের ঘটনাগুলো মার্কিন EIA-র মজুত বৃদ্ধির খবরকে ছাপিয়ে গেছে। আগের দিন Brent ছিল $94.79।",
+   "why": "ভূরাজনৈতিক supply risk কীভাবে দাম বাড়ায়, আর ভারতের মতো আমদানিকারক দেশের মূল্যস্ফীতি ও রুপির ওপর তার প্রভাব কী।",
    "source": {
-    "name": "Mint",
-    "url": "https://www.livemint.com/market/stock-market-news/warren-buffett-indicator-india-stock-market-11796213949558.html"
+    "name": "The Library",
+    "url": "https://thelibraryestate.com/futures-options-market-report-oil-settles-higher-again-as-hormuz-incidents-outweigh-eia-inventory-builds-dec-2-2026/"
    }
   },
   {
    "id": "n4",
-   "category": "বিশ্ব অর্থনীতি",
-   "title": "নভেম্বরে মার্কিন বেসরকারি খাতে 76,000 নতুন কর্মসংস্থান সৃষ্টি: ADP রিপোর্ট",
-   "summary": "নভেম্বর মাসে যুক্তরাষ্ট্রের বেসরকারি প্রতিষ্ঠানগুলোতে 76,000 নতুন চাকরি যুক্ত হয়েছে, যা বিশ্লেষকদের পূর্বাভাসের কাছাকাছি। ADP-র এই শ্রমবাজার সমীক্ষাটিকে মার্কিন সরকারের অফিসিয়াল নন-ফার্ম পে-রোল (nonfarm payrolls) রিপোর্টের অগ্রিম সংকেত হিসেবে বিবেচনা করা হয়। শ্রমবাজারের এই ধীর গতি ফেডারেল রিজার্ভের দীর্ঘমেয়াদে উচ্চ সুদের হারের নীতি শিথিল করার পথ সুগম করতে পারে।",
-   "why": "শ্রমবাজারের কর্মসংস্থান ডেটা এবং এটি কীভাবে কেন্দ্রীয় ব্যাংকের মুদ্রানীতি ও বন্ড ইল্ডকে চালিত করে, তা বোঝার পাঠ।",
+   "category": "কোম্পানি",
+   "title": "Five Below পুরো বছরের আয়ের পূর্বাভাস বাড়াল; after-hours-এ শেয়ার 6.21% চড়ল",
+   "summary": "খুচরা বিক্রেতা Five Below পুরো অর্থবছরের adjusted earnings-এর পূর্বাভাস বাড়িয়ে শেয়ারপ্রতি $10.57 থেকে $10.81 করেছে। চতুর্থ কোয়ার্টারের জন্য তারা adjusted earnings শেয়ারপ্রতি $5.20 থেকে $5.44 হবে বলে পূর্বাভাস দিয়েছে। খবরের পর after-hours লেনদেনে শেয়ার 6.21% বেড়েছে।",
+   "why": "Earnings guidance কীভাবে শেয়ারের দাম নাড়ায়, তার ভালো উদাহরণ।",
    "source": {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"
+    "name": "Wisevoter",
+    "url": "https://wisevoter.com/world/us/2026/12/02/five-below-raises-full-year-guidance-q3"
    }
   },
   {
    "id": "n5",
-   "category": "কর্পোরেট পুনর্গঠন",
-   "title": "ইতালির লোকসানি ট্রাক নির্মাতা Iveco-কে পুনরুজ্জীবিত করতে গিয়ে শ্রমিক চাপের মুখে Tata Motors",
-   "summary": "ইতালির লোকসানি বাণিজ্যিক যান প্রস্তুতকারক Iveco-র অধিগ্রহণ ও পরিচালনার ক্ষেত্রে জটিল পরিস্থিতির মুখে পড়েছে টাটা মোটরস। ইতালি সরকারের চাকরির নিশ্চয়তা, ট্রেড ইউনিয়নের মজুরি বৃদ্ধির দাবি এবং কাঠামোগত পুনর্গঠনে নানা আইনি বিধিনিষেধের কারণে লোকসানি কোম্পানিটিকে লাভজনক করার পদক্ষেপ সীমিত হয়ে পড়েছে।",
-   "why": "আন্তর্জাতিক একত্রীকরণ ও অধিগ্রহণ (Cross-border M&A), লেবার ইউনিয়ন ডায়নামিক্স এবং রিস্ট্রাকচারিং চ্যালেঞ্জ বোঝার গুরুত্বপূর্ণ কেস স্টাডি।",
+   "category": "কোম্পানি",
+   "title": "ফল প্রকাশের পর Salesforce-এর শেয়ার after-hours-এ প্রায় 10% পড়ল",
+   "summary": "একটি market recap অনুযায়ী Salesforce adjusted EPS আর revenue-তে প্রত্যাশা ছাড়িয়েছে এবং রাজস্বের পূর্বাভাস বাড়িয়েছে, তবু after-hours-এ শেয়ার প্রায় 10% পড়েছে। একই recap-এ বলা হয়েছে শেয়ারটি এ বছর প্রায় 27% নিচে। অন্য একটি শিরোনামে পতনের কারণ হিসেবে দুর্বল ফল ও পূর্বাভাসের কথা বলা হয়েছে, আর সূত্রভেদে EPS-এর সংখ্যা আলাদা, তাই এখানে EPS উল্লেখ করা হলো না।",
+   "why": "ফল ভালো হলেও শেয়ার কেন পড়ে: market expectations আর guidance-এর ভূমিকা।",
    "source": {
-    "name": "Mint",
-    "url": "https://www.livemint.com/companies/news/tata-motors-iveco-acquisition-deal-status-11796208232295.html"
+    "name": "Vista Global",
+    "url": "https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/"
    }
   },
   {
    "id": "n6",
-   "category": "জ্বালানি বাজার",
-   "title": "যুক্তরাজ্যে নভেম্বরে পেট্রোলের দামে রেকর্ড 16p পতন",
-   "summary": "যুক্তরাজ্যে নভেম্বর মাসে পেট্রোলের দাম লিটারে 16 পেন্স কমেছে, যা দেশটির ইতিহাসে একক মাসে জ্বালানি মূল্যের বৃহত্তম পতন। তবে এই উল্লেখযোগ্য হ্রাসের পরেও যুক্তরাষ্ট্র-ইসরায়েল ও ইরানের সাম্প্রতিক উত্তেজনার পূর্ববর্তী দামের চেয়ে বর্তমান পেট্রোল ও ডিজেলের দাম এখনো বেশ চড়া রয়ে গেছে।",
-   "why": "ভূরাজনৈতিক ঝুঁকি প্রিমিয়াম এবং রিটেল জ্বালানি মূল্যের ওঠানামা কীভাবে ভোক্তা মূল্যস্ফীতি ও খুচরা ব্যয়কে প্রভাবিত করে তা স্পষ্ট করে।",
+   "category": "M&A",
+   "title": "Tata Steel-এর APL Apollo কেনা: promoter-কে শেয়ারপ্রতি ₹2,100, open offer-এ ₹2,301.40",
+   "summary": "Tata Steel S Gupta Holding-এর কাছ থেকে APL Apollo-র 26.60% paid-up equity (fully diluted ভিত্তিতে 26.38%) শেয়ারপ্রতি ₹2,100 দরে তিন কিস্তিতে কিনছে। প্রথম কিস্তি, 9.91%, 23 নভেম্বর exchange-এর block deal window দিয়ে সম্পন্ন হয়েছে, বাকিটা 31 মার্চ 2028-এর মধ্যে। এর সঙ্গে সাধারণ শেয়ারহোল্ডারদের কাছ থেকে 7.28 কোটি শেয়ার (26%) শেয়ারপ্রতি ₹2,301.40 দরে কেনার বাধ্যতামূলক open offer আছে, যার সর্বোচ্চ খরচ ₹16,755.66 কোটি। Tata Steel বলেছে APL Apollo-কে delist করার ইচ্ছা নেই; Competition Commission of India-সহ নানা অনুমোদন লাগবে।",
+   "why": "Open offer আর control premium: নিয়ন্ত্রণ বদলের সময় ছোট শেয়ারহোল্ডাররা কী সুরক্ষা পায়।",
    "source": {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss"
+    "name": "Multibagg",
+    "url": "https://www.multibagg.ai/market-pulse/articles/apl-apollo-control-open-offer-announcement-cmwsn35cn004k2mmtqixr5gyc"
    }
   },
   {
    "id": "n7",
-   "category": "কর্পোরেট গভর্নেন্স",
-   "title": "সংখ্যালঘু শেয়ারহোল্ডারদের আপত্তিতে APL Apollo চুক্তির কাঠামো বদল করল Tata Steel",
-   "summary": "সংখ্যালঘু শেয়ারহোল্ডারদের উত্থাপিত উদ্বেগের মুখে টাটা স্টিল তাদের এপিএল অ্যাপোলো সংক্রান্ত লেনদেনের কাঠামো সংশোধন করেছে। ভারতীয় কর্পোরেট জগতে এটি একটি বিরল দৃষ্টান্ত, যেখানে অন্য একটি কোম্পানির মাইনরিটি শেয়ারহোল্ডারদের চাপে বড় কোনো গোষ্ঠী লেনদেনের শর্ত ও আকার পুনর্বিবেচনা করেছে। তবে টাটা স্টিল তাদের সার্বিক সম্প্রসারণ পরিকল্পনায় কোনো কাটছাঁট করছে না।",
-   "why": "কর্পোরেট গভর্নেন্স, মাইনরিটি শেয়ারহোল্ডারদের অধিকার এবং অংশীদারদের চাপের মুখে লেনদেনের কাঠামো পরিবর্তনের গুরুত্ব তুলে ধরে।",
+   "category": "M&A",
+   "title": "Tata Motors-এর Iveco কেনায় ইতালির শর্তসাপেক্ষ সম্মতি; ইউনিয়ন বলছে ২ বছরের প্রতিশ্রুতি যথেষ্ট নয়",
+   "summary": "ইতালি Tata Motors-এর €3.8 বিলিয়নে ট্রাক নির্মাতা Iveco কেনায় শর্তসাপেক্ষ সম্মতি দিয়েছে বলে Reuters-এর সূত্রে জানা গেছে। Tata চুক্তির সরাসরি ফল হিসেবে দুই বছর কোনো ছাঁটাই বা কারখানা বন্ধ না করার প্রতিশ্রুতি দিয়েছে। পরে এক প্রতিবেদনে বলা হয়েছে, একটি decree Tata-কে ইতালিতে উৎপাদন কেন্দ্র, R&D কেন্দ্র আর আগের মতো R&D বিনিয়োগ বজায় রাখতে বাধ্য করে। Iveco-র প্রায় 36,000 কর্মীর মধ্যে প্রায় 14,000 ইতালিতে; ইউনিয়ন Fiom দুই বছরের পরেও নিশ্চয়তা চায়।",
+   "why": "Cross-border M&A-তে সরকারি শর্ত, শ্রমিকের স্বার্থ আর integration risk কীভাবে জড়িয়ে থাকে।",
    "source": {
-    "name": "Mint",
-    "url": "https://www.livemint.com/companies/news/tata-steel-apl-apollo-revised-deal-update-11796202032828.html"
-   }
-  },
-  {
-   "id": "n8",
-   "category": "ডিজিটাল মিডিয়া",
-   "title": "AI ট্রাফিকের ধাক্কায় 25% কর্মী ছাঁটাইয়ের ঘোষণা Business Insider-এর",
-   "summary": "ডিজিটাল মিডিয়া প্রতিষ্ঠান Business Insider তাদের মোট কর্মীর প্রায় 25 শতাংশ ছাঁটাই করার ঘোষণা দিয়েছে। কৃত্রিম বুদ্ধিমত্তা (AI) চালিত সার্চের কারণে ওয়েবসাইটের সরাসরি ট্রাফিকে বড় ধসের ফলে চলতি বছর এটি তাদের তৃতীয় দফা কর্মী সংকোচন। কোম্পানি জানিয়েছে, ব্যবসায়িক টিকে থাকার স্বার্থে তারা পরিচালন ব্যবস্থায় বড় ধরনের রদবদল করছে।",
-   "why": "প্রযুক্তির ডিসরাপশন (AI disruption) কীভাবে প্রতিষ্ঠিত ডিজিটাল ব্যবসার ব্যবসায়িক মডেল এবং আয়ের প্রবাহ নষ্ট করে, তার প্রমাণ।",
-   "source": {
-    "name": "The Guardian",
-    "url": "https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai"
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/news/italy-grants-conditional-approval-tata-171111999.html"
    }
   }
  ],
@@ -149,257 +137,212 @@
    {
     "name": "Sensex",
     "region": "ভারত",
-    "value": "84,483.08",
-    "change": "-0.63%",
+    "value": "83,630.69",
+    "change": "-1.01%",
     "dir": "down"
    },
    {
     "name": "Nifty 50",
     "region": "ভারত",
-    "value": "25,893.25",
-    "change": "-0.98%",
+    "value": "25,670.00",
+    "change": "-0.86%",
     "dir": "down"
    },
    {
     "name": "Brent Crude",
     "region": "$ প্রতি ব্যারেল",
-    "value": "92.77",
-    "change": "-2.13%",
-    "dir": "down"
-   },
-   {
-    "name": "Gold",
-    "region": "$ প্রতি আউন্স",
-    "value": "3,670.70",
-    "change": "+1.19%",
-    "dir": "up"
-   },
-   {
-    "name": "USD/INR",
-    "region": "₹ প্রতি $",
-    "value": "92.53",
-    "change": "+0.28%",
+    "value": "95.43",
+    "change": "+0.7%",
     "dir": "up"
    }
   ]
  },
  "term": {
-  "term": "Buffett Indicator",
-  "bangla": "বাফেট ইন্ডিকেটর (মার্কেট ক্যাপ টু জিডিপি রেশিও)",
-  "definition": "বাফেট ইন্ডিকেটর হলো একটি সামগ্রিক মূল্যায়ন মেট্রিক, যা কোনো দেশের মোট স্টক মার্কেটের বাজার মূলধনকে (Market Capitalization) সেই দেশের মোট দেশজ উৎপাদন (GDP) দিয়ে ভাগ করে নির্ণয় করা হয়। এটি পরিমাপ করে সামগ্রিক শেয়ারবাজার অর্থনীতির বাস্তব আকারের তুলনায় সস্তা নাকি অতিরিক্ত মূল্যায়িত (overvalued)।",
-  "example": "আজকের রিপোর্টে দেখা গেছে ভারতের বাফেট ইন্ডিকেটর 134%-এ উঠেছে, যা তার দীর্ঘমেয়াদী গড়ের চেয়ে অনেক বেশি, অর্থাৎ শেয়ারের মূল্যায়ন তুলনামূলক ব্যয়বহুল।",
-  "formula": "Buffett Indicator (%) = (Total Market Capitalization ÷ Gross Domestic Product) × 100",
-  "tip": "ইন্টারভিউতে বলো: সাধারণত 100%-এর বেশি মান বাজারকে ওভারভ্যালুড ইঙ্গিত করে। তবে দ্রুত বর্ধনশীল অর্থনীতিতে কর্পোরেট করপোরেটাইজেশন ও বিদেশি আয়ের কারণে এই অনুপাত স্বাভাবিকভাবেই উঁচু থাকতে পারে।"
+  "term": "Open Offer",
+  "bangla": "ওপেন অফার (সাধারণ শেয়ারহোল্ডারদের কাছে শেয়ার কেনার বাধ্যতামূলক প্রস্তাব)",
+  "definition": "কোনো ক্রেতা listed কোম্পানির নিয়ন্ত্রণ নিলে বা নির্দিষ্ট সীমার বেশি শেয়ার কিনলে, সাধারণ (public) শেয়ারহোল্ডারদের কাছ থেকেও একটি নির্দিষ্ট শতাংশ শেয়ার কেনার প্রস্তাব দিতে হয়। এটাই open offer। এতে ছোট শেয়ারহোল্ডাররা চাইলে নতুন মালিকের কাছে শেয়ার বেচে বেরিয়ে আসার সুযোগ পান।",
+  "example": "Tata Steel APL Apollo-র promoter-এর কাছ থেকে শেয়ারপ্রতি ₹2,100 দরে 26.60% কিনছে, আর public শেয়ারহোল্ডারদের জন্য 7.28 কোটি শেয়ার (26%) শেয়ারপ্রতি ₹2,301.40 দরে open offer দিচ্ছে, যার সর্বোচ্চ খরচ ₹16,755.66 কোটি।",
+  "formula": "Open offer-এর সর্বোচ্চ খরচ = offer-এ কেনা শেয়ারের সংখ্যা × offer price",
+  "tip": "ইন্টারভিউতে বলো: open offer ছোট শেয়ারহোল্ডারকে exit-এর সুযোগ দেয় এবং নিয়ন্ত্রণ-বদলের মূল্যে তাদেরও ভাগ দেয়। সংখ্যা মনে রাখতে উদাহরণ হিসেবে Tata Steel–APL Apollo বলতে পারো।"
  },
  "gd": {
-  "topic": "বাফেট ইন্ডিকেটর 134% ছোঁয়া কি ভারতীয় শেয়ারবাজারে বড় কারেকশনের আগাম সতর্কবার্তা?",
-  "context": "ভারতের স্টক মার্কেটের বাজার মূলধন ও জিডিপির অনুপাত বাফেট ইন্ডিকেটর 134%-এ পৌঁছেছে, যা দীর্ঘমেয়াদী গড়ের চেয়ে অনেক ওপরে। তেলের দামের ঝুঁকি ও রিজার্ভ ব্যাংকের সুদের হারের অনিশ্চয়তার মাঝে সূচকটি নতুন করে বিতর্কের জন্ম দিয়েছে।",
+  "topic": "কোম্পানির নিয়ন্ত্রণ বদলের সময় সাধারণ শেয়ারহোল্ডারদের জন্য বাধ্যতামূলক open offer কি যথেষ্ট সুরক্ষা?",
+  "context": "Tata Steel APL Apollo-র promoter-এর কাছ থেকে শেয়ারপ্রতি ₹2,100 দরে কিনছে, আর public শেয়ারহোল্ডারদের জন্য ₹2,301.40 দরে 26% শেয়ারের open offer দিচ্ছে।",
   "for": [
-   "ঐতিহাসিক তথ্যানুযায়ী এই অনুপাত 100-115% ছাড়িয়ে গেলে শেয়ারবাজারের মূল্যায়ন বাস্তব অর্থনীতির চেয়ে বিচ্ছিন্ন হয়ে পড়ে এবং কারেকশনের ঝুঁকি বাড়ে।",
-   "অপরিশোধিত তেলের দাম বৃদ্ধি এবং দীর্ঘস্থায়ী উচ্চ সুদের হারের কারণে কর্পোরেট মুনাফার বৃদ্ধি মন্থর হলে এই চড়া মূল্যায়ন ধরে রাখা অসম্ভব হবে।",
-   "যেকোনো বৈশ্বিক অর্থনৈতিক ধাক্কা বা বৈদেশিক প্রাতিষ্ঠানিক বিনিয়োগকারীদের (FII) হঠাৎ মূলধন প্রত্যাহারের মুখে উচ্চ ভ্যালুয়েশনের শেয়ারগুলোতে দ্রুত পতন ঘটে।"
+   "Open offer ছোট শেয়ারহোল্ডারকে সম্মানজনক দামে বেরিয়ে আসার সুযোগ দেয়।",
+   "নিয়ন্ত্রণ বদলের লাভ শুধু promoter-এর পকেটে যায় না, public-ও ভাগ পায়।",
+   "বাধ্যতামূলক নিয়ম থাকলে ক্রেতা ইচ্ছেমতো কম দামে নিয়ন্ত্রণ নিতে পারে না।"
   ],
   "against": [
-   "ভারতের আনুষ্ঠানিক অর্থনীতি (formalisation) দ্রুত বৃদ্ধি পাওয়ায় অতালিকাভুক্ত ব্যবসাগুলো শেয়ারবাজারে যুক্ত হচ্ছে, যা জিডিপির চেয়ে মার্কেট ক্যাপের বৃদ্ধির গতি বাড়িয়ে দিচ্ছে।",
-   "বিশ্বের শীর্ষ বাজারগুলোর তুলনায় ভারতের 134% বাফেট ইন্ডিকেটর এখনো অপেক্ষাকৃত সহনীয়, বিশেষ করে যেখানে প্রবৃদ্ধির সম্ভাবনা উন্নত বিশ্বের চেয়ে দ্বিগুণ।",
-   "ঘরোয়া খুচরা বিনিয়োগকারী এবং নিয়মিত মিউচুয়াল ফান্ড এসআইপি (SIP)-র শক্তিশালী মূলধন সরবরাহ বাজারের এই প্রিমিয়াম ভ্যালুয়েশনকে দীর্ঘমেয়াদে ধরে রাখতে সক্ষম।"
+   "Open offer সাধারণত শেয়ারের একটি অংশের (যেমন 26%) জন্য, সবাই বেরোতে চাইলে সব শেয়ার না-ও নেওয়া হতে পারে।",
+   "Offer price নির্ধারণের সূত্র নিয়ে বিতর্ক থাকতে পারে, সব সময় ন্যায্য দাম নাও মিলতে পারে।",
+   "যারা শেয়ার রেখে দিতে চায়, তারা নতুন মালিকানার ঝুঁকিতে থাকে; শুধু exit-এর অধিকার তাদের পুরো সুরক্ষা দেয় না।"
   ]
  },
  "blog": {
-  "title": "বাফেট ইন্ডিকেটর 134%: শেয়ারবাজার কি অর্থনীতির চেয়ে বেশি দামি?",
-  "topic": "ম্যাক্রো-ইকোনমিক্স ও স্টক ভ্যালুয়েশন",
-  "readMin": 5,
+  "title": "Open offer: কোম্পানি কিনলে ছোট শেয়ারহোল্ডার কী পায়?",
+  "topic": "Open offer, control premium আর M&A-তে শেয়ারহোল্ডারের সুরক্ষা",
+  "readMin": 4,
   "body": [
-   "## বাফেট ইন্ডিকেটর কী এবং কেন এটি গুরুত্বপূর্ণ?",
-   "কিংবদন্তি বিনিয়োগকারী ওয়ারেন বাফেট একবার বলেছিলেন, কোনো নির্দিষ্ট মুহূর্তে একটি দেশের সামগ্রিক স্টক মার্কেটের মূল্যায়ন পরিমাপের জন্য সম্ভবত একক সেরা মাপকাঠি হলো 'মার্কেট ক্যাপ টু জিডিপি অনুপাত'। বাজার বিশেষজ্ঞদের কাছে এটি 'বাফেট ইন্ডিকেটর' (Buffett Indicator) নামে পরিচিত। খুব সাধারণ ভাষায়, একটি দেশের সমস্ত তালিকাভুক্ত কোম্পানির সম্মিলিত বাজার মূলধনকে যদি সেই দেশের বার্ষিক মোট দেশজ উৎপাদন বা জিডিপি দিয়ে ভাগ করা হয়, তবে এই অনুপাতটি পাওয়া যায়।",
-   "আজকের Mint-এর এক বিশেষ প্রতিবেদনে জানানো হয়েছে, ভারতের বাফেট ইন্ডিকেটর বর্তমানে বেড়ে 134%-এ ঠেকেছে। এটি দেশের দীর্ঘমেয়াদী ঐতিহাসিক গড়ের চেয়ে অনেকটাই ওপরে। সাধারণত তাত্ত্বিক নিয়মে, এই অনুপাত 75% থেকে 90%-এর মধ্যে থাকলে বাজারকে ন্যায্য মূল্যায়িত (fairly valued) এবং 115%-এর ওপরে গেলে উল্লেখযোগ্যভাবে অতিরিক্ত মূল্যায়িত (significantly overvalued) বলে ধরা হয়।",
-   "## 134% সংখ্যাটি কি বিপদের সংকেত?",
-   "ফাইন্যান্সের একজন ছাত্র হিসেবে কেবল একটি একক সংখ্যার দিকে তাকিয়ে সিদ্ধান্তে পৌঁছানো উচিত নয়। বাফেট ইন্ডিকেটর যখন 134%-এ পৌঁছায়, তখন বিনিয়োগকারীদের সামনে দুটি প্রধান ব্যাখ্যা হাজির হয়। প্রথমত, ট্রেডিশনাল ভ্যালুয়েশন তত্ত্ব অনুযায়ী, স্টক মার্কেট দেশের আসল অর্থনৈতিক উৎপাদনের চেয়ে অনেক বেশি দ্রুত গতিতে দৌড়েছে। যদি কোম্পানিগুলোর উপার্জন (corporate earnings) এই মূল্যায়নের সাথে তাল মেলাতে না পারে, তবে বাজারে যেকোনো সময় বড় ধরনের পতন বা 'মার্কেট কারেকশন' ঘটতে পারে। বিশেষ করে আজকের খবরে যেমন দেখা যাচ্ছে তেলের দামের উর্ধ্বগতি এবং রিজার্ভ ব্যাংকের সুদের হারের সিদ্ধান্তের আগে সেনসেক্স 850 পয়েন্ট পড়েছে, এমন পরিবেশে চড়া ভ্যালুয়েশন বাজারের জন্য সংবেদনশীলতা বাড়িয়ে দেয়।",
-   "দ্বিতীয়ত, ভারতের মতো বিকাশমান অর্থনীতির ক্ষেত্রে এই মেট্রিকের কিছু কাঠামোগত ব্যতিক্রম রয়েছে। বিগত কয়েক বছরে ভারতীয় অর্থনীতিতে 'ফরম্যালাইজেশন' বা আনুষ্ঠানিক রূপান্তর দ্রুত গতিতে হয়েছে। এর ফলে অসংগঠিত খাতের ব্যবসাগুলো বাজারের বড় তালিকাভুক্ত কোম্পানিগুলোর হাতে চলে আসছে। অর্থাৎ জিডিপির প্রবৃদ্ধির হারের চেয়ে তালিকাভুক্ত কর্পোরেট খাতের আয়ের বৃদ্ধির হার বেশি। এছাড়াও স্টার্টআপ ও নতুন বৃহৎ আইপিও (IPO) বাজারে যুক্ত হওয়ায় মোট মার্কেট ক্যাপ কৃত্রিমভাবে বৃদ্ধি পাচ্ছে।",
-   "## বৈশ্বিক প্রেক্ষিত ও বিনিয়োগ কৌশল",
-   "প্রতিবেদনটিতে একটি গুরুত্বপূর্ণ তথ্য উল্লেখ করা হয়েছে—ভারতের বাফেট ইন্ডিকেটর নিজস্ব গড়ের তুলনায় বেশি হলেও অনেক উন্নত দেশের তুলনায় এটি এখনও পরিমিত। উদাহরণস্বরূপ, মার্কিন যুক্তরাষ্ট্রে এই সূচক প্রায়ই 180% থেকে 200% পর্যন্ত ছাড়িয়ে যায়। তবে ভারতের মতো উদীয়মান বাজারে ঝুঁকির সহনশীলতা উন্নত দেশের মতো নয়।",
-   "এই ধরনের পরিস্থিতিতে ফান্ড ম্যানেজাররা 'ইনডেক্স ইনভেস্টিং'-এর চেয়ে 'বটম-আপ স্টক সিলেকশন'-কে বেশি প্রাধান্য দেন। অর্থাৎ সামগ্রিক বাজার যখন ব্যয়বহুল, তখন নির্বিচারে সূচকে লগ্নি না করে শক্তিশালী ব্যালেন্স শিট এবং যুক্তিসঙ্গত মূল্যায়নের সুনির্দিষ্ট কোম্পানিতে মনোনিবেশ করাই হলো বিচক্ষণ কৌশল।"
+   "আজকের Tata Steel–APL Apollo খবরে একটা মজার জিনিস আছে: একই কোম্পানির শেয়ারের জন্য promoter পাচ্ছেন শেয়ারপ্রতি ₹2,100, কিন্তু সাধারণ শেয়ারহোল্ডারদের জন্য open offer-এর দাম ₹2,301.40। কেন এমন হয়, আর ছোট বিনিয়োগকারীর জন্য এর মানে কী, সেটাই আজ শুরু থেকে বোঝা যাক।",
+   "## নিয়ন্ত্রণ আর মালিকানা এক জিনিস নয়",
+   "কোনো listed কোম্পানির সব শেয়ার কিনতে হয় না নিয়ন্ত্রণ পেতে। কয়েক শতাংশ শেয়ার আর বোর্ডে ভোটের ক্ষমতা পেলেই ক্রেতা সিদ্ধান্ত নেওয়ার জায়গায় চলে আসে। অথচ বাকি শেয়ারহোল্ডাররা এমন একজন নতুন মালিকের হাতে কোম্পানি ছেড়ে দিচ্ছেন, যাঁকে তাঁরা বাছেননি। এই অন্যায্যতা আটকাতেই বিশ্বের অনেক দেশের মতো ভারতেও takeover নিয়মে open offer বাধ্যতামূলক।",
+   "## Open offer কীভাবে কাজ করে",
+   "Open offer মানে ক্রেতা সাধারণ শেয়ারহোল্ডারদের কাছে প্রকাশ্যে প্রস্তাব দেয়: তোমার শেয়ার আমরা এই দামে কিনতে রাজি। শেয়ারহোল্ডার চাইলে বেচতে পারেন, চাইলে রেখে দিতে পারেন। কেউ জোর করে না। আজকের উদাহরণে Tata Steel S Gupta Holding-এর কাছ থেকে APL Apollo-র 26.60% শেয়ার ₹2,100 দরে তিন কিস্তিতে কিনছে। প্রথম কিস্তি, 9.91%, 23 নভেম্বর exchange-এর block deal window দিয়ে সম্পন্ন হয়েছে। সঙ্গে public শেয়ারহোল্ডারদের জন্য 7.28 কোটি শেয়ার, অর্থাৎ 26%, ₹2,301.40 দরে কেনার প্রস্তাব আছে, যার সর্বোচ্চ খরচ ₹16,755.66 কোটি।",
+   "সাধারণ নিয়মে খরচের হিসাবটা সোজা: কেনা শেয়ারের সংখ্যা গুণ offer price। 7.28 কোটি শেয়ারকে ₹2,301.40 দিয়ে গুণ করলে প্রায় ₹16,755 কোটির কাছাকাছি সংখ্যা আসে, যা খবরে বলা সর্বোচ্চ খরচের সঙ্গে মেলে। পরীক্ষায় এ ধরনের হিসাব প্রায়ই আসে।",
+   "## Control premium: নিয়ন্ত্রণের একটা দাম আছে",
+   "Promoter-এর দর (₹2,100) আর open offer-এর দর (₹2,301.40) তুলনা করলে দেখা যায় open offer-এর দর প্রায় 9.6% বেশি। এই পার্থক্যকে অনেকেই control-এর মূল্য বা premium-এর ছায়া হিসেবে দেখেন। প্রশ্ন হলো, নিয়ন্ত্রণ বদলের লাভ শুধু promoter পাবেন, নাকি ছোট শেয়ারহোল্ডারও ভাগ পাবেন? Open offer-এর পেছনে মূল যুক্তি হলো, লাভের অংশ সবার প্রাপ্য। তবে মনে রাখো, offer সাধারণত মোট শেয়ারের একটা অংশের জন্য। সবাই একসঙ্গে বেচতে চাইলে সবার শেয়ার না-ও নেওয়া হতে পারে।",
+   "## একটা ছোট উদাহরণ",
+   "ধরো তোমার কাছে কোনো কোম্পানির 1,000টি শেয়ার আছে, আর open offer-এর দাম ₹2,301.40। সব শেয়ার offer-এ দিলে তাত্ত্বিকভাবে তুমি ₹23,01,400 পাবে। কিন্তু offer যদি মোট শেয়ারের 26%-এর জন্য হয় আর বেশি শেয়ারহোল্ডার সাড়া দেন, তাহলে সবার শেয়ার আনুপাতিক হারে নেওয়া হতে পারে, বাকিটা তোমার কাছেই থেকে যাবে। তাই আগে থেকে ভেবে রাখা দরকার, বাকি শেয়ার নিয়ে তুমি কী করবে। এই বাস্তব দিকটা পাঠ্যবইয়ের সংজ্ঞার চেয়ে অনেক সময় বেশি জরুরি।",
+   "## ছোট শেয়ারহোল্ডার কী করবেন?",
+   "Offer এলে তিনটে প্রশ্ন করা দরকার। প্রথমত, বাজারদরের তুলনায় offer price কেমন? দ্বিতীয়ত, ক্রেতা কোম্পানির ভবিষ্যৎ নিয়ে কী বলছে? Tata Steel বলেছে APL Apollo-কে delist করার ইচ্ছা নেই। তৃতীয়ত, আমি কি নতুন মালিকানায় থাকতে চাই? বেচলে লাভ নগদে নিশ্চিত হয়, থাকলে ভবিষ্যৎ বৃদ্ধির সুযোগ থাকে কিন্তু ঝুঁকিও থাকে। কোনো সিদ্ধান্তই সবার জন্য সঠিক নয়।",
+   "এখানে আরও মনে রাখার মতো, অনুমোদনের শর্ত। এই চুক্তিতে Competition Commission of India-সহ বিভিন্ন অনুমোদন লাগবে, আর বাকি কিস্তি 31 মার্চ 2028-এর মধ্যে সম্পন্ন হওয়ার কথা। অর্থাৎ বড় M&A শুধু দাম ঠিক করার খেলা নয়, সময়, নিয়ম আর অনুমোদনের খেলাও।",
+   "## আজকের খবরের সঙ্গে যোগ",
+   "একই দিনের আরেকটা খবরে Tata Motors-এর €3.8 বিলিয়নে Iveco কেনায় ইতালি শর্তসাপেক্ষ সম্মতি দিয়েছে। সেখানেও সরকার আর ইউনিয়ন বলছে, শুধু দাম নয়, শ্রমিক আর কারখানার ভবিষ্যৎও গুরুত্বপূর্ণ। দুই খবর পাশাপাশি রাখলে বোঝা যায়, M&A-তে শেয়ারহোল্ডার, কর্মী আর নিয়ন্ত্রক সবার স্বার্থ জড়িয়ে থাকে।",
+   "## BBA ছাত্রের জন্য ব্যবহারিক শিক্ষা",
+   "কোনো M&A খবর পড়লে শুধু headline নয়, তিনটে সংখ্যা খুঁজে বের করো: promoter কত দামে বেচছে, public offer কত দামে, আর মোট কত শতাংশ কেনা হচ্ছে। তারপর নিজেকে প্রশ্ন করো, এই দাম ন্যায্য কি না। ইন্টারভিউতে এই কাঠামোতে উত্তর দিলে তুমি শুধু শব্দ জানো না, যুক্তিও বোঝো, এটা দেখাতে পারবে। আর বিনিয়োগকারী হিসেবে মনে রেখো, open offer একটা অধিকার, কিন্তু সিদ্ধান্ত নেওয়ার দায়িত্ব তোমার নিজের। তাই প্রতিটি খবরকে প্রশ্ন করে পড়ার অভ্যাস করো, তাহলে পরীক্ষা আর ইন্টারভিউ দুটোতেই এগিয়ে থাকবে।"
   ],
   "takeaways": [
-   "বাফেট ইন্ডিকেটর হলো দেশের মোট স্টক মার্কেট ক্যাপিটালাইজেশন এবং জিডিপির অনুপাত, যা বাজারের অতিরিক্ত বা কম মূল্যায়ন নির্ণয়ে ব্যবহৃত হয়।",
-   "ভারতের বর্তমান 134% সূচক দীর্ঘমেয়াদী গড়ের ওপরে হলেও অর্থনীতির আনুষ্ঠানিক রূপান্তর ও কর্পোরেট লাভের অংশ বৃদ্ধির বিষয়টি বিবেচনায় রাখা দরকার।",
-   "উচ্চ বাফেট ইন্ডিকেটরের বাজারে সাধারণ সূচকভিত্তিক ক্রয়ের বদলে মৌলিকভাবে শক্তিশালী স্টক বাছাই (stock selectivity) সবচেয়ে নিরাপদ কৌশল।"
+   "Open offer বাধ্যতামূলক, যাতে নিয়ন্ত্রণ বদলের সময় ছোট শেয়ারহোল্ডাররাও বেরোনোর সুযোগ পান।",
+   "Offer-এর সর্বোচ্চ খরচ = শেয়ারের সংখ্যা × offer price; আর promoter-এর দরের সঙ্গে offer price তুলনা করা জরুরি।",
+   "বড় M&A-তে দামের পাশাপাশি অনুমোদন, সময় আর শ্রমিক-স্বার্থও দেখতে হয়।"
   ]
  },
  "quiz": [
   {
-   "q": "বুধবার ভারতীয় শেয়ারবাজারে সেনসেক্স প্রায় কত পয়েন্ট বা কত শতাংশ কমে বন্ধ হয়েছে?",
+   "q": "Open offer কী?",
    "options": [
-    "প্রায় 500 পয়েন্ট বা 0.50%",
-    "প্রায় 850 পয়েন্ট বা 1.01%",
-    "প্রায় 1,200 পয়েন্ট বা 1.50%",
-    "প্রায় 350 পয়েন্ট বা 0.40%"
+    "কোম্পানির নতুন শেয়ার বাজারে ছাড়া",
+    "নিয়ন্ত্রণ বদলের সময় সাধারণ শেয়ারহোল্ডারদের কাছ থেকে শেয়ার কেনার বাধ্যতামূলক প্রস্তাব",
+    "শেয়ারের দাম ঠিক করার সরকারি সূত্র",
+    "ব্যাংকের সুদের হারের ঘোষণা"
    ],
    "answer": 1,
-   "explain": "Business Standard-এর রিপোর্ট অনুযায়ী, তেলের দাম বৃদ্ধি এবং আরবিআই সিদ্ধান্তের আগে সেনসেক্স 1.01% বা প্রায় 850 পয়েন্ট কমেছে।"
+   "explain": "Takeover নিয়মে ক্রেতাকে public শেয়ারহোল্ডারদের কাছে একটি নির্দিষ্ট শতাংশ শেয়ার কেনার প্রস্তাব দিতে হয়।"
   },
   {
-   "q": "বাফেট ইন্ডিকেটর (Buffett Indicator) নির্ণয় করতে নিচের কোন দুটি উপাদানের অনুপাত ব্যবহার করা হয়?",
+   "q": "RBI-র পলিসি সিদ্ধান্ত কবে ঘোষণা হওয়ার কথা?",
    "options": [
-    "মোট কর্পোরেট ঋণ এবং ইকুইটি মূলধন",
-    "শেয়ারের মূল্য এবং শেয়ারপ্রতি আয় (P/E)",
-    "মোট বাজার মূলধন এবং মোট দেশজ উৎপাদন (GDP)",
-    "মোট রপ্তানি আয় এবং মোট আমদানি ব্যয়"
+    "2 ডিসেম্বর",
+    "3 ডিসেম্বর",
+    "4 ডিসেম্বর",
+    "9 ডিসেম্বর"
    ],
    "answer": 2,
-   "explain": "বাফেট ইন্ডিকেটর নির্ণয় করা হয় দেশের সমস্ত তালিকাভুক্ত কোম্পানির মোট বাজার মূলধনকে (Total Market Cap) সে দেশের মোট দেশজ উৎপাদন (GDP) দিয়ে ভাগ করে।"
+   "explain": "RBI-র বৈঠক 2 থেকে 4 ডিসেম্বর চলছে, আর ঘোষণা 4 ডিসেম্বর।"
   },
   {
-   "q": "ADP-র সাম্প্রতিক কর্মসংস্থান রিপোর্ট অনুযায়ী, নভেম্বরে মার্কিন বেসরকারি খাতে কতগুলো নতুন চাকরি যুক্ত হয়েছে?",
+   "q": "বুধবারের ক্লোজিংয়ে Dow কত দিন টানা বেড়েছে?",
    "options": [
-    "76,000",
-    "1,50,000",
-    "25,000",
-    "2,10,000"
-   ],
-   "answer": 0,
-   "explain": "সিএনবিসি-র সংবাদ অনুযায়ী, নভেম্বরে যুক্তরাষ্ট্রের বেসরকারি প্রতিষ্ঠানগুলো প্রত্যাশার কাছাকাছি 76,000 নতুন চাকরি তৈরি করেছে।"
-  },
-  {
-   "q": "নভেম্বরে যুক্তরাজ্যে পেট্রোলের দাম লিটারে কত পেন্স কমে রেকর্ড মাসিক পতন ঘটিয়েছে?",
-   "options": [
-    "5p",
-    "10p",
-    "25p",
-    "16p"
+    "5 দিন",
+    "6 দিন",
+    "10 দিন",
+    "7 দিন"
    ],
    "answer": 3,
-   "explain": "বিবিসি জানিয়েছে, যুক্তরাজ্যে নভেম্বরে পেট্রোলের দাম লিটারে 16 পেন্স কমেছে, যা তাদের রেকর্ডে সর্বকালের বৃহত্তম একক মাসিক পতন।"
+   "explain": "Dow 321.99 পয়েন্ট বেড়ে 51,257.32-এ বন্ধ হয়ে টানা সপ্তম দিনের লাভ করেছে।"
   },
   {
-   "q": "টাটা স্টিল কোন কোম্পানির সাথে তাদের চুক্তির কাঠামো সংশোধন করেছে সংখ্যালঘু শেয়ারহোল্ডারদের উদ্বেগের কারণে?",
+   "q": "Tata Steel-এর APL Apollo দর নিয়ে কোনটা ঠিক?",
    "options": [
-    "Jindal Stainless",
-    "APL Apollo",
-    "Iveco",
-    "Vedanta"
+    "Open offer-এর দর (₹2,301.40) promoter-এর দরের (₹2,100) চেয়ে বেশি",
+    "Promoter-এর দর বেশি",
+    "দুটো সমান",
+    "কোনো open offer নেই"
    ],
-   "answer": 1,
-   "explain": "মিন্ট-এর খবর অনুযায়ী, সংখ্যালঘু শেয়ারহোল্ডারদের আপত্তির মুখে টাটা স্টিল এপিএল অ্যাপোলো (APL Apollo)-র সাথে তাদের প্রস্তাবিত লেনদেনের কাঠামো কাটছাঁট ও পরিবর্তন করেছে।"
+   "answer": 0,
+   "explain": "Promoter-এর কাছ থেকে ₹2,100 দরে কেনা হচ্ছে, আর public offer ₹2,301.40 দরে।"
+  },
+  {
+   "q": "ফল ভালো হওয়া সত্ত্বেও Salesforce-এর শেয়ার after-hours-এ পড়ার সাধারণ কারণ কোনটা?",
+   "options": [
+    "শেয়ার split হয়েছে",
+    "কোম্পানি লোকসানে গিয়েছে",
+    "ভবিষ্যৎ পূর্বাভাস (guidance) বা প্রত্যাশা নিয়ে বাজারের হতাশা",
+    "সুদের হার কমেছে"
+   ],
+   "answer": 2,
+   "explain": "বাজার শুধু আগের ফল নয়, ভবিষ্যৎ পূর্বাভাসের দিকেও তাকায়, তাই প্রত্যাশা না মিটলে শেয়ার পড়তে পারে।"
   }
  ],
  "en": {
   "dateLabel": "Thursday, 3 December 2026",
-  "caseStudy": {
-   "week": "2026-W49",
-   "weekLabel": "30 November – 6 December 2026",
-   "company": "Zerodha",
-   "title": "Zerodha: India's largest broker built on a low-cost model",
-   "concept": "Low-cost strategy and disruptive pricing",
-   "intro": "Founded in 2010 by Nithin Kamath and Nikhil Kamath, Zerodha overturned the high-commission model of Indian stock broking. Growing without outside venture capital, it is now among the country's leading brokers by customers.",
-   "sections": [
-    {
-     "h": "What it did",
-     "p": "Instead of percentage-based commissions, Zerodha introduced flat fees: no brokerage on equity delivery trades, and a cap of ₹20 per order for intraday and F&O. A simple app (Kite) and educational content (Varsity) drew in new investors."
-    },
-    {
-     "h": "The result",
-     "p": "Low cost and a simple experience grew its customer base quickly, placing it among India's brokers with the most active clients. Rivals were forced to rework their own pricing."
-    },
-    {
-     "h": "Why it worked",
-     "p": "It focused on technology to cut costs, relied on word of mouth and content rather than expensive advertising, and served a huge customer base with a small team. Low prices and scale reinforced each other (economies of scale)."
-    },
-    {
-     "h": "Risks and criticism",
-     "p": "Revenue depends heavily on trading volume, so a market slump or regulatory change (such as tighter F&O rules) can hurt. If rivals cut prices, a low-fee advantage is hard to hold. Easy trading also raises questions about risky behaviour by beginners."
-    }
-   ],
-   "lesson": "A low-price strategy lasts only when the cost structure is truly low, not just the price tag. Scale, technology and customer trust must work together.",
-   "question": "If you were a Zerodha competitor, what would you differentiate on besides cutting prices?"
-  },
   "news": [
    {
     "id": "n1",
-    "category": "Stock Markets",
-    "title": "Benchmarks Slide Nearly 1% Amid Rising Oil Prices; Sensex Declines 850 Pts",
-    "summary": "Indian benchmark indices slumped sharply on Wednesday as rising crude oil prices and caution ahead of the RBI policy decision triggered broad-based selling. Led by weakness in IT, banking, and heavyweight stocks, the BSE Sensex closed 1.01% (around 850 points) lower, while the Nifty 50 dropped 0.86%.",
-    "why": "Illustrates how anticipated interest rate decisions and commodity supply/cost shocks directly suppress equity liquidity and market sentiment.",
+    "category": "Indian markets",
+    "title": "Markets slide for a second day before the RBI decision: Sensex falls 852 points (1.01%) to 83,630.69",
+    "summary": "On Wednesday the Sensex fell 852.39 points, or 1.01%, to close at 83,630.69, and the Nifty 50 fell 223.25 points, or 0.86%, to 25,670.00. Nifty IT dropped 2.24% and Nifty Bank 0.60%. Over two sessions the Sensex has lost 1.64% and the Nifty 1.84%. Reports blame rising crude prices, a weaker rupee and caution before the RBI policy announcement on 4 December. Economists expect a 25 to 50 bps rate hike, and HSBC's economist expects 50 bps.",
+    "why": "It shows directly how fear of higher interest rates (monetary policy) squeezes share valuations.",
     "source": {
      "name": "Business Standard",
-     "url": "https://www.business-standard.com/markets/news/benchmarks-slide-nearly-1-amid-rising-oil-prices-sensex-declines-850-pts-126120201326_1.html"
+     "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html"
     }
    },
    {
     "id": "n2",
-    "category": "Trade Policy",
-    "title": "India, US Wrap Up Three-Day Talks on First Phase of Trade Pact Amid Tariff Threat",
-    "summary": "India and the United States concluded three days of initial negotiations over a proposed Bilateral Trade Agreement. The discussions were expedited after the incoming Trump administration proposed tariffs of up to 25 percent on Indian imports, with Indian officials seeking tariff relief and commercial stability.",
-    "why": "Highlights the direct link between bilateral trade negotiations, tariff barriers, and corporate export margins.",
+    "category": "Global markets",
+    "title": "Dow rises for a seventh straight day to 51,257.32 while chip stocks drag the Nasdaq down 0.45%",
+    "summary": "On Wednesday the Dow gained 321.99 points, or 0.63%, to close at 51,257.32, its seventh straight gain. The S&P 500 slipped 2.94 points, or 0.04%, to 7,401.26, and the Nasdaq fell 111.03 points, or 0.45%, to 24,689.01, ending a three-day rally. Health care led the gains and Nvidia fell about 3%. The 10-year Treasury yield stayed above 5% as investors looked ahead to Friday's jobs report and next week's Fed decision.",
+    "why": "It explains sector rotation and why high bond yields weigh on tech shares.",
     "source": {
-     "name": "Economic Times",
-     "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-wrap-up-three-day-talks-on-first-phase-of-trade-pact/articleshow/136385466.cms"
+     "name": "N Globe News",
+     "url": "https://nglobenews.com/en/article/us-stocks-close-dec2-dow-nasdaq-split-2026-12-02"
     }
    },
    {
     "id": "n3",
-    "category": "Market Valuation",
-    "title": "Indian Stocks Look Expensive as Buffett Indicator Rises to 134%, Though Global Markets Pricier",
-    "summary": "India’s market-capitalization-to-GDP ratio—commonly known as the Buffett indicator—has risen to 134%, standing well above its historical long-term median. Market experts advise rigorous stock selectivity rather than broad buying, even though several developed global markets trade at even steeper multiples.",
-    "why": "Demonstrates the use of macroeconomic valuation yardsticks to measure whether asset prices are outpacing real GDP expansion.",
+    "category": "Oil & energy",
+    "title": "Hormuz incidents outweigh EIA inventory builds: Brent settles near $95.4",
+    "summary": "Oil rose again on Wednesday. One report citing Reuters says Brent settled at $95.43 and WTI at $86.99, while another source puts Brent's close nearer $95.33. Incidents near the Strait of Hormuz outweighed news of higher US EIA inventories. A day earlier Brent was at $94.79.",
+    "why": "It shows how geopolitical supply risk lifts prices, and how that feeds into inflation and the rupee for an importer like India.",
     "source": {
-     "name": "Mint",
-     "url": "https://www.livemint.com/market/stock-market-news/warren-buffett-indicator-india-stock-market-11796213949558.html"
+     "name": "The Library",
+     "url": "https://thelibraryestate.com/futures-options-market-report-oil-settles-higher-again-as-hormuz-incidents-outweigh-eia-inventory-builds-dec-2-2026/"
     }
    },
    {
     "id": "n4",
-    "category": "US Economy",
-    "title": "Private Companies Added 76,000 Jobs in November, Close to Expectations: ADP",
-    "summary": "US private employers created 76,000 jobs in November, in line with consensus forecasts. The ADP data serves as a key preview for Friday's official nonfarm payrolls report from the Bureau of Labor Statistics, signaling moderate labor cooling that could affect Federal Reserve policy.",
-    "why": "Shows how labor market indicators guide central bank interest rate decisions and influence global bond yields.",
+    "category": "Companies",
+    "title": "Five Below raises its full-year earnings outlook; shares rise 6.21% after hours",
+    "summary": "Retailer Five Below raised its full-year adjusted earnings outlook to $10.57 to $10.81 per share. For the fourth quarter it guided to adjusted earnings of $5.20 to $5.44 per share. Shares rose 6.21% in after-hours trading on the news.",
+    "why": "A clear example of how earnings guidance moves a share price.",
     "source": {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"
+     "name": "Wisevoter",
+     "url": "https://wisevoter.com/world/us/2026/12/02/five-below-raises-full-year-guidance-q3"
     }
    },
    {
     "id": "n5",
-    "category": "Corporate Restructuring",
-    "title": "Tata Motors Faces Uphill Drive at Italy's Iveco Amid Union Demands and Restructuring Limits",
-    "summary": "Tata Motors is managing a difficult turnaround at loss-making Italian commercial vehicle maker Iveco. Statutory job security clauses, trade union demands for wage increases, and regulatory limits on operational restructuring are constraining the automaker's options to restore profitability.",
-    "why": "Exemplifies the complex labor dynamics, post-merger integration challenges, and legal constraints in cross-border acquisitions.",
+    "category": "Companies",
+    "title": "Salesforce shares fall about 10% after hours following results",
+    "summary": "According to one market recap, Salesforce beat expectations on adjusted EPS and revenue and raised its revenue outlook, yet its shares fell about 10% after hours. The same recap says the stock is down roughly 27% this year. Another headline blamed weak results and a weak forecast, and EPS figures differ between sources, so no EPS number is quoted here.",
+    "why": "Why shares can fall even after good results: market expectations and guidance matter.",
     "source": {
-     "name": "Mint",
-     "url": "https://www.livemint.com/companies/news/tata-motors-iveco-acquisition-deal-status-11796208232295.html"
+     "name": "Vista Global",
+     "url": "https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/"
     }
    },
    {
     "id": "n6",
-    "category": "Energy",
-    "title": "UK Petrol Prices Fall 16p in November in Biggest Monthly Drop on Record",
-    "summary": "Retail petrol prices across the UK fell by 16 pence per liter in November, marking the largest single-month decrease on record. Despite the retreat, fuel prices remain elevated compared to levels preceding recent Middle East tensions involving the US, Israel, and Iran.",
-    "why": "Explains how geopolitical risk premiums subside and how retail energy costs filter through into consumer price inflation.",
+    "category": "M&A",
+    "title": "Tata Steel's APL Apollo deal: ₹2,100 a share for the promoter, ₹2,301.40 in the open offer",
+    "summary": "Tata Steel is buying 26.60% of APL Apollo's paid-up equity (26.38% fully diluted) from S Gupta Holding at ₹2,100 per share in three tranches. The first, 9.91%, was done on 23 November through the exchange's block-deal window, and the rest is due by 31 March 2028. Alongside it, a mandatory open offer will buy up to 7.28 crore shares (26%) from public shareholders at ₹2,301.40 per share, costing up to ₹16,755.66 crore. Tata Steel says it does not intend to delist APL Apollo, and approvals including the Competition Commission of India are needed.",
+    "why": "Open offers and control premium: what protection small shareholders get when control changes hands.",
     "source": {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss"
+     "name": "Multibagg",
+     "url": "https://www.multibagg.ai/market-pulse/articles/apl-apollo-control-open-offer-announcement-cmwsn35cn004k2mmtqixr5gyc"
     }
    },
    {
     "id": "n7",
-    "category": "Corporate Governance",
-    "title": "Tata Steel Scales Back APL Apollo Deal Structure Following Minority Shareholder Concerns",
-    "summary": "Tata Steel has revised the structure of its transaction involving APL Apollo after minority shareholders raised objections over valuation and terms. The modification represents a rare corporate development in India where external minority shareholder pressure altered a major conglomerate's deal framework.",
-    "why": "Underscores corporate governance standards, minority shareholder activism, and transaction structuring in M&A.",
+    "category": "M&A",
+    "title": "Italy conditionally clears Tata Motors' Iveco purchase; union says two-year pledge is not enough",
+    "summary": "Italy has conditionally cleared Tata Motors' €3.8 billion purchase of truck maker Iveco, according to a report citing Reuters. Tata has pledged no job cuts or plant closures as a direct result of the deal for two years. A later report says a decree legally obliges Tata to keep production sites, R&D centres and historic R&D investment in Italy. Iveco has about 36,000 employees, around 14,000 of them in Italy, and the union Fiom wants guarantees beyond two years.",
+    "why": "It shows how government conditions, labour interests and integration risk intertwine in cross-border M&A.",
     "source": {
-     "name": "Mint",
-     "url": "https://www.livemint.com/companies/news/tata-steel-apl-apollo-revised-deal-update-11796202032828.html"
-    }
-   },
-   {
-    "id": "n8",
-    "category": "Digital Media",
-    "title": "Business Insider to Cut 25% of Workforce as AI Disrupts Website Traffic",
-    "summary": "Digital publisher Business Insider announced plans to eliminate roughly 25% of its workforce, marking its third round of job cuts this year. The company cited steep declines in direct referral and search traffic triggered by artificial intelligence search summaries.",
-    "why": "Highlights technological disruption and how generative AI directly impacts content monetization and digital business models.",
-    "source": {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai"
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/news/italy-grants-conditional-approval-tata-171111999.html"
     }
    }
   ],
@@ -430,139 +373,161 @@
     {
      "name": "Sensex",
      "region": "India",
-     "value": "84,483.08",
-     "change": "-0.63%",
+     "value": "83,630.69",
+     "change": "-1.01%",
      "dir": "down"
     },
     {
      "name": "Nifty 50",
      "region": "India",
-     "value": "25,893.25",
-     "change": "-0.98%",
+     "value": "25,670.00",
+     "change": "-0.86%",
      "dir": "down"
     },
     {
      "name": "Brent Crude",
      "region": "$ per barrel",
-     "value": "92.77",
-     "change": "-2.13%",
-     "dir": "down"
-    },
-    {
-     "name": "Gold",
-     "region": "$ per ounce",
-     "value": "3,670.70",
-     "change": "+1.19%",
-     "dir": "up"
-    },
-    {
-     "name": "USD/INR",
-     "region": "₹ per $",
-     "value": "92.53",
-     "change": "+0.28%",
+     "value": "95.43",
+     "change": "+0.7%",
      "dir": "up"
     }
    ]
   },
   "term": {
-   "term": "Buffett Indicator",
-   "bangla": "Market Capitalization-to-GDP Ratio",
-   "definition": "The Buffett Indicator is a macroeconomic valuation metric calculated by dividing a country's aggregate public equity market capitalization by its gross domestic product (GDP). It gauges whether national stock markets are undervalued, fairly priced, or overvalued relative to total economic output.",
-   "example": "With India's Buffett Indicator climbing to 134%, analysts noted that market valuations stand well above historical medians, flashing caution for broad index buyers.",
-   "formula": "Buffett Indicator (%) = (Total Market Capitalization ÷ Gross Domestic Product) × 100",
-   "tip": "In corporate finance interviews, mention that while >100% historically flagged overvaluation, rapid formalization and multinational earnings can structurally lift this ratio in emerging economies."
+   "term": "Open Offer",
+   "bangla": "A mandatory offer to buy shares from public shareholders",
+   "definition": "When a buyer takes control of a listed company, or crosses a set ownership limit, it must also offer to buy a fixed percentage of shares from public shareholders. This is an open offer. It gives small shareholders a chance to sell and exit under the new owner.",
+   "example": "Tata Steel is buying 26.60% of APL Apollo from the promoter at ₹2,100 a share, and is making an open offer for 7.28 crore shares (26%) at ₹2,301.40 a share, costing up to ₹16,755.66 crore.",
+   "formula": "Maximum cost of an open offer = number of shares offered for × offer price",
+   "tip": "In an interview say: an open offer gives small shareholders an exit and a share in the price paid for control. Use Tata Steel–APL Apollo as your example."
   },
   "gd": {
-   "topic": "Does India's Buffett Indicator at 134% Signal an Impending Sharp Market Correction?",
-   "context": "India's market cap-to-GDP ratio has crossed 134%, climbing well above long-term medians amid rising oil prices and cautious monetary policy from the Reserve Bank of India.",
+   "topic": "Is a mandatory open offer enough protection for public shareholders when control of a company changes?",
+   "context": "Tata Steel is buying from APL Apollo's promoter at ₹2,100 a share while offering public shareholders ₹2,301.40 a share for 26% of the company.",
    "for": [
-    "Historically, whenever equity market capitalization exceeds GDP by over 115-120%, prices have detached from economic reality and triggered valuation corrections.",
-    "Elevated crude oil prices and persistent borrowing costs pose headwinds to corporate profit margins, making high price-to-earnings multiples fragile.",
-    "Any unexpected external geopolitical disruption or reversal in foreign portfolio flows can spark rapid de-rating across richly valued large- and mid-caps."
+    "An open offer lets small shareholders exit at a respectable price.",
+    "The gain from a change of control does not stay only with the promoter; the public shares in it.",
+    "A mandatory rule stops a buyer taking control cheaply at will."
    ],
    "against": [
-    "India's rapid economic formalization means organized, listed corporations are capturing market share from informal sectors faster than headline GDP growth.",
-    "Compared to developed economies like the United States where the indicator frequently trades near 180-200%, India's multiple is reasonable given superior GDP growth.",
-    "Sustained domestic retail investment flows through programmatic mutual fund SIPs provide steady liquidity support, cushioning valuations against global shocks."
+    "An open offer usually covers only part of the shares (for example 26%), so not everyone who wants out may get out in full.",
+    "How the offer price is set can be disputed, and it may not always be fair.",
+    "Shareholders who want to stay carry the risk of new ownership; an exit right alone is not full protection."
    ]
   },
   "blog": {
-   "title": "Buffett Indicator at 134%: Is the Stock Market Overheating Relative to the Economy?",
-   "topic": "Macroeconomics & Valuation Multiples",
-   "readMin": 5,
+   "title": "Open offer: what do small shareholders get when a company is bought?",
+   "topic": "Open offers, control premium and shareholder protection in M&A",
+   "readMin": 4,
    "body": [
-    "## What is the Buffett Indicator?",
-    "Legendary investor Warren Buffett famously remarked that the ratio of market capitalization to gross national product is 'probably the best single measure of where valuations stand at any given moment.' Today known across business schools and trading floors as the Buffett Indicator, it divides a nation's total public equity valuation by its nominal gross domestic product (GDP).",
-    "According to a report published by Mint today, India's Buffett Indicator has climbed to 134%, sitting significantly above its long-term historical median. Historically, financial rule-of-thumb frameworks classify an indicator between 75% and 90% as fair value, while readings crossing 115% signify that equities are substantially overvalued relative to the productive capacity of the underlying economy.",
-    "## Is 134% a Warning Sign of a Market Crash?",
-    "For finance and BBA students, analyzing macro metrics requires looking beyond headline figures. When the Buffett Indicator reaches 134%, it poses two distinct interpretations. Under orthodox valuation theory, public market valuations have expanded much faster than underlying goods and services output. If corporate revenue and net earnings fail to justify these multiples, markets become vulnerable to sharp sell-offs—evidenced by the 850-point drop in the Sensex today ahead of the RBI rate decision and oil price shocks.",
-    "However, structural shifts in developing economies complicate this assessment. India has witnessed significant formalization over the past decade. Large listed firms have steadily absorbed market share from unorganized enterprises, allowing listed corporate profit pools to grow at a faster clip than nominal GDP. Furthermore, mega-IPOs and new technology listings continuously add uncounted market cap to the numerator without directly altering historical GDP denominators.",
-    "## Strategic Implications for Investors",
-    "Interestingly, the Mint report also emphasizes that global markets remain pricier, with US markets often trading near 180% to 200% market cap-to-GDP. Nonetheless, emerging markets operate with narrower margins of safety.",
-    "In an elevated Buffett Indicator environment, institutional portfolio managers typically pivot away from indiscriminate index-tracking toward bottom-up stock selection. When beta trades become expensive, financial acumen lies in identifying firms with defensive balance sheets, pricing power, and resilient return on equity."
+    "Today's Tata Steel–APL Apollo story has an interesting detail: for the same company's shares the promoter gets ₹2,100 a share, but the open offer for the public is priced at ₹2,301.40. Why does that happen, and what does it mean for a small investor? Let's build it up from scratch.",
+    "## Control is not the same as ownership",
+    "A buyer does not need to buy every share of a listed company to take control. A few per cent of shares plus voting power on the board is often enough to start making decisions. Yet the remaining shareholders are being handed to an owner they did not choose. To prevent this unfairness, India, like many countries, makes an open offer mandatory under its takeover rules.",
+    "## How an open offer works",
+    "An open offer is a public proposal from the buyer to ordinary shareholders: we will buy your shares at this price. Shareholders can sell or keep them; nobody is forced. In today's example Tata Steel is buying 26.60% of APL Apollo from S Gupta Holding at ₹2,100 a share in three tranches. The first tranche, 9.91%, was completed on 23 November through the exchange's block-deal window. Alongside it there is an offer to public shareholders for 7.28 crore shares, or 26%, at ₹2,301.40, costing up to ₹16,755.66 crore.",
+    "The cost calculation is simple: number of shares bought times the offer price. Multiplying 7.28 crore shares by ₹2,301.40 gives a figure very close to ₹16,755 crore, which matches the maximum cost in the report. Exams often ask for this kind of calculation.",
+    "## Control premium: control has a price",
+    "Comparing the promoter's price (₹2,100) with the open-offer price (₹2,301.40), the open offer is about 9.6% higher. Many people read this gap as a shadow of the value of control. The question is whether the gain from a change of control belongs only to the promoter or is shared with small shareholders. The logic behind the open offer is that the gain belongs to everyone. But remember that the offer usually covers only part of the shares, so if everyone wants to sell at once, not every share may be taken.",
+    "## A small example",
+    "Suppose you hold 1,000 shares of a company and the open-offer price is ₹2,301.40. If you tendered every share, in theory you would receive ₹23,01,400. But if the offer is for 26% of the shares and many shareholders respond, shares may be accepted in proportion and the rest stays with you. So decide in advance what you will do with the leftover shares. This practical side is often more important than the textbook definition.",
+    "## What should a small shareholder do?",
+    "When an offer arrives, ask three questions. First, how does the offer price compare with the market price? Second, what does the buyer say about the company's future? Tata Steel has said it does not intend to delist APL Apollo. Third, do I want to stay under the new ownership? Selling locks in a cash gain; staying keeps the chance of future growth but also the risk. No choice is right for everyone.",
+    "One more point to note is the approvals. This deal needs approvals including from the Competition Commission of India, and the remaining tranches are due by 31 March 2028. A big M&A deal is not only about agreeing a price; it is also about time, rules and approvals.",
+    "## Connecting to today's news",
+    "In another story today, Italy has conditionally cleared Tata Motors' €3.8 billion purchase of Iveco. There too the government and unions say it is not just the price that matters but the future of workers and plants. Reading the two together shows that in M&A the interests of shareholders, employees and regulators are all involved.",
+    "## A practical lesson for BBA students",
+    "When you read an M&A story, look beyond the headline for three numbers: the price at which the promoter sells, the price of the public offer, and the total percentage being bought. Then ask yourself whether the price is fair. Answering an interview question in this structure shows that you understand the logic, not just the term. And as an investor, remember that an open offer is a right, but the responsibility for deciding is yours."
    ],
    "takeaways": [
-    "The Buffett Indicator measures total public market capitalization against national GDP to identify macro valuation extremes.",
-    "While India's 134% reading signals high valuation, ongoing economic formalization partially justifies a higher structural multiple.",
-    "During high-valuation regimes, professional investors shift from broad index momentum to fundamental, bottom-up stock selection."
+    "An open offer is mandatory so that small shareholders get a chance to exit when control changes.",
+    "Maximum offer cost = number of shares × offer price; always compare the promoter's price with the offer price.",
+    "In big M&A deals, look at approvals, timing and workers' interests as well as price."
    ]
   },
   "quiz": [
    {
-    "q": "On Wednesday, by approximately how much did the BSE Sensex fall ahead of the RBI policy decision?",
+    "q": "What is an open offer?",
     "options": [
-     "Around 500 points or 0.50%",
-     "Around 850 points or 1.01%",
-     "Around 1,200 points or 1.50%",
-     "Around 350 points or 0.40%"
+     "Releasing new shares to the market",
+     "A mandatory offer to buy shares from public shareholders when control changes",
+     "A government formula for setting share prices",
+     "A bank's interest rate announcement"
     ],
     "answer": 1,
-    "explain": "Business Standard reported that the BSE Sensex fell 1.01% (declining roughly 850 points) amid rising crude prices and pre-RBI policy caution."
+    "explain": "A buyer must offer to buy a fixed percentage of shares from the public under takeover rules."
    },
    {
-    "q": "Which two financial metrics are divided to calculate the Buffett Indicator?",
+    "q": "When is the RBI policy decision due?",
     "options": [
-     "Total Corporate Debt and Equity Capital",
-     "Stock Price and Earnings Per Share (P/E)",
-     "Total Market Capitalization and Gross Domestic Product (GDP)",
-     "Total Export Revenue and Total Import Costs"
+     "2 December",
+     "3 December",
+     "4 December",
+     "9 December"
     ],
     "answer": 2,
-    "explain": "The Buffett Indicator is determined by dividing total market capitalization by gross domestic product (GDP)."
+    "explain": "The RBI meeting runs 2 to 4 December, with the announcement on 4 December."
    },
    {
-    "q": "According to the ADP employment report, how many private-sector jobs were added in the US during November?",
+    "q": "For how many straight days has the Dow now risen at the close?",
     "options": [
-     "76,000",
-     "150,000",
-     "25,000",
-     "210,000"
-    ],
-    "answer": 0,
-    "explain": "CNBC reported that private companies in the US added 76,000 jobs in November, close to analyst expectations."
-   },
-   {
-    "q": "By how much did UK petrol prices fall in November to mark the largest monthly drop on record?",
-    "options": [
-     "5p",
-     "10p",
-     "25p",
-     "16p"
+     "5 days",
+     "6 days",
+     "10 days",
+     "7 days"
     ],
     "answer": 3,
-    "explain": "The BBC reported that UK petrol prices fell by 16p per liter in November, the biggest monthly decline ever recorded."
+    "explain": "The Dow gained 321.99 points to 51,257.32, its seventh straight gain."
    },
    {
-    "q": "Which company's minority shareholder concerns prompted Tata Steel to restructure its proposed transaction?",
+    "q": "Which is correct about the Tata Steel–APL Apollo prices?",
     "options": [
-     "Jindal Stainless",
-     "APL Apollo",
-     "Iveco",
-     "Vedanta"
+     "The open-offer price (₹2,301.40) is higher than the promoter price (₹2,100)",
+     "The promoter price is higher",
+     "They are equal",
+     "There is no open offer"
     ],
-    "answer": 1,
-    "explain": "Mint reported that Tata Steel scaled back and revised its transaction with APL Apollo after minority shareholders raised governance and valuation concerns."
+    "answer": 0,
+    "explain": "The promoter stake is bought at ₹2,100, the public offer is at ₹2,301.40."
+   },
+   {
+    "q": "What is a common reason shares fall after good results, as with Salesforce after hours?",
+    "options": [
+     "A share split",
+     "The company made a loss",
+     "Disappointment about future guidance or expectations",
+     "Interest rates fell"
+    ],
+    "answer": 2,
+    "explain": "Markets look at future guidance, not only past results, so unmet expectations can push a share down."
    }
-  ]
+  ],
+  "caseStudy": {
+   "week": "2026-W49",
+   "weekLabel": "30 November – 6 December 2026",
+   "company": "Zerodha",
+   "title": "Zerodha: India's largest broker built on a low-cost model",
+   "concept": "Low-cost strategy and disruptive pricing",
+   "intro": "Founded in 2010 by Nithin Kamath and Nikhil Kamath, Zerodha overturned the high-commission model of Indian stock broking. Growing without outside venture capital, it is now among the country's leading brokers by customers.",
+   "sections": [
+    {
+     "h": "What it did",
+     "p": "Instead of percentage-based commissions, Zerodha introduced flat fees: no brokerage on equity delivery trades, and a cap of ₹20 per order for intraday and F&O. A simple app (Kite) and educational content (Varsity) drew in new investors."
+    },
+    {
+     "h": "The result",
+     "p": "Low cost and a simple experience grew its customer base quickly, placing it among India's brokers with the most active clients. Rivals were forced to rework their own pricing."
+    },
+    {
+     "h": "Why it worked",
+     "p": "It focused on technology to cut costs, relied on word of mouth and content rather than expensive advertising, and served a huge customer base with a small team. Low prices and scale reinforced each other (economies of scale)."
+    },
+    {
+     "h": "Risks and criticism",
+     "p": "Revenue depends heavily on trading volume, so a market slump or regulatory change (such as tighter F&O rules) can hurt. If rivals cut prices, a low-fee advantage is hard to hold. Easy trading also raises questions about risky behaviour by beginners."
+    }
+   ],
+   "lesson": "A low-price strategy lasts only when the cost structure is truly low, not just the price tag. Scale, technology and customer trust must work together.",
+   "question": "If you were a Zerodha competitor, what would you differentiate on besides cutting prices?"
+  }
  }
 }
