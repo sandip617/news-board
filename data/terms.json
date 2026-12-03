@@ -1,6 +1,23 @@
 {
  "terms": [
   {
+   "date": "2026-12-03",
+   "term": "Buffett Indicator",
+   "bangla": "বাফেট ইন্ডিকেটর (মার্কেট ক্যাপ টু জিডিপি রেশিও)",
+   "definition": "বাফেট ইন্ডিকেটর হলো একটি সামগ্রিক মূল্যায়ন মেট্রিক, যা কোনো দেশের মোট স্টক মার্কেটের বাজার মূলধনকে (Market Capitalization) সেই দেশের মোট দেশজ উৎপাদন (GDP) দিয়ে ভাগ করে নির্ণয় করা হয়। এটি পরিমাপ করে সামগ্রিক শেয়ারবাজার অর্থনীতির বাস্তব আকারের তুলনায় সস্তা নাকি অতিরিক্ত মূল্যায়িত (overvalued)।",
+   "example": "আজকের রিপোর্টে দেখা গেছে ভারতের বাফেট ইন্ডিকেটর 134%-এ উঠেছে, যা তার দীর্ঘমেয়াদী গড়ের চেয়ে অনেক বেশি, অর্থাৎ শেয়ারের মূল্যায়ন তুলনামূলক ব্যয়বহুল।",
+   "formula": "Buffett Indicator (%) = (Total Market Capitalization ÷ Gross Domestic Product) × 100",
+   "tip": "ইন্টারভিউতে বলো: সাধারণত 100%-এর বেশি মান বাজারকে ওভারভ্যালুড ইঙ্গিত করে। তবে দ্রুত বর্ধনশীল অর্থনীতিতে কর্পোরেট করপোরেটাইজেশন ও বিদেশি আয়ের কারণে এই অনুপাত স্বাভাবিকভাবেই উঁচু থাকতে পারে।",
+   "en": {
+    "term": "Buffett Indicator",
+    "bangla": "Market Capitalization-to-GDP Ratio",
+    "definition": "The Buffett Indicator is a macroeconomic valuation metric calculated by dividing a country's aggregate public equity market capitalization by its gross domestic product (GDP). It gauges whether national stock markets are undervalued, fairly priced, or overvalued relative to total economic output.",
+    "example": "With India's Buffett Indicator climbing to 134%, analysts noted that market valuations stand well above historical medians, flashing caution for broad index buyers.",
+    "formula": "Buffett Indicator (%) = (Total Market Capitalization ÷ Gross Domestic Product) × 100",
+    "tip": "In corporate finance interviews, mention that while >100% historically flagged overvaluation, rapid formalization and multinational earnings can structurally lift this ratio in emerging economies."
+   }
+  },
+  {
    "date": "2026-12-02",
    "term": "Acquisition Premium",
    "bangla": "অধিগ্রহণ প্রিমিয়াম (বাজারদামের ওপরে বাড়তি দাম)",
