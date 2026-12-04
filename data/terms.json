@@ -1,6 +1,23 @@
 {
  "terms": [
   {
+   "date": "2026-12-04",
+   "term": "Remaining Performance Obligation (RPO)",
+   "bangla": "আরপিও (চুক্তি হয়ে গেছে কিন্তু এখনও আয় হিসেবে ধরা হয়নি এমন রাজস্ব)",
+   "definition": "Subscription বা দীর্ঘমেয়াদি চুক্তিতে গ্রাহকের সঙ্গে চুক্তি হয়ে গেছে, কিন্তু সেবা এখনও পুরোপুরি দেওয়া হয়নি বলে যে রাজস্ব এখনও আয়ে (revenue) ধরা হয়নি, তার মোট পরিমাণই RPO। এর যে অংশ আগামী 12 মাসে আয়ে ধরা হবে, তাকে বলে current RPO বা cRPO। SaaS কোম্পানির ভবিষ্যৎ রাজস্বের একটি সূচক হিসেবে বিশ্লেষকরা এটি দেখেন।",
+   "example": "Salesforce পরের কোয়ার্টারে cRPO বৃদ্ধি আনুমানিক 10% (constant currency) বলেছে, যা এই কোয়ার্টারের 15% থেকে কম। রাজস্ব প্রত্যাশার চেয়ে ভালো হলেও এই মন্থরতার জন্যই শেয়ার after-hours-এ 10%-এর বেশি পড়েছে।",
+   "formula": "",
+   "tip": "ইন্টারভিউতে বলো: RPO পুরোনো আয় নয়, ভবিষ্যতের আয়ের 'অর্ডার বুক'; তাই এর বৃদ্ধি কমলে শেয়ারদর পড়তে পারে। Salesforce-এর উদাহরণ মনে রেখো।",
+   "en": {
+    "term": "Remaining Performance Obligation (RPO)",
+    "bangla": "Contracted revenue not yet recognized",
+    "definition": "In subscription and long-term contracts, RPO is the total contracted revenue that has not yet been recognized as revenue because the service has not been fully delivered. The part to be recognized in the next 12 months is called current RPO, or cRPO. Analysts watch it as an indicator of a SaaS company's future revenue.",
+    "example": "Salesforce guided to roughly 10% cRPO growth (constant currency) next quarter, down from 15% this quarter. Even though revenue beat expectations, this slowdown is why the shares fell more than 10% after hours.",
+    "formula": "",
+    "tip": "In an interview say: RPO is an order book for future revenue, not past revenue, so slowing RPO growth can push a share price down. Use Salesforce as your example."
+   }
+  },
+  {
    "date": "2026-12-03",
    "term": "Open Offer",
    "bangla": "ওপেন অফার (সাধারণ শেয়ারহোল্ডারদের কাছে শেয়ার কেনার বাধ্যতামূলক প্রস্তাব)",

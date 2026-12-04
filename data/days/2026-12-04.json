@@ -1,0 +1,543 @@
+{
+ "date": "2026-12-04",
+ "dateLabel": "৪ ডিসেম্বর ২০২৬, শুক্রবার",
+ "edition": 1,
+ "updatedAt": "2026-12-04T07:10:00+05:30",
+ "caseStudy": {
+  "week": "2026-W49",
+  "weekLabel": "৩০ নভেম্বর – ৬ ডিসেম্বর ২০২৬",
+  "company": "Zerodha",
+  "title": "Zerodha: কম দামের মডেলে ভারতের বৃহত্তম ব্রোকার",
+  "concept": "Low-cost strategy ও disruptive pricing",
+  "intro": "2010 সালে Nithin Kamath ও Nikhil Kamath-এর প্রতিষ্ঠিত Zerodha ভারতের শেয়ার ব্রোকিং শিল্পে প্রচলিত উচ্চ কমিশনের ধারণা পাল্টে দিয়েছে। বাইরের venture capital না নিয়ে নিজস্ব আয়ে বেড়ে ওঠা এই সংস্থা আজ গ্রাহকসংখ্যায় দেশের শীর্ষ ব্রোকারদের একটি।",
+  "sections": [
+   {
+    "h": "কী করেছিল",
+    "p": "Zerodha ঐতিহ্যবাহী ব্রোকারদের শতাংশ-ভিত্তিক কমিশনের বদলে flat fee মডেল আনে: ইক্যুইটি delivery লেনদেনে কোনো ব্রোকারেজ নেই, আর intraday ও F&O-তে প্রতি অর্ডারে সর্বোচ্চ ₹20 ধার্য। সঙ্গে সহজ অ্যাপ (Kite) ও শিক্ষামূলক কনটেন্ট (Varsity) দিয়ে নতুন বিনিয়োগকারীদের টানে।"
+   },
+   {
+    "h": "ফলাফল",
+    "p": "কম খরচ আর সরল অভিজ্ঞতার কারণে গ্রাহক দ্রুত বাড়ে, এবং সংস্থাটি ভারতের সবচেয়ে বেশি active client-এর ব্রোকারদের মধ্যে জায়গা করে নেয়। প্রতিযোগীরাও তাদের মূল্য কাঠামো বদলাতে বাধ্য হয়।"
+   },
+   {
+    "h": "কেন কাজ করল",
+    "p": "তারা খরচ কমাতে প্রযুক্তিতে জোর দেয়, ব্যয়বহুল বিজ্ঞাপনের বদলে word-of-mouth ও কনটেন্টে ভরসা রাখে, এবং ছোট দল দিয়ে বিপুল সংখ্যক গ্রাহক সামলায়। কম দাম আর scale একে অপরকে শক্তিশালী করে (economies of scale)।"
+   },
+   {
+    "h": "ঝুঁকি আর সমালোচনা",
+    "p": "আয়ের বড় অংশ লেনদেনের পরিমাণের ওপর নির্ভর করে, তাই বাজার মন্দা বা নিয়ন্ত্রক বদলে (যেমন F&O নিয়ম কড়া হলে) আয় ধাক্কা খেতে পারে। কম ফি-র মডেলে প্রতিযোগীরা দাম কমালে পার্থক্য ধরে রাখা কঠিন হয়। তাছাড়া সহজ ট্রেডিংয়ের ফলে নতুনদের ঝুঁকিপূর্ণ ট্রেডিংয়ের প্রবণতা নিয়েও প্রশ্ন ওঠে।"
+   }
+  ],
+  "lesson": "কম দামের কৌশল তখনই টেকে যখন খরচের কাঠামোও সত্যিই কম, শুধু দাম কমালে নয়। Scale, প্রযুক্তি ও গ্রাহকের বিশ্বাস একসঙ্গে লাগে।",
+  "question": "তুমি যদি Zerodha-র প্রতিযোগী হতে, তাহলে শুধু দাম না কমিয়ে কোন কোন দিকে পার্থক্য (differentiation) তৈরি করতে?"
+ },
+ "news": [
+  {
+   "id": "n1",
+   "category": "ভারতের বাজার",
+   "title": "RBI-র সিদ্ধান্তের আগে টানা তৃতীয় দিনে পতন: Sensex 263 পয়েন্ট (0.31%) কমে 83,367.37-এ",
+   "summary": "বৃহস্পতিবার Sensex 263.32 পয়েন্ট বা 0.31% কমে 83,367.37-এ এবং Nifty 50 21.50 পয়েন্ট বা 0.08% কমে 25,648.50-এ বন্ধ হয়েছে। এটি Sensex-এর টানা তৃতীয় দিনের পতন, ব্যাংকিং শেয়ার বেশি চাপে ছিল। একটি প্রতিবেদন অনুযায়ী রুপি 0.26% দুর্বল হয়ে ডলারপ্রতি ₹93.23-এ নেমেছে। শুক্রবার, 4 ডিসেম্বর RBI-র মুদ্রানীতি ঘোষণা হওয়ার কথা; কিছু বিশ্লেষক উচ্চ মূল্যস্ফীতি আর তেলের দামের কারণে 50 bps সুদ বৃদ্ধির আশা করছেন।",
+   "why": "সুদ বাড়ার আশঙ্কায় শেয়ার বাজার আর মুদ্রা কীভাবে চাপে পড়ে, সেই monetary policy ও exchange rate-এর সম্পর্ক এখানে সরাসরি দেখা যায়।",
+   "source": {
+    "name": "Nation Press",
+    "url": "https://www.nationpress.com/business/sensex-slips-263-points-ahead-of-rbi-verdict"
+   }
+  },
+  {
+   "id": "n2",
+   "category": "আমেরিকার অর্থনীতি",
+   "title": "আমেরিকায় সাপ্তাহিক jobless claims কমে 181,000, 1969-এর পর সর্বনিম্ন",
+   "summary": "28 নভেম্বর শেষ হওয়া সপ্তাহে আমেরিকায় বেকার ভাতার প্রাথমিক আবেদন 10,000 কমে 181,000-এ নেমেছে, যা 1969 সালের মে-র পর সর্বনিম্ন। Reuters-এর জরিপে অর্থনীতিবিদরা 195,000 আশা করেছিলেন। চার সপ্তাহের গড় 2,500 কমে 194,000। তবে Thanksgiving সপ্তাহ হওয়ায় সংখ্যায় seasonal noise থাকতে পারে বলে এক অর্থনীতিবিদ সতর্ক করেছেন। কেউ কেউ বলছেন শ্রমবাজার শক্ত, আবার কেউ বলছেন শ্রমশক্তি (labor force) ছোট হওয়াও কারণ।",
+   "why": "শ্রমবাজার শক্ত হলে Fed-এর সুদ বাড়ানোর যুক্তি জোরালো হয়; unemployment, labor force আর monetary policy-র যোগসূত্র বোঝার জন্য এটি ভালো উদাহরণ।",
+   "source": {
+    "name": "Reuters (via Spokesman-Review)",
+    "url": "https://www.spokesman.com/stories/2026/dec/03/us-labor-market-resilient-as-weekly-jobless-claims/"
+   }
+  },
+  {
+   "id": "n3",
+   "category": "M&A",
+   "title": "Tesla ও SpaceX-এর সম্ভাব্য merger: কমিটি কাজ করছে, কিন্তু চুক্তি এখনও হয়নি",
+   "summary": "Tesla-র annual shareholder meeting-এ চেয়ার Robyn Denholm বলেন, আলোচনায় অগ্রগতি হচ্ছে, কিন্তু 'আমরা এখনও চুক্তিতে পৌঁছাইনি এবং পৌঁছাব এমন নিশ্চয়তাও দিতে পারি না'। দুই কোম্পানিই স্বাধীন পরিচালকদের নিয়ে special committee গড়েছে, যারা exchange ratio ঠিক করছে, অর্থাৎ প্রতি Tesla শেয়ারের বদলে কতটা SpaceX শেয়ার মিলবে। চুক্তি হলে Tesla-র মোট শেয়ারের অর্ধেকের বেশির অনুমোদন লাগবে। CNBC সূত্রের বরাতে জানিয়েছে, ক্রিসমাসের আগেই ঘোষণার লক্ষ্য; WSJ বলছে বছরের শেষ বা 2027-এর শুরু হতে পারে।",
+   "why": "All-stock merger-এ exchange ratio, independent committee আর shareholder approval কেন গুরুত্বপূর্ণ, সেটা M&A অধ্যায়ের বাস্তব উদাহরণ।",
+   "source": {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
+   }
+  },
+  {
+   "id": "n4",
+   "category": "কোম্পানির ফল",
+   "title": "Salesforce-এর রাজস্ব $11.63 বিলিয়ন, কিন্তু নরম guidance-এ শেয়ার 10%-এর বেশি পড়ল after-hours-এ",
+   "summary": "Salesforce-এর ত্রৈমাসিক রাজস্ব ছিল $11.63 বিলিয়ন, আগের বছরের চেয়ে 13% বেশি, আর adjusted EPS $4.14; দুটোই বিশ্লেষকদের প্রত্যাশার (যথাক্রমে $11.47 বিলিয়ন ও $3.44) ওপরে। কিন্তু ম্যানেজমেন্ট পরের কোয়ার্টারে cRPO বৃদ্ধি আনুমানিক 10% (constant currency) বলেছে, যা এই কোয়ার্টারের 15% থেকে কম। এতে after-hours trading-এ শেয়ার 10%-এর বেশি পড়েছে (একটি সূত্র প্রায় 14% বলেছে)। কোম্পানির শেয়ার বছরে প্রায় 27% নিচে।",
+   "why": "ভালো ফলের পরও forward guidance খারাপ হলে শেয়ার কেন পড়ে, আর recurring revenue-র সূচক RPO কীভাবে ভবিষ্যৎ বলে দেয়, সেটা financial analysis-এর মূল শিক্ষা।",
+   "source": {
+    "name": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/12/02/salesforces-stock-nosedives-as-soft-guidance-undermines-a-stellar-quarter/"
+   }
+  },
+  {
+   "id": "n5",
+   "category": "কমোডিটি",
+   "title": "মার্কিন মজুত বৃদ্ধিতে Brent 2.39 ডলার কমে $92.94-এ, WTI $84.36-এ",
+   "summary": "বৃহস্পতিবার Brent $2.39 কমে ব্যারেলপ্রতি $92.94-এ এবং WTI $2.63 কমে $84.36-এ settle হয়েছে। আমেরিকার অপরিশোধিত তেলের মজুত বেড়েছে এবং দেশটির উৎপাদন টানা ষষ্ঠ সপ্তাহে রেকর্ড 14.09 মিলিয়ন ব্যারেল/দিনে পৌঁছেছে। অন্যদিকে Strait of Hormuz-এ US-Iran সংঘাত তীব্র হয়েছে; Kpler-এর তথ্যে 1 ডিসেম্বর শেষ সপ্তাহে Hormuz দিয়ে চলাচল যুদ্ধ-পূর্ব পরিমাণের 53%-এ ছিল। দিনের মধ্যে Brent $92.73 থেকে $95.95-এর মধ্যে ওঠানামা করেছে।",
+   "why": "জোগান-চাহিদা (supply-demand) আর ভূ-রাজনৈতিক ঝুঁকি মিলে তেলের দাম কীভাবে ঠিক হয়, আর ভারতের মতো আমদানিকারক দেশে এর প্রভাব কী, সেটা বোঝার সুযোগ।",
+   "source": {
+    "name": "The Circuitry",
+    "url": "https://thecircuitry.to/article/oil-falls-as-wti-settles-at-8436-and-brent-at-9294-mx82mjz0"
+   }
+  },
+  {
+   "id": "n6",
+   "category": "মুদ্রা",
+   "title": "Fed-এর সুদ বাড়ার বাজির জোরে ডলার 21 মাসের সর্বোচ্চে",
+   "summary": "Reuters-এর প্রতিবেদন অনুযায়ী বৃহস্পতিবার ডলার সূচক 105 ভেঙে 105.09 ছুঁয়েছে, যা 21 মাসের সর্বোচ্চ, কারণ ট্রেডাররা ধরে নিচ্ছেন Fed আরও সুদ বাড়াবে। 9 ডিসেম্বরের বৈঠকে 25 bps বৃদ্ধির সম্ভাবনা আনুমানিক 91%, আর 50 bps-এর সম্ভাবনা প্রায় 8–10%। শক্তিশালী ডলার সোনার দামের ওপর চাপ রেখেছে।",
+   "why": "মার্কিন সুদের হার বাড়লে ডলারের চাহিদা কেন বাড়ে আর উদীয়মান দেশের মুদ্রা কেন দুর্বল হয়, সেটাই exchange rate আর capital flow-র মূল ধারণা।",
+   "source": {
+    "name": "FXStreet",
+    "url": "https://www.fxstreet.com/news/10500-us-dollar-hits-21-month-high-as-fed-rate-hike-bets-intensify-202612031425"
+   }
+  },
+  {
+   "id": "n7",
+   "category": "Wall Street",
+   "title": "Wall Street মিশ্র: Dow 0.20% নিচে, Nasdaq 0.34% ওপরে; Senate-এ জবাবদিহিতে Nvidia-র Huang",
+   "summary": "বৃহস্পতিবার Dow 0.20% কমে 51,156.46-এ, S&P 500 প্রায় 0.07% বেড়ে 7,406.34-এ এবং Nasdaq Composite 0.34% বেড়ে 24,773.02-এ বন্ধ হয়েছে। Nvidia-র শেয়ার 0.76% কমে $150.57-এ, কারণ CEO Jensen Huang AI chip প্রবাহ নিয়ে Senate Banking Committee-র সামনে সাক্ষ্য দিয়েছেন। cybersecurity শেয়ার বেড়েছে, আর কয়েকটি প্রতিবেদনে crypto নিরাপত্তা নিয়ে আশঙ্কায় Bitcoin দুই বছরের সর্বনিম্নে নেমেছে বলা হয়েছে। শুক্রবার নভেম্বরের payrolls রিপোর্টে প্রত্যাশা প্রায় 90,000 নতুন চাকরি।",
+   "why": "একই দিনে সূচক ভিন্ন দিকে যাওয়া আর নিয়ন্ত্রক-চাপ শেয়ারদরে কেমন প্রভাব ফেলে, তা বাজার বিশ্লেষণ ও regulatory risk বোঝায়।",
+   "source": {
+    "name": "The Motley Fool",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
+   }
+  }
+ ],
+ "market": {
+  "asOf": "৩ ডিসেম্বর ২০২৬, বৃহস্পতিবারের ক্লোজিং",
+  "items": [
+   {
+    "name": "S&P 500",
+    "region": "US",
+    "value": "7,406.34",
+    "change": "+0.07%",
+    "dir": "up"
+   },
+   {
+    "name": "Dow Jones",
+    "region": "US",
+    "value": "51,156.46",
+    "change": "-0.20%",
+    "dir": "down"
+   },
+   {
+    "name": "Nasdaq",
+    "region": "US",
+    "value": "24,773.02",
+    "change": "+0.34%",
+    "dir": "up"
+   },
+   {
+    "name": "Sensex",
+    "region": "ভারত",
+    "value": "83,367.37",
+    "change": "-0.31%",
+    "dir": "down"
+   },
+   {
+    "name": "Nifty 50",
+    "region": "ভারত",
+    "value": "25,648.50",
+    "change": "-0.08%",
+    "dir": "down"
+   },
+   {
+    "name": "Brent Crude",
+    "region": "$ প্রতি ব্যারেল",
+    "value": "92.94",
+    "change": "-2.5%",
+    "dir": "down"
+   },
+   {
+    "name": "USD/INR",
+    "region": "ভারত",
+    "value": "93.23",
+    "change": "+0.26%",
+    "dir": "up"
+   }
+  ]
+ },
+ "term": {
+  "term": "Remaining Performance Obligation (RPO)",
+  "bangla": "আরপিও (চুক্তি হয়ে গেছে কিন্তু এখনও আয় হিসেবে ধরা হয়নি এমন রাজস্ব)",
+  "definition": "Subscription বা দীর্ঘমেয়াদি চুক্তিতে গ্রাহকের সঙ্গে চুক্তি হয়ে গেছে, কিন্তু সেবা এখনও পুরোপুরি দেওয়া হয়নি বলে যে রাজস্ব এখনও আয়ে (revenue) ধরা হয়নি, তার মোট পরিমাণই RPO। এর যে অংশ আগামী 12 মাসে আয়ে ধরা হবে, তাকে বলে current RPO বা cRPO। SaaS কোম্পানির ভবিষ্যৎ রাজস্বের একটি সূচক হিসেবে বিশ্লেষকরা এটি দেখেন।",
+  "example": "Salesforce পরের কোয়ার্টারে cRPO বৃদ্ধি আনুমানিক 10% (constant currency) বলেছে, যা এই কোয়ার্টারের 15% থেকে কম। রাজস্ব প্রত্যাশার চেয়ে ভালো হলেও এই মন্থরতার জন্যই শেয়ার after-hours-এ 10%-এর বেশি পড়েছে।",
+  "formula": "",
+  "tip": "ইন্টারভিউতে বলো: RPO পুরোনো আয় নয়, ভবিষ্যতের আয়ের 'অর্ডার বুক'; তাই এর বৃদ্ধি কমলে শেয়ারদর পড়তে পারে। Salesforce-এর উদাহরণ মনে রেখো।"
+ },
+ "gd": {
+  "topic": "শক্তিশালী ডলার আর তেলের চাপের মধ্যে RBI-র কি মূল্যস্ফীতি দমনকেই প্রাধান্য দিয়ে সুদ বাড়ানো উচিত?",
+  "context": "রুপি ডলারপ্রতি ₹93.23-এ নেমেছে, ডলার সূচক 21 মাসের সর্বোচ্চে, Brent প্রায় $93; 4 ডিসেম্বর RBI-র সিদ্ধান্ত আসার কথা।",
+  "for": [
+   "সুদ বাড়লে ভারতীয় সম্পদে রিটার্ন বাড়ে, বিদেশি মূলধন ধরে রাখা সহজ হয় এবং রুপির ওপর চাপ কমে।",
+   "তেল-আমদানির কারণে imported inflation বাড়ছে; সুদ বাড়ালে চাহিদা কমে মূল্যস্ফীতি নিয়ন্ত্রণে আসতে পারে।",
+   "মূল্যস্ফীতি নিয়ে মানুষের প্রত্যাশা (expectation) না বাড়তে দিতে দ্রুত পদক্ষেপ RBI-র বিশ্বাসযোগ্যতা রক্ষা করে।"
+  ],
+  "against": [
+   "সুদ বাড়লে ঋণের EMI আর কোম্পানির ঋণের খরচ বাড়ে, যা প্রবৃদ্ধি ও বিনিয়োগ ধীর করতে পারে।",
+   "তেলের দামের চাপ জোগানের দিক থেকে আসে; শুধু সুদ বাড়িয়ে তা পুরোপুরি সামলানো যায় না।",
+   "ব্যাংক আর শেয়ার বাজারের ওপর চাপ বাড়ে, যা দুই দিন ধরে Sensex-এর পতনে দেখা যাচ্ছে।"
+  ]
+ },
+ "blog": {
+  "title": "ডলার শক্তিশালী হলে রুপি কেন দুর্বল হয়? বিনিময় হারের সহজ পাঠ",
+  "topic": "Exchange rate",
+  "readMin": 4,
+  "body": [
+   "বৃহস্পতিবার ডলার সূচক (dollar index) 105 পেরিয়ে 21 মাসের সর্বোচ্চ 105.09-এ উঠেছে, আর একটি প্রতিবেদন অনুযায়ী ভারতীয় রুপি 0.26% দুর্বল হয়ে ডলারপ্রতি ₹93.23-এ নেমেছে। খবরটা পড়ে মনে হতে পারে এটা শুধু ফরেক্স ট্রেডারদের ব্যাপার। আসলে তোমার ফোনের দাম থেকে শুরু করে কোম্পানির মুনাফা পর্যন্ত অনেক কিছুতেই এর প্রভাব পড়ে। আজ একদম শুরু থেকে বোঝা যাক।",
+   "## বিনিময় হার (exchange rate) আসলে কী",
+   "বিনিময় হার মানে এক দেশের মুদ্রায় অন্য দেশের মুদ্রার দাম। USD/INR = 93.23 মানে এক ডলার কিনতে ₹93.23 লাগছে। এই সংখ্যা বাড়লে বোঝায় রুপি দুর্বল হয়েছে (depreciation), কারণ আগের চেয়ে বেশি রুপি দিয়ে একই ডলার কিনতে হচ্ছে। সংখ্যা কমলে রুপি শক্তিশালী (appreciation)। খোলা বাজারে মুদ্রার দামও অন্য যেকোনো জিনিসের মতো চাহিদা আর জোগানের নিয়মে ঠিক হয়: ডলারের চাহিদা বাড়লে ডলার দামি হয়, রুপির চাহিদা বাড়লে রুপি দামি হয়।",
+   "## ডলার শক্তিশালী হয় কেন",
+   "আজকের খবরে একটা বড় কারণ আছে। বাজার ধরে নিচ্ছে আমেরিকার Fed 9 ডিসেম্বরের বৈঠকে সুদের হার বাড়াবে; 25 bps বাড়ার সম্ভাবনা আনুমানিক 91% বলা হচ্ছে। মার্কিন সুদের হার বাড়লে ডলারে রাখা টাকায় রিটার্ন বাড়ে, তাই বিশ্বের বিনিয়োগকারীরা ডলার-সম্পদ কিনতে চান। ফলে ডলারের চাহিদা বাড়ে এবং ডলার শক্তিশালী হয়। এই সময় ভারতের মতো উদীয়মান বাজার (emerging market) থেকে বিদেশি বিনিয়োগকারীরা কিছু টাকা তুলে নিতে পারেন। এই মূলধনের প্রবাহকে বলে capital flow, আর এটাই রুপির ওপর চাপ বাড়ায়।",
+   "## তেল আর রুপির সম্পর্ক",
+   "ভারত তার প্রয়োজনের বড় অংশ অপরিশোধিত তেল আমদানি করে, আর তার দাম মেটাতে হয় ডলারে। Brent এখন প্রায় $93 ব্যারেলের কাছাকাছি, Strait of Hormuz নিয়ে উত্তেজনাও চলছে। তেলের দাম বেশি থাকলে আমদানিকারকদের বেশি ডলার লাগে, ডলারের চাহিদা বাড়ে, রুপি আরও দুর্বল হয়। একটি প্রতিবেদনে রুপির চাপের কারণ হিসেবে তেলের উঁচু দাম আর শক্তিশালী ডলার, দুটোকেই দায়ী করা হয়েছে। অর্থাৎ বিদেশের দুটো ঘটনা একই সঙ্গে আমাদের মুদ্রাকে ধাক্কা দিচ্ছে।",
+   "## দুর্বল রুপিতে কার লাভ, কার ক্ষতি",
+   "ধরো একটি কোম্পানি $1 মিলিয়নের যন্ত্রাংশ আমদানি করে। ডলারপ্রতি ₹92 হলে খরচ ₹9.2 কোটি; ₹93.23 হলে খরচ ₹9.323 কোটি। দাম একই থাকলেও রুপির হিসাবে খরচ প্রায় ₹12.3 লাখ বেড়ে গেল। তাই আমদানিকারক, বিদেশে পড়তে যাওয়া শিক্ষার্থী আর বিদেশি মুদ্রায় ঋণ নেওয়া কোম্পানি ক্ষতিতে পড়ে। উল্টো দিকে রপ্তানিকারক লাভে থাকে, কারণ ডলারে পাওয়া আয় রুপিতে বদলালে বেশি টাকা মেলে। এর সঙ্গে আছে আমদানি-করা মূল্যস্ফীতি (imported inflation): আমদানির দাম বাড়লে দেশের ভেতরেও জিনিসপত্রের দাম বাড়ে।",
+   "## নামমাত্র নাকি প্রকৃত: একটু সতর্কতা",
+   "শুধু ₹93.23 দেখে সিদ্ধান্ত নিলে ভুল হতে পারে। এটি নামমাত্র (nominal) বিনিময় হার। দুই দেশের মূল্যস্ফীতির পার্থক্য ধরলে প্রকৃত (real) বিনিময় হার পাওয়া যায়, যা বলে দেশের পণ্য বিদেশের তুলনায় সত্যিই সস্তা না দামি হলো। ভারতে মূল্যস্ফীতি যদি আমেরিকার চেয়ে বেশি থাকে, তাহলে রুপির খানিকটা দুর্বল হওয়া স্বাভাবিক, কারণ একই টাকায় দেশে কম জিনিস মিলছে। তাই বিশ্লেষকরা শুধু দৈনিক ওঠানামা নয়, দীর্ঘমেয়াদি প্রবণতাও দেখেন। রপ্তানিকারকের প্রতিযোগিতা ক্ষমতা মাপতে real exchange rate অনেক বেশি কাজের।",
+   "## RBI কী করতে পারে",
+   "রুপিকে সামলাতে RBI নিজের বিদেশি মুদ্রা ভান্ডার থেকে ডলার বিক্রি করতে পারে, অথবা সুদের হার বাড়িয়ে ভারতীয় সম্পদকে বিদেশিদের কাছে আকর্ষণীয় করতে পারে। আজ, 4 ডিসেম্বর RBI-র মুদ্রানীতির সিদ্ধান্ত আসার কথা; repo rate এখন 5.50%। তবে এখানে ট্রেড-অফ আছে: সুদ বাড়ালে রুপি আর মূল্যস্ফীতিতে সুবিধা হতে পারে, কিন্তু ঋণের খরচ বাড়ে এবং প্রবৃদ্ধি ধীর হয়। সেই কারণেই এই সিদ্ধান্ত নিয়ে বিশ্লেষকদের মধ্যে 25 বনাম 50 bps-এর বিতর্ক চলছে।",
+   "## BBA ছাত্রের জন্য শিক্ষা",
+   "ম্যানেজার হলে বিনিময় হারের ঝুঁকি (currency risk) উপেক্ষা করা যাবে না। কোনো প্রজেক্টের costing-এ ডলারে কেনা ইনপুট থাকলে ধরে নাও রুপি আরও কিছুটা দুর্বল হতে পারে, আর দেখো মুনাফায় কতটা প্রভাব পড়বে। এটাকে বলে sensitivity analysis। ইন্টারভিউতে depreciation নিয়ে প্রশ্ন এলে লাভ আর ক্ষতি দুই দিকই বলবে: রপ্তানিকারকের লাভ, আমদানিকারক ও ঋণগ্রহীতার ক্ষতি, আর নীতিগত সমাধানে সুদ বনাম প্রবৃদ্ধির ট্রেড-অফ।"
+  ],
+  "takeaways": [
+   "USD/INR বাড়লে রুপি দুর্বল (depreciation) হয়েছে বোঝায়; মার্কিন সুদ বাড়া আর তেলের দাম এর বড় কারণ।",
+   "দুর্বল রুপিতে আমদানিকারক ও বিদেশি ঋণগ্রহীতার ক্ষতি, রপ্তানিকারকের লাভ, আর imported inflation বাড়ে।",
+   "Costing আর বাজেটে exchange rate-এর sensitivity ধরা ম্যানেজারের কাজ।"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "cRPO কী নির্দেশ করে?",
+   "options": [
+    "গত কোয়ার্টারের মোট মুনাফা",
+    "কোম্পানির মোট ঋণ",
+    "চুক্তি হয়ে গেছে এবং আগামী 12 মাসে আয়ে ধরা হবে এমন রাজস্ব",
+    "শেয়ারের বাজারদর"
+   ],
+   "answer": 2,
+   "explain": "cRPO হলো current Remaining Performance Obligation, অর্থাৎ আগামী 12 মাসে আয়ে ধরা হবে এমন চুক্তিবদ্ধ রাজস্ব।"
+  },
+  {
+   "q": "আমেরিকায় সাপ্তাহিক jobless claims কমে 181,000 হওয়া সাধারণভাবে কী ইঙ্গিত দেয়?",
+   "options": [
+    "শ্রমবাজার শক্ত, যা Fed-এর সুদ বাড়ানোর যুক্তি জোরালো করে",
+    "অর্থনীতি মন্দায় ঢুকছে",
+    "মূল্যস্ফীতি দ্রুত কমছে",
+    "শ্রমশক্তি দ্রুত বাড়ছে"
+   ],
+   "answer": 0,
+   "explain": "কম বেকার-আবেদন সাধারণত শক্ত শ্রমবাজার বোঝায়; যদিও শ্রমশক্তি ছোট হওয়াও একটি কারণ হতে পারে।"
+  },
+  {
+   "q": "ডলার শক্তিশালী হলে ডলারে ইনপুট কেনা ভারতীয় আমদানিকারকের ওপর সাধারণত কী প্রভাব পড়ে?",
+   "options": [
+    "রুপির হিসাবে খরচ কমে",
+    "কোনো প্রভাব পড়ে না",
+    "আমদানি আইন বদলে যায়",
+    "রুপির হিসাবে খরচ বাড়ে"
+   ],
+   "answer": 3,
+   "explain": "রুপি দুর্বল হলে একই ডলার-দামের জিনিস কিনতে বেশি রুপি লাগে।"
+  },
+  {
+   "q": "Tesla-SpaceX আলোচনায় special committee-গুলো কোন বিষয়টি ঠিক করছে?",
+   "options": [
+    "কোম্পানির নাম",
+    "Exchange ratio, অর্থাৎ প্রতি Tesla শেয়ারের বদলে কতটা SpaceX শেয়ার",
+    "শেয়ারের face value",
+    "কর্মীদের বেতন"
+   ],
+   "answer": 1,
+   "explain": "All-stock merger-এ exchange ratio ঠিক হয় এক কোম্পানির শেয়ারের বদলে অন্যটির কতগুলো শেয়ার মিলবে তা দিয়ে।"
+  },
+  {
+   "q": "RBI সুদ বাড়ালে সাধারণত কোনটি ঘটতে পারে?",
+   "options": [
+    "ঋণের খরচ কমে",
+    "সরকারি বন্ড বাতিল হয়",
+    "ঋণের খরচ বাড়ে, কিন্তু রুপির ওপর চাপ কমতে পারে",
+    "শেয়ারের দাম সবসময় বাড়ে"
+   ],
+   "answer": 2,
+   "explain": "সুদ বাড়লে ঋণ দামি হয়, আবার ভারতীয় সম্পদে রিটার্ন বাড়ায় বিদেশি মূলধন আকর্ষণে সহায়তা করতে পারে।"
+  }
+ ],
+ "en": {
+  "dateLabel": "Friday, 4 December 2026",
+  "news": [
+   {
+    "id": "n1",
+    "category": "Markets",
+    "title": "Sensex falls 263 points (0.31%) to 83,367.37 for a third straight loss ahead of the RBI decision",
+    "summary": "The Sensex closed 263.32 points, or 0.31%, lower at 83,367.37 on Thursday and the Nifty 50 fell 21.50 points, or 0.08%, to 25,648.50. It was the Sensex's third straight losing session, led by bank stocks. One report says the rupee weakened 0.26% to ₹93.23 per US dollar. The RBI is due to announce its monetary policy on Friday, 4 December, and some analysts expect a 50 bps hike because of high inflation and oil prices.",
+    "why": "It shows how expected rate hikes pressure both the stock market and the currency, a direct link between monetary policy and the exchange rate.",
+    "source": {
+     "name": "Nation Press",
+     "url": "https://www.nationpress.com/business/sensex-slips-263-points-ahead-of-rbi-verdict"
+    }
+   },
+   {
+    "id": "n2",
+    "category": "US economy",
+    "title": "US weekly jobless claims fall to 181,000, the lowest since 1969",
+    "summary": "Initial jobless claims for the week ended 28 November fell by 10,000 to 181,000, the lowest since May 1969. Economists polled by Reuters had expected 195,000. The four-week average dropped 2,500 to 194,000. One economist warned the figure may carry seasonal noise because the week included Thanksgiving. Some read it as a tight labor market, while others say a smaller labor force is also a factor.",
+    "why": "A tight labor market strengthens the case for Fed rate hikes. It is a good example linking unemployment, the labor force and monetary policy.",
+    "source": {
+     "name": "Reuters (via Spokesman-Review)",
+     "url": "https://www.spokesman.com/stories/2026/dec/03/us-labor-market-resilient-as-weekly-jobless-claims/"
+    }
+   },
+   {
+    "id": "n3",
+    "category": "M&A",
+    "title": "Tesla-SpaceX merger: committees are working, but no deal yet",
+    "summary": "At Tesla's annual shareholder meeting, chair Robyn Denholm said talks are making progress but 'we have not yet reached agreement and we cannot guarantee that we will'. Both companies have formed special committees of independent directors, which are working on the exchange ratio, meaning how many SpaceX shares Tesla holders would get per Tesla share. A deal would need approval from more than half of Tesla's shares. CNBC reported a target of announcing before Christmas, while the WSJ said it could come at year-end or early 2027.",
+    "why": "It is a live case of why the exchange ratio, independent committees and shareholder approval matter in an all-stock merger.",
+    "source": {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
+    }
+   },
+   {
+    "id": "n4",
+    "category": "Company results",
+    "title": "Salesforce revenue of $11.63 billion beats, but soft guidance sends shares down over 10% after hours",
+    "summary": "Salesforce reported revenue of $11.63 billion, up 13% from a year earlier, and adjusted EPS of $4.14, both above analyst expectations of $11.47 billion and $3.44. But management guided to roughly 10% cRPO growth in constant currency next quarter, down from 15% this quarter. Shares fell more than 10% in after-hours trading (one source says nearly 14%). The stock is down about 27% this year.",
+    "why": "It teaches why shares can fall after a good quarter if forward guidance is weak, and how RPO, a recurring-revenue measure, signals the future.",
+    "source": {
+     "name": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/02/salesforces-stock-nosedives-as-soft-guidance-undermines-a-stellar-quarter/"
+    }
+   },
+   {
+    "id": "n5",
+    "category": "Commodities",
+    "title": "Brent falls $2.39 to $92.94 as US stocks build; WTI at $84.36",
+    "summary": "Brent settled $2.39 lower at $92.94 a barrel on Thursday and WTI settled $2.63 lower at $84.36. US crude inventories rose and US output hit a record 14.09 million barrels a day for a sixth straight week. Meanwhile US-Iran fighting around the Strait of Hormuz has intensified; Kpler data showed Hormuz shipments at 53% of pre-war volume in the week ending 1 December. Brent traded between $92.73 and $95.95 during the day.",
+    "why": "It shows how supply, demand and geopolitical risk together set oil prices, and why that matters for an importer like India.",
+    "source": {
+     "name": "The Circuitry",
+     "url": "https://thecircuitry.to/article/oil-falls-as-wti-settles-at-8436-and-brent-at-9294-mx82mjz0"
+    }
+   },
+   {
+    "id": "n6",
+    "category": "Currency",
+    "title": "Dollar hits a 21-month high on bets of more Fed rate hikes",
+    "summary": "Reuters reported that the dollar index broke above 105 to touch 105.09 on Thursday, a 21-month high, as traders bet the Fed will keep raising rates. Markets price roughly a 91% chance of a 25 bps hike on 9 December and about 8-10% for 50 bps. The strong dollar weighed on gold.",
+    "why": "It illustrates why higher US rates lift demand for the dollar and weaken emerging-market currencies, the core of exchange rates and capital flows.",
+    "source": {
+     "name": "FXStreet",
+     "url": "https://www.fxstreet.com/news/10500-us-dollar-hits-21-month-high-as-fed-rate-hike-bets-intensify-202612031425"
+    }
+   },
+   {
+    "id": "n7",
+    "category": "Wall Street",
+    "title": "Wall Street mixed: Dow down 0.20%, Nasdaq up 0.34%; Nvidia's Huang faces the Senate",
+    "summary": "On Thursday the Dow fell 0.20% to 51,156.46, the S&P 500 rose about 0.07% to 7,406.34 and the Nasdaq Composite gained 0.34% to 24,773.02. Nvidia fell 0.76% to $150.57 as CEO Jensen Huang testified before the Senate Banking Committee on AI chip flows. Cybersecurity stocks rose, and some reports said Bitcoin hit a two-year low on crypto-security fears. Friday's November payrolls report is expected to show about 90,000 new jobs.",
+    "why": "It shows how indexes can move in different directions on the same day and how regulatory scrutiny can affect a share price.",
+    "source": {
+     "name": "The Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
+    }
+   }
+  ],
+  "market": {
+   "asOf": "Close of Thursday, 3 December 2026",
+   "items": [
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": "7,406.34",
+     "change": "+0.07%",
+     "dir": "up"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": "51,156.46",
+     "change": "-0.20%",
+     "dir": "down"
+    },
+    {
+     "name": "Nasdaq",
+     "region": "US",
+     "value": "24,773.02",
+     "change": "+0.34%",
+     "dir": "up"
+    },
+    {
+     "name": "Sensex",
+     "region": "India",
+     "value": "83,367.37",
+     "change": "-0.31%",
+     "dir": "down"
+    },
+    {
+     "name": "Nifty 50",
+     "region": "India",
+     "value": "25,648.50",
+     "change": "-0.08%",
+     "dir": "down"
+    },
+    {
+     "name": "Brent Crude",
+     "region": "$ per barrel",
+     "value": "92.94",
+     "change": "-2.5%",
+     "dir": "down"
+    },
+    {
+     "name": "USD/INR",
+     "region": "India",
+     "value": "93.23",
+     "change": "+0.26%",
+     "dir": "up"
+    }
+   ]
+  },
+  "term": {
+   "term": "Remaining Performance Obligation (RPO)",
+   "bangla": "Contracted revenue not yet recognized",
+   "definition": "In subscription and long-term contracts, RPO is the total contracted revenue that has not yet been recognized as revenue because the service has not been fully delivered. The part to be recognized in the next 12 months is called current RPO, or cRPO. Analysts watch it as an indicator of a SaaS company's future revenue.",
+   "example": "Salesforce guided to roughly 10% cRPO growth (constant currency) next quarter, down from 15% this quarter. Even though revenue beat expectations, this slowdown is why the shares fell more than 10% after hours.",
+   "formula": "",
+   "tip": "In an interview say: RPO is an order book for future revenue, not past revenue, so slowing RPO growth can push a share price down. Use Salesforce as your example."
+  },
+  "gd": {
+   "topic": "With a strong dollar and oil pressure, should the RBI prioritise fighting inflation by raising rates?",
+   "context": "The rupee has slipped to ₹93.23 per dollar, the dollar index is at a 21-month high and Brent is near $93; the RBI decision is due on 4 December.",
+   "for": [
+    "Higher rates raise returns on Indian assets, help retain foreign capital and ease pressure on the rupee.",
+    "Oil imports are feeding imported inflation; raising rates cuts demand and can bring inflation under control.",
+    "Acting early keeps inflation expectations anchored and protects the RBI's credibility."
+   ],
+   "against": [
+    "Higher rates raise EMIs and companies' borrowing costs, which can slow growth and investment.",
+    "Oil price pressure comes from the supply side; rate hikes alone cannot fully offset it.",
+    "It adds pressure on banks and the stock market, as the Sensex's three-day fall shows."
+   ]
+  },
+  "blog": {
+   "title": "Why Does the Rupee Weaken When the Dollar Strengthens? A Simple Guide to Exchange Rates",
+   "topic": "Exchange rate",
+   "readMin": 4,
+   "body": [
+    "On Thursday the dollar index broke above 105 to touch 105.09, a 21-month high, and one report says the Indian rupee weakened 0.26% to ₹93.23 per dollar. It can sound like a story only for forex traders, but it touches everything from the price of your phone to company profits. Let's start from scratch.",
+    "## What an exchange rate actually is",
+    "An exchange rate is the price of one country's currency in another's. USD/INR = 93.23 means one dollar costs ₹93.23. When this number rises the rupee has weakened (depreciation), because you need more rupees for the same dollar. When it falls the rupee has strengthened (appreciation). In the open market, a currency's price is set by demand and supply like anything else: more demand for dollars makes the dollar dearer, more demand for rupees makes the rupee dearer.",
+    "## Why the dollar strengthens",
+    "Today's news has a big reason. Markets expect the US Fed to raise rates at its 9 December meeting, with the chance of a 25 bps hike put at about 91%. When US rates rise, money held in dollars earns more, so investors worldwide want dollar assets. Demand for dollars goes up and the dollar strengthens. At such times foreign investors may pull some money out of emerging markets like India. This movement of money is called capital flow, and it puts pressure on the rupee.",
+    "## Oil and the rupee",
+    "India imports most of its crude oil and pays for it in dollars. Brent is near $93 a barrel and tension around the Strait of Hormuz continues. High oil prices mean importers need more dollars, demand for dollars rises and the rupee weakens further. One report blamed both high oil and the strong dollar for the rupee's pressure. In other words, two foreign events are hitting our currency at once.",
+    "## Who gains and who loses from a weak rupee",
+    "Suppose a company imports parts worth $1 million. At ₹92 per dollar the cost is ₹9.2 crore; at ₹93.23 it is ₹9.323 crore. The price in dollars is unchanged, yet the rupee cost rose by about ₹12.3 lakh. So importers, students going abroad and companies with foreign-currency loans lose. Exporters gain, because dollar earnings convert into more rupees. There is also imported inflation: when import prices rise, prices rise at home too.",
+    "## Nominal versus real: a caution",
+    "Judging by ₹93.23 alone can mislead. This is the nominal exchange rate. Adjusting for the difference in inflation between two countries gives the real exchange rate, which tells you whether a country's goods have truly become cheaper or dearer compared with the world's. If inflation in India is higher than in the US, some weakening of the rupee is natural, because the same money buys less at home. That is why analysts watch long-run trends and not just daily moves. To judge an exporter's competitiveness, the real exchange rate is far more useful.",
+    "## What the RBI can do",
+    "To protect the rupee the RBI can sell dollars from its foreign exchange reserves, or raise interest rates to make Indian assets more attractive to foreigners. The RBI's policy decision is due today, 4 December; the repo rate is now 5.50%. But there is a trade-off: a hike can help the rupee and inflation, but it raises borrowing costs and slows growth. That is why analysts are debating 25 versus 50 bps.",
+    "## Lesson for BBA students",
+    "As a manager you cannot ignore currency risk. If a project's costing includes inputs bought in dollars, assume the rupee may weaken a bit more and check how much profit it would cost you. This is called sensitivity analysis. If an interview asks about depreciation, give both sides: exporters gain, importers and borrowers lose, and policy involves a trade-off between interest rates and growth."
+   ],
+   "takeaways": [
+    "A rising USD/INR means the rupee has depreciated; higher US rates and oil prices are big causes.",
+    "A weak rupee hurts importers and foreign-currency borrowers, helps exporters and raises imported inflation.",
+    "Building exchange-rate sensitivity into costing and budgets is a manager's job."
+   ]
+  },
+  "quiz": [
+   {
+    "q": "What does cRPO indicate?",
+    "options": [
+     "Last quarter's total profit",
+     "The company's total debt",
+     "Contracted revenue to be recognized in the next 12 months",
+     "The share's market price"
+    ],
+    "answer": 2,
+    "explain": "cRPO is current Remaining Performance Obligation: contracted revenue that will be recognized in the next 12 months."
+   },
+   {
+    "q": "What does a drop in US weekly jobless claims to 181,000 generally suggest?",
+    "options": [
+     "A tight labor market, which strengthens the case for Fed rate hikes",
+     "The economy is entering a recession",
+     "Inflation is falling fast",
+     "The labor force is growing fast"
+    ],
+    "answer": 0,
+    "explain": "Low claims usually signal a tight labor market, though a smaller labor force may also be a factor."
+   },
+   {
+    "q": "When the dollar strengthens, what generally happens to an Indian importer buying inputs in dollars?",
+    "options": [
+     "Costs in rupee terms fall",
+     "There is no effect",
+     "Import laws change",
+     "Costs in rupee terms rise"
+    ],
+    "answer": 3,
+    "explain": "With a weaker rupee, the same dollar price needs more rupees."
+   },
+   {
+    "q": "In the Tesla-SpaceX talks, what are the special committees working out?",
+    "options": [
+     "The company name",
+     "The exchange ratio, meaning how many SpaceX shares per Tesla share",
+     "The share face value",
+     "Employee salaries"
+    ],
+    "answer": 1,
+    "explain": "In an all-stock merger the exchange ratio sets how many shares of one company are given for each share of the other."
+   },
+   {
+    "q": "What can happen when the RBI raises interest rates?",
+    "options": [
+     "Borrowing costs fall",
+     "Government bonds are cancelled",
+     "Borrowing costs rise, but pressure on the rupee may ease",
+     "Share prices always rise"
+    ],
+    "answer": 2,
+    "explain": "Higher rates make loans dearer, but higher returns on Indian assets can help attract foreign capital."
+   }
+  ],
+  "caseStudy": {
+   "week": "2026-W49",
+   "weekLabel": "30 November – 6 December 2026",
+   "company": "Zerodha",
+   "title": "Zerodha: India's largest broker built on a low-cost model",
+   "concept": "Low-cost strategy and disruptive pricing",
+   "intro": "Founded in 2010 by Nithin Kamath and Nikhil Kamath, Zerodha overturned the high-commission model of Indian stock broking. Growing without outside venture capital, it is now among the country's leading brokers by customers.",
+   "sections": [
+    {
+     "h": "What it did",
+     "p": "Instead of percentage-based commissions, Zerodha introduced flat fees: no brokerage on equity delivery trades, and a cap of ₹20 per order for intraday and F&O. A simple app (Kite) and educational content (Varsity) drew in new investors."
+    },
+    {
+     "h": "The result",
+     "p": "Low cost and a simple experience grew its customer base quickly, placing it among India's brokers with the most active clients. Rivals were forced to rework their own pricing."
+    },
+    {
+     "h": "Why it worked",
+     "p": "It focused on technology to cut costs, relied on word of mouth and content rather than expensive advertising, and served a huge customer base with a small team. Low prices and scale reinforced each other (economies of scale)."
+    },
+    {
+     "h": "Risks and criticism",
+     "p": "Revenue depends heavily on trading volume, so a market slump or regulatory change (such as tighter F&O rules) can hurt. If rivals cut prices, a low-fee advantage is hard to hold. Easy trading also raises questions about risky behaviour by beginners."
+    }
+   ],
+   "lesson": "A low-price strategy lasts only when the cost structure is truly low, not just the price tag. Scale, technology and customer trust must work together.",
+   "question": "If you were a Zerodha competitor, what would you differentiate on besides cutting prices?"
+  }
+ }
+}
