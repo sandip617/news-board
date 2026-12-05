@@ -1,0 +1,583 @@
+{
+ "date": "2026-12-05",
+ "dateLabel": "৫ ডিসেম্বর ২০২৬, শনিবার",
+ "edition": 1,
+ "updatedAt": "2026-12-05T07:10:00+05:30",
+ "caseStudy": {
+  "week": "2026-W49",
+  "weekLabel": "৩০ নভেম্বর – ৬ ডিসেম্বর ২০২৬",
+  "company": "Zerodha",
+  "title": "Zerodha: কম দামের মডেলে ভারতের বৃহত্তম ব্রোকার",
+  "concept": "Low-cost strategy ও disruptive pricing",
+  "intro": "2010 সালে Nithin Kamath ও Nikhil Kamath-এর প্রতিষ্ঠিত Zerodha ভারতের শেয়ার ব্রোকিং শিল্পে প্রচলিত উচ্চ কমিশনের ধারণা পাল্টে দিয়েছে। বাইরের venture capital না নিয়ে নিজস্ব আয়ে বেড়ে ওঠা এই সংস্থা আজ গ্রাহকসংখ্যায় দেশের শীর্ষ ব্রোকারদের একটি।",
+  "sections": [
+   {
+    "h": "কী করেছিল",
+    "p": "Zerodha ঐতিহ্যবাহী ব্রোকারদের শতাংশ-ভিত্তিক কমিশনের বদলে flat fee মডেল আনে: ইক্যুইটি delivery লেনদেনে কোনো ব্রোকারেজ নেই, আর intraday ও F&O-তে প্রতি অর্ডারে সর্বোচ্চ ₹20 ধার্য। সঙ্গে সহজ অ্যাপ (Kite) ও শিক্ষামূলক কনটেন্ট (Varsity) দিয়ে নতুন বিনিয়োগকারীদের টানে।"
+   },
+   {
+    "h": "ফলাফল",
+    "p": "কম খরচ আর সরল অভিজ্ঞতার কারণে গ্রাহক দ্রুত বাড়ে, এবং সংস্থাটি ভারতের সবচেয়ে বেশি active client-এর ব্রোকারদের মধ্যে জায়গা করে নেয়। প্রতিযোগীরাও তাদের মূল্য কাঠামো বদলাতে বাধ্য হয়।"
+   },
+   {
+    "h": "কেন কাজ করল",
+    "p": "তারা খরচ কমাতে প্রযুক্তিতে জোর দেয়, ব্যয়বহুল বিজ্ঞাপনের বদলে word-of-mouth ও কনটেন্টে ভরসা রাখে, এবং ছোট দল দিয়ে বিপুল সংখ্যক গ্রাহক সামলায়। কম দাম আর scale একে অপরকে শক্তিশালী করে (economies of scale)।"
+   },
+   {
+    "h": "ঝুঁকি আর সমালোচনা",
+    "p": "আয়ের বড় অংশ লেনদেনের পরিমাণের ওপর নির্ভর করে, তাই বাজার মন্দা বা নিয়ন্ত্রক বদলে (যেমন F&O নিয়ম কড়া হলে) আয় ধাক্কা খেতে পারে। কম ফি-র মডেলে প্রতিযোগীরা দাম কমালে পার্থক্য ধরে রাখা কঠিন হয়। তাছাড়া সহজ ট্রেডিংয়ের ফলে নতুনদের ঝুঁকিপূর্ণ ট্রেডিংয়ের প্রবণতা নিয়েও প্রশ্ন ওঠে।"
+   }
+  ],
+  "lesson": "কম দামের কৌশল তখনই টেকে যখন খরচের কাঠামোও সত্যিই কম, শুধু দাম কমালে নয়। Scale, প্রযুক্তি ও গ্রাহকের বিশ্বাস একসঙ্গে লাগে।",
+  "question": "তুমি যদি Zerodha-র প্রতিযোগী হতে, তাহলে শুধু দাম না কমিয়ে কোন কোন দিকে পার্থক্য (differentiation) তৈরি করতে?"
+ },
+ "news": [
+  {
+   "id": "n1",
+   "category": "কেন্দ্রীয় ব্যাংক",
+   "title": "RBI-র চমক: repo rate 50 bps বাড়িয়ে 6%, প্রত্যাশা ছিল 25 bps",
+   "summary": "শুক্রবার, 4 ডিসেম্বর Reserve Bank of India তার Monetary Policy Committee-র সিদ্ধান্তে repo rate 50 basis points বাড়িয়ে 6% করেছে। বাজার সাধারণত 25 bps বৃদ্ধির আশা করছিল। অক্টোবরে RBI প্রায় চার বছর পর 25 bps সুদ বাড়িয়েছিল, ফলে এটি টানা দ্বিতীয় বৃদ্ধি। Business Standard-এর মতে এটি 2022-এর সেপ্টেম্বরের পর RBI-র সবচেয়ে বড় এক দফার বৃদ্ধি। কমিটি calibrated tightening-এর অবস্থান বজায় রেখেছে।",
+   "why": "Monetary policy-তে repo rate কীভাবে মূল্যস্ফীতি দমনের হাতিয়ার হয়, আর বাজারের প্রত্যাশা (expectation) বনাম বাস্তব সিদ্ধান্তের ফারাক কেন গুরুত্বপূর্ণ, তা এখানে পরিষ্কার বোঝা যায়।",
+   "source": {
+    "name": "Business Standard",
+    "url": "https://www.business-standard.com/finance/news/rbi-mpc-december-2026-repo-rate-hike-inflation-gdp-growth-126120400246_1.html"
+   }
+  },
+  {
+   "id": "n2",
+   "category": "ভারতের বাজার",
+   "title": "RBI-র হার বৃদ্ধির পর Sensex 430 পয়েন্ট (0.52%) বেড়ে 83,796.94-এ, তিন দিনের পতনে ছেদ",
+   "summary": "শুক্রবার Sensex 429.57 পয়েন্ট বা 0.52% বেড়ে 83,796.94-এ এবং Nifty 50.40 পয়েন্ট বা 0.20% বেড়ে 25,698.90-এ বন্ধ হয়েছে। এর ফলে টানা তিন দিনের পতন থামল। Nifty Bank, Nifty PSU Bank আর Nifty Private Bank সূচক বড় Nifty-র চেয়ে ভালো করেছে। সপ্তাহে Sensex প্রায় 0.5% আর Nifty প্রায় 0.3% বেড়েছে।",
+   "why": "সুদ বাড়লে সাধারণত ব্যাংকের net interest margin-এর আশায় ব্যাংক শেয়ার বাড়ে, এই সম্পর্কটা বোঝা financial markets-এর জন্য জরুরি।",
+   "source": {
+    "name": "Free Press Journal",
+    "url": "https://www.freepressjournal.in/business/sensex-rebounds-430-points-after-rbi-rate-hike-nifty-closes-near-25700"
+   }
+  },
+  {
+   "id": "n3",
+   "category": "মুদ্রা",
+   "title": "RBI-র বড় হার বৃদ্ধির পরও রুপি প্রায় অপরিবর্তিত, ডলারপ্রতি 92.97",
+   "summary": "Business Recorder জানিয়েছে, RBI বাজারের প্রত্যাশার চেয়ে বেশি 50 bps সুদ বাড়ালেও রুপি ডলারপ্রতি 92.97-এ বন্ধ হয়েছে, আগের দিনের প্রায় কাছাকাছি। কারণ শক্তিশালী ডলার: dollar index 105.23-এ উঠেছে আর আমদানিকারকদের ডলারের চাহিদা রুপির ওপর চাপ রেখেছে। একজন ANZ অর্থনীতিবিদ বলেছেন, ভবিষ্যৎ সুদ নিয়ে RBI কোনো নির্দেশনা (guidance) দেয়নি, তাই পথটা খোলা।",
+   "why": "সুদের হার আর exchange rate-এর সম্পর্ক দেখায়: দেশীয় সুদ বাড়লেও বৈশ্বিক ডলার-শক্তি রুপিকে চাপে রাখতে পারে।",
+   "source": {
+    "name": "Business Recorder",
+    "url": "https://www.brecorder.com/news/40452094/outsized-rbi-rate-hike-helps-indian-indian-rupee-hold-ground-in-face-of-firmer-dollar"
+   }
+  },
+  {
+   "id": "n4",
+   "category": "মার্কিন অর্থনীতি",
+   "title": "আমেরিকায় নভেম্বরে চাকরি 6,000 কমল, বেকারত্বের হার 4%",
+   "summary": "মার্কিন Bureau of Labor Statistics জানিয়েছে, নভেম্বরে nonfarm payrolls seasonally adjusted হিসেবে 6,000 কমেছে, যেখানে অর্থনীতিবিদদের প্রত্যাশা ছিল প্রায় 86,000 বৃদ্ধি। বেকারত্বের হার নেমে 4% হয়েছে, তবে CNBC-র মতে শ্রমশক্তি কমে যাওয়ার কারণে। সেপ্টেম্বর ও অক্টোবরের তথ্য মিলিয়ে 78,000 নিচের দিকে সংশোধন হয়েছে। Fed-এর বৈঠক 8–9 ডিসেম্বর।",
+   "why": "Labour market data কীভাবে central bank-এর সুদের সিদ্ধান্তকে প্রভাবিত করে, আর unemployment rate কমলেও কেন পুরো ছবি ভালো নাও হতে পারে, তার উদাহরণ।",
+   "source": {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+   }
+  },
+  {
+   "id": "n5",
+   "category": "Wall Street",
+   "title": "OpenAI-র রাজস্ব থমকে যাওয়ার খবরে AI শেয়ারে ধস: Nasdaq 2.4% নিচে, Nvidia 7.8% পড়ল",
+   "summary": "শুক্রবার S&P 500 প্রায় 1.5% কমে 7,297.07-এ, Nasdaq Composite 2.4% কমে 24,186.78-এ আর Dow 0.8% কমে 50,760.79-এ বন্ধ হয়েছে। The Wall Street Journal-এর প্রতিবেদন অনুযায়ী OpenAI নভেম্বর শেষ করেছে প্রায় $50 বিলিয়ন annualized revenue নিয়ে, যা সেপ্টেম্বর থেকে প্রায় অপরিবর্তিত। Nvidia 7.8%, Broadcom 7.9% আর AMD প্রায় 8% পড়েছে।",
+   "why": "AI অবকাঠামো কোম্পানির আয় একজন বড় গ্রাহকের খরচের ওপর কতটা নির্ভর করে, এই concentration risk আর শেয়ারের valuation-এর সম্পর্ক বোঝার জন্য এটি ভালো উদাহরণ।",
+   "source": {
+    "name": "24/7 Wall St.",
+    "url": "https://247wallst.com/investing/2026/12/04/why-nvidia-stock-is-down-today-and-broadcom-oracle-and-amd-are-falling-with-it-after-a-report-that-openais-revenue-stalled-at-50-billion/"
+   }
+  },
+  {
+   "id": "n6",
+   "category": "কর্পোরেট গভর্ন্যান্স",
+   "title": "নিয়ন্ত্রণ-ব্যবস্থার দুর্বলতায় Nvidia-র 10-Q জমা পিছিয়ে গেল",
+   "summary": "Nvidia শুক্রবারের সময়সীমার মধ্যে তার ত্রৈমাসিক 10-Q প্রতিবেদন SEC-তে জমা দিতে পারেনি। কোম্পানি জানিয়েছে, financial reporting-এর internal control-এ material weakness চিহ্নিত হয়েছে। Bloomberg-এর প্রতিবেদন অনুযায়ী দুর্বলতাগুলো সিনিয়র ম্যানেজমেন্টের স্বার্থের সংঘাত প্রকাশ আর 'tone at the top' ঠিক রাখার সঙ্গে জড়িত। The National জানিয়েছে, তাইওয়ানে নিয়ন্ত্রিত পণ্যের কিছু চালান নিয়মমাফিক ছিল কি না, তা-ও নতুন করে যাচাই হচ্ছে।",
+   "why": "Internal control, corporate governance আর auditing-এর ধারণা, এবং একজন CEO-কে ঘিরে তদন্ত কীভাবে আর্থিক প্রতিবেদনে ছড়ায়, তা এই খবরে দেখা যায়।",
+   "source": {
+    "name": "The National",
+    "url": "https://www.thenationalnews.com/future/technology/2026/12/04/nvidia-misses-10q-deadline-sec/"
+   }
+  },
+  {
+   "id": "n7",
+   "category": "কমোডিটি",
+   "title": "চাকরি হারানোর খবর আর মজুত বাড়ায় তেলের দাম কমল: Brent $91.63",
+   "summary": "শুক্রবার Brent futures $1.31 বা 1.4% কমে $91.63-এ এবং US WTI $1.21 কমে $83.15-এ বন্ধ হয়েছে। EnergyNow-এর প্রতিবেদন অনুযায়ী দুর্বল মার্কিন কর্মসংস্থান তথ্য, তেলের মজুত বৃদ্ধি আর 2027 সালে জোগান উদ্বৃত্ত (surplus) হওয়ার প্রত্যাশা দামকে নামিয়েছে। Brent-এর আগের দিনের নিষ্পত্তি ছিল $92.94।",
+   "why": "চাহিদা আর জোগানের ভারসাম্য (demand-supply) কীভাবে দাম ঠিক করে, আর তেলের দাম ভারতের মতো আমদানিনির্ভর দেশের মূল্যস্ফীতিতে কেন গুরুত্বপূর্ণ।",
+   "source": {
+    "name": "EnergyNow",
+    "url": "https://energynow.com/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/"
+   }
+  },
+  {
+   "id": "n8",
+   "category": "M&A",
+   "title": "Tesla-SpaceX মার্জার: 'এখনও চুক্তি হয়নি, নিশ্চয়তাও দিতে পারি না', বললেন Tesla-র চেয়ার",
+   "summary": "3 ডিসেম্বর Tesla-র annual meeting-এ বোর্ড চেয়ার Robyn Denholm বলেছেন, 'আমরা অগ্রগতি করছি, কিন্তু এখনও চুক্তিতে পৌঁছাইনি, এবং পৌঁছাবই তার নিশ্চয়তাও দিতে পারি না।' Tesla আর SpaceX দুই কোম্পানিই আলাদা special committee গঠন করেছে। যেকোনো চুক্তির জন্য দুই কোম্পানির শেয়ারহোল্ডারদের অনুমোদন লাগবে। CNBC-র সূত্র অনুযায়ী পক্ষগুলো বড়দিনের আগে ঘোষণার লক্ষ্য রাখছিল।",
+   "why": "Merger-এ special committee, shareholder approval আর নিয়ন্ত্রক অনুমোদনের ধাপগুলো কীভাবে কাজ করে, এই corporate finance প্রক্রিয়া বোঝা যায়।",
+   "source": {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/"
+   }
+  }
+ ],
+ "market": {
+  "asOf": "৪ ডিসেম্বর ২০২৬, শুক্রবারের ক্লোজিং",
+  "items": [
+   {
+    "name": "S&P 500",
+    "region": "US",
+    "value": "7,297.07",
+    "change": "-1.5%",
+    "dir": "down"
+   },
+   {
+    "name": "Dow Jones",
+    "region": "US",
+    "value": "50,760.79",
+    "change": "-0.8%",
+    "dir": "down"
+   },
+   {
+    "name": "Nasdaq",
+    "region": "US",
+    "value": "24,186.78",
+    "change": "-2.4%",
+    "dir": "down"
+   },
+   {
+    "name": "Sensex",
+    "region": "ভারত",
+    "value": "83,796.94",
+    "change": "+0.52%",
+    "dir": "up"
+   },
+   {
+    "name": "Nifty 50",
+    "region": "ভারত",
+    "value": "25,698.90",
+    "change": "+0.20%",
+    "dir": "up"
+   },
+   {
+    "name": "Brent Crude",
+    "region": "$ প্রতি ব্যারেল",
+    "value": "91.63",
+    "change": "-1.4%",
+    "dir": "down"
+   },
+   {
+    "name": "Gold",
+    "region": "$ প্রতি আউন্স",
+    "value": "3,793",
+    "change": "+1.6%",
+    "dir": "up"
+   },
+   {
+    "name": "USD/INR",
+    "region": "ভারত",
+    "value": "92.97",
+    "change": "",
+    "dir": "flat"
+   }
+  ]
+ },
+ "term": {
+  "term": "Material Weakness",
+  "bangla": "ম্যাটেরিয়াল উইকনেস (আর্থিক প্রতিবেদনের অভ্যন্তরীণ নিয়ন্ত্রণে গুরুতর দুর্বলতা)",
+  "definition": "কোম্পানির financial reporting-এর internal control-এ এমন গুরুতর দুর্বলতা, যার ফলে বার্ষিক বা ত্রৈমাসিক আর্থিক বিবরণীর বড় ভুল সময়মতো ধরা বা আটকানো নাও যেতে পারে। এটি নিজে ভুল প্রমাণ করে না, কিন্তু ভুলের ঝুঁকি যে বেশি, তা জানায়। তাই বিনিয়োগকারী ও নিয়ন্ত্রকের আস্থা কমে।",
+  "example": "Nvidia শুক্রবার জানিয়েছে, financial reporting-এর internal control-এ material weakness চিহ্নিত হওয়ায় তারা সময়মতো 10-Q জমা দিতে পারেনি। দুর্বলতাগুলো সিনিয়র ম্যানেজমেন্টের স্বার্থের সংঘাত প্রকাশ আর 'tone at the top'-এর সঙ্গে জড়িত বলে Bloomberg জানিয়েছে।",
+  "formula": "",
+  "tip": "পরীক্ষা বা ইন্টারভিউতে বলো: material weakness মানে ভুল ঘটেছে তা নয়, ভুল ধরার ব্যবস্থাটাই দুর্বল; Nvidia-র 10-Q দেরিটা মনে রেখো।"
+ },
+ "gd": {
+  "topic": "AI কোম্পানির শেয়ারে ধস: AI boom কি একটি bubble?",
+  "context": "OpenAI-র annualized revenue প্রায় $50 বিলিয়নে থমকে আছে এই খবরে শুক্রবার Nasdaq 2.4% আর Nvidia 7.8% পড়েছে; একই দিনে Nvidia 10-Q জমা দিতে দেরি করেছে।",
+  "for": [
+   "একজন বড় গ্রাহকের খরচের ওপর অনেক AI অবকাঠামো কোম্পানির আয় নির্ভর করলে সেই গ্রাহকের প্রবৃদ্ধি থমকালেই শেয়ারের valuation চাপে পড়ে।",
+   "শেয়ারদাম ভবিষ্যৎ আয়ের উচ্চ প্রত্যাশার ওপর দাঁড়িয়ে থাকলে ছোট একটি নেতিবাচক খবরেই বড় পতন হয়, যা bubble-এর লক্ষণ হতে পারে।",
+   "Nvidia-র governance সমস্যা আর বিলম্বিত প্রতিবেদন দেখায়, boom-এর সময় risk management অবহেলিত হতে পারে।"
+  ],
+  "against": [
+   "Nvidia-র আগের কোয়ার্টারে রাজস্ব 103% বেড়েছিল, অর্থাৎ বাস্তব চাহিদা আর আয় আছে, শুধু প্রত্যাশা নয়।",
+   "এক দিনের পতন বা একটি প্রতিবেদন (OpenAI-র revenue) দিয়ে পুরো খাতকে bubble বলা যায় না, এটি স্বাভাবিক correction-ও হতে পারে।",
+   "AI প্রযুক্তি এখনও নানা শিল্পে ছড়াচ্ছে, তাই দীর্ঘমেয়াদি চাহিদা শুধু একটি কোম্পানির ওপর নির্ভরশীল নয়।"
+  ]
+ },
+ "blog": {
+  "title": "RBI repo rate বাড়ালে তোমার EMI আর কোম্পানির খরচে কী হয়? Monetary policy transmission-এর সহজ পাঠ",
+  "topic": "Monetary policy transmission",
+  "readMin": 4,
+  "body": [
+   "শুক্রবার RBI repo rate 50 basis points বাড়িয়ে 6% করেছে। বাজার ভেবেছিল বৃদ্ধি হবে 25 bps। খবরটা শুনে মনে হতে পারে এ শুধু ব্যাংকার আর অর্থনীতিবিদদের ব্যাপার। কিন্তু এর প্রভাব তোমার শিক্ষাঋণের কিস্তি, কোম্পানির ঋণের খরচ আর শেয়ার বাজার পর্যন্ত পৌঁছায়। আজ একদম গোড়া থেকে বোঝা যাক।",
+   "## Repo rate আসলে কী",
+   "Repo rate হলো সেই সুদের হার, যে হারে RBI ব্যাংকগুলোকে স্বল্পমেয়াদে টাকা ধার দেয়। ব্যাংক সরকারি সিকিউরিটি জমা রেখে এই ধার নেয়। এটি অর্থনীতির 'মূল দাম' বা policy rate। RBI এই হার বদলে অর্থনীতিতে টাকার জোগান আর ঋণের খরচ নিয়ন্ত্রণ করতে চায়। লক্ষ্য মূল্যস্ফীতি (inflation) আর প্রবৃদ্ধির মধ্যে ভারসাম্য রাখা।",
+   "## হার বাড়লে কেন মূল্যস্ফীতি কমে",
+   "ধরো দামের চাপ বেশি। RBI repo rate বাড়ালে ব্যাংকের ধারের খরচ বাড়ে। ব্যাংক সেই খরচ গ্রাহকের ঋণে চাপিয়ে দেয়। ঋণ ব্যয়বহুল হলে মানুষ গাড়ি-বাড়ি বা ভোগ্যপণ্যে কম খরচ করে, কোম্পানিও নতুন বিনিয়োগে হাত গুটায়। চাহিদা কমলে দামের ওপর চাপ কমে। একেই বলে tightening বা কঠোর মুদ্রানীতি। RBI এখন তাই করছে: অক্টোবরে 25 bps আর এবার 50 bps বাড়িয়ে হার 5.50% থেকে 6% করেছে, আর stance রেখেছে calibrated tightening।",
+   "## Transmission: সিদ্ধান্ত কীভাবে তোমার পর্যন্ত পৌঁছায়",
+   "Monetary policy transmission মানে policy rate-এর পরিবর্তন ধাপে ধাপে বাস্তব অর্থনীতিতে পৌঁছানো। প্রথমে ব্যাংকের তহবিল-খরচ বদলায়। তারপর floating-rate ঋণের সুদ (যেমন repo-সংযুক্ত হোম লোন) বাড়ে। সেখান থেকে কিস্তি, কোম্পানির মূলধন-খরচ, শেয়ারের valuation আর মুদ্রার মান প্রভাবিত হয়। সব ধাপ একসঙ্গে বা সমান গতিতে কাজ করে না, তাই প্রভাব পুরোপুরি টের পেতে কয়েক মাস লাগে।",
+   "## একটা কাল্পনিক হিসাব",
+   "ধরো তোমার 20 লাখ টাকার floating-rate ঋণ, মেয়াদ 20 বছর, সুদ 9%। মাসিক EMI প্রায় ₹17,995। সুদ 0.5 শতাংশ-পয়েন্ট বেড়ে 9.5% হলে EMI দাঁড়ায় প্রায় ₹18,643, অর্থাৎ মাসে প্রায় ₹648 বেশি। বছরে প্রায় ₹7,800। (এটি শুধু বোঝার জন্য কাল্পনিক উদাহরণ; আসল ব্যাংকের হার আলাদা হবে।) অনেক গ্রাহকের কাছে এটুকুই খরচ কমানোর কারণ হয়ে দাঁড়ায়, আর বহু মানুষের এমন সিদ্ধান্ত মিলে সামগ্রিক চাহিদা কমায়।",
+   "## আজকের খবরের সঙ্গে যোগসূত্র",
+   "আজকের বাজারে তিনটি প্রতিক্রিয়া দেখা গেছে। প্রথমত, Sensex 0.52% বেড়েছে আর ব্যাংক সূচক এগিয়ে ছিল, কারণ সুদ বাড়লে ব্যাংকের আয়ের সুযোগ বাড়তে পারে। দ্বিতীয়ত, রুপি প্রায় অপরিবর্তিত থেকে ডলারপ্রতি 92.97-এ বন্ধ হয়েছে, কারণ dollar index 105.23-এ উঠেছে। অর্থাৎ শুধু দেশীয় সুদ নয়, বিশ্বের ডলার-শক্তিও রুপিকে প্রভাবিত করে। তৃতীয়ত, বাজার 25 bps আশা করছিল, তাই বড় সিদ্ধান্তটা ছিল চমক। Central bank-এর কাছে 'প্রত্যাশা সামলানো' (expectation management) নিজেই এক হাতিয়ার।",
+   "## কোম্পানির দৃষ্টিকোণ",
+   "একজন ম্যানেজারের জন্য সুদ বাড়া মানে ঋণের খরচ (cost of debt) বাড়া, ফলে WACC বাড়ে আর নতুন প্রকল্পের NPV কমে। বেশি ঋণ নেওয়া কোম্পানির interest coverage ratio দুর্বল হয়। তাই ঋণের মেয়াদ, fixed বনাম floating হার আর নগদ প্রবাহের পূর্বাভাস নতুন করে দেখা দরকার। অন্যদিকে যাদের হাতে উদ্বৃত্ত নগদ আছে, তারা বেশি সুদ পেয়ে কিছুটা সুবিধা পায়।",
+   "## সাধারণ ভুল ধারণা",
+   "অনেকে ভাবে repo rate বাড়লেই সঙ্গে সঙ্গে সব ঋণের সুদ বাড়ে। বাস্তবে শুধু floating-rate ঋণের সুদ দ্রুত বদলায়; fixed-rate ঋণ চালু মেয়াদে সাধারণত একই থাকে। আরেকটি ভুল ধারণা হলো সুদ বাড়ালে মূল্যস্ফীতি সব সময় কমে। তেলের দামের মতো জোগানের দিকের ধাক্কায় দাম বাড়লে শুধু সুদ বাড়িয়ে তা পুরো সামলানো যায় না, তখন সরকারের রাজস্বনীতি আর জোগান-ব্যবস্থার ভূমিকাও লাগে। আবার সুদ বাড়ানোর খরচও আছে: প্রবৃদ্ধি ধীর হতে পারে, চাকরির সুযোগ কমতে পারে। তাই central bank-কে সবসময় মূল্যস্ফীতি আর প্রবৃদ্ধির মধ্যে সতর্ক ভারসাম্য রাখতে হয়, আর সেই কারণেই তারা অনেক সময় data-dependent শব্দটা ব্যবহার করে।",
+   "## BBA স্টুডেন্টের জন্য ব্যবহারিক শিক্ষা",
+   "পরের বার RBI-র বা অন্য কোনো central bank-এর সিদ্ধান্ত দেখলে চারটি প্রশ্ন করো। হার কতটা বদলাল, বাজারের প্রত্যাশা কী ছিল, stance কী, আর পরের পদক্ষেপ নিয়ে কোনো ইঙ্গিত আছে কি না। এরপর ভাবো, এটি কার খরচ বাড়াবে আর কার সুবিধা দেবে। ইন্টারভিউতে শুধু 'সুদ বাড়ল' না বলে transmission-এর ধাপগুলো বুঝিয়ে বলতে পারলে তোমার উত্তর আলাদা হয়ে দাঁড়াবে। কেস স্টাডি বা প্রজেক্টে সবসময় সুদের হারের sensitivity (হার 0.5% বাড়লে কী হবে) দেখাতে অভ্যস্ত হও।"
+  ],
+  "takeaways": [
+   "Repo rate বাড়লে ঋণ ব্যয়বহুল হয়, চাহিদা কমে, আর মূল্যস্ফীতির চাপ কমতে পারে; এটাই tightening-এর যুক্তি।",
+   "Transmission ধাপে ধাপে কাজ করে: ব্যাংকের খরচ, ঋণের সুদ, EMI, কোম্পানির WACC, শেয়ার ও মুদ্রা।",
+   "বাজারের প্রত্যাশা ও stance বুঝে সিদ্ধান্ত বিশ্লেষণ করো; 25 bps আশায় 50 bps হলে সেটাই চমক।"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "শুক্রবার RBI repo rate কত করেছে?",
+   "options": [
+    "5.75%",
+    "5.50%",
+    "6.25%",
+    "6%"
+   ],
+   "answer": 3,
+   "explain": "RBI repo rate 50 bps বাড়িয়ে 5.50% থেকে 6% করেছে।"
+  },
+  {
+   "q": "নভেম্বরে মার্কিন nonfarm payrolls-এ কী পরিবর্তন হয়েছে?",
+   "options": [
+    "6,000 কমেছে",
+    "86,000 বেড়েছে",
+    "6,000 বেড়েছে",
+    "78,000 কমেছে"
+   ],
+   "answer": 0,
+   "explain": "BLS জানিয়েছে payrolls seasonally adjusted 6,000 কমেছে; প্রত্যাশা ছিল প্রায় 86,000 বৃদ্ধি।"
+  },
+  {
+   "q": "Material weakness বলতে কী বোঝায়?",
+   "options": [
+    "কোম্পানির মুনাফা কমে যাওয়া",
+    "শেয়ারের দাম পড়া",
+    "আর্থিক বিবরণীতে বড় ভুল ধরা না পড়ার ঝুঁকি তৈরি করে এমন internal control-এর গুরুতর দুর্বলতা",
+    "কোম্পানির ঋণ বেড়ে যাওয়া"
+   ],
+   "answer": 2,
+   "explain": "Material weakness হলো financial reporting-এর internal control-এর এমন দুর্বলতা, যাতে বড় ভুল সময়মতো ধরা নাও পড়তে পারে।"
+  },
+  {
+   "q": "RBI-র 50 bps বৃদ্ধির পরও রুপি প্রায় অপরিবর্তিত ছিল কেন?",
+   "options": [
+    "শক্তিশালী ডলার (dollar index 105.23) রুপিকে চাপে রেখেছে",
+    "RBI সুদ কমিয়েছে",
+    "তেলের দাম খুব কমে গেছে",
+    "Sensex পড়ে গেছে"
+   ],
+   "answer": 0,
+   "explain": "Business Recorder অনুযায়ী dollar index 105.23-এ ওঠা আর আমদানিকারকদের ডলার-চাহিদা রুপিকে চাপে রেখেছে।"
+  },
+  {
+   "q": "কোন খবরে শুক্রবার Nvidia 7.8% পড়েছে?",
+   "options": [
+    "Tesla-র মার্জার ঘোষণা",
+    "OpenAI-র annualized revenue প্রায় $50 বিলিয়নে থমকে যাওয়ার প্রতিবেদন",
+    "RBI-র হার বৃদ্ধি",
+    "তেলের দাম বাড়া"
+   ],
+   "answer": 1,
+   "explain": "WSJ-এর প্রতিবেদন অনুযায়ী OpenAI-র annualized revenue সেপ্টেম্বর থেকে প্রায় $50 বিলিয়নে অপরিবর্তিত, যা AI শেয়ারে ধস ঘটিয়েছে।"
+  }
+ ],
+ "en": {
+  "dateLabel": "Saturday, 5 December 2026",
+  "news": [
+   {
+    "id": "n1",
+    "category": "Central banks",
+    "title": "RBI surprises with a 50 bps hike: repo rate raised to 6%, markets had expected 25 bps",
+    "summary": "On Friday, 4 December, the Reserve Bank of India's Monetary Policy Committee raised the repo rate by 50 basis points to 6%. The market had generally expected a 25 bps increase. In October the RBI raised rates by 25 bps after almost four years, so this is a second straight hike. Business Standard says it is the RBI's largest single increase since September 2022. The committee kept its calibrated tightening stance.",
+    "why": "A clear case of repo rate as an inflation-fighting tool, and why the gap between market expectations and the actual decision matters in monetary policy.",
+    "source": {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/finance/news/rbi-mpc-december-2026-repo-rate-hike-inflation-gdp-growth-126120400246_1.html"
+    }
+   },
+   {
+    "id": "n2",
+    "category": "India markets",
+    "title": "Sensex gains 430 points (0.52%) to 83,796.94 after the RBI hike, ending a three-day fall",
+    "summary": "On Friday the Sensex rose 429.57 points, or 0.52%, to close at 83,796.94, and the Nifty gained 50.40 points, or 0.20%, to 25,698.90. That ended three straight days of losses. The Nifty Bank, Nifty PSU Bank and Nifty Private Bank indices outperformed the broader Nifty. For the week the Sensex rose about 0.5% and the Nifty about 0.3%.",
+    "why": "Higher rates usually lift bank shares on hopes of better net interest margins, a link every finance student should understand.",
+    "source": {
+     "name": "Free Press Journal",
+     "url": "https://www.freepressjournal.in/business/sensex-rebounds-430-points-after-rbi-rate-hike-nifty-closes-near-25700"
+    }
+   },
+   {
+    "id": "n3",
+    "category": "Currency",
+    "title": "Rupee almost unchanged at 92.97 per dollar despite the big RBI hike",
+    "summary": "Business Recorder reports that although the RBI raised rates by 50 bps, more than markets expected, the rupee closed at 92.97 per dollar, close to the previous session. The reason is a firm dollar: the dollar index rose to 105.23, and importers' dollar demand kept pressure on the rupee. An ANZ economist said the RBI gave no guidance on future moves, so the path stays open.",
+    "why": "It shows the link between interest rates and the exchange rate: higher domestic rates may not be enough when the global dollar is strong.",
+    "source": {
+     "name": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40452094/outsized-rbi-rate-hike-helps-indian-indian-rupee-hold-ground-in-face-of-firmer-dollar"
+    }
+   },
+   {
+    "id": "n4",
+    "category": "US economy",
+    "title": "US employers cut 6,000 jobs in November; unemployment rate at 4%",
+    "summary": "The US Bureau of Labor Statistics said nonfarm payrolls fell by a seasonally adjusted 6,000 in November, against economists' expectations of a gain of about 86,000. The unemployment rate dipped to 4%, but CNBC says that was because the labor force shrank. September and October figures were revised down by a combined 78,000. The Fed meets on 8–9 December.",
+    "why": "It shows how labour market data shapes central bank decisions, and why a lower unemployment rate does not always mean a healthier job market.",
+    "source": {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+    }
+   },
+   {
+    "id": "n5",
+    "category": "Wall Street",
+    "title": "AI stocks slump on report that OpenAI revenue has stalled: Nasdaq down 2.4%, Nvidia falls 7.8%",
+    "summary": "On Friday the S&P 500 fell about 1.5% to 7,297.07, the Nasdaq Composite fell 2.4% to 24,186.78 and the Dow fell 0.8% to 50,760.79. The Wall Street Journal reported that OpenAI ended November with about $50 billion in annualized revenue, roughly flat since September. Nvidia fell 7.8%, Broadcom 7.9% and AMD about 8%.",
+    "why": "A good example of concentration risk, where AI infrastructure firms depend on one big customer's spending, and how that links to share valuations.",
+    "source": {
+     "name": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/04/why-nvidia-stock-is-down-today-and-broadcom-oracle-and-amd-are-falling-with-it-after-a-report-that-openais-revenue-stalled-at-50-billion/"
+    }
+   },
+   {
+    "id": "n6",
+    "category": "Corporate governance",
+    "title": "Nvidia delays its 10-Q filing over internal control weaknesses",
+    "summary": "Nvidia missed Friday's deadline to file its quarterly 10-Q with the SEC. The company said it had identified material weaknesses in its internal control over financial reporting. Bloomberg reports the weaknesses relate to senior management disclosing conflicts of interest and setting the right tone at the top. The National adds that certain shipments of controlled products in Taiwan are also being re-evaluated for compliance.",
+    "why": "It illustrates internal control, corporate governance and auditing, and how an investigation into a CEO can spread into financial reporting.",
+    "source": {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/future/technology/2026/12/04/nvidia-misses-10q-deadline-sec/"
+    }
+   },
+   {
+    "id": "n7",
+    "category": "Commodities",
+    "title": "Oil falls on US job losses and rising stockpiles: Brent at $91.63",
+    "summary": "On Friday Brent futures fell $1.31, or 1.4%, to settle at $91.63, and US WTI fell $1.21 to $83.15. EnergyNow reports that weak US employment data, rising crude inventories and expectations of a supply surplus in 2027 pushed prices down. Brent's previous settlement was $92.94.",
+    "why": "Shows how demand and supply set prices, and why oil matters for the inflation of import-dependent countries like India.",
+    "source": {
+     "name": "EnergyNow",
+     "url": "https://energynow.com/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/"
+    }
+   },
+   {
+    "id": "n8",
+    "category": "M&A",
+    "title": "Tesla-SpaceX merger: 'We have not yet reached agreement,' says Tesla's chair",
+    "summary": "At Tesla's annual meeting on 3 December, board chair Robyn Denholm said: 'While we are making progress, we have not yet reached agreement, and we cannot guarantee that we will.' Tesla and SpaceX have each formed a special committee. Any deal would need shareholder approval at both companies. People close to the talks told CNBC the companies were aiming to announce a deal by Christmas.",
+    "why": "Shows the steps in a merger: special committees, shareholder approval and regulatory clearance, a core corporate finance process.",
+    "source": {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/"
+    }
+   }
+  ],
+  "market": {
+   "asOf": "Close of Friday, 4 December 2026",
+   "items": [
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": "7,297.07",
+     "change": "-1.5%",
+     "dir": "down"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": "50,760.79",
+     "change": "-0.8%",
+     "dir": "down"
+    },
+    {
+     "name": "Nasdaq",
+     "region": "US",
+     "value": "24,186.78",
+     "change": "-2.4%",
+     "dir": "down"
+    },
+    {
+     "name": "Sensex",
+     "region": "India",
+     "value": "83,796.94",
+     "change": "+0.52%",
+     "dir": "up"
+    },
+    {
+     "name": "Nifty 50",
+     "region": "India",
+     "value": "25,698.90",
+     "change": "+0.20%",
+     "dir": "up"
+    },
+    {
+     "name": "Brent Crude",
+     "region": "$ per barrel",
+     "value": "91.63",
+     "change": "-1.4%",
+     "dir": "down"
+    },
+    {
+     "name": "Gold",
+     "region": "$ per ounce",
+     "value": "3,793",
+     "change": "+1.6%",
+     "dir": "up"
+    },
+    {
+     "name": "USD/INR",
+     "region": "India",
+     "value": "92.97",
+     "change": "",
+     "dir": "flat"
+    }
+   ]
+  },
+  "term": {
+   "term": "Material Weakness",
+   "bangla": "A serious flaw in internal control over financial reporting",
+   "definition": "A serious weakness in a company's internal control over financial reporting, so that a material error in its annual or quarterly statements might not be prevented or caught in time. It does not prove an error happened, but it says the risk of one is high, which lowers investor and regulator confidence.",
+   "example": "On Friday Nvidia said it had identified material weaknesses in its internal control over financial reporting and could not file its 10-Q on time. Bloomberg reports the weaknesses relate to senior management's disclosure of conflicts of interest and 'tone at the top'.",
+   "formula": "",
+   "tip": "In an exam or interview say: a material weakness does not mean an error occurred; it means the system for catching errors is weak. Remember the Nvidia 10-Q delay."
+  },
+  "gd": {
+   "topic": "AI stocks slump: is the AI boom a bubble?",
+   "context": "On a report that OpenAI's annualized revenue has stalled near $50 billion, the Nasdaq fell 2.4% and Nvidia 7.8% on Friday; the same day Nvidia delayed its 10-Q filing.",
+   "for": [
+    "If many AI infrastructure firms depend on one big customer's spending, a stall in that customer's growth quickly puts their valuations under pressure.",
+    "When share prices rest on very high expectations of future earnings, a single negative report can cause a big fall, a possible sign of a bubble.",
+    "Nvidia's governance problem and delayed filing show that risk management can be neglected during a boom."
+   ],
+   "against": [
+    "Nvidia's revenue rose 103% last quarter, so there is real demand and income, not just expectations.",
+    "One day's fall or a single report about OpenAI's revenue cannot prove the whole sector is a bubble; it could be a normal correction.",
+    "AI technology is still spreading across industries, so long-term demand does not depend on one company."
+   ]
+  },
+  "blog": {
+   "title": "What happens to your EMI and a company's costs when the RBI raises the repo rate? A simple guide to monetary policy transmission",
+   "topic": "Monetary policy transmission",
+   "readMin": 4,
+   "body": [
+    "On Friday the RBI raised the repo rate by 50 basis points to 6%. The market had expected 25 bps. It can sound like a topic only for bankers and economists. But it reaches your education-loan instalment, a company's borrowing cost and the stock market. Let's understand it from scratch.",
+    "## What is the repo rate",
+    "The repo rate is the interest rate at which the RBI lends money to banks for the short term. Banks borrow by pledging government securities. It is the economy's 'master price', the policy rate. By changing it, the RBI tries to control the money supply and the cost of credit, aiming to balance inflation and growth.",
+    "## Why raising the rate lowers inflation",
+    "Suppose price pressure is high. When the RBI raises the repo rate, banks' borrowing costs rise, and banks pass that on to borrowers. When loans get expensive, people spend less on cars, homes and consumer goods, and companies hold back new investment. When demand falls, pressure on prices eases. This is called tightening. That is what the RBI is doing: it raised rates by 25 bps in October and 50 bps now, taking the rate from 5.50% to 6%, and it kept a calibrated tightening stance.",
+    "## Transmission: how the decision reaches you",
+    "Monetary policy transmission means a change in the policy rate working its way step by step into the real economy. First a bank's funding cost changes. Then interest on floating-rate loans (such as repo-linked home loans) rises. From there it affects instalments, companies' cost of capital, share valuations and the currency. The steps do not all work at once or at the same speed, so the full effect takes several months.",
+    "## A hypothetical calculation",
+    "Say you have a 20 lakh rupee floating-rate loan for 20 years at 9%. The monthly EMI is about ₹17,995. If the rate rises by half a percentage point to 9.5%, the EMI becomes about ₹18,643, around ₹648 more a month, or about ₹7,800 a year. (This is an illustrative example only; real bank rates will differ.) For many borrowers that is enough reason to cut spending, and many such decisions together reduce overall demand.",
+    "## Link to today's news",
+    "Today's market showed three reactions. First, the Sensex rose 0.52% with bank indices ahead, because higher rates can improve banks' earning opportunities. Second, the rupee closed almost unchanged at 92.97 per dollar because the dollar index rose to 105.23. So it is not only domestic rates but also global dollar strength that moves the rupee. Third, the market had expected 25 bps, so the bigger move was a surprise. For a central bank, expectation management is itself a tool.",
+    "## The company's view",
+    "For a manager, higher rates mean a higher cost of debt, so WACC rises and the NPV of new projects falls. A heavily borrowed company's interest coverage ratio weakens. So loan tenor, fixed versus floating rates and cash-flow forecasts need a fresh look. On the other hand, companies with surplus cash earn more interest and gain a little.",
+    "## Common misconceptions",
+    "Many people think that when the repo rate rises, the interest on every loan rises at once. In reality only floating-rate loans reprice quickly; fixed-rate loans usually stay the same during their term. Another misconception is that raising rates always lowers inflation. When prices rise from a supply-side shock such as oil, higher rates alone cannot fully handle it, and fiscal policy and supply measures also matter. Raising rates has costs too: growth can slow and job opportunities can shrink. So a central bank must always balance inflation and growth carefully, which is why it often uses the phrase data-dependent.",
+    "## A practical lesson for BBA students",
+    "Next time you see a central bank decision, ask four questions. How much did the rate change, what did the market expect, what is the stance, and is there any hint about the next move? Then think about who bears higher costs and who benefits. In an interview, explaining the steps of transmission instead of just saying 'rates went up' will set your answer apart. In case studies and projects, get used to showing interest-rate sensitivity: what happens if the rate rises by 0.5%?"
+   ],
+   "takeaways": [
+    "A higher repo rate makes loans costlier, cuts demand and can ease inflation; that is the logic of tightening.",
+    "Transmission works in steps: bank costs, loan rates, EMIs, company WACC, shares and the currency.",
+    "Analyse a decision against market expectations and the stance; 50 bps when 25 bps was expected is the surprise."
+   ]
+  },
+  "quiz": [
+   {
+    "q": "What did the RBI set the repo rate at on Friday?",
+    "options": [
+     "5.75%",
+     "5.50%",
+     "6.25%",
+     "6%"
+    ],
+    "answer": 3,
+    "explain": "The RBI raised the repo rate by 50 bps from 5.50% to 6%."
+   },
+   {
+    "q": "What was the change in US nonfarm payrolls in November?",
+    "options": [
+     "Down 6,000",
+     "Up 86,000",
+     "Up 6,000",
+     "Down 78,000"
+    ],
+    "answer": 0,
+    "explain": "The BLS said payrolls fell by a seasonally adjusted 6,000; the expectation was a gain of about 86,000."
+   },
+   {
+    "q": "What does 'material weakness' mean?",
+    "options": [
+     "A fall in a company's profit",
+     "A fall in the share price",
+     "A serious internal control flaw that raises the risk of a material error going uncaught in financial statements",
+     "A rise in a company's debt"
+    ],
+    "answer": 2,
+    "explain": "A material weakness is a flaw in internal control over financial reporting such that a material error might not be caught in time."
+   },
+   {
+    "q": "Why was the rupee almost unchanged despite the RBI's 50 bps hike?",
+    "options": [
+     "A strong dollar (dollar index 105.23) kept pressure on it",
+     "The RBI cut rates",
+     "Oil prices fell sharply",
+     "The Sensex fell"
+    ],
+    "answer": 0,
+    "explain": "According to Business Recorder, the dollar index rising to 105.23 and importers' dollar demand kept pressure on the rupee."
+   },
+   {
+    "q": "Which news made Nvidia fall 7.8% on Friday?",
+    "options": [
+     "Tesla's merger announcement",
+     "A report that OpenAI's annualized revenue had stalled near $50 billion",
+     "The RBI rate hike",
+     "A rise in oil prices"
+    ],
+    "answer": 1,
+    "explain": "The WSJ reported OpenAI's annualized revenue is roughly flat at about $50 billion since September, triggering the AI stock sell-off."
+   }
+  ],
+  "caseStudy": {
+   "week": "2026-W49",
+   "weekLabel": "30 November – 6 December 2026",
+   "company": "Zerodha",
+   "title": "Zerodha: India's largest broker built on a low-cost model",
+   "concept": "Low-cost strategy and disruptive pricing",
+   "intro": "Founded in 2010 by Nithin Kamath and Nikhil Kamath, Zerodha overturned the high-commission model of Indian stock broking. Growing without outside venture capital, it is now among the country's leading brokers by customers.",
+   "sections": [
+    {
+     "h": "What it did",
+     "p": "Instead of percentage-based commissions, Zerodha introduced flat fees: no brokerage on equity delivery trades, and a cap of ₹20 per order for intraday and F&O. A simple app (Kite) and educational content (Varsity) drew in new investors."
+    },
+    {
+     "h": "The result",
+     "p": "Low cost and a simple experience grew its customer base quickly, placing it among India's brokers with the most active clients. Rivals were forced to rework their own pricing."
+    },
+    {
+     "h": "Why it worked",
+     "p": "It focused on technology to cut costs, relied on word of mouth and content rather than expensive advertising, and served a huge customer base with a small team. Low prices and scale reinforced each other (economies of scale)."
+    },
+    {
+     "h": "Risks and criticism",
+     "p": "Revenue depends heavily on trading volume, so a market slump or regulatory change (such as tighter F&O rules) can hurt. If rivals cut prices, a low-fee advantage is hard to hold. Easy trading also raises questions about risky behaviour by beginners."
+    }
+   ],
+   "lesson": "A low-price strategy lasts only when the cost structure is truly low, not just the price tag. Scale, technology and customer trust must work together.",
+   "question": "If you were a Zerodha competitor, what would you differentiate on besides cutting prices?"
+  }
+ }
+}

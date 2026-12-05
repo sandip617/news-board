@@ -1,6 +1,23 @@
 {
  "terms": [
   {
+   "date": "2026-12-05",
+   "term": "Material Weakness",
+   "bangla": "ম্যাটেরিয়াল উইকনেস (আর্থিক প্রতিবেদনের অভ্যন্তরীণ নিয়ন্ত্রণে গুরুতর দুর্বলতা)",
+   "definition": "কোম্পানির financial reporting-এর internal control-এ এমন গুরুতর দুর্বলতা, যার ফলে বার্ষিক বা ত্রৈমাসিক আর্থিক বিবরণীর বড় ভুল সময়মতো ধরা বা আটকানো নাও যেতে পারে। এটি নিজে ভুল প্রমাণ করে না, কিন্তু ভুলের ঝুঁকি যে বেশি, তা জানায়। তাই বিনিয়োগকারী ও নিয়ন্ত্রকের আস্থা কমে।",
+   "example": "Nvidia শুক্রবার জানিয়েছে, financial reporting-এর internal control-এ material weakness চিহ্নিত হওয়ায় তারা সময়মতো 10-Q জমা দিতে পারেনি। দুর্বলতাগুলো সিনিয়র ম্যানেজমেন্টের স্বার্থের সংঘাত প্রকাশ আর 'tone at the top'-এর সঙ্গে জড়িত বলে Bloomberg জানিয়েছে।",
+   "formula": "",
+   "tip": "পরীক্ষা বা ইন্টারভিউতে বলো: material weakness মানে ভুল ঘটেছে তা নয়, ভুল ধরার ব্যবস্থাটাই দুর্বল; Nvidia-র 10-Q দেরিটা মনে রেখো।",
+   "en": {
+    "term": "Material Weakness",
+    "bangla": "A serious flaw in internal control over financial reporting",
+    "definition": "A serious weakness in a company's internal control over financial reporting, so that a material error in its annual or quarterly statements might not be prevented or caught in time. It does not prove an error happened, but it says the risk of one is high, which lowers investor and regulator confidence.",
+    "example": "On Friday Nvidia said it had identified material weaknesses in its internal control over financial reporting and could not file its 10-Q on time. Bloomberg reports the weaknesses relate to senior management's disclosure of conflicts of interest and 'tone at the top'.",
+    "formula": "",
+    "tip": "In an exam or interview say: a material weakness does not mean an error occurred; it means the system for catching errors is weak. Remember the Nvidia 10-Q delay."
+   }
+  },
+  {
    "date": "2026-12-04",
    "term": "Remaining Performance Obligation (RPO)",
    "bangla": "আরপিও (চুক্তি হয়ে গেছে কিন্তু এখনও আয় হিসেবে ধরা হয়নি এমন রাজস্ব)",
