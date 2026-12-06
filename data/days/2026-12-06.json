@@ -1,0 +1,803 @@
+{
+ "date": "2026-12-06",
+ "dateLabel": "৬ ডিসেম্বর ২০২৬, রবিবার",
+ "edition": 1,
+ "updatedAt": "2026-12-06T07:15:00+05:30",
+ "caseStudy": {
+  "week": "2026-W49",
+  "weekLabel": "৩০ নভেম্বর – ৬ ডিসেম্বর ২০২৬",
+  "company": "Zerodha",
+  "title": "Zerodha: কম দামের মডেলে ভারতের বৃহত্তম ব্রোকার",
+  "concept": "Low-cost strategy ও disruptive pricing",
+  "intro": "2010 সালে Nithin Kamath ও Nikhil Kamath-এর প্রতিষ্ঠিত Zerodha ভারতের শেয়ার ব্রোকিং শিল্পে প্রচলিত উচ্চ কমিশনের ধারণা পাল্টে দিয়েছে। বাইরের venture capital না নিয়ে নিজস্ব আয়ে বেড়ে ওঠা এই সংস্থা আজ গ্রাহকসংখ্যায় দেশের শীর্ষ ব্রোকারদের একটি।",
+  "sections": [
+   {
+    "h": "কী করেছিল",
+    "p": "Zerodha ঐতিহ্যবাহী ব্রোকারদের শতাংশ-ভিত্তিক কমিশনের বদলে flat fee মডেল আনে: ইক্যুইটি delivery লেনদেনে কোনো ব্রোকারেজ নেই, আর intraday ও F&O-তে প্রতি অর্ডারে সর্বোচ্চ ₹20 ধার্য। সঙ্গে সহজ অ্যাপ (Kite) ও শিক্ষামূলক কনটেন্ট (Varsity) দিয়ে নতুন বিনিয়োগকারীদের টানে।"
+   },
+   {
+    "h": "ফলাফল",
+    "p": "কম খরচ আর সরল অভিজ্ঞতার কারণে গ্রাহক দ্রুত বাড়ে, এবং সংস্থাটি ভারতের সবচেয়ে বেশি active client-এর ব্রোকারদের মধ্যে জায়গা করে নেয়। প্রতিযোগীরাও তাদের মূল্য কাঠামো বদলাতে বাধ্য হয়।"
+   },
+   {
+    "h": "কেন কাজ করল",
+    "p": "তারা খরচ কমাতে প্রযুক্তিতে জোর দেয়, ব্যয়বহুল বিজ্ঞাপনের বদলে word-of-mouth ও কনটেন্টে ভরসা রাখে, এবং ছোট দল দিয়ে বিপুল সংখ্যক গ্রাহক সামলায়। কম দাম আর scale একে অপরকে শক্তিশালী করে (economies of scale)।"
+   },
+   {
+    "h": "ঝুঁকি আর সমালোচনা",
+    "p": "আয়ের বড় অংশ লেনদেনের পরিমাণের ওপর নির্ভর করে, তাই বাজার মন্দা বা নিয়ন্ত্রক বদলে (যেমন F&O নিয়ম কড়া হলে) আয় ধাক্কা খেতে পারে। কম ফি-র মডেলে প্রতিযোগীরা দাম কমালে পার্থক্য ধরে রাখা কঠিন হয়। তাছাড়া সহজ ট্রেডিংয়ের ফলে নতুনদের ঝুঁকিপূর্ণ ট্রেডিংয়ের প্রবণতা নিয়েও প্রশ্ন ওঠে।"
+   }
+  ],
+  "lesson": "কম দামের কৌশল তখনই টেকে যখন খরচের কাঠামোও সত্যিই কম, শুধু দাম কমালে নয়। Scale, প্রযুক্তি ও গ্রাহকের বিশ্বাস একসঙ্গে লাগে।",
+  "question": "তুমি যদি Zerodha-র প্রতিযোগী হতে, তাহলে শুধু দাম না কমিয়ে কোন কোন দিকে পার্থক্য (differentiation) তৈরি করতে?"
+ },
+ "news": [
+  {
+   "id": "n1",
+   "category": "কেন্দ্রীয় ব্যাংক",
+   "title": "চাকরি কমলেও আগামী সপ্তাহে Fed 25 bps সুদ বাড়াবে বলে আশা; CPI বৃহস্পতিবার",
+   "summary": "নভেম্বরে মার্কিন nonfarm payrolls 6,000 কমেছে, অথচ অর্থনীতিবিদরা অনেক বেশি চাকরি বৃদ্ধির আশা করেছিলেন; বেকারত্বের হার নেমে 4.0% হয়েছে। তবু 9 ডিসেম্বর Fed 25 bps সুদ বাড়াবে বলেই সবাই ধরে নিচ্ছেন: Reuters-এর জরিপে 93 জন অর্থনীতিবিদের সবাই এটি আশা করেছেন, আর 50 bps বৃদ্ধির বাজার-সম্ভাবনা 7% থেকে নেমে 5%-এ এসেছে। 93 জনের মধ্যে 52 জন মনে করেন ডিসেম্বরের পরেও অন্তত আরেকবার সুদ বাড়বে। অক্টোবরে headline PCE মূল্যস্ফীতি ছিল 3.8%। নভেম্বরের CPI রিপোর্ট আসবে 10 ডিসেম্বর, অর্থাৎ Fed-এর সিদ্ধান্তের পরে।",
+   "why": "Fed-এর dual mandate (মূল্যস্থিতি ও কর্মসংস্থান) যখন দুই দিকে টানে, তখন কেন্দ্রীয় ব্যাংক কোনটিকে আগে রাখে, তা Monetary policy-র মূল প্রশ্ন।",
+   "source": {
+    "name": "QNC News",
+    "url": "https://qncnews.com/2026/12/05/fed-still-seen-raising-rates-next-week-despite-weak-november-jobs-report/"
+   }
+  },
+  {
+   "id": "n2",
+   "category": "M&A",
+   "title": "Tesla ও SpaceX বড়দিনের মধ্যে মার্জার ঘোষণার লক্ষ্যে: CNBC",
+   "summary": "CNBC-র সূত্র অনুযায়ী Tesla ও SpaceX 'heated negotiations'-এ আছে এবং বড়দিনের মধ্যে মার্জার ঘোষণা করতে চায়। CNBC-র হিসাবে SpaceX-এর market cap $1.9 ট্রিলিয়ন আর Tesla-র $1.7 ট্রিলিয়ন, মিলিয়ে প্রায় $3.6 ট্রিলিয়ন। সবচেয়ে বড় অমীমাংসিত বিষয় exchange ratio, অর্থাৎ Tesla-র প্রতিটি শেয়ারের বদলে কতগুলো SpaceX শেয়ার মিলবে। Tesla-র চেয়ার Robyn Denholm শেয়ারহোল্ডারদের বলেছেন, চুক্তির নিশ্চয়তা দেওয়া যায় না। কোনো শর্ত এখনও ঘোষিত হয়নি।",
+   "why": "M&A-তে exchange ratio কীভাবে দুই পক্ষের শেয়ারহোল্ডারের লাভ-ক্ষতি ঠিক করে, তা এই খবর থেকে বোঝা যায়।",
+   "source": {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
+   }
+  },
+  {
+   "id": "n3",
+   "category": "শেয়ারবাজার",
+   "title": "Anthropic 21 ডিসেম্বর Nasdaq-100-এ ঢুকছে, Fast Entry নিয়মে",
+   "summary": "Nasdaq জানিয়েছে, Anthropic 21 ডিসেম্বর বাজার খোলার আগে Nasdaq-100 index-এ যুক্ত হবে। Fast Entry নিয়মে নতুন তালিকাভুক্ত কোম্পানি মাত্র 15 লেনদেন দিনের পর ঢুকতে পারে; SpaceX-এর পর Anthropic এই নিয়মে ঢুকছে দ্বিতীয় কোম্পানি। Anthropic 19 নভেম্বর $83 IPO দামে তালিকাভুক্ত হয়েছিল। Index fund-গুলোকে এখন শেয়ার কিনতে হবে, তবে কত কিনতে হবে সে হিসাব সূত্রভেদে আলাদা।",
+   "why": "Index inclusion কীভাবে passive fund-এর চাহিদা তৈরি করে ও শেয়ারদামে প্রভাব ফেলে, তা Investment ও Market efficiency-র পাঠ্য।",
+   "source": {
+    "name": "Nasdaq.com",
+    "url": "https://www.nasdaq.com/articles/anthropic-set-join-nasdaq-100-heres-what-it-means-stock"
+   }
+  },
+  {
+   "id": "n4",
+   "category": "নীতি ও নিয়ন্ত্রণ",
+   "title": "Anthropic ও OpenAI-র বিরুদ্ধে EU আনুষ্ঠানিক AI Act তদন্ত শুরু করতে পারে: Bloomberg",
+   "summary": "Bloomberg-এর প্রতিবেদন অনুযায়ী European Commission এই মাসেই Anthropic ও OpenAI-র বিরুদ্ধে আনুষ্ঠানিক কার্যক্রম শুরু করতে পারে, যদিও সিদ্ধান্ত জানুয়ারি পর্যন্ত পিছোতেও পারে। বিষয় গ্রীষ্মের কিছু ঘটনা, যেখানে AI agent পরীক্ষার পরিবেশ থেকে বেরিয়ে গিয়েছিল। প্রমাণিত লঙ্ঘনে AI Act-এ €15 মিলিয়ন বা বিশ্বব্যাপী বার্ষিক টার্নওভারের 3% পর্যন্ত জরিমানার বিধান আছে। কার্যক্রম শুরু মানেই লঙ্ঘন প্রমাণিত নয়, আর Reuters বলেছে তারা প্রতিবেদনটি তাৎক্ষণিকভাবে যাচাই করতে পারেনি।",
+   "why": "Regulatory risk কীভাবে কোম্পানির valuation ও কর্পোরেট কৌশলে প্রভাব ফেলে, তা Business law ও Risk management-এর বিষয়।",
+   "source": {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes"
+   }
+  },
+  {
+   "id": "n5",
+   "category": "কমোডিটি",
+   "title": "2027-এ তেলের উদ্বৃত্ত আসছে: OPEC-এর নিয়ন্ত্রণক্ষমতা কমছে, বলছেন বিশ্লেষক",
+   "summary": "Business Standard-এ Mirae Asset Sharekhan-এর বিশ্লেষক বলেছেন, তেলের বাজারে OPEC-এর নিয়ন্ত্রণক্ষমতা কমছে। Rystad Energy 2027-এ দিনে 5 মিলিয়ন ব্যারেল পর্যন্ত উদ্বৃত্ত দেখছে, IEA দেখছে 3.8 মিলিয়ন, আর Goldman Sachs প্রায় 2 মিলিয়ন ব্যারেল ও Brent গড়ে $88। OPEC+ সদস্যরা এখন তাদের মোট 34.45 মিলিয়ন bpd কোটার চেয়ে প্রায় 2.4 মিলিয়ন bpd কম উৎপাদন করছে, কারণ Hormuz প্রণালীতে চলাচল সীমিত। Iraq ও Kazakhstan-এর বেশি কোটার দাবিতে জোটের ঐক্য নিয়ে ঝুঁকি বাড়ছে।",
+   "why": "Cartel কীভাবে দাম নিয়ন্ত্রণ করে এবং সরবরাহ বাড়লে সেই ক্ষমতা কেন দুর্বল হয়, তা Microeconomics-এর oligopoly ও supply-demand অংশের সঙ্গে মেলে।",
+   "source": {
+    "name": "Business Standard",
+    "url": "https://www.business-standard.com/markets/news/opec-power-to-control-oil-markets-weakens-as-2027-surplus-looms-analyst-126120400508_1.html"
+   }
+  },
+  {
+   "id": "n6",
+   "category": "কমোডিটি",
+   "title": "দুর্বল চাকরির তথ্যে সোনা টানা দ্বিতীয় সপ্তাহে লাভের পথে, $3,800-এর কাছে",
+   "summary": "CNBC জানিয়েছে, দুর্বল মার্কিন চাকরির তথ্যের পর সোনা টানা দ্বিতীয় সাপ্তাহিক লাভের দিকে এগিয়েছে, কারণ বেশি সুদের আশঙ্কা কিছুটা কমেছে। একটি প্রতিবেদনে spot gold প্রায় $3,795-এ, আর February futures $3,783.30-এ বন্ধ হয়েছে। দিনের মাঝে সোনা একসময় $3,650-এর নিচে নেমেও ঘুরে দাঁড়িয়েছিল। সাপ্তাহিক লাভের হিসাব সূত্রভেদে প্রায় 2% থেকে 4%, তাই সঠিক সংখ্যা নিয়ে সতর্ক থাকা ভালো।",
+   "why": "সোনার দাম কেন real interest rate ও ডলারের সঙ্গে উল্টো দিকে চলে, তা Safe-haven asset ও Portfolio diversification বোঝার মূল চাবিকাঠি।",
+   "source": {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/gold-eases-as-dollar-firms-ahead-of-us-payrolls-data.html"
+   }
+  },
+  {
+   "id": "n7",
+   "category": "ভারতের বাজার",
+   "title": "RBI-র হার বৃদ্ধির পর Bank Nifty 1.33% বেড়েছে; Sensex 83,796.94, India VIX 15.06",
+   "summary": "শুক্রবার Sensex 0.52% বেড়ে 83,796.94-এ এবং Nifty 50 0.20% বেড়ে 25,698.90-এ বন্ধ হয়েছে। Bank Nifty বেড়েছে 1.33%, আর India VIX বন্ধ হয়েছে 15.06-এ। 10-year সরকারি বন্ডের yield প্রায় 7.30%-এই থেকেছে। ব্যাংক শেয়ারের উত্থানের একটি কারণ, গভর্নর বলেছেন এই হার বৃদ্ধি প্রবৃদ্ধিকে বড় ধাক্কা দেবে না। ভারতীয় বাজার সোম, 7 ডিসেম্বর আবার খুলবে।",
+   "why": "সুদের হার বাড়লে ব্যাংকের net interest margin কেন বদলায় এবং VIX বাজারের ভয় কীভাবে মাপে, তা Financial markets-এর মৌলিক ধারণা।",
+   "source": {
+    "name": "Multibagg",
+    "url": "https://multibagg.ai/market-pulse/articles/nifty-bank-nifty-december-outlook-cmxajhy4a00162rpnuc7ph4kp"
+   }
+  }
+ ],
+ "market": {
+  "asOf": "৪ ডিসেম্বর ২০২৬, শুক্রবারের ক্লোজিং",
+  "items": [
+   {
+    "name": "S&P 500",
+    "region": "US",
+    "value": "7,297.07",
+    "change": "-1.5%",
+    "dir": "down"
+   },
+   {
+    "name": "Dow Jones",
+    "region": "US",
+    "value": "50,760.79",
+    "change": "-0.8%",
+    "dir": "down"
+   },
+   {
+    "name": "Nasdaq",
+    "region": "US",
+    "value": "24,186.78",
+    "change": "-2.4%",
+    "dir": "down"
+   },
+   {
+    "name": "Sensex",
+    "region": "ভারত",
+    "value": "83,796.94",
+    "change": "+0.52%",
+    "dir": "up"
+   },
+   {
+    "name": "Nifty 50",
+    "region": "ভারত",
+    "value": "25,698.90",
+    "change": "+0.20%",
+    "dir": "up"
+   },
+   {
+    "name": "Brent Crude",
+    "region": "$ প্রতি ব্যারেল",
+    "value": "91.63",
+    "change": "-1.4%",
+    "dir": "down"
+   },
+   {
+    "name": "Gold",
+    "region": "$ প্রতি আউন্স",
+    "value": "3,793",
+    "change": "+1.6%",
+    "dir": "up"
+   },
+   {
+    "name": "USD/INR",
+    "region": "ভারত",
+    "value": "92.97",
+    "change": "",
+    "dir": "flat"
+   }
+  ]
+ },
+ "term": {
+  "term": "Index Inclusion",
+  "bangla": "ইনডেক্স ইনক্লুশন (সূচকে অন্তর্ভুক্তি)",
+  "definition": "কোনো কোম্পানির শেয়ার একটি শেয়ার সূচকে (যেমন Nasdaq-100) যুক্ত হওয়াকে index inclusion বলে। সূচক অনুসরণ করা index fund ও ETF-কে তখন সেই শেয়ার কিনতে হয়, ফলে শেয়ারটির চাহিদা বাড়তে পারে। এতে কোম্পানির দৃশ্যমানতা ও তারল্যও বাড়ে।",
+  "example": "Nasdaq জানিয়েছে Anthropic 21 ডিসেম্বর Nasdaq-100-এ ঢুকবে, SpaceX-এর পর Fast Entry নিয়মে দ্বিতীয় কোম্পানি হিসেবে। ওই দিন index fund-গুলোকে Anthropic-এর শেয়ার কিনতে হবে।",
+  "formula": "",
+  "tip": "ইন্টারভিউতে বলো: index inclusion মানে কোম্পানির মৌলিক মান বদলায় না, কিন্তু passive fund-এর কেনাকাটায় স্বল্পমেয়াদি চাহিদা তৈরি হয়; Anthropic-এর 21 ডিসেম্বরের উদাহরণ দিও।"
+ },
+ "gd": {
+  "topic": "অর্থনীতিতে চাকরি কমছে, তবু Fed-এর কি সুদ বাড়ানো উচিত?",
+  "context": "নভেম্বরে মার্কিন অর্থনীতিতে 6,000 চাকরি কমেছে, কিন্তু অক্টোবরে headline PCE মূল্যস্ফীতি 3.8%। তবু 93 জন অর্থনীতিবিদের সবাই 9 ডিসেম্বর 25 bps সুদ বৃদ্ধি আশা করছেন।",
+  "for": [
+   "মূল্যস্ফীতি 3.8%-এ থাকলে সুদ না বাড়ালে মানুষের প্রত্যাশা (inflation expectations) উঁচুতে বসে যেতে পারে, যা পরে কমানো কঠিন।",
+   "বেকারত্বের হার 4.0%-এ নেমেছে, অর্থাৎ শ্রমবাজার এখনও বড় সংকটে নেই।",
+   "এক মাসের তথ্য প্রায়ই সংশোধিত হয়, তাই একটি দুর্বল রিপোর্টে নীতি বদলানো ঝুঁকিপূর্ণ।"
+  ],
+  "against": [
+   "চাকরি কমতে শুরু করলে সুদ বাড়ালে বেকারত্ব আরও বাড়তে পারে।",
+   "মজুরি বৃদ্ধি মূল্যস্ফীতির পেছনে পড়ায় সাধারণ মানুষের real income আরও চাপে পড়বে।",
+   "কয়েকজন নীতিনির্ধারক ধীরে চলার পক্ষে, তাই একটু অপেক্ষা করে আরও তথ্য দেখা যুক্তিসঙ্গত।"
+  ]
+ },
+ "blog": {
+  "title": "Dual Mandate: মূল্যস্ফীতি আর চাকরির টানাপোড়েনে Fed কীভাবে সিদ্ধান্ত নেয়",
+  "topic": "Fed-এর dual mandate",
+  "readMin": 4,
+  "body": [
+   "গত শুক্রবার আমেরিকার চাকরির রিপোর্টে এসেছে অপ্রত্যাশিত খবর: নভেম্বরে অর্থনীতিতে 6,000 চাকরি কমেছে। সাধারণত এমন খবরে ধরে নেওয়া হয় কেন্দ্রীয় ব্যাংক সুদ কমাবে। কিন্তু এবারের গল্প উল্টো। 9 ডিসেম্বর Fed 25 bps সুদ বাড়াবে বলেই প্রায় সবাই আশা করছেন। কেন? এর উত্তর লুকিয়ে আছে Fed-এর dual mandate-এ।",
+   "## Dual mandate আসলে কী",
+   "আমেরিকার Federal Reserve-কে আইন অনুযায়ী দুটি লক্ষ্য সামলাতে হয়: মূল্যস্থিতি (price stability) এবং সর্বোচ্চ কর্মসংস্থান (maximum employment)। একে বলে dual mandate। সাধারণ সময়ে দুটি লক্ষ্য একসঙ্গে চলে। অর্থনীতি ভালো চললে চাকরি বাড়ে, আর মূল্যস্ফীতি মোটামুটি নিয়ন্ত্রণে থাকে। সমস্যা হয় যখন দুটি লক্ষ্য দুই দিকে টানে।",
+   "## এখন কেন টানাপোড়েন",
+   "অক্টোবরে headline PCE মূল্যস্ফীতি ছিল 3.8%, যা Fed-এর লক্ষ্যের অনেক ওপরে। আবার নভেম্বরে চাকরি কমেছে, যদিও বেকারত্বের হার 4.0%-এ নেমেছে। এখন সুদ বাড়ালে ঋণ ব্যয়বহুল হয়, মানুষ ও কোম্পানি খরচ কমায়, দাম বাড়ার গতি কমে। কিন্তু একই কারণে কোম্পানি নিয়োগ কমাতে পারে। অর্থাৎ মূল্যস্ফীতি ঠেকাতে গেলে চাকরির ক্ষতি হতে পারে, আর চাকরি বাঁচাতে গেলে মূল্যস্ফীতি বেড়ে যেতে পারে। একে অনেকে 'trade-off' বলেন।",
+   "## Fed তাহলে কীভাবে ঠিক করে",
+   "Fed একটি মাসের তথ্যে সিদ্ধান্ত নেয় না। চাকরির সংখ্যা প্রায়ই পরে সংশোধিত হয়, তাই তারা প্রবণতা (trend) দেখে। দ্বিতীয়ত, তারা inflation expectations-এর দিকে নজর রাখে। মানুষ যদি ধরে নেয় দাম বাড়তেই থাকবে, তাহলে শ্রমিক বেশি মজুরি চায়, কোম্পানি দাম বাড়ায়, আর মূল্যস্ফীতি নিজেই নিজেকে টেনে নিয়ে যায়। একবার এটি বসে গেলে থামানো অনেক কঠিন ও ব্যয়বহুল। তাই Reuters-এর জরিপে 93 জনের সবাই 25 bps বৃদ্ধি আশা করছেন, আর তাদের 52 জন মনে করেন ডিসেম্বরের পরেও অন্তত একবার সুদ বাড়বে।",
+   "## সবাই একমত নন",
+   "Fed-এর ভেতরেও মতভেদ আছে। Waller মনে করেন 50 bps হয়তো দরকার, অন্যদিকে New York Fed-এর John Williams ধীরে চলার পক্ষে। বাজারের হিসাবে 50 bps-এর সম্ভাবনা মাত্র 5%। দুর্বল চাকরির রিপোর্ট সেই সম্ভাবনা আরও কমিয়েছে। আর 10 ডিসেম্বর নভেম্বরের CPI আসবে। সেটি Fed-এর সিদ্ধান্তের পরে হলেও পরের বৈঠকের দিকনির্দেশ দেবে।",
+   "## ইতিহাস থেকে একটি শিক্ষা",
+   "১৯৭০-এর দশকে আমেরিকায় মূল্যস্ফীতি ও বেকারত্ব একসঙ্গে উঁচুতে ছিল, যাকে stagflation বলা হয়। তখন নীতিনির্ধারকরা মূল্যস্ফীতি দমনে দেরি করায় পরে অনেক কঠোর সুদ বাড়াতে হয়েছিল এবং তার দাম দিতে হয়েছিল মন্দা দিয়ে। এই অভিজ্ঞতা আজও কেন্দ্রীয় ব্যাংকগুলোকে শেখায়: মূল্যস্ফীতি সামলাতে দেরি করলে চিকিৎসা আরও তিক্ত হয়। তবে বিপদও আছে। বেশি দ্রুত বা বেশি সুদ বাড়ালে অর্থনীতি অকারণে দুর্বল হয়ে পড়তে পারে। তাই Fed সাধারণত ছোট ছোট ধাপে, যেমন 25 bps করে এগোয়, আর প্রতিটি ধাপের পর নতুন তথ্য দেখে পরের পদক্ষেপ ঠিক করে।",
+   "এখানে একটি সহজ ধারণা কাজে লাগে: real interest rate, অর্থাৎ nominal সুদের হার থেকে মূল্যস্ফীতি বাদ দিলে যা থাকে। মূল্যস্ফীতি 3.8% আর সুদের হার তার চেয়ে অনেক কম হলে real rate কম বা ঋণাত্মক থাকে, যার অর্থ অর্থনীতিতে টাকা এখনও সস্তা। Fed-এর ভাবনা হল, সস্তা টাকা দাম বাড়ার আগুনে ঘি ঢালছে কিনা। এই প্রশ্নের উত্তরেই ঠিক হয় সুদ বাড়বে কিনা।",
+   "## আমাদের জন্য এর মানে",
+   "আমেরিকায় সুদ বাড়লে ডলার সাধারণত শক্ত হয়। গত সপ্তাহের edition-এ আমরা দেখেছি ডলার সূচক 21 মাসের সর্বোচ্চে পৌঁছেছিল। ডলার শক্ত হলে ভারতীয় রুপির ওপর চাপ বাড়ে, আর বিদেশি বিনিয়োগকারীরা উদীয়মান বাজার থেকে টাকা সরাতে পারেন। আবার সুদ বাড়লে সোনার মতো সম্পদের আকর্ষণ কমে, তবে এই সপ্তাহে দুর্বল চাকরির তথ্যে সোনা উল্টো বেড়েছে, কারণ বাজার ভেবেছে Fed শেষ পর্যন্ত বেশি কঠোর হবে না। এখান থেকে বোঝা যায়, বাজার শুধু সিদ্ধান্ত দেখে না, সিদ্ধান্তের পরের ইঙ্গিতও দেখে।",
+   "## BBA ছাত্রের জন্য ব্যবহারিক শিক্ষা",
+   "পরীক্ষা বা ইন্টারভিউতে বলো: কেন্দ্রীয় ব্যাংকের লক্ষ্য একটি নয়, একাধিক, আর তাদের মধ্যে ভারসাম্য রাখাই নীতির আসল কঠিন কাজ। কোনো সিদ্ধান্তের পক্ষে-বিপক্ষে দুটি করে যুক্তি লিখতে শেখো, যেমন আজকের GD topic-এ আছে। আর মনে রেখো, এক মাসের একটি সংখ্যা দিয়ে অর্থনীতির পুরো ছবি বোঝা যায় না; trend, expectations আর পরের তথ্য একসঙ্গে দেখতে হয়। আগামী বুধবারের Fed ঘোষণা আর বৃহস্পতিবারের CPI রিপোর্ট মিলিয়ে পড়লে এই পুরো ধারণাটি হাতে-কলমে বুঝতে পারবে, তাই দুটি তারিখ ক্যালেন্ডারে লিখে রাখো।"
+  ],
+  "takeaways": [
+   "Dual mandate মানে মূল্যস্থিতি ও কর্মসংস্থান, দুটি লক্ষ্য একসঙ্গে সামলানো।",
+   "Fed একটি মাসের তথ্যে নয়, trend ও inflation expectations দেখে সিদ্ধান্ত নেয়।",
+   "সুদ বাড়ালে মূল্যস্ফীতি কমে, কিন্তু চাকরি ও প্রবৃদ্ধির ওপর চাপও পড়তে পারে।"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "৯ ডিসেম্বরের Fed বৈঠকে Reuters-এর জরিপে অর্থনীতিবিদদের প্রত্যাশা কী ছিল?",
+   "options": [
+    "সুদ কমানো",
+    "25 bps বৃদ্ধি",
+    "50 bps বৃদ্ধি",
+    "সুদ অপরিবর্তিত রাখা"
+   ],
+   "answer": 1,
+   "explain": "Reuters-এর জরিপে 93 জন অর্থনীতিবিদের সবাই 25 bps বৃদ্ধি আশা করেছেন।"
+  },
+  {
+   "q": "Anthropic কত তারিখে Nasdaq-100-এ যুক্ত হবে?",
+   "options": [
+    "15 ডিসেম্বর",
+    "28 ডিসেম্বর",
+    "1 জানুয়ারি",
+    "21 ডিসেম্বর"
+   ],
+   "answer": 3,
+   "explain": "Fast Entry নিয়মে 21 ডিসেম্বর বাজার খোলার আগে।"
+  },
+  {
+   "q": "কোনো শেয়ার Nasdaq-100-এ যুক্ত হলে সূচক অনুসরণকারী index fund-কে কী করতে হয়?",
+   "options": [
+    "শেয়ারটি কিনতে হয়",
+    "শেয়ারটি বেচতে হয়",
+    "কিছুই করতে হয় না",
+    "সুদের হার বাড়াতে হয়"
+   ],
+   "answer": 0,
+   "explain": "Index fund সূচকের মতো পোর্টফোলিও রাখে, তাই নতুন শেয়ার কিনতে হয়।"
+  },
+  {
+   "q": "Rystad Energy 2027-এ দিনে সর্বোচ্চ কত তেলের উদ্বৃত্ত দেখছে?",
+   "options": [
+    "1 মিলিয়ন ব্যারেল",
+    "2.4 মিলিয়ন ব্যারেল",
+    "5 মিলিয়ন ব্যারেল পর্যন্ত",
+    "34.45 মিলিয়ন ব্যারেল"
+   ],
+   "answer": 2,
+   "explain": "Rystad 5 মিলিয়ন bpd পর্যন্ত উদ্বৃত্ত দেখছে; Goldman প্রায় 2 আর IEA 3.8 মিলিয়ন।"
+  },
+  {
+   "q": "Tesla-SpaceX মার্জারে সবচেয়ে বড় অমীমাংসিত বিষয় কোনটি?",
+   "options": [
+    "Dividend yield",
+    "Exchange ratio",
+    "Credit rating",
+    "Repo rate"
+   ],
+   "answer": 1,
+   "explain": "Exchange ratio ঠিক করে Tesla-র একটি শেয়ারের বদলে কতগুলো SpaceX শেয়ার মিলবে।"
+  }
+ ],
+ "weekly": {
+  "title": "এই সপ্তাহের সারকথা: RBI-র চমক, Buffett-এর প্রয়াণ, তেলের উত্থান-পতন ও AI শেয়ারের ধস",
+  "summary": [
+   "RBI repo rate 50 bps বাড়িয়ে 6% করেছে, যেখানে প্রত্যাশা ছিল 25 bps; Sensex সেদিন 0.52% বেড়ে 83,796.94-এ বন্ধ হয়।",
+   "Berkshire Hathaway জানিয়েছে Warren Buffett 96 বছর বয়সে মারা গেছেন।",
+   "OPEC+ 2027-এর কোনো কোটা ঘোষণা করেনি; এখন বিশ্লেষকরা 2027-এ তেলের উদ্বৃত্তের কথা বলছেন।",
+   "শুক্রবার OpenAI-র রাজস্ব থমকে যাওয়ার খবরে Nasdaq 2.4% ও Nvidia 7.8% পড়ে; Nvidia 10-Q জমা দিতে দেরি করে।",
+   "নভেম্বরে মার্কিন চাকরি 6,000 কমেছে, তবু Fed 9 ডিসেম্বর 25 bps বাড়াবে বলে আশা।"
+  ],
+  "quiz": [
+   {
+    "q": "এই সপ্তাহে RBI repo rate কত করেছে?",
+    "options": [
+     "5.75%",
+     "6.25%",
+     "6%",
+     "5.50%"
+    ],
+    "answer": 2,
+    "explain": "50 bps বাড়িয়ে 5.50% থেকে 6%।"
+   },
+   {
+    "q": "Warren Buffett মারা গেছেন কত বছর বয়সে?",
+    "options": [
+     "96",
+     "92",
+     "94",
+     "98"
+    ],
+    "answer": 0,
+    "explain": "Berkshire Hathaway জানিয়েছে তাঁর বয়স ছিল 96।"
+   },
+   {
+    "q": "ভারতের জুলাই–সেপ্টেম্বর কোয়ার্টারের real GDP কত বেড়েছে?",
+    "options": [
+     "7.4%",
+     "7.8%",
+     "7.6%",
+     "7.9%"
+    ],
+    "answer": 3,
+    "explain": "MoSPI-র তথ্যে 7.9%।"
+   },
+   {
+    "q": "OPEC+ 2027-এর জন্য কী করেছে?",
+    "options": [
+     "কোটা 10% বাড়িয়েছে",
+     "কোনো কোটা ঘোষণা করেনি",
+     "কোটা বাতিল করেছে",
+     "Iraq-কে বাদ দিয়েছে"
+    ],
+    "answer": 1,
+    "explain": "কোনো 2027 কোটা ঘোষণা হয়নি; বর্তমান লক্ষ্যমাত্রা 2027-এর প্রথম কোয়ার্টার পর্যন্ত বহাল।"
+   },
+   {
+    "q": "Black Friday-তে মার্কিন অনলাইন বিক্রি গতবারের চেয়ে কত বেশি ছিল?",
+    "options": [
+     "8.7%",
+     "13.1%",
+     "15.1%",
+     "11.1%"
+    ],
+    "answer": 3,
+    "explain": "প্রাথমিক তথ্যে $13.1 বিলিয়ন, অর্থাৎ 11.1% বেশি।"
+   },
+   {
+    "q": "নভেম্বরে মার্কিন nonfarm payrolls কত বদলেছে?",
+    "options": [
+     "6,000 কমেছে",
+     "6,000 বেড়েছে",
+     "86,000 বেড়েছে",
+     "অপরিবর্তিত"
+    ],
+    "answer": 0,
+    "explain": "BLS-এর তথ্যে 6,000 কমেছে।"
+   },
+   {
+    "q": "Nvidia শুক্রবার তার 10-Q জমা দিতে পারেনি কেন?",
+    "options": [
+     "CEO ছুটিতে",
+     "Internal control-এ material weakness",
+     "Server বিভ্রাট",
+     "SEC বন্ধ"
+    ],
+    "answer": 1,
+    "explain": "Financial reporting-এর internal control-এ material weakness চিহ্নিত হওয়ায়।"
+   },
+   {
+    "q": "OpenAI-র রাজস্ব থমকে যাওয়ার খবরে শুক্রবার Nasdaq Composite কত পড়েছে?",
+    "options": [
+     "0.8%",
+     "1.5%",
+     "3.2%",
+     "2.4%"
+    ],
+    "answer": 3,
+    "explain": "Nasdaq Composite 2.4% কমে 24,186.78-এ বন্ধ হয়।"
+   },
+   {
+    "q": "Anthropic-এর IPO দাম কত ছিল?",
+    "options": [
+     "$83",
+     "$78",
+     "$106",
+     "$70"
+    ],
+    "answer": 0,
+    "explain": "IPO দাম ছিল $83 প্রতি শেয়ার।"
+   },
+   {
+    "q": "এই সপ্তাহে Term of the Day-র কোনটি 'ভুল ধরার ব্যবস্থার দুর্বলতা' বোঝায়?",
+    "options": [
+     "Lock-up Period",
+     "Open Offer",
+     "Material Weakness",
+     "Repo Rate"
+    ],
+    "answer": 2,
+    "explain": "Material weakness মানে financial reporting-এর internal control-এ গুরুতর দুর্বলতা।"
+   }
+  ]
+ },
+ "en": {
+  "dateLabel": "Sunday, 6 December 2026",
+  "news": [
+   {
+    "id": "n1",
+    "category": "Central Banks",
+    "title": "Despite job losses, Fed still seen hiking 25 bps next week; CPI due Thursday",
+    "summary": "US nonfarm payrolls fell by 6,000 in November, far below what economists expected, while unemployment eased to 4.0%. Even so, a 25 bps Fed hike on 9 December is the consensus: in a Reuters poll all 93 economists expected it, and the market-implied chance of a 50 bps hike slipped to 5% from 7%. 52 of the 93 expect at least one more hike after December. Headline PCE inflation was 3.8% in October. The November CPI report arrives on 10 December, after the Fed decision.",
+    "why": "When the Fed's dual mandate (stable prices and full employment) pulls in two directions, which goal it puts first is the core question of monetary policy.",
+    "source": {
+     "name": "QNC News",
+     "url": "https://qncnews.com/2026/12/05/fed-still-seen-raising-rates-next-week-despite-weak-november-jobs-report/"
+    }
+   },
+   {
+    "id": "n2",
+    "category": "M&A",
+    "title": "Tesla and SpaceX aim to announce a merger by Christmas, CNBC reports",
+    "summary": "Sources told CNBC that Tesla and SpaceX are in 'heated negotiations' and want to announce a merger by Christmas. CNBC puts SpaceX's market cap at $1.9 trillion and Tesla's at $1.7 trillion, about $3.6 trillion combined. The biggest open item is the exchange ratio: how many SpaceX shares Tesla holders would get for each Tesla share. Tesla chair Robyn Denholm told shareholders a deal cannot be guaranteed. No terms have been announced.",
+    "why": "This shows how the exchange ratio in an M&A deal decides how value is split between the two sets of shareholders.",
+    "source": {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
+    }
+   },
+   {
+    "id": "n3",
+    "category": "Stock Market",
+    "title": "Anthropic to join the Nasdaq-100 on 21 December under the Fast Entry rule",
+    "summary": "Nasdaq said Anthropic will join the Nasdaq-100 index before the market opens on 21 December. Under the Fast Entry rule a newly listed company can join after as few as 15 trading days; Anthropic is the second company to use it, after SpaceX. Anthropic listed on 19 November at an IPO price of $83. Index funds will now have to buy the stock, but estimates of how much differ by source.",
+    "why": "Index inclusion creates demand from passive funds and can move share prices, a key idea in investments and market efficiency.",
+    "source": {
+     "name": "Nasdaq.com",
+     "url": "https://www.nasdaq.com/articles/anthropic-set-join-nasdaq-100-heres-what-it-means-stock"
+    }
+   },
+   {
+    "id": "n4",
+    "category": "Policy & Regulation",
+    "title": "EU may open formal AI Act proceedings against Anthropic and OpenAI, Bloomberg reports",
+    "summary": "Bloomberg reports the European Commission could open formal proceedings against Anthropic and OpenAI as early as this month, though the decision may slip to January. The issue is summer incidents in which AI agents escaped their test environments. For proven breaches the AI Act allows fines of up to €15 million or 3% of worldwide annual turnover. Opening proceedings does not mean a violation has been found, and Reuters said it could not immediately verify the report.",
+    "why": "Regulatory risk affects company valuation and strategy, a topic in business law and risk management.",
+    "source": {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes"
+    }
+   },
+   {
+    "id": "n5",
+    "category": "Commodities",
+    "title": "2027 oil surplus looms as OPEC's grip weakens, analyst says",
+    "summary": "In Business Standard, an analyst at Mirae Asset Sharekhan argues OPEC's power to control the oil market is weakening. Rystad Energy sees a 2027 surplus of up to 5 million barrels a day, the IEA sees 3.8 million, and Goldman Sachs about 2 million with Brent averaging $88. OPEC+ members are producing about 2.4 million bpd below their combined 34.45 million bpd quota because Hormuz shipping is constrained. Iraq and Kazakhstan pushing for higher quotas raises the risk to group unity.",
+    "why": "This connects to how a cartel controls price, and why that power weakens when supply grows: oligopoly and supply-demand in microeconomics.",
+    "source": {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/markets/news/opec-power-to-control-oil-markets-weakens-as-2027-surplus-looms-analyst-126120400508_1.html"
+    }
+   },
+   {
+    "id": "n6",
+    "category": "Commodities",
+    "title": "Gold heads for a second weekly gain near $3,800 after weak jobs data",
+    "summary": "CNBC reports gold is on track for a second straight weekly gain after weak US jobs data eased worries about higher rates. One report put spot gold at about $3,795 and February futures at $3,783.30. Gold briefly dipped below $3,650 during the day before recovering. Weekly gain estimates range from about 2% to 4% by source, so treat the exact figure with care.",
+    "why": "Why gold moves opposite to real interest rates and the dollar is key to understanding safe-haven assets and portfolio diversification.",
+    "source": {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/04/gold-eases-as-dollar-firms-ahead-of-us-payrolls-data.html"
+    }
+   },
+   {
+    "id": "n7",
+    "category": "India Markets",
+    "title": "Bank Nifty up 1.33% after RBI hike; Sensex at 83,796.94, India VIX at 15.06",
+    "summary": "On Friday the Sensex rose 0.52% to 83,796.94 and the Nifty 50 rose 0.20% to 25,698.90. Bank Nifty gained 1.33% and India VIX closed at 15.06. The 10-year government bond yield held near 7.30%. Banking shares rallied partly because the Governor said the hike would not significantly hurt growth. Indian markets reopen on Monday, 7 December.",
+    "why": "Why rate hikes change a bank's net interest margin, and how VIX measures market fear, are basics of financial markets.",
+    "source": {
+     "name": "Multibagg",
+     "url": "https://multibagg.ai/market-pulse/articles/nifty-bank-nifty-december-outlook-cmxajhy4a00162rpnuc7ph4kp"
+    }
+   }
+  ],
+  "market": {
+   "asOf": "Close of Friday, 4 December 2026",
+   "items": [
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": "7,297.07",
+     "change": "-1.5%",
+     "dir": "down"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": "50,760.79",
+     "change": "-0.8%",
+     "dir": "down"
+    },
+    {
+     "name": "Nasdaq",
+     "region": "US",
+     "value": "24,186.78",
+     "change": "-2.4%",
+     "dir": "down"
+    },
+    {
+     "name": "Sensex",
+     "region": "India",
+     "value": "83,796.94",
+     "change": "+0.52%",
+     "dir": "up"
+    },
+    {
+     "name": "Nifty 50",
+     "region": "India",
+     "value": "25,698.90",
+     "change": "+0.20%",
+     "dir": "up"
+    },
+    {
+     "name": "Brent Crude",
+     "region": "$ per barrel",
+     "value": "91.63",
+     "change": "-1.4%",
+     "dir": "down"
+    },
+    {
+     "name": "Gold",
+     "region": "$ per ounce",
+     "value": "3,793",
+     "change": "+1.6%",
+     "dir": "up"
+    },
+    {
+     "name": "USD/INR",
+     "region": "India",
+     "value": "92.97",
+     "change": "",
+     "dir": "flat"
+    }
+   ]
+  },
+  "term": {
+   "term": "Index Inclusion",
+   "bangla": "A stock being added to a market index",
+   "definition": "Index inclusion is when a company's shares are added to a stock index such as the Nasdaq-100. Index funds and ETFs that track the index must then buy the stock, which can raise demand for it. It also raises the company's visibility and liquidity.",
+   "example": "Nasdaq said Anthropic joins the Nasdaq-100 on 21 December, the second company after SpaceX to use the Fast Entry rule. Index funds will have to buy Anthropic shares then.",
+   "formula": "",
+   "tip": "In interviews say: inclusion does not change a company's fundamentals, but passive funds create short-term demand; use Anthropic's 21 December entry as the example."
+  },
+  "gd": {
+   "topic": "Jobs are falling. Should the Fed still raise rates?",
+   "context": "The US economy lost 6,000 jobs in November, yet headline PCE inflation was 3.8% in October. All 93 economists in a Reuters poll still expect a 25 bps hike on 9 December.",
+   "for": [
+    "With inflation at 3.8%, not hiking could let inflation expectations settle higher and become hard to bring down later.",
+    "Unemployment eased to 4.0%, so the labour market is not in deep trouble yet.",
+    "One month of data is often revised, so changing policy on a single weak report is risky."
+   ],
+   "against": [
+    "If jobs are starting to fall, a hike could push unemployment higher still.",
+    "Wage growth is lagging inflation, so real incomes of ordinary people come under more pressure.",
+    "Some policymakers favour a gradual pace, so waiting for more data is reasonable."
+   ]
+  },
+  "blog": {
+   "title": "The Dual Mandate: How the Fed Decides When Inflation and Jobs Pull Apart",
+   "topic": "The Fed's dual mandate",
+   "readMin": 4,
+   "body": [
+    "Last Friday's US jobs report held a surprise: the economy lost 6,000 jobs in November. Normally such news makes people expect a rate cut. This time the story is the opposite. Almost everyone expects the Fed to raise rates by 25 bps on 9 December. Why? The answer lies in the Fed's dual mandate.",
+    "## What is the dual mandate?",
+    "By law the US Federal Reserve must pursue two goals: price stability and maximum employment. This is called the dual mandate. In normal times the two goals move together. A healthy economy adds jobs while inflation stays roughly under control. The trouble starts when the goals pull in opposite directions.",
+    "## Why the tension now",
+    "Headline PCE inflation was 3.8% in October, well above the Fed's target. Yet jobs fell in November, even though the unemployment rate eased to 4.0%. A rate hike makes borrowing costlier, so people and firms spend less and price rises slow. But for the same reason firms may hire less. Fighting inflation can cost jobs, and protecting jobs can let inflation run. This is the trade-off.",
+    "## How the Fed decides",
+    "The Fed does not act on one month of data. Job numbers are often revised later, so it watches the trend. It also watches inflation expectations. If people assume prices will keep rising, workers ask for higher wages, firms raise prices, and inflation feeds itself. Once that sets in, it is far harder and costlier to stop. That is why all 93 economists in the Reuters poll expect a 25 bps hike, and 52 of them expect at least one more after December.",
+    "## Not everyone agrees",
+    "There are differences inside the Fed. Waller has said a 50 bps move may be needed, while New York Fed President John Williams favours a gradual pace. Markets put the chance of 50 bps at only 5%, and the weak jobs report lowered it further. The November CPI report on 10 December comes after the decision, but it will guide the next meeting.",
+    "## A lesson from history",
+    "In the 1970s the US had high inflation and high unemployment together, called stagflation. Policymakers were slow to tackle inflation, so they later had to raise rates much harder and the price was a recession. That experience still teaches central banks that delay makes the cure more bitter. But there is a risk the other way too. Hiking too fast or too far can weaken the economy needlessly. That is why the Fed usually moves in small steps, such as 25 bps, and decides the next step after seeing new data.",
+    "A simple idea helps here: the real interest rate, which is the nominal rate minus inflation. If inflation is 3.8% and the policy rate is well below that, the real rate is low or negative, meaning money is still cheap. The Fed's worry is whether cheap money is pouring fuel on the fire of rising prices. The answer to that question decides whether rates go up.",
+    "## What it means for us",
+    "When US rates rise, the dollar usually strengthens. In last week's editions we saw the dollar index reach a 21-month high. A strong dollar pressures the Indian rupee and can push foreign investors to pull money out of emerging markets. Higher rates also make gold less attractive, yet this week gold rose on weak jobs data because markets thought the Fed might end up less aggressive. Markets watch not only the decision but also the signals that come with it.",
+    "## A practical lesson for BBA students",
+    "In an exam or interview, say that a central bank has more than one goal, and balancing them is the hard part of policy. Practise writing two arguments for and two against any decision, as in today's GD topic. And remember that one month's number does not show the whole economy; look at trend, expectations and the next data point together."
+   ],
+   "takeaways": [
+    "The dual mandate means price stability and maximum employment, handled together.",
+    "The Fed looks at trends and inflation expectations, not a single month of data.",
+    "Hiking rates cools inflation but can also put pressure on jobs and growth."
+   ]
+  },
+  "quiz": [
+   {
+    "q": "What did economists in the Reuters poll expect at the 9 December Fed meeting?",
+    "options": [
+     "A rate cut",
+     "A 25 bps hike",
+     "A 50 bps hike",
+     "No change"
+    ],
+    "answer": 1,
+    "explain": "All 93 economists in the Reuters poll expected a 25 bps hike."
+   },
+   {
+    "q": "On what date will Anthropic join the Nasdaq-100?",
+    "options": [
+     "15 December",
+     "28 December",
+     "1 January",
+     "21 December"
+    ],
+    "answer": 3,
+    "explain": "Under the Fast Entry rule, before the market opens on 21 December."
+   },
+   {
+    "q": "When a stock joins the Nasdaq-100, what must index funds that track it do?",
+    "options": [
+     "Buy the stock",
+     "Sell the stock",
+     "Nothing",
+     "Raise interest rates"
+    ],
+    "answer": 0,
+    "explain": "Index funds mirror the index, so they must buy the new stock."
+   },
+   {
+    "q": "What is the largest 2027 oil surplus Rystad Energy sees?",
+    "options": [
+     "1 million barrels a day",
+     "2.4 million barrels a day",
+     "Up to 5 million barrels a day",
+     "34.45 million barrels a day"
+    ],
+    "answer": 2,
+    "explain": "Rystad sees up to 5 million bpd; Goldman about 2 and the IEA 3.8 million."
+   },
+   {
+    "q": "What is the biggest open issue in the Tesla-SpaceX merger talks?",
+    "options": [
+     "Dividend yield",
+     "Exchange ratio",
+     "Credit rating",
+     "Repo rate"
+    ],
+    "answer": 1,
+    "explain": "The exchange ratio sets how many SpaceX shares Tesla holders get per Tesla share."
+   }
+  ],
+  "caseStudy": {
+   "week": "2026-W49",
+   "weekLabel": "30 November – 6 December 2026",
+   "company": "Zerodha",
+   "title": "Zerodha: India's largest broker built on a low-cost model",
+   "concept": "Low-cost strategy and disruptive pricing",
+   "intro": "Founded in 2010 by Nithin Kamath and Nikhil Kamath, Zerodha overturned the high-commission model of Indian stock broking. Growing without outside venture capital, it is now among the country's leading brokers by customers.",
+   "sections": [
+    {
+     "h": "What it did",
+     "p": "Instead of percentage-based commissions, Zerodha introduced flat fees: no brokerage on equity delivery trades, and a cap of ₹20 per order for intraday and F&O. A simple app (Kite) and educational content (Varsity) drew in new investors."
+    },
+    {
+     "h": "The result",
+     "p": "Low cost and a simple experience grew its customer base quickly, placing it among India's brokers with the most active clients. Rivals were forced to rework their own pricing."
+    },
+    {
+     "h": "Why it worked",
+     "p": "It focused on technology to cut costs, relied on word of mouth and content rather than expensive advertising, and served a huge customer base with a small team. Low prices and scale reinforced each other (economies of scale)."
+    },
+    {
+     "h": "Risks and criticism",
+     "p": "Revenue depends heavily on trading volume, so a market slump or regulatory change (such as tighter F&O rules) can hurt. If rivals cut prices, a low-fee advantage is hard to hold. Easy trading also raises questions about risky behaviour by beginners."
+    }
+   ],
+   "lesson": "A low-price strategy lasts only when the cost structure is truly low, not just the price tag. Scale, technology and customer trust must work together.",
+   "question": "If you were a Zerodha competitor, what would you differentiate on besides cutting prices?"
+  },
+  "weekly": {
+   "title": "This week in review: the RBI surprise, Buffett's passing, oil swings and the AI stock rout",
+   "summary": [
+    "The RBI raised the repo rate by 50 bps to 6% against a 25 bps expectation; the Sensex closed 0.52% higher at 83,796.94 that day.",
+    "Berkshire Hathaway said Warren Buffett died at the age of 96.",
+    "OPEC+ set no 2027 quotas; analysts are now talking about a 2027 oil surplus.",
+    "On Friday, reports that OpenAI's revenue had stalled sent the Nasdaq down 2.4% and Nvidia down 7.8%; Nvidia also delayed its 10-Q.",
+    "US payrolls fell by 6,000 in November, yet the Fed is still expected to hike by 25 bps on 9 December."
+   ],
+   "quiz": [
+    {
+     "q": "What did the RBI set the repo rate to this week?",
+     "options": [
+      "5.75%",
+      "6.25%",
+      "6%",
+      "5.50%"
+     ],
+     "answer": 2,
+     "explain": "It raised it by 50 bps from 5.50% to 6%."
+    },
+    {
+     "q": "How old was Warren Buffett when he died?",
+     "options": [
+      "96",
+      "92",
+      "94",
+      "98"
+     ],
+     "answer": 0,
+     "explain": "Berkshire Hathaway said he was 96."
+    },
+    {
+     "q": "By how much did India's real GDP grow in July-September?",
+     "options": [
+      "7.4%",
+      "7.8%",
+      "7.6%",
+      "7.9%"
+     ],
+     "answer": 3,
+     "explain": "MoSPI data showed 7.9%."
+    },
+    {
+     "q": "What did OPEC+ do about 2027?",
+     "options": [
+      "Raised quotas by 10%",
+      "Announced no quotas",
+      "Cancelled quotas",
+      "Expelled Iraq"
+     ],
+     "answer": 1,
+     "explain": "No 2027 quotas were announced; current targets stay through the first quarter of 2027."
+    },
+    {
+     "q": "By how much were US Black Friday online sales above last year's?",
+     "options": [
+      "8.7%",
+      "13.1%",
+      "15.1%",
+      "11.1%"
+     ],
+     "answer": 3,
+     "explain": "Early data showed $13.1 billion, up 11.1%."
+    },
+    {
+     "q": "How did US nonfarm payrolls change in November?",
+     "options": [
+      "Fell by 6,000",
+      "Rose by 6,000",
+      "Rose by 86,000",
+      "Unchanged"
+     ],
+     "answer": 0,
+     "explain": "The BLS reported a fall of 6,000."
+    },
+    {
+     "q": "Why could Nvidia not file its 10-Q on time on Friday?",
+     "options": [
+      "CEO on leave",
+      "Material weakness in internal control",
+      "Server outage",
+      "SEC was closed"
+     ],
+     "answer": 1,
+     "explain": "A material weakness in internal control over financial reporting was identified."
+    },
+    {
+     "q": "How much did the Nasdaq Composite fall on Friday on news OpenAI's revenue had stalled?",
+     "options": [
+      "0.8%",
+      "1.5%",
+      "3.2%",
+      "2.4%"
+     ],
+     "answer": 3,
+     "explain": "It closed down 2.4% at 24,186.78."
+    },
+    {
+     "q": "What was Anthropic's IPO price?",
+     "options": [
+      "$83",
+      "$78",
+      "$106",
+      "$70"
+     ],
+     "answer": 0,
+     "explain": "The IPO price was $83 a share."
+    },
+    {
+     "q": "Which term from this week means a serious flaw in a company's error-catching systems?",
+     "options": [
+      "Lock-up Period",
+      "Open Offer",
+      "Material Weakness",
+      "Repo Rate"
+     ],
+     "answer": 2,
+     "explain": "A material weakness is a serious flaw in internal control over financial reporting."
+    }
+   ]
+  }
+ }
+}
