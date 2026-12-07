@@ -1,6 +1,23 @@
 {
  "terms": [
   {
+   "date": "2026-12-07",
+   "term": "Margin Call",
+   "bangla": "মার্জিন কল (জামানত বাড়ানোর দাবি)",
+   "definition": "Leverage বা ধারের টাকায় ট্রেড করলে ব্রোকার বা এক্সচেঞ্জ ট্রেডারের কাছ থেকে একটি ন্যূনতম জামানত (margin) রাখতে বলে। দাম বিপক্ষে গিয়ে জামানত সেই স্তরের নিচে নামলে ব্রোকার আরও টাকা জমা দিতে বলে, একে margin call বলে। টাকা না দিলে ব্রোকার ট্রেডারের position জোর করে বিক্রি (liquidate) করে দেয়।",
+   "example": "3 ডিসেম্বর বিটকয়েন প্রায় 14% পড়লে ধারের টাকায় কেনা long position-এর জামানত শেষ হয়ে যায় এবং এক দিনে $1 বিলিয়নের বেশি leveraged long liquidate হয়, যা পতনকে আরও দ্রুত করে।",
+   "formula": "Leverage = মোট position-এর মূল্য ÷ নিজের জামানত",
+   "tip": "ইন্টারভিউতে বলো: leverage 10x হলে দাম মাত্র 10% বিপক্ষে গেলেই পুরো জামানত শেষ হতে পারে; তাই risk management-এ stop-loss ও কম leverage জরুরি।",
+   "en": {
+    "term": "Margin Call",
+    "bangla": "A demand for more collateral",
+    "definition": "When you trade with leverage (borrowed money), the broker or exchange requires a minimum deposit called margin. If prices move against you and your collateral falls below that level, the broker asks for more money; this is a margin call. If you do not add funds, the broker force-sells (liquidates) your position.",
+    "example": "When Bitcoin fell about 14% on 3 December, the collateral behind borrowed long positions was wiped out and more than $1 billion of leveraged longs were liquidated in a day, which sped up the fall.",
+    "formula": "Leverage = total position value ÷ your own margin",
+    "tip": "In interviews say: at 10x leverage a price move of just 10% against you can wipe out your whole margin, so stop-losses and low leverage matter in risk management."
+   }
+  },
+  {
    "date": "2026-12-06",
    "term": "Index Inclusion",
    "bangla": "ইনডেক্স ইনক্লুশন (সূচকে অন্তর্ভুক্তি)",
