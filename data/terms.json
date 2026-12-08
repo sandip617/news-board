@@ -1,6 +1,23 @@
 {
  "terms": [
   {
+   "date": "2026-12-08",
+   "term": "Special Committee",
+   "bangla": "বিশেষ কমিটি (স্বাধীন পরিচালকদের কমিটি)",
+   "definition": "কোনো deal-এ পরিচালক বা বড় শেয়ারহোল্ডারের স্বার্থের সংঘাত থাকলে বোর্ড স্বাধীন পরিচালকদের নিয়ে যে কমিটি গড়ে, তাকে special committee বলে। এই কমিটি নিরপেক্ষভাবে শর্ত ও valuation যাচাই করে, নিজস্ব উপদেষ্টা নেয় এবং সংখ্যালঘু শেয়ারহোল্ডারের স্বার্থে deal অনুমোদন বা প্রত্যাখ্যান করতে পারে।",
+   "example": "7 ডিসেম্বর Tesla ও SpaceX-এর special committee valuation-সহ শর্তে একমত হতে না পারায় মার্জার আলোচনা শেষ হয়, committee ভেঙে দেওয়া হয় ও উপদেষ্টাদের নিয়োগ বাতিল হয়।",
+   "formula": "",
+   "tip": "ইন্টারভিউতে বলো: স্বার্থের সংঘাত (conflict of interest) থাকলে স্বাধীন committee, fairness opinion ও সংখ্যালঘু শেয়ারহোল্ডারের অনুমোদন deal-কে বিশ্বাসযোগ্য করে।",
+   "en": {
+    "term": "Special Committee",
+    "bangla": "A committee of independent directors",
+    "definition": "When a director or large shareholder has a conflict of interest in a deal, the board forms a committee of independent directors, called a special committee. It reviews the terms and valuation impartially, hires its own advisers and can approve or reject the deal in the interest of minority shareholders.",
+    "example": "On 7 December the special committees of Tesla and SpaceX could not agree on terms including valuation, so the merger talks ended, the committee was dissolved and the advisers' engagements were terminated.",
+    "formula": "",
+    "tip": "Say in interviews: where there is a conflict of interest, an independent committee, a fairness opinion and minority-shareholder approval make a deal credible."
+   }
+  },
+  {
    "date": "2026-12-07",
    "term": "Margin Call",
    "bangla": "মার্জিন কল (জামানত বাড়ানোর দাবি)",
