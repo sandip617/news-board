@@ -1,0 +1,514 @@
+{
+ "date": "2026-12-09",
+ "dateLabel": "৯ ডিসেম্বর ২০২৬, বুধবার",
+ "edition": 1,
+ "updatedAt": "2026-12-09T07:30:00+05:30",
+ "caseStudy": {
+  "week": "2026-W50",
+  "weekLabel": "৭ – ১৩ ডিসেম্বর ২০২৬",
+  "company": "IKEA",
+  "title": "IKEA: ডিজাইনের শুরুতেই দাম ঠিক করে সস্তা আসবাবের সাম্রাজ্য",
+  "concept": "Cost leadership ও design-to-cost",
+  "intro": "1943 সালে সুইডেনে Ingvar Kamprad IKEA প্রতিষ্ঠা করেন। আজ এটি বিশ্বের সবচেয়ে পরিচিত আসবাব-খুচরা ব্র্যান্ডগুলির একটি। এর সাফল্যের মূলে আছে এমন এক ধারণা, যেখানে পণ্যের দাম আগে ঠিক হয়, তারপর সেই দামে বিক্রির মতো করে পণ্যটি ডিজাইন করা হয়।",
+  "sections": [
+   {
+    "h": "কী করেছিল",
+    "p": "IKEA আসবাব flat-pack করে বিক্রি শুরু করে, অর্থাৎ ক্রেতা বাক্সে খোলা অংশ কিনে নিজেই জোড়া লাগান। এতে পরিবহন ও গুদামের খরচ কমে। সঙ্গে ছিল self-service শোরুম আর ক্যাটালগে দাম আগে থেকে দেখানো। ডিজাইনাররা আগে লক্ষ্য-দাম ধরে তারপর উপকরণ ও কারখানা বেছে নেন, একে design-to-cost বলা যায়।"
+   },
+   {
+    "h": "ফলাফল",
+    "p": "কম দাম আর বড় পরিমাণে উৎপাদনের কারণে IKEA বিশ্বের বহু দেশে ছড়িয়ে পড়ে। ভারতে তারা 2018 সালে হায়দরাবাদে প্রথম স্টোর খোলে। Billy বুককেসের মতো কিছু পণ্য দশকের পর দশক ধরে বিক্রি হচ্ছে এবং ব্র্যান্ডের পরিচয় হয়ে উঠেছে।"
+   },
+   {
+    "h": "কেন কাজ করল",
+    "p": "Cost leadership তখনই কাজ করে যখন খরচ কমানো পুরো ব্যবসার কাঠামোর অংশ হয়। IKEA শুধু সস্তা উপকরণ ব্যবহার করেনি; ডিজাইন, প্যাকেজিং, পরিবহন ও খুচরা বিক্রি, প্রতিটি ধাপে খরচ কমিয়েছে এবং ক্রেতাকেও কিছু কাজ (জোড়া লাগানো, নিজে বাক্স তোলা) ভাগ করে দিয়েছে। কম দামে ভালো ডিজাইন, এই প্রতিশ্রুতি ব্র্যান্ডকে আলাদা করেছে।"
+   },
+   {
+    "h": "ঝুঁকি আর সমালোচনা",
+    "p": "কম দামের মডেলে কাঠ ও কাঁচামালের জোগান, শ্রমিকের অবস্থা ও পরিবেশের প্রশ্ন বারবার উঠেছে। ক্রেতার নিজে জোড়া লাগানোর ঝামেলা, আর আসবাব টেকসই কি না, সেই সমালোচনাও আছে। স্থানীয় রুচি ও বাজেট অনুযায়ী পণ্য বদলানো না গেলে নতুন দেশে প্রতিযোগিতা কঠিন হয়।"
+   }
+  ],
+  "lesson": "সত্যিকারের cost leadership মানে দাম কমানো নয়, পুরো value chain নতুন করে সাজানো, যাতে কম খরচের সঙ্গে ক্রেতার জন্য মূল্যও থাকে।",
+  "question": "তোমার পছন্দের একটি ব্র্যান্ডের কোন কোন ধাপে design-to-cost ধারণা বসানো যায়? এতে কোন ঝুঁকিগুলো আসতে পারে?"
+ },
+ "news": [
+  {
+   "id": "n1",
+   "category": "বাজার",
+   "title": "Fed সিদ্ধান্তের আগে Wall Street-এ tech-এর উত্থান: S&P 500 0.48% বেড়ে 7,257.08-এ",
+   "summary": "মঙ্গলবার, 8 ডিসেম্বর S&P 500 34.54 পয়েন্ট (0.48%) বেড়ে 7,257.08-এ বন্ধ হয়েছে। Nasdaq 200.07 পয়েন্ট (0.84%) বেড়ে 24,026.11-এ এবং Dow 318.19 পয়েন্ট (0.63%) বেড়ে 50,738.80-এ পৌঁছেছে; Dow-র টানা তিন দিনের পতন থেমেছে। লাভের নেতৃত্বে ছিল software ও cybersecurity শেয়ার, Microsoft বেড়েছে 3.99%। কিন্তু chip শেয়ার পড়েছে, equal-weight S&P 500 প্রায় একই জায়গায় ছিল আর small cap শেয়ার কমেছে।",
+   "why": "Index বাড়লেও বেশিরভাগ শেয়ার না বাড়লে সেটাকে market breadth-এর দুর্বলতা বলে; আজকের Term of the Day এটাই।",
+   "source": {
+    "name": "ceoeconomy.com",
+    "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-08"
+   }
+  },
+  {
+   "id": "n2",
+   "category": "কেন্দ্রীয় ব্যাংক",
+   "title": "Fed-এর বছরের শেষ বৈঠক চলছে, বুধবার সিদ্ধান্ত; 25 bps সুদ-বৃদ্ধির সম্ভাবনা প্রায় 95%",
+   "summary": "Federal Reserve-এর 2026-এর শেষ নীতি-বৈঠক মঙ্গলবার শুরু হয়েছে এবং সিদ্ধান্ত আসবে বুধবার বিকেলে। CME Group-এর FedWatch অনুযায়ী 25 bps সুদ বাড়ার সম্ভাবনা 95% এবং 50 bps বাড়ার সম্ভাবনা 5%। বাজার তাই সিদ্ধান্তের চেয়ে Fed-এর পরবর্তী ইঙ্গিত ও মূল্যস্ফীতি নিয়ে মন্তব্যের দিকে বেশি নজর রাখছে।",
+   "why": "Monetary policy-তে সুদের হার বাড়ালে ঋণের খরচ বাড়ে ও চাহিদা কমে; আর বাজার আগে থেকেই যা ধরে নেয় (expectation), সেটা সিদ্ধান্তের দিনে দামে অনেকটাই ধরা থাকে।",
+   "source": {
+    "name": "Invezz",
+    "url": "https://invezz.com/en-ae/news/2026/12/08/us-stock-market-today-5-things-to-know-before-the-opening-bell/"
+   }
+  },
+  {
+   "id": "n3",
+   "category": "কর্পোরেট",
+   "title": "Microsoft-এর শেয়ার প্রায় 4% লাফাল, chip শেয়ার পড়ল",
+   "summary": "মঙ্গলবার Microsoft-এর শেয়ার প্রায় 4% বেড়ে প্রায় $476.8-এ বন্ধ হয়েছে এবং বড় কোম্পানিগুলোর মধ্যে এটিই সবচেয়ে বেশি নড়েছে। Nvidia সামান্য কমে বন্ধ হয়েছে। বিভিন্ন সূত্র বৃদ্ধির কারণ হিসেবে Microsoft-এর AI নীতি নিয়ে উদ্যোগ এবং Tigress Financial-এর target price $690 থেকে বাড়িয়ে $710 করার কথা বলেছে; তবে কোনো একটি নিশ্চিত কারণ পাওয়া যায়নি।",
+   "why": "Market capitalisation-weighted index-এ একটি বড় কোম্পানির দাম নড়লে গোটা index নড়ে যায়; analyst-এর target price বদলও শেয়ারের দামে প্রভাব ফেলে।",
+   "source": {
+    "name": "The Company Chronicle",
+    "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-0-5-percent-microsoft-4-percent-chips-fall-december-8-2026"
+   }
+  },
+  {
+   "id": "n4",
+   "category": "কর্পোরেট",
+   "title": "Nvidia-র 10-Q জমা পিছিয়ে গেল, internal control নিয়ে সতর্কবার্তা; শেয়ার 7.81% পড়ে $138.81-এ",
+   "summary": "শুক্রবার, 4 ডিসেম্বর Nvidia-র শেয়ার 7.81% (প্রায় $11.76) পড়ে $138.81-এ বন্ধ হয়েছে, কারণ কোম্পানি তার quarterly Form 10-Q জমা দিতে দেরি করছে। ফাইলিং অনুযায়ী কোম্পানি একটি কার্যকর control environment তৈরি ও বজায় রাখেনি, কারণ সিনিয়র ম্যানেজমেন্ট যথাযথ 'tone at the top' ঠিক করতে ব্যর্থ। ফাইলিংয়ে 17 নভেম্বর প্রকাশিত তৃতীয় কোয়ার্টারের ফল সংশোধন করা হয়নি। সময়সীমা বাড়ানো হয়েছে প্রায় বুধবার, 9 ডিসেম্বর পর্যন্ত।",
+   "why": "Listed company-র financial reporting-এর বিশ্বাসযোগ্যতা internal control-এর ওপর দাঁড়িয়ে থাকে; দুর্বলতা ধরা পড়লে বিনিয়োগকারীর আস্থা ও শেয়ারের দাম ধাক্কা খায়।",
+   "source": {
+    "name": "24/7 Wall St.",
+    "url": "https://247wallst.com/investing/2026/12/05/nvidia-delays-its-10-q-and-says-past-internal-control-sign-offs-should-no-longer-be-relied-upon/"
+   }
+  },
+  {
+   "id": "n5",
+   "category": "ভারতের বাজার",
+   "title": "Sensex 71 পয়েন্ট (0.08%) কমে 84,406.94-এ, Nifty 0.05% বেড়ে 25,935.35-এ",
+   "summary": "মঙ্গলবার ভারতের বাজার প্রায় অপরিবর্তিত বন্ধ হয়েছে। BSE Sensex 71.19 পয়েন্ট (0.08%) কমে 84,406.94-এ এবং Nifty 14.15 পয়েন্ট (0.05%) বেড়ে 25,935.35-এ থেমেছে। বিশ্লেষকরা ব্যাংক ও pharma শেয়ারে profit-taking এবং Fed-এর সিদ্ধান্তের আগে সতর্কতাকে কারণ বলেছেন। Nifty MidCap 100 বেড়েছে 0.82%।",
+   "why": "Large cap-এর index প্রায় স্থির থাকলেও mid cap বাড়া মানে বাজারের ভেতরে ভিন্ন ছবি; এটাই market breadth দেখার কারণ।",
+   "source": {
+    "name": "Nation Press",
+    "url": "https://www.nationpress.com/business/sensex-dips-71-as-banks-drag-before-fed"
+   }
+  },
+  {
+   "id": "n6",
+   "category": "কর্পোরেট",
+   "title": "Tesla-SpaceX আলোচনা ভাঙার পর Tesla আরও 0.9% পড়ল; SpaceX-এর প্রায় $102 বিলিয়নের শেয়ারের lock-up শেষ হচ্ছে",
+   "summary": "সোমবার Tesla ও SpaceX জানায় যে Tesla-র মূল্য নিয়ে মতভেদের কারণে মার্জার আলোচনা শেষ, আর সেদিন Tesla-র শেয়ার প্রায় 10.4% পড়ে। মঙ্গলবার তা আরও প্রায় 0.9% কমেছে। একটি রিপোর্ট অনুযায়ী SpaceX-এর 797.6 মিলিয়ন পর্যন্ত শেয়ারের ওপর বিধিনিষেধ মঙ্গলবারের বাজার বন্ধের পর শেষ হচ্ছে, যার মূল্য সোমবারের দামে প্রায় $102 বিলিয়ন। কিছু analyst মনে করেন SpaceX আবার আলোচনায় ফিরতে পারে।",
+   "why": "Lock-up শেষ হলে বিপুল শেয়ার বাজারে বিক্রির জন্য খুলে যায়, ফলে supply বাড়ে ও শেয়ারদরে চাপ আসতে পারে; এটি IPO-পরবর্তী কৌশলের গুরুত্বপূর্ণ অংশ।",
+   "source": {
+    "name": "Newsy Today",
+    "url": "https://www.newsy-today.com/tesla-ends-spacex-merger-talks-shares-plunge-10/"
+   }
+  },
+  {
+   "id": "n7",
+   "category": "ভারতের অর্থনীতি",
+   "title": "RBI-র 50 bps বৃদ্ধির পর আরও সুদ-বৃদ্ধির ইঙ্গিত: repo rate 6%, খুচরা মূল্যস্ফীতি সহনসীমার ওপরে",
+   "summary": "RBI গত শুক্রবার, 4 ডিসেম্বর repo rate 50 bps বাড়িয়ে 6% করেছে, যা অর্থনীতিবিদদের প্রত্যাশার চেয়ে বড় পদক্ষেপ। ছয় সদস্যের Monetary Policy Committee 5-1 ভোটে সিদ্ধান্ত নিয়েছে; একজন সদস্য 25 bps চেয়েছিলেন। অক্টোবরে খুচরা মূল্যস্ফীতি 6% ছাড়িয়েছে, প্রায় দুই বছরে প্রথমবার। RBI চলতি অর্থবছরের GDP বৃদ্ধির পূর্বাভাস 7.1% থেকে বাড়িয়ে 7.5% করেছে, আর বলেছে সুদ-বৃদ্ধির চক্রের 'পরিমাণ ও মেয়াদ এখনও অজানা'।",
+   "why": "Inflation targeting-এ মূল্যস্ফীতি সহনসীমার (tolerance band) ওপরে গেলে কেন্দ্রীয় ব্যাংক সুদ বাড়িয়ে চাহিদা ঠান্ডা করে; এতে ঋণ ও EMI-র খরচ বাড়ে।",
+   "source": {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
+   }
+  }
+ ],
+ "market": {
+  "asOf": "৮ ডিসেম্বর ২০২৬, মঙ্গলবারের ক্লোজিং",
+  "items": [
+   {
+    "name": "S&P 500",
+    "region": "US",
+    "value": "7,257.08",
+    "change": "+0.48%",
+    "dir": "up"
+   },
+   {
+    "name": "Dow Jones",
+    "region": "US",
+    "value": "50,738.80",
+    "change": "+0.63%",
+    "dir": "up"
+   },
+   {
+    "name": "Nasdaq",
+    "region": "US",
+    "value": "24,026.11",
+    "change": "+0.84%",
+    "dir": "up"
+   },
+   {
+    "name": "Sensex",
+    "region": "ভারত",
+    "value": "84,406.94",
+    "change": "-0.08%",
+    "dir": "down"
+   },
+   {
+    "name": "Nifty 50",
+    "region": "ভারত",
+    "value": "25,935.35",
+    "change": "+0.05%",
+    "dir": "up"
+   }
+  ]
+ },
+ "term": {
+  "term": "Market Breadth",
+  "bangla": "বাজারের প্রসার: কত শেয়ার index-এর সঙ্গে অংশ নিল",
+  "definition": "Market breadth মাপে একটি বাজারের চলায় কতগুলো শেয়ার অংশ নিয়েছে। Index বাড়লেও যদি বেশিরভাগ শেয়ার না বাড়ে, তাহলে breadth দুর্বল; অনেক শেয়ার একসঙ্গে বাড়লে breadth শক্তিশালী।",
+  "example": "8 ডিসেম্বর S&P 500 বেড়েছে 0.48%, কিন্তু equal-weight S&P 500 প্রায় অপরিবর্তিত ছিল এবং small cap কমেছে। অর্থাৎ বড় কয়েকটি শেয়ার, যেমন Microsoft, index-কে টেনেছে এবং breadth দুর্বল ছিল।",
+  "formula": "Advance–Decline = বাড়া শেয়ারের সংখ্যা − কমা শেয়ারের সংখ্যা",
+  "tip": "Interview-এ index-এর ওঠানামা বললে সঙ্গে বলো সেটা cap-weighted না equal-weight, আর কতগুলো শেয়ার অংশ নিয়েছে; এতে বিশ্লেষণ গভীর দেখায়।"
+ },
+ "gd": {
+  "topic": "Index বাড়লেও গড় শেয়ার স্থির: এটি কি বাজারের সুস্থতার প্রমাণ?",
+  "context": "8 ডিসেম্বর S&P 500 0.48% বেড়েছে, কিন্তু equal-weight S&P 500 প্রায় অপরিবর্তিত ছিল ও small cap কমেছে। ভারতেও Sensex সামান্য কমলেও Nifty MidCap 100 বেড়েছে 0.82%।",
+  "for": [
+   "Index বড় কোম্পানির আয়ের শক্তি দেখায়, আর বিশ্ব অর্থনীতিতে তাদের ভূমিকাই সবচেয়ে বেশি।",
+   "Rotation স্বাভাবিক: এক দিনে software বাড়লে অন্য দিন অন্য খাত বাড়তে পারে, তাই এক দিনের breadth দেখে সিদ্ধান্ত নেওয়া ঠিক নয়।",
+   "Index fund-এ বিনিয়োগকারী বড় কোম্পানির শক্তির সুফল সরাসরি পান।"
+  ],
+  "against": [
+   "কয়েকটি শেয়ারের ওপর নির্ভর করা rally ভঙ্গুর; সেগুলো পড়লে পুরো index পড়ে যায়।",
+   "সুদ বাড়ার সময় small cap বেশি চাপে থাকে, তাই breadth দুর্বল থাকা অর্থনীতির ভেতরের দুর্বলতার ইঙ্গিত হতে পারে।",
+   "Cap-weighted index বিনিয়োগকারীকে বৈচিত্র্যের ভুল ধারণা দেয়, কারণ আসলে ঝুঁকি কয়েকটি কোম্পানিতে কেন্দ্রীভূত।"
+  ]
+ },
+ "blog": {
+  "title": "Index বাড়ল, কিন্তু শেয়ার কি বাড়ল? Market breadth বোঝার সহজ পাঠ",
+  "topic": "Market Breadth",
+  "readMin": 4,
+  "body": [
+   "গতকাল, 8 ডিসেম্বর Wall Street-এর খবরটা প্রথম দেখায় ভালোই ছিল: S&P 500 0.48% বেড়ে 7,257.08-এ, Nasdaq 0.84% বেড়ে 24,026.11-এ আর Dow 318.19 পয়েন্ট বেড়ে 50,738.80-এ বন্ধ হয়েছে। কিন্তু ভেতরের ছবিটা একটু আলাদা। Microsoft প্রায় 4% লাফিয়েছে, অথচ chip শেয়ার পড়েছে, equal-weight S&P 500 প্রায় একই জায়গায় ছিল আর small cap কমেছে। অর্থাৎ index বেড়েছে, কিন্তু বেশিরভাগ শেয়ার বাড়েনি। এই পার্থক্য বোঝার ধারণার নাম market breadth।",
+   "## Index আসলে কী দেখায়",
+   "শেয়ারবাজারের বেশিরভাগ বড় index market capitalisation-weighted। এর মানে, যে কোম্পানির বাজারমূল্য যত বেশি, index-এ তার প্রভাবও তত বেশি। ধরো একটি index-এ 500টি কোম্পানি আছে, কিন্তু তার মধ্যে মাত্র কয়েকটি কোম্পানির মূল্য মিলিয়ে index-এর বড় অংশ। তখন সেই কয়েকটি কোম্পানির দাম বাড়লেই index বেড়ে যায়, বাকি শত শত কোম্পানির দাম না বদলালেও। তাই index-এর সংখ্যা একা দেখে 'বাজার ভালো' বলা যায় না।",
+   "## Market breadth কীভাবে মাপা হয়",
+   "সবচেয়ে সহজ উপায় হলো advance–decline হিসাব: কতগুলো শেয়ার বেড়েছে আর কতগুলো কমেছে, তার বিয়োগফল। ধরো এক দিনে 300টি শেয়ার বাড়ল আর 200টি কমল; তাহলে advance–decline হলো +100। এই সংখ্যা ধনাত্মক ও বড় হলে বোঝা যায় বেশিরভাগ শেয়ার এই ওঠায় সঙ্গী ছিল। আরেকটি উপায় হলো cap-weighted index-এর সঙ্গে equal-weight index-এর তুলনা। Equal-weight index-এ প্রতিটি কোম্পানির প্রভাব সমান। তাই সেটা যদি cap-weighted index-এর চেয়ে অনেক কম বাড়ে, তাহলে বুঝতে হবে কয়েকটি বড় কোম্পানিই ঠেলছে।",
+   "## আজকের খবরের সঙ্গে সংযোগ",
+   "গতকাল ঠিক এটাই ঘটেছে। সূত্র অনুযায়ী লাভের নেতৃত্বে ছিল software ও cybersecurity শেয়ার, Microsoft বেড়েছে প্রায় 4%, কিন্তু chip শেয়ার পড়েছে, equal-weight S&P 500 প্রায় স্থির ছিল আর small cap কমেছে। তাই index-এর +0.48% দেখে 'সব শেয়ার ভালো করছে' ভাবা ভুল হবে। Breadth দুর্বল হলে rally ভঙ্গুর হতে পারে, কারণ বড় একটি শেয়ার পড়লে index-কে ধরে রাখার মতো আর কেউ থাকে না। তবে এটাকে ভবিষ্যদ্বাণী বানানো যায় না; breadth দুর্বল থেকেও বাজার অনেক দিন উঠতে পারে।",
+   "ভারতেও একই কৌশল কাজে লাগে। গতকাল Sensex 0.08% কমেছে, অথচ Nifty MidCap 100 বেড়েছে 0.82%। বিশ্লেষকরা ব্যাংক ও pharma শেয়ারে profit-taking-কে কারণ বলেছেন। অর্থাৎ বড় কোম্পানিতে মুনাফা তুলে নেওয়া হলেও মাঝারি কোম্পানিতে কেনাকাটা ছিল। এখানে index-এর চেয়ে breadth বেশি আশাব্যঞ্জক গল্প বলছে।",
+   "## Breadth দুর্বল হলেই কি বিপদ?",
+   "না, এত সরল নয়। Breadth একটি সূচক মাত্র, কোনো নিশ্চিত সংকেত নয়। কখনো কখনো বাজারের নেতৃত্ব কয়েকটি খাত বা কোম্পানির হাতে থাকে, কারণ তাদের আয় সত্যিই বেশি বাড়ছে। তখন index-এর ওঠা যুক্তিসংগত। সমস্যা হয় তখন, যখন বিনিয়োগকারী ভাবেন পুরো বাজারই ভালো করছে, আর সেই ভুল ধারণায় অতিরিক্ত ঝুঁকি নেন। তাই breadth দেখার উদ্দেশ্য বাজারকে ভবিষ্যদ্বাণী করা নয়, বরং index-এর গল্পটা কতটা ছড়ানো আর কতটা কেন্দ্রীভূত তা বোঝা। একই ধারণা বিশ্বের অন্য বাজারেও খাটে, ভারতের Nifty বা Bangladesh-এর DSE-র ক্ষেত্রেও।",
+   "একটি ছোট অনুশীলন করে দেখো: তোমার পছন্দের যেকোনো বাজার-সংবাদ খুলে দেখো index কত শতাংশ বেড়েছে, তারপর খুঁজে বের করো কতগুলো শেয়ার বেড়েছে আর কতগুলো কমেছে। দুটো সংখ্যা মেলালে প্রায়ই দেখবে শিরোনাম আর বাস্তবতা এক নয়। এই অভ্যাস তোমাকে সংবাদের ওপর অন্ধ বিশ্বাস থেকে বাঁচাবে এবং পরীক্ষায় ও আলোচনায় তোমার যুক্তি আরও শক্ত করবে।",
+   "## Fed-এর সিদ্ধান্ত ও breadth",
+   "আজ বুধবার Fed-এর সিদ্ধান্ত আসবে এবং বাজার 25 bps সুদ-বৃদ্ধির সম্ভাবনা প্রায় 95% ধরে রেখেছে। সুদ বাড়লে ধার করে ব্যবসা চালানো ছোট কোম্পানির ঋণের খরচ বেশি বাড়ে। তাই সুদ-বৃদ্ধির সময় small cap-এর দুর্বলতা breadth-এ ধরা পড়তে পারে। Fed-এর সিদ্ধান্তের পর index কোথায় যাচ্ছে তার চেয়ে বেশি দেখার বিষয় হতে পারে কতগুলো শেয়ার তার সঙ্গী হচ্ছে।",
+   "## BBA শিক্ষার্থীর জন্য ব্যবহারিক শিক্ষা",
+   "প্রথমত, কেউ যদি বলে 'বাজার এ বছর এত শতাংশ বেড়েছে', জিজ্ঞেস করো: কোন index, cap-weighted না equal-weight, আর কতগুলো শেয়ার অংশ নিয়েছে? Interview বা case discussion-এ এই প্রশ্ন তোমাকে আলাদা করে দেবে। দ্বিতীয়ত, নিজে portfolio বানালে একটি-দুটি বড় শেয়ারের ভরসায় থেকো না; বৈচিত্র্য (diversification) রাখো। তৃতীয়ত, index fund-এ বিনিয়োগ করলেও মনে রাখো, তার ভেতরে বড় কোম্পানির ঝুঁকি লুকিয়ে থাকতে পারে। সংখ্যা একা সত্য বলে না; সংখ্যার পেছনের কাঠামো দেখাই বিশ্লেষণের কাজ।"
+  ],
+  "takeaways": [
+   "Cap-weighted index-এ কয়েকটি বড় কোম্পানি পুরো index-কে টানতে পারে।",
+   "Advance–decline ও equal-weight index তুলনা করে breadth মাপা যায়।",
+   "Index-এর সংখ্যার সঙ্গে তার পেছনের কাঠামো দেখাই বিশ্লেষণের কাজ।"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "8 ডিসেম্বর S&P 500 কত শতাংশ বেড়ে বন্ধ হয়েছে?",
+   "options": [
+    "0.28%",
+    "0.48%",
+    "0.84%",
+    "1.02%"
+   ],
+   "answer": 1,
+   "explain": "S&P 500 34.54 পয়েন্ট (0.48%) বেড়ে 7,257.08-এ বন্ধ হয়েছে।"
+  },
+  {
+   "q": "Fed-এর বুধবারের সভায় কোন সিদ্ধান্তের সম্ভাবনা CME FedWatch অনুযায়ী প্রায় 95%?",
+   "options": [
+    "সুদ অপরিবর্তিত থাকা",
+    "50 bps সুদ কমানো",
+    "50 bps সুদ বাড়ানো",
+    "25 bps সুদ বাড়ানো"
+   ],
+   "answer": 3,
+   "explain": "FedWatch অনুযায়ী 25 bps বৃদ্ধির সম্ভাবনা 95%, 50 bps-এর 5%।"
+  },
+  {
+   "q": "Equal-weight index প্রায় স্থির থাকলেও cap-weighted index বাড়লে সাধারণত কী বোঝায়?",
+   "options": [
+    "কয়েকটি বড় কোম্পানি index-কে টানছে",
+    "সব শেয়ার একসঙ্গে বাড়ছে",
+    "মূল্যস্ফীতি কমছে",
+    "সুদের হার কমেছে"
+   ],
+   "answer": 0,
+   "explain": "Equal-weight-এ সব কোম্পানির প্রভাব সমান, তাই পার্থক্য বোঝায় বড় কয়েকটি শেয়ারই index-কে টেনেছে।"
+  },
+  {
+   "q": "Nvidia-র শেয়ার 4 ডিসেম্বর কত শতাংশ পড়েছিল?",
+   "options": [
+    "5.9%",
+    "14%",
+    "7.81%",
+    "31%"
+   ],
+   "answer": 2,
+   "explain": "শেয়ার 7.81% পড়ে $138.81-এ বন্ধ হয়েছিল।"
+  },
+  {
+   "q": "RBI 4 ডিসেম্বর repo rate কতটা বাড়িয়ে কত করেছে?",
+   "options": [
+    "25 bps বাড়িয়ে 5.75%",
+    "50 bps বাড়িয়ে 6%",
+    "50 bps বাড়িয়ে 5.5%",
+    "75 bps বাড়িয়ে 6.25%"
+   ],
+   "answer": 1,
+   "explain": "RBI 50 bps বাড়িয়ে repo rate 6% করেছে।"
+  }
+ ],
+ "en": {
+  "dateLabel": "Wednesday, 9 December 2026",
+  "news": [
+   {
+    "id": "n1",
+    "category": "Markets",
+    "title": "Tech rebound lifts Wall Street ahead of Fed decision: S&P 500 gains 0.48% to 7,257.08",
+    "summary": "On Tuesday, 8 December the S&P 500 rose 34.54 points (0.48%) to close at 7,257.08. The Nasdaq gained 200.07 points (0.84%) to 24,026.11 and the Dow added 318.19 points (0.63%) to 50,738.80, ending a three-day losing streak. Software and cybersecurity shares led, with Microsoft up 3.99%. But chip stocks fell, the equal-weight S&P 500 was roughly flat and small caps slipped.",
+    "why": "When an index rises but most stocks do not, that signals weak market breadth, which is today's Term of the Day.",
+    "source": {
+     "name": "ceoeconomy.com",
+     "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-08"
+    }
+   },
+   {
+    "id": "n2",
+    "category": "Central banks",
+    "title": "Fed holds its last meeting of 2026, decision Wednesday; a 25 bps hike priced at about 95%",
+    "summary": "The Federal Reserve began its final policy meeting of 2026 on Tuesday, with the decision due on Wednesday afternoon. According to CME Group's FedWatch tool, the chance of a 25 bps hike is 95% and of a 50 bps hike 5%. Markets are therefore watching the Fed's guidance and its comments on inflation more closely than the decision itself.",
+    "why": "In monetary policy, higher rates raise borrowing costs and cool demand; and what the market already expects is largely priced in before the decision day.",
+    "source": {
+     "name": "Invezz",
+     "url": "https://invezz.com/en-ae/news/2026/12/08/us-stock-market-today-5-things-to-know-before-the-opening-bell/"
+    }
+   },
+   {
+    "id": "n3",
+    "category": "Corporate",
+    "title": "Microsoft shares jump nearly 4% as chip stocks fall",
+    "summary": "Microsoft shares rose nearly 4% to close around $476.8 on Tuesday, the biggest move among the mega-caps. Nvidia closed slightly lower. Various outlets pointed to Microsoft's AI-policy push and Tigress Financial raising its price target to $710 from $690, but no single cause was confirmed.",
+    "why": "In a market-cap-weighted index one large company can move the whole index, and analyst target-price changes can also move a share price.",
+    "source": {
+     "name": "The Company Chronicle",
+     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-0-5-percent-microsoft-4-percent-chips-fall-december-8-2026"
+    }
+   },
+   {
+    "id": "n4",
+    "category": "Corporate",
+    "title": "Nvidia delays its 10-Q and flags internal-control failures; shares fall 7.81% to $138.81",
+    "summary": "On Friday, 4 December Nvidia shares fell 7.81% (about $11.76) to close at $138.81 as the company delayed its quarterly Form 10-Q. The filing says the company did not design and maintain an effective control environment because senior management failed to set an appropriate tone at the top. It does not revise the third-quarter results published on 17 November. The extended deadline runs to about Wednesday, 9 December.",
+    "why": "A listed company's financial reporting is only as credible as its internal controls; weaknesses hit investor trust and the share price.",
+    "source": {
+     "name": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/05/nvidia-delays-its-10-q-and-says-past-internal-control-sign-offs-should-no-longer-be-relied-upon/"
+    }
+   },
+   {
+    "id": "n5",
+    "category": "India markets",
+    "title": "Sensex slips 71 points (0.08%) to 84,406.94; Nifty edges up 0.05% to 25,935.35",
+    "summary": "Indian markets ended almost unchanged on Tuesday. The BSE Sensex fell 71.19 points (0.08%) to 84,406.94 while the Nifty rose 14.15 points (0.05%) to 25,935.35. Analysts cited profit-taking in banking and pharma shares and caution before the Fed decision. The Nifty MidCap 100 gained 0.82%.",
+    "why": "A flat large-cap index with rising mid caps shows a different picture beneath the surface, which is why market breadth matters.",
+    "source": {
+     "name": "Nation Press",
+     "url": "https://www.nationpress.com/business/sensex-dips-71-as-banks-drag-before-fed"
+    }
+   },
+   {
+    "id": "n6",
+    "category": "Corporate",
+    "title": "Tesla slips another 0.9% after SpaceX talks collapse; lock-up on about $102 billion of SpaceX shares ends",
+    "summary": "On Monday Tesla and SpaceX said they could not agree on Tesla's valuation and ended merger talks, and Tesla shares fell about 10.4% that day. On Tuesday they fell a further 0.9%. One report says restrictions on up to 797.6 million SpaceX shares, worth about $102 billion at Monday's close, expire after Tuesday's closing bell. Some analysts think SpaceX could return to the table.",
+    "why": "When a lock-up ends, a large block of shares becomes free to sell, raising supply and possibly pressuring the price; it is a key post-IPO concept.",
+    "source": {
+     "name": "Newsy Today",
+     "url": "https://www.newsy-today.com/tesla-ends-spacex-merger-talks-shares-plunge-10/"
+    }
+   },
+   {
+    "id": "n7",
+    "category": "India economy",
+    "title": "After RBI's 50 bps hike, more tightening is signalled: repo rate 6%, retail inflation above tolerance band",
+    "summary": "On Friday, 4 December the RBI raised the repo rate by 50 bps to 6%, a bigger move than economists expected. The six-member Monetary Policy Committee voted 5-1; one member preferred 25 bps. Retail inflation crossed 6% in October for the first time in about two years. The RBI raised its GDP growth forecast for the year to 7.5% from 7.1% and said the 'quantum and duration' of the hiking cycle are unknown.",
+    "why": "Under inflation targeting, when inflation breaks above the tolerance band the central bank raises rates to cool demand; this raises loan and EMI costs.",
+    "source": {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
+    }
+   }
+  ],
+  "market": {
+   "asOf": "Close of Tuesday, 8 December 2026",
+   "items": [
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": "7,257.08",
+     "change": "+0.48%",
+     "dir": "up"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": "50,738.80",
+     "change": "+0.63%",
+     "dir": "up"
+    },
+    {
+     "name": "Nasdaq",
+     "region": "US",
+     "value": "24,026.11",
+     "change": "+0.84%",
+     "dir": "up"
+    },
+    {
+     "name": "Sensex",
+     "region": "India",
+     "value": "84,406.94",
+     "change": "-0.08%",
+     "dir": "down"
+    },
+    {
+     "name": "Nifty 50",
+     "region": "India",
+     "value": "25,935.35",
+     "change": "+0.05%",
+     "dir": "up"
+    }
+   ]
+  },
+  "term": {
+   "term": "Market Breadth",
+   "bangla": "How many stocks join the index move",
+   "definition": "Market breadth measures how many stocks take part in a market move. If an index rises but most stocks do not, breadth is weak; when many stocks rise together, breadth is strong.",
+   "example": "On 8 December the S&P 500 rose 0.48% but the equal-weight S&P 500 was roughly flat and small caps fell. A few big stocks such as Microsoft pulled the index up, so breadth was weak.",
+   "formula": "Advance–Decline = number of advancing stocks − number of declining stocks",
+   "tip": "When you quote an index move in an interview, add whether it is cap-weighted or equal-weight and how many stocks took part; it shows depth of analysis."
+  },
+  "gd": {
+   "topic": "Index up but the average stock flat: proof of a healthy market?",
+   "context": "On 8 December the S&P 500 rose 0.48% but the equal-weight S&P 500 was roughly flat and small caps fell. In India the Sensex slipped slightly while the Nifty MidCap 100 gained 0.82%.",
+   "for": [
+    "The index reflects the earnings strength of big companies, which matter most to the global economy.",
+    "Rotation is normal: software may lead one day and other sectors another, so one day's breadth is not a verdict.",
+    "Index-fund investors directly gain from the strength of the largest companies."
+   ],
+   "against": [
+    "A rally resting on a few stocks is fragile; if they fall the whole index falls.",
+    "Small caps suffer most when rates rise, so weak breadth can signal hidden weakness in the economy.",
+    "Cap-weighted indices give a false sense of diversification because the risk is concentrated in a few companies."
+   ]
+  },
+  "blog": {
+   "title": "The index rose, but did stocks? A simple lesson on market breadth",
+   "topic": "Market Breadth",
+   "readMin": 4,
+   "body": [
+    "On Tuesday, 8 December the Wall Street headline looked good: the S&P 500 rose 0.48% to 7,257.08, the Nasdaq gained 0.84% to 24,026.11 and the Dow added 318.19 points to 50,738.80. But the picture underneath was different. Microsoft jumped nearly 4% while chip stocks fell, the equal-weight S&P 500 was roughly flat and small caps slipped. The index rose, but most stocks did not. The idea that explains this gap is market breadth.",
+    "## What an index really shows",
+    "Most big stock indices are market-capitalisation-weighted. The larger a company's market value, the more it influences the index. Suppose an index has 500 companies but a handful of them make up a large share of its value. Then those few can lift the index even when hundreds of others do not move. So the index number alone cannot tell you the market is healthy.",
+    "## How breadth is measured",
+    "The simplest tool is the advance–decline count: stocks that rose minus stocks that fell. Say 300 stocks rise and 200 fall in a day; the advance–decline is +100. A large positive number means most stocks joined the move. Another method compares a cap-weighted index with its equal-weight twin. In an equal-weight index each company counts the same, so if it gains far less than the cap-weighted index, a few large companies are doing the pushing.",
+    "## Connecting it to today's news",
+    "That is exactly what happened on Tuesday. According to the sources, software and cybersecurity shares led, Microsoft rose nearly 4%, chip stocks fell, the equal-weight S&P 500 was flat and small caps slipped. So reading the index's +0.48% as 'all stocks are doing well' would be a mistake. When breadth is weak, a rally can be fragile, because if one big stock falls nothing else holds the index up. Still, this is not a forecast; markets can keep rising for a long time on weak breadth.",
+    "The same lens works in India. On Tuesday the Sensex fell 0.08% while the Nifty MidCap 100 rose 0.82%. Analysts blamed profit-taking in banking and pharma shares. So money was being taken out of big names while mid-sized companies still saw buying. Here breadth tells a more encouraging story than the index.",
+    "## Is weak breadth always a danger?",
+    "No, it is not that simple. Breadth is only one indicator, not a certain signal. Sometimes market leadership sits with a few sectors or companies because their earnings really are growing faster, and then the index rise is justified. The problem arises when investors assume the whole market is doing well and take on too much risk because of that mistaken belief. So the purpose of watching breadth is not to predict the market but to understand how broad or how concentrated the index story is. The same idea applies to other markets too, such as India's Nifty or Bangladesh's DSE.",
+    "## The Fed decision and breadth",
+    "The Fed decides today, Wednesday, and the market prices about a 95% chance of a 25 bps hike. When rates rise, small companies that run on borrowed money face a bigger jump in funding costs. Weakness in small caps during a hiking phase may therefore show up in breadth. After the Fed, the thing to watch may be less where the index goes and more how many stocks go with it.",
+    "## A practical lesson for BBA students",
+    "First, when someone says 'the market is up this much this year', ask: which index, cap-weighted or equal-weight, and how many stocks took part? That question will set you apart in an interview or case discussion. Second, when you build a portfolio, do not lean on one or two big stocks; keep diversification. Third, even in an index fund, remember that concentrated risk in big companies can hide inside it. A number alone does not tell the truth; looking at the structure behind the number is the job of analysis."
+   ],
+   "takeaways": [
+    "In a cap-weighted index a few large companies can drag the whole index.",
+    "Breadth can be measured with advance–decline and by comparing equal-weight with cap-weighted indices.",
+    "Looking at the structure behind an index number is the real work of analysis."
+   ]
+  },
+  "quiz": [
+   {
+    "q": "By what percentage did the S&P 500 rise on 8 December?",
+    "options": [
+     "0.28%",
+     "0.48%",
+     "0.84%",
+     "1.02%"
+    ],
+    "answer": 1,
+    "explain": "The S&P 500 rose 34.54 points (0.48%) to 7,257.08."
+   },
+   {
+    "q": "Which outcome at Wednesday's Fed meeting had about a 95% chance per CME FedWatch?",
+    "options": [
+     "No change in rates",
+     "A 50 bps cut",
+     "A 50 bps hike",
+     "A 25 bps hike"
+    ],
+    "answer": 3,
+    "explain": "FedWatch showed 95% for a 25 bps hike and 5% for 50 bps."
+   },
+   {
+    "q": "If the equal-weight index is flat while the cap-weighted index rises, what does it usually mean?",
+    "options": [
+     "A few large companies are pulling the index",
+     "All stocks are rising together",
+     "Inflation is falling",
+     "Interest rates have been cut"
+    ],
+    "answer": 0,
+    "explain": "In an equal-weight index every company counts equally, so the gap shows a few big stocks did the lifting."
+   },
+   {
+    "q": "By what percentage did Nvidia shares fall on 4 December?",
+    "options": [
+     "5.9%",
+     "14%",
+     "7.81%",
+     "31%"
+    ],
+    "answer": 2,
+    "explain": "Shares fell 7.81% to close at $138.81."
+   },
+   {
+    "q": "By how much did the RBI raise the repo rate on 4 December, and to what level?",
+    "options": [
+     "25 bps to 5.75%",
+     "50 bps to 6%",
+     "50 bps to 5.5%",
+     "75 bps to 6.25%"
+    ],
+    "answer": 1,
+    "explain": "The RBI raised the repo rate by 50 bps to 6%."
+   }
+  ],
+  "caseStudy": {
+   "week": "2026-W50",
+   "weekLabel": "7 – 13 December 2026",
+   "company": "IKEA",
+   "title": "IKEA: a cheap-furniture empire built by fixing the price before the design",
+   "concept": "Cost leadership and design-to-cost",
+   "intro": "Ingvar Kamprad founded IKEA in Sweden in 1943. Today it is one of the world's best-known furniture retailers. At its heart is an idea in which the price is set first and the product is then designed to be sold at that price.",
+   "sections": [
+    {
+     "h": "What it did",
+     "p": "IKEA sold furniture as flat packs: the customer buys the parts in a box and assembles them at home. This cuts transport and warehouse costs. It added self-service showrooms and catalogues showing prices upfront. Designers start with a target price and then pick materials and factories, an approach that can be called design-to-cost."
+    },
+    {
+     "h": "The result",
+     "p": "Low prices and large-volume production helped IKEA spread to many countries. In India it opened its first store in Hyderabad in 2018. Products such as the Billy bookcase have sold for decades and became part of the brand's identity."
+    },
+    {
+     "h": "Why it worked",
+     "p": "Cost leadership works when cost cutting is part of the whole business structure. IKEA did not just use cheap materials; it cut costs in design, packaging, transport and retail, and shared some tasks (assembly, carrying the box) with the customer. The promise of good design at a low price set the brand apart."
+    },
+    {
+     "h": "Risks and criticism",
+     "p": "A low-cost model keeps raising questions about wood and raw-material sourcing, worker conditions and the environment. There is also criticism about the hassle of self-assembly and how durable the furniture is. If products cannot be adapted to local tastes and budgets, competing in a new country is hard."
+    }
+   ],
+   "lesson": "Real cost leadership is not just cutting prices; it means redesigning the whole value chain so low cost goes together with value for the customer.",
+   "question": "At which steps of a brand you like could design-to-cost be applied, and what risks could it bring?"
+  }
+ }
+}

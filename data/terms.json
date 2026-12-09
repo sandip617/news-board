@@ -1,6 +1,23 @@
 {
  "terms": [
   {
+   "date": "2026-12-09",
+   "term": "Market Breadth",
+   "bangla": "বাজারের প্রসার: কত শেয়ার index-এর সঙ্গে অংশ নিল",
+   "definition": "Market breadth মাপে একটি বাজারের চলায় কতগুলো শেয়ার অংশ নিয়েছে। Index বাড়লেও যদি বেশিরভাগ শেয়ার না বাড়ে, তাহলে breadth দুর্বল; অনেক শেয়ার একসঙ্গে বাড়লে breadth শক্তিশালী।",
+   "example": "8 ডিসেম্বর S&P 500 বেড়েছে 0.48%, কিন্তু equal-weight S&P 500 প্রায় অপরিবর্তিত ছিল এবং small cap কমেছে। অর্থাৎ বড় কয়েকটি শেয়ার, যেমন Microsoft, index-কে টেনেছে এবং breadth দুর্বল ছিল।",
+   "formula": "Advance–Decline = বাড়া শেয়ারের সংখ্যা − কমা শেয়ারের সংখ্যা",
+   "tip": "Interview-এ index-এর ওঠানামা বললে সঙ্গে বলো সেটা cap-weighted না equal-weight, আর কতগুলো শেয়ার অংশ নিয়েছে; এতে বিশ্লেষণ গভীর দেখায়।",
+   "en": {
+    "term": "Market Breadth",
+    "bangla": "How many stocks join the index move",
+    "definition": "Market breadth measures how many stocks take part in a market move. If an index rises but most stocks do not, breadth is weak; when many stocks rise together, breadth is strong.",
+    "example": "On 8 December the S&P 500 rose 0.48% but the equal-weight S&P 500 was roughly flat and small caps fell. A few big stocks such as Microsoft pulled the index up, so breadth was weak.",
+    "formula": "Advance–Decline = number of advancing stocks − number of declining stocks",
+    "tip": "When you quote an index move in an interview, add whether it is cap-weighted or equal-weight and how many stocks took part; it shows depth of analysis."
+   }
+  },
+  {
    "date": "2026-12-08",
    "term": "Special Committee",
    "bangla": "বিশেষ কমিটি (স্বাধীন পরিচালকদের কমিটি)",
