@@ -1,6 +1,23 @@
 {
  "terms": [
   {
+   "date": "2026-12-10",
+   "term": "Dot Plot",
+   "bangla": "Fed কর্মকর্তাদের সুদ-পূর্বাভাসের বিন্দু-চিত্র",
+   "definition": "Dot plot হলো Fed-এর একটি চার্ট, যেখানে প্রতিটি বিন্দু একজন কর্মকর্তার ভবিষ্যৎ সুদের হারের অনুমান দেখায়। মাঝের (median) অনুমানটি দেখে বাজার বোঝে Fed ভবিষ্যতে সুদ কোন দিকে নিতে চায়। এটি forward guidance-এর একটি রূপ, তবে কোনো প্রতিশ্রুতি নয়।",
+   "example": "9 ডিসেম্বর Fed-এর নতুন projection-এ কর্মকর্তারা 2027 সালে আরও দুই দফা 25 bps সুদ-বৃদ্ধির পূর্বাভাস দিয়েছেন, অথচ সেপ্টেম্বরের projection-এ কোনো বৃদ্ধি ছিল না।",
+   "formula": "Median dot = সব কর্মকর্তার অনুমানের মাঝের মান",
+   "tip": "Interview-এ বলো dot plot হলো পূর্বাভাস, প্রতিশ্রুতি নয়; তথ্য বদলালে Fed-এর অবস্থানও বদলায়।",
+   "en": {
+    "term": "Dot Plot",
+    "bangla": "A chart of Fed officials' rate forecasts",
+    "definition": "The dot plot is a Fed chart where each dot shows one official's forecast for future interest rates. Markets read the median dot to guess which way the Fed wants rates to go. It is a form of forward guidance, but not a promise.",
+    "example": "On 9 December the Fed's new projections showed two more 25 bps hikes in 2027, compared with none in September's projections.",
+    "formula": "Median dot = the middle value of all officials' forecasts",
+    "tip": "In an interview, say the dot plot is a forecast, not a commitment; when the data changes, the Fed's stance can change too."
+   }
+  },
+  {
    "date": "2026-12-09",
    "term": "Market Breadth",
    "bangla": "বাজারের প্রসার: কত শেয়ার index-এর সঙ্গে অংশ নিল",
