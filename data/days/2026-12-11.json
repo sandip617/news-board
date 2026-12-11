@@ -1,0 +1,515 @@
+{
+ "date": "2026-12-11",
+ "dateLabel": "১১ ডিসেম্বর ২০২৬, শুক্রবার",
+ "edition": 1,
+ "updatedAt": "2026-12-11T07:00:00+05:30",
+ "caseStudy": {
+  "week": "2026-W50",
+  "weekLabel": "৭ – ১৩ ডিসেম্বর ২০২৬",
+  "company": "IKEA",
+  "title": "IKEA: ডিজাইনের শুরুতেই দাম ঠিক করে সস্তা আসবাবের সাম্রাজ্য",
+  "concept": "Cost leadership ও design-to-cost",
+  "intro": "1943 সালে সুইডেনে Ingvar Kamprad IKEA প্রতিষ্ঠা করেন। আজ এটি বিশ্বের সবচেয়ে পরিচিত আসবাব-খুচরা ব্র্যান্ডগুলির একটি। এর সাফল্যের মূলে আছে এমন এক ধারণা, যেখানে পণ্যের দাম আগে ঠিক হয়, তারপর সেই দামে বিক্রির মতো করে পণ্যটি ডিজাইন করা হয়।",
+  "sections": [
+   {
+    "h": "কী করেছিল",
+    "p": "IKEA আসবাব flat-pack করে বিক্রি শুরু করে, অর্থাৎ ক্রেতা বাক্সে খোলা অংশ কিনে নিজেই জোড়া লাগান। এতে পরিবহন ও গুদামের খরচ কমে। সঙ্গে ছিল self-service শোরুম আর ক্যাটালগে দাম আগে থেকে দেখানো। ডিজাইনাররা আগে লক্ষ্য-দাম ধরে তারপর উপকরণ ও কারখানা বেছে নেন, একে design-to-cost বলা যায়।"
+   },
+   {
+    "h": "ফলাফল",
+    "p": "কম দাম আর বড় পরিমাণে উৎপাদনের কারণে IKEA বিশ্বের বহু দেশে ছড়িয়ে পড়ে। ভারতে তারা 2018 সালে হায়দরাবাদে প্রথম স্টোর খোলে। Billy বুককেসের মতো কিছু পণ্য দশকের পর দশক ধরে বিক্রি হচ্ছে এবং ব্র্যান্ডের পরিচয় হয়ে উঠেছে।"
+   },
+   {
+    "h": "কেন কাজ করল",
+    "p": "Cost leadership তখনই কাজ করে যখন খরচ কমানো পুরো ব্যবসার কাঠামোর অংশ হয়। IKEA শুধু সস্তা উপকরণ ব্যবহার করেনি; ডিজাইন, প্যাকেজিং, পরিবহন ও খুচরা বিক্রি, প্রতিটি ধাপে খরচ কমিয়েছে এবং ক্রেতাকেও কিছু কাজ (জোড়া লাগানো, নিজে বাক্স তোলা) ভাগ করে দিয়েছে। কম দামে ভালো ডিজাইন, এই প্রতিশ্রুতি ব্র্যান্ডকে আলাদা করেছে।"
+   },
+   {
+    "h": "ঝুঁকি আর সমালোচনা",
+    "p": "কম দামের মডেলে কাঠ ও কাঁচামালের জোগান, শ্রমিকের অবস্থা ও পরিবেশের প্রশ্ন বারবার উঠেছে। ক্রেতার নিজে জোড়া লাগানোর ঝামেলা, আর আসবাব টেকসই কি না, সেই সমালোচনাও আছে। স্থানীয় রুচি ও বাজেট অনুযায়ী পণ্য বদলানো না গেলে নতুন দেশে প্রতিযোগিতা কঠিন হয়।"
+   }
+  ],
+  "lesson": "সত্যিকারের cost leadership মানে দাম কমানো নয়, পুরো value chain নতুন করে সাজানো, যাতে কম খরচের সঙ্গে ক্রেতার জন্য মূল্যও থাকে।",
+  "question": "তোমার পছন্দের একটি ব্র্যান্ডের কোন কোন ধাপে design-to-cost ধারণা বসানো যায়? এতে কোন ঝুঁকিগুলো আসতে পারে?"
+ },
+ "news": [
+  {
+   "id": "n1",
+   "category": "বাজার",
+   "title": "Fed-এর কড়া ইঙ্গিত আর AI-ঋণের ভয়ে Wall Street-এ ধস: Dow 1,586.58 পয়েন্ট (3.13%) কমে 49,148.59-এ",
+   "summary": "বৃহস্পতিবার, 10 ডিসেম্বর Dow 1,586.58 পয়েন্ট (3.13%) কমে 49,148.59-এ বন্ধ হয়েছে। S&P 500 2.91% কমে 7,046.57-এ এবং Nasdaq Composite প্রায় 3.03% কমে 23,334.34-এ নেমেছে। S&P 500-এর প্রায় 95% শেয়ারই কমেছে। Fed আগের দিন সুদ বাড়িয়ে 2027-এ আরও দুই দফা বৃদ্ধির ইঙ্গিত দিয়েছিল, আর সেই সঙ্গে AI data center-এর অর্থায়ন নিয়ে নতুন দুশ্চিন্তা যোগ হয়েছে। সপ্তাহে S&P 500 এখন প্রায় 3.4% নিচে।",
+   "why": "বাজারে একসঙ্গে ভয় ছড়ানো (market sentiment) আর breadth বোঝার সুযোগ: প্রায় সব শেয়ার একসঙ্গে কমলে সেটা একটি কোম্পানির নয়, পুরো বাজারের সমস্যা।",
+   "source": {
+    "name": "CBS News",
+    "url": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/"
+   }
+  },
+  {
+   "id": "n2",
+   "category": "অর্থনীতি",
+   "title": "আমেরিকায় নভেম্বরে মূল্যস্ফীতি 3.7%, core inflation 2.9%; পেট্রলের দাম 8.6% কমেছে",
+   "summary": "US Bureau of Labor Statistics জানিয়েছে, নভেম্বরে CPI-U মাসে 0.1% কমেছে, তবে বার্ষিক মূল্যস্ফীতি 3.7%। খাদ্য ও জ্বালানি বাদে core inflation মাসে 0.2% এবং বছরে 2.9% বেড়েছে। জ্বালানি 4.6% এবং পেট্রল 8.6% কমায় headline সংখ্যাটা নরম দেখাচ্ছে। অর্থনীতিবিদদের চিন্তা core-এর ওপর, যা সেপ্টেম্বরের 2.6% থেকে বেড়েছে। পরবর্তী CPI রিপোর্ট 13 জানুয়ারি 2027-এ।",
+   "why": "Headline আর core inflation-এর পার্থক্য বোঝা monetary policy-র মূল পাঠ: কেন্দ্রীয় ব্যাংক সাধারণত অস্থির জ্বালানি-দামের চেয়ে core-এর দিকেই বেশি নজর দেয়।",
+   "source": {
+    "name": "US Bureau of Labor Statistics",
+    "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+   }
+  },
+  {
+   "id": "n3",
+   "category": "কর্পোরেট",
+   "title": "Nscale West Virginia-র data center প্রকল্পের কাজ থামাল; Caterpillar-এর শেয়ার প্রায় 6–7% পড়ল",
+   "summary": "Nvidia-সমর্থিত Nscale অর্থায়নের দেরির কারণে West Virginia-র Monarch Compute Campus-এর নির্মাণ থামিয়েছে এবং একে \"managed ramp-down\" বলেছে। প্রকল্পের জন্য Caterpillar দুই gigawatt জেনারেটরের অর্ডার ঘোষণা করেছিল, তাই বৃহস্পতিবার তাদের শেয়ার প্রায় 6–7% পড়েছে। Baird-এর হিসাবে প্রকল্পের যন্ত্রপাতি Caterpillar-এর $78.1 বিলিয়ন backlog-এর সর্বোচ্চ প্রায় $1.4 বিলিয়ন হতে পারে। Nscale আশা করছে 2027-এর প্রথম প্রান্তিকে অর্থায়ন চূড়ান্ত হলে কাজ আবার শুরু হবে।",
+   "why": "Capex আর অর্থায়ন-ঝুঁকি (financing risk): বড় প্রকল্প ধারের টাকায় চললে অর্থায়ন আটকালেই পুরো supply chain-এর ওপর প্রভাব পড়ে।",
+   "source": {
+    "name": "Benzinga",
+    "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64039103/caterpillar-stock-falls-as-nscale-pauses-construction-at-ai-data-center-project"
+   }
+  },
+  {
+   "id": "n4",
+   "category": "কর্পোরেট",
+   "title": "Broadcom-এর AI chip বিক্রি 245% বেড়ে $22.3 বিলিয়ন; পরের প্রান্তিকে $26 বিলিয়নের পূর্বাভাস",
+   "summary": "Broadcom-এর চতুর্থ অর্থ-প্রান্তিকে রাজস্ব ছিল $35.4 বিলিয়ন, আগের বছরের চেয়ে 97% বেশি, আর non-GAAP EPS $3.91। AI semiconductor বিক্রি $22.3 বিলিয়ন, 245% বৃদ্ধি। পরের প্রান্তিকে মোট রাজস্ব প্রায় $38.7 বিলিয়ন এবং AI chip রাজস্ব $26 বিলিয়ন হবে বলে কোম্পানি পূর্বাভাস দিয়েছে। বৃহস্পতিবার সাধারণ ধসের মধ্যেও Broadcom-এর শেয়ার প্রায় 2% বেড়েছে।",
+   "why": "Guidance আর beat-এর ধারণা: কোম্পানি analyst-এর প্রত্যাশার চেয়ে ভালো ফল ও পূর্বাভাস দিলে বাজার খারাপ দিনেও তাকে পুরস্কৃত করতে পারে।",
+   "source": {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+   }
+  },
+  {
+   "id": "n5",
+   "category": "ভারতের বাজার",
+   "title": "Fed-এর ধাক্কায় Sensex 672.68 পয়েন্ট (0.80%) কমে 83,839.77-এ, Nifty 25,719.45-এ",
+   "summary": "বৃহস্পতিবার Sensex 672.68 পয়েন্ট (0.80%) কমে 83,839.77-এ এবং Nifty 50 243.90 পয়েন্ট (0.94%) কমে 25,719.45-এ বন্ধ হয়েছে। Nifty-র সব 16টি sectoral সূচকই কমেছে; Nifty IT 1.9% পড়েছে। Reliance Industries প্রায় 3.35% কমে সবচেয়ে বড় বোঝা হয়েছে, সঙ্গে JSW Steel ও HCL Technologies। Midcap ও Smallcap সূচক প্রতিটি প্রায় 0.9% কমেছে। বিদেশি অর্থপ্রবাহ নিয়ে অনিশ্চয়তাকে কারণ হিসেবে দেখানো হচ্ছে।",
+   "why": "Global spillover: আমেরিকার সুদের সিদ্ধান্ত বিদেশি বিনিয়োগকারীর আচরণ বদলে ভারতের বাজারকেও নাড়া দেয়।",
+   "source": {
+    "name": "Business Standard",
+    "url": "https://business-standard.com/amp/markets/news/stock-market-live-december-10-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-us-fed-rate-hike-ipo-today-126121000027_1.html"
+   }
+  },
+  {
+   "id": "n6",
+   "category": "কেন্দ্রীয় ব্যাংক",
+   "title": "Swiss National Bank সুদ 0%-এই রাখল, তবে মূল্যস্ফীতি ঠেকাতে প্রয়োজনে বাড়ানোর ইঙ্গিত",
+   "summary": "বৃহস্পতিবার Swiss National Bank (SNB) তাদের policy rate 0%-এ অপরিবর্তিত রেখেছে, যা প্রত্যাশা অনুযায়ীই। ব্যাংক জানিয়েছে মূল্যস্ফীতি নিয়ন্ত্রণে রাখতে প্রয়োজনে তারা সুদ বাড়াতে প্রস্তুত। ঘোষণার পর সুইস ফ্রাঁ দুর্বল হয়েছে। এদিকে ECB ও Bank of England-এর সিদ্ধান্ত আসছে 17 ডিসেম্বর।",
+   "why": "Fed, RBI আর SNB-র সিদ্ধান্ত পাশাপাশি দেখলে বোঝা যায়, সব কেন্দ্রীয় ব্যাংক একই গতিতে চলে না; প্রতিটি দেশের মূল্যস্ফীতি আর মুদ্রার অবস্থা আলাদা (monetary policy divergence)।",
+   "source": {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html"
+   }
+  },
+  {
+   "id": "n7",
+   "category": "ভারত",
+   "title": "Fed-এর সিদ্ধান্ত ও কম তেলের দামে সকালের লেনদেনে টাকা 12 পয়সা বেড়ে 92.46-এ",
+   "summary": "Business Standard জানিয়েছে, বৃহস্পতিবার সকালের লেনদেনে ভারতীয় টাকা ডলারের বিপরীতে 12 পয়সা বেড়ে 92.46-এ পৌঁছেছে। Fed 25 bps সুদ বাড়ানোর পর ডলারের চাহিদা সীমিত থাকা এবং অপরিশোধিত তেলের দাম কমা এতে সহায়তা করেছে। অন্য একটি সূত্র বিদেশি অর্থপ্রবাহকেও কারণ বলেছে। এটি সকালের লেনদেনের সংখ্যা, দিনের শেষের ক্লোজিং নয়।",
+   "why": "Exchange rate-এর ধারণা: তেলের দাম কমলে ভারতের আমদানি-ব্যয় কমে, ফলে টাকার ওপর চাপ কমে।",
+   "source": {
+    "name": "Business Standard",
+    "url": "https://www.business-standard.com/finance/news/rupee-rises-12-paise-to-92-46-against-us-dollar-during-early-trade-126121000182_1.html"
+   }
+  }
+ ],
+ "market": {
+  "asOf": "১০ ডিসেম্বর ২০২৬, বৃহস্পতিবারের ক্লোজিং",
+  "items": [
+   {
+    "name": "S&P 500",
+    "region": "US",
+    "value": "7,046.57",
+    "change": "-2.91%",
+    "dir": "down"
+   },
+   {
+    "name": "Dow Jones",
+    "region": "US",
+    "value": "49,148.59",
+    "change": "-3.13%",
+    "dir": "down"
+   },
+   {
+    "name": "Nasdaq",
+    "region": "US",
+    "value": "23,334.34",
+    "change": "-3.03%",
+    "dir": "down"
+   },
+   {
+    "name": "Sensex",
+    "region": "ভারত",
+    "value": "83,839.77",
+    "change": "-0.80%",
+    "dir": "down"
+   },
+   {
+    "name": "Nifty 50",
+    "region": "ভারত",
+    "value": "25,719.45",
+    "change": "-0.94%",
+    "dir": "down"
+   }
+  ]
+ },
+ "term": {
+  "term": "Capex",
+  "bangla": "মূলধনী ব্যয় (Capital Expenditure)",
+  "definition": "Capex হলো কোম্পানির এমন ব্যয়, যা দিয়ে কারখানা, যন্ত্রপাতি, data center বা অন্য দীর্ঘস্থায়ী সম্পদ কেনা বা বানানো হয়। এই সম্পদ কয়েক বছর ধরে আয় আনে, তাই খরচটা এক বছরেই খরচ হিসেবে ধরা হয় না, বরং depreciation-এর মাধ্যমে ভাগ করে ধরা হয়। Capex বেশি হলে ভবিষ্যৎ প্রবৃদ্ধির সম্ভাবনা বাড়ে, কিন্তু অর্থায়ন আটকালে ঝুঁকিও বাড়ে।",
+  "example": "10 ডিসেম্বর Nscale অর্থায়নের দেরির কারণে West Virginia-র data center প্রকল্পের নির্মাণ থামিয়েছে, ফলে প্রকল্পের জন্য জেনারেটর-অর্ডার পাওয়া Caterpillar-এর শেয়ার প্রায় 6–7% পড়েছে।",
+  "formula": "Capex = সম্পদে শেষ বছরের নিট বিনিয়োগ + সেই বছরের depreciation",
+  "tip": "Interview-এ বলো: Capex মানে শুধু খরচ নয়, ভবিষ্যৎ আয়ের জন্য বিনিয়োগ; আর ঋণে চালানো capex-এ সুদ ও অর্থায়ন-ঝুঁকি দুটোই দেখতে হয়।"
+ },
+ "gd": {
+  "topic": "AI data center-এ ধারের টাকায় বিশাল বিনিয়োগ: ভবিষ্যতের ভিত্তি, না বুদবুদের ঝুঁকি?",
+  "context": "10 ডিসেম্বর Nscale অর্থায়নের দেরিতে একটি data center প্রকল্প থামিয়েছে, Wall Street ধসেছে, আর একই সময়ে Broadcom-এর AI chip বিক্রি 245% বেড়েছে।",
+  "for": [
+   "AI চাহিদা বাস্তব: Broadcom-এর AI chip বিক্রি 245% বেড়েছে এবং পরের প্রান্তিকে আরও বাড়ার পূর্বাভাস আছে।",
+   "আগে অবকাঠামো না বানালে ভবিষ্যতের প্রযুক্তি-সুবিধা পাওয়া যায় না।",
+   "একটি প্রকল্প থামা মানে পুরো খাত ব্যর্থ, তা নয়; Nscale বলেছে অর্থায়ন পেলে কাজ আবার শুরু হবে।"
+  ],
+  "against": [
+   "সুদ বাড়তে থাকলে ধারে চলা প্রকল্পের খরচ বাড়ে এবং অর্থায়ন পাওয়া কঠিন হয়।",
+   "একটি প্রকল্প থামলেই সরবরাহকারী কোম্পানির শেয়ার পড়ে, এতে বোঝা যায় পুরো চেইন একে অপরের ওপর নির্ভরশীল।",
+   "আয় আসার আগেই বিপুল capex করলে চাহিদা না বাড়লে ক্ষতির ঝুঁকি থাকে।"
+  ]
+ },
+ "blog": {
+  "title": "ধারের টাকায় বিশাল বিনিয়োগ: capex আর অর্থায়ন-ঝুঁকির পাঠ",
+  "topic": "Capex, অর্থায়ন-ঝুঁকি ও supply chain dependency",
+  "readMin": 5,
+  "body": [
+   "10 ডিসেম্বর Dow 1,586.58 পয়েন্ট কমেছে, আর একই দিনে Nscale West Virginia-র একটি data center প্রকল্পের নির্মাণ থামিয়েছে। সেই প্রকল্পের জন্য জেনারেটরের অর্ডার ঘোষণা করা Caterpillar-এর শেয়ার প্রায় 6–7% পড়েছে। একটি প্রকল্প থামলে এতটা প্রভাব কেন? আজকের ব্লগে capex, অর্থায়ন-ঝুঁকি আর supply chain-এর সম্পর্ক শূন্য থেকে বোঝা যাক।",
+   "## Capex কী?",
+   "কোম্পানি যখন কারখানা, যন্ত্রপাতি বা data center-এর মতো দীর্ঘস্থায়ী সম্পদে টাকা ঢালে, তাকে বলে capital expenditure বা capex। এই সম্পদ কয়েক বছর ধরে আয় এনে দেয়, তাই এর খরচ একবারে নয়, depreciation-এর মাধ্যমে বছরে বছরে ভাগ করে হিসাবে ধরা হয়। তুলনায় বেতন, বিদ্যুৎ বা ভাড়ার মতো প্রতিদিনের খরচকে বলে operating expense (opex)।",
+   "## কেন capex ঝুঁকিপূর্ণ?",
+   "Capex-এর টাকা সাধারণত আগে খরচ হয়, আয় আসে অনেক পরে। একটি কাল্পনিক উদাহরণ নেওয়া যাক: একটি কোম্পানি 1,000 কোটি টাকা ধার করে কারখানা বানাচ্ছে, যা চালু হলে বছরে 150 কোটি টাকা আয় দেবে। কিন্তু ধারের সুদ 10% হলে সুদই বছরে 100 কোটি টাকা। সুদ 15% হলে সুদ 150 কোটি, অর্থাৎ পুরো আয় সুদেই চলে যায়। সুদ বাড়লে এমন প্রকল্পের হিসাব ঘেঁটে যায়, আর ব্যাংক বা বিনিয়োগকারী নতুন টাকা দিতে অনিচ্ছুক হয়ে ওঠে। এই কারণেই সুদের হারের চক্র capex-নির্ভর খাতে সবচেয়ে আগে ধাক্কা দেয়।",
+   "## Nscale ঘটনা থেকে শিক্ষা",
+   "Nscale বলেছে, অর্থায়নের দেরির কারণে তারা Monarch Compute Campus-এর কাজ \"managed ramp-down\"-এ রেখেছে এবং 2027-এর প্রথম প্রান্তিকে অর্থায়ন চূড়ান্ত হলে কাজ আবার শুরু হতে পারে। প্রকল্পের জন্য Caterpillar দুই gigawatt জেনারেটরের অর্ডার ঘোষণা করেছিল। Baird-এর হিসাবে সংশ্লিষ্ট যন্ত্রপাতি Caterpillar-এর $78.1 বিলিয়ন backlog-এর সর্বোচ্চ প্রায় $1.4 বিলিয়ন হতে পারে, অর্থাৎ সরাসরি আয়ের ক্ষতি সীমিত। Barclays-এর মতে, Caterpillar চাইলে ওই production slot অন্য ক্রেতাকে দিতে পারে। তবু শেয়ার পড়ল, কারণ বাজার ভয় পেয়েছে যে এটি আরও বড় মন্দার লক্ষণ হতে পারে।",
+   "## কেন একজনের সমস্যা সবার সমস্যা হয়?",
+   "একটি প্রকল্পে অনেক কোম্পানি জড়িত থাকে: যে chip বানায়, যে জেনারেটর দেয়, যে বিদ্যুৎ-যন্ত্র সরবরাহ করে, যে নির্মাণ করে। একটি জায়গায় অর্থায়ন আটকালে অন্যদের অর্ডার ঝুঁকিতে পড়ে। এটিকে বলে supply chain dependency। সেদিন GE Vernova, Bloom Energy আর Applied Digital-এর মতো AI-অবকাঠামো-সংশ্লিষ্ট শেয়ারও চাপে পড়েছে।",
+   "## তবে চাহিদাও বাস্তব",
+   "একই সপ্তাহে Broadcom জানিয়েছে, তাদের AI semiconductor বিক্রি 245% বেড়ে $22.3 বিলিয়ন হয়েছে এবং পরের প্রান্তিকে $26 বিলিয়নের পূর্বাভাস। সাধারণ ধসের দিনেও তাদের শেয়ার প্রায় 2% বেড়েছে। অর্থাৎ বাজার একই সঙ্গে দুটি জিনিস ভাবছে: AI-র চাহিদা বাস্তব, কিন্তু সেই চাহিদা মেটাতে যে ধারের টাকায় অবকাঠামো বানানো হচ্ছে, তার অর্থায়ন কতটা টেকসই?",
+   "## সুদের সঙ্গে সম্পর্ক",
+   "9 ডিসেম্বর Fed সুদ 4%–4.25% করেছে এবং 2027-এ আরও দুই দফা বৃদ্ধির ইঙ্গিত দিয়েছে। 10-year Treasury yield প্রায় 5%-এ থাকায় ধারের খরচ চড়া। US-এ নভেম্বরে মূল্যস্ফীতি 3.7% এবং core inflation 2.9%, যা Fed-কে সহজে সুদ কমানোর জায়গা দিচ্ছে না। উঁচু সুদ আর অর্থায়নের কড়াকড়ি একসঙ্গে এলে capex-নির্ভর প্রকল্প সবচেয়ে বেশি ঝুঁকিতে পড়ে।",
+   "## BBA ছাত্রের জন্য ব্যবহারিক শিক্ষা",
+   "প্রথমত, কোনো কোম্পানির বিশ্লেষণে শুধু বিক্রি আর মুনাফা দেখো না; capex কত, তা কীভাবে অর্থায়ন হচ্ছে (ঋণ, না নিজের আয়) তাও দেখো। দ্বিতীয়ত, কোনো কোম্পানি কোন কোন গ্রাহকের ওপর নির্ভর করছে, তা জেনে রাখো, কারণ একজন গ্রাহকের সমস্যা তোমার কোম্পানিতেও ছড়াতে পারে। তৃতীয়ত, প্রযুক্তির চাহিদা বাস্তব হলেও তার অর্থায়ন-ঝুঁকি আলাদাভাবে মাপতে হয়। এটি বিনিয়োগের পরামর্শ নয়, শুধু বোঝার জন্য আলোচনা।"
+  ],
+  "takeaways": [
+   "Capex হলো দীর্ঘস্থায়ী সম্পদে বিনিয়োগ; আয় আসে পরে, খরচ আগে।",
+   "সুদ বাড়লে ধারে চলা capex প্রকল্পের অর্থায়ন কঠিন হয়, আর তার প্রভাব সরবরাহকারীদের ওপরও পড়ে।",
+   "চাহিদা বাস্তব হলেও তার অর্থায়ন কতটা টেকসই, সেটা আলাদাভাবে দেখতে হয়।"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "10 ডিসেম্বর Dow Jones কত পয়েন্ট কমে বন্ধ হয়েছে?",
+   "options": [
+    "প্রায় 500",
+    "প্রায় 1,000",
+    "1,586.58",
+    "প্রায় 2,500"
+   ],
+   "answer": 2,
+   "explain": "Dow 1,586.58 পয়েন্ট (3.13%) কমে 49,148.59-এ বন্ধ হয়েছে।"
+  },
+  {
+   "q": "নভেম্বরে US-এর বার্ষিক CPI মূল্যস্ফীতি কত ছিল?",
+   "options": [
+    "2.9%",
+    "3.7%",
+    "4.1%",
+    "5.0%"
+   ],
+   "answer": 1,
+   "explain": "BLS অনুযায়ী বার্ষিক মূল্যস্ফীতি 3.7%; core inflation 2.9%।"
+  },
+  {
+   "q": "কোন প্রকল্প থামায় Caterpillar-এর শেয়ার পড়েছে?",
+   "options": [
+    "Nscale-এর West Virginia data center",
+    "Tesla-র কারখানা",
+    "Micron-এর chip plant",
+    "Reliance-এর refinery"
+   ],
+   "answer": 0,
+   "explain": "Nscale অর্থায়নের দেরিতে Monarch Compute Campus-এর কাজ থামিয়েছে।"
+  },
+  {
+   "q": "Capex বলতে কী বোঝায়?",
+   "options": [
+    "কর্মীদের বেতন",
+    "দীর্ঘস্থায়ী সম্পদে বিনিয়োগ",
+    "শেয়ারহোল্ডারদের ডিভিডেন্ড",
+    "বিজ্ঞাপন খরচ"
+   ],
+   "answer": 1,
+   "explain": "Capex হলো কারখানা, যন্ত্রপাতি, data center-এর মতো সম্পদে ব্যয়।"
+  },
+  {
+   "q": "Broadcom-এর AI semiconductor বিক্রি কত শতাংশ বেড়েছে?",
+   "options": [
+    "97%",
+    "209%",
+    "245%",
+    "26%"
+   ],
+   "answer": 2,
+   "explain": "AI semiconductor বিক্রি $22.3 বিলিয়ন, 245% বৃদ্ধি। 97% হলো মোট রাজস্বের বৃদ্ধি।"
+  }
+ ],
+ "en": {
+  "dateLabel": "Friday, 11 December 2026",
+  "news": [
+   {
+    "id": "n1",
+    "category": "Markets",
+    "title": "Fed's hawkish signal and AI-financing fears hit Wall Street: Dow falls 1,586.58 points (3.13%) to 49,148.59",
+    "summary": "On Thursday, 10 December the Dow closed down 1,586.58 points (3.13%) at 49,148.59. The S&P 500 fell 2.91% to 7,046.57 and the Nasdaq Composite fell about 3.03% to 23,334.34. Nearly 95% of S&P 500 stocks declined. The Fed had raised rates the day before and signalled two more hikes in 2027, and new worries about funding for AI data centres added to the pressure. The S&P 500 is now down about 3.4% on the week.",
+    "why": "Market sentiment and breadth: when almost every stock falls together, the problem is the whole market, not one company.",
+    "source": {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/"
+    }
+   },
+   {
+    "id": "n2",
+    "category": "Economy",
+    "title": "US November inflation at 3.7%, core at 2.9%; gasoline down 8.6%",
+    "summary": "The US Bureau of Labor Statistics said the CPI-U fell 0.1% in November from October, but annual inflation was 3.7%. Core inflation, excluding food and energy, rose 0.2% on the month and 2.9% on the year. Energy fell 4.6% and gasoline 8.6%, which softens the headline number. Economists worry about core, which is up from 2.6% in September. The next CPI report is due on 13 January 2027.",
+    "why": "Understanding headline versus core inflation is central to monetary policy: central banks usually watch core more closely than volatile energy prices.",
+    "source": {
+     "name": "US Bureau of Labor Statistics",
+     "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+    }
+   },
+   {
+    "id": "n3",
+    "category": "Corporate",
+    "title": "Nscale pauses work on a West Virginia data centre; Caterpillar shares fall about 6–7%",
+    "summary": "Nvidia-backed Nscale has paused construction at its Monarch Compute Campus in West Virginia because of financing delays, calling it a \"managed ramp-down\". Caterpillar had announced orders for two gigawatts of generators for the project, so its shares fell about 6–7% on Thursday. Baird estimates the related equipment could be worth up to about $1.4 billion of Caterpillar's $78.1 billion backlog. Nscale expects funding to close in the first quarter of 2027, when work could restart.",
+    "why": "Capex and financing risk: when big projects run on borrowed money, a funding stall hits the whole supply chain.",
+    "source": {
+     "name": "Benzinga",
+     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64039103/caterpillar-stock-falls-as-nscale-pauses-construction-at-ai-data-center-project"
+    }
+   },
+   {
+    "id": "n4",
+    "category": "Corporate",
+    "title": "Broadcom's AI chip sales jump 245% to $22.3 billion; $26 billion guided for next quarter",
+    "summary": "Broadcom's fourth-quarter revenue was $35.4 billion, up 97% from a year earlier, with non-GAAP EPS of $3.91. AI semiconductor sales were $22.3 billion, up 245%. For the next quarter the company guided to about $38.7 billion in total revenue and $26 billion in AI chip revenue. Despite the broad sell-off, Broadcom shares rose about 2% on Thursday.",
+    "why": "Guidance and beats: when a company beats expectations and guides higher, markets can reward it even on a bad day.",
+    "source": {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+    }
+   },
+   {
+    "id": "n5",
+    "category": "India markets",
+    "title": "Sensex falls 672.68 points (0.80%) to 83,839.77 after the Fed; Nifty at 25,719.45",
+    "summary": "On Thursday the Sensex closed down 672.68 points (0.80%) at 83,839.77 and the Nifty 50 fell 243.90 points (0.94%) to 25,719.45. All 16 sectoral indices ended lower and Nifty IT dropped 1.9%. Reliance Industries fell about 3.35% and was the biggest drag, along with JSW Steel and HCL Technologies. The Midcap and Smallcap indices each fell about 0.9%. Uncertainty over foreign inflows is cited as a reason.",
+    "why": "Global spillover: a US rate decision changes foreign investors' behaviour and moves Indian markets too.",
+    "source": {
+     "name": "Business Standard",
+     "url": "https://business-standard.com/amp/markets/news/stock-market-live-december-10-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-us-fed-rate-hike-ipo-today-126121000027_1.html"
+    }
+   },
+   {
+    "id": "n6",
+    "category": "Central banks",
+    "title": "Swiss National Bank holds rate at 0% but signals readiness to hike to curb inflation",
+    "summary": "On Thursday the Swiss National Bank kept its policy rate at 0%, as expected. It said it is ready to raise rates if needed to keep inflation in check. The Swiss franc weakened after the announcement. The ECB and the Bank of England announce their decisions on 17 December.",
+    "why": "Reading the Fed, RBI and SNB side by side shows central banks do not move at the same pace: each country's inflation and currency differ (monetary policy divergence).",
+    "source": {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html"
+    }
+   },
+   {
+    "id": "n7",
+    "category": "India",
+    "title": "Rupee up 12 paise to 92.46 in early trade on Fed decision and lower oil",
+    "summary": "Business Standard reports the Indian rupee rose 12 paise to 92.46 against the dollar in early trade on Thursday. Limited dollar demand after the Fed's 25 bps hike and lower crude prices helped. Another source also cited foreign inflows. These are early-trade figures, not the day's closing rate.",
+    "why": "Exchange rates: lower oil cuts India's import bill, which eases pressure on the rupee.",
+    "source": {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/finance/news/rupee-rises-12-paise-to-92-46-against-us-dollar-during-early-trade-126121000182_1.html"
+    }
+   }
+  ],
+  "market": {
+   "asOf": "Close of Thursday, 10 December 2026",
+   "items": [
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": "7,046.57",
+     "change": "-2.91%",
+     "dir": "down"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": "49,148.59",
+     "change": "-3.13%",
+     "dir": "down"
+    },
+    {
+     "name": "Nasdaq",
+     "region": "US",
+     "value": "23,334.34",
+     "change": "-3.03%",
+     "dir": "down"
+    },
+    {
+     "name": "Sensex",
+     "region": "India",
+     "value": "83,839.77",
+     "change": "-0.80%",
+     "dir": "down"
+    },
+    {
+     "name": "Nifty 50",
+     "region": "India",
+     "value": "25,719.45",
+     "change": "-0.94%",
+     "dir": "down"
+    }
+   ]
+  },
+  "term": {
+   "term": "Capex",
+   "bangla": "Capital expenditure: spending on long-lived assets",
+   "definition": "Capex is spending a company makes to buy or build long-lived assets such as factories, equipment or data centres. These assets earn income for years, so the cost is spread over time through depreciation rather than charged in a single year. High capex can raise future growth, but it also raises financing risk if funding dries up.",
+   "example": "On 10 December Nscale paused a West Virginia data centre project over financing delays, and Caterpillar, which had generator orders for it, fell about 6–7%.",
+   "formula": "Capex = net investment in assets during the year + that year's depreciation",
+   "tip": "In an interview say: capex is not just a cost but an investment for future income; and with debt-funded capex you must watch both interest and financing risk."
+  },
+  "gd": {
+   "topic": "Debt-funded mega-investment in AI data centres: foundation of the future or bubble risk?",
+   "context": "On 10 December Nscale paused a data centre project over financing delays and Wall Street sank, while Broadcom reported AI chip sales up 245%.",
+   "for": [
+    "AI demand is real: Broadcom's AI chip sales rose 245% and are guided higher next quarter.",
+    "Without building infrastructure first, future technology benefits cannot be delivered.",
+    "One paused project does not mean the whole sector has failed; Nscale says work can restart once funding closes."
+   ],
+   "against": [
+    "If rates keep rising, debt-funded projects cost more and funding gets harder to find.",
+    "One project stalling sinks a supplier's shares, showing how interlinked the chain is.",
+    "Spending heavily before income arrives risks losses if demand does not keep up."
+   ]
+  },
+  "blog": {
+   "title": "Mega-investment on borrowed money: lessons on capex and financing risk",
+   "topic": "Capex, financing risk and supply chain dependency",
+   "readMin": 5,
+   "body": [
+    "On 10 December the Dow fell 1,586.58 points, and on the same day Nscale paused a data centre project in West Virginia. Caterpillar, which had announced generator orders for that project, fell about 6–7%. Why such an impact from one project? Today's blog explains capex, financing risk and supply chains from scratch.",
+    "## What is capex?",
+    "When a company puts money into long-lived assets such as factories, machinery or data centres, that is capital expenditure, or capex. These assets earn income for years, so the cost is spread across years through depreciation. By contrast, everyday costs such as salaries, power or rent are operating expenses (opex).",
+    "## Why is capex risky?",
+    "Capex money usually goes out first, while income arrives much later. Take a hypothetical example: a company borrows 1,000 crore rupees to build a factory that will earn 150 crore a year once running. If the interest rate is 10%, interest alone is 100 crore a year. At 15%, interest is 150 crore, so the entire income goes to interest. When rates rise, such projects stop adding up, and banks and investors become reluctant to provide fresh money. That is why interest-rate cycles hit capex-heavy sectors first.",
+    "## The lesson from Nscale",
+    "Nscale says financing delays have put its Monarch Compute Campus into a \"managed ramp-down\" and that work could restart if funding closes in the first quarter of 2027. Caterpillar had announced orders for two gigawatts of generators for the project. Baird estimates the related equipment could be up to about $1.4 billion of Caterpillar's $78.1 billion backlog, so the direct earnings hit looks limited. Barclays says Caterpillar could redirect the production slots to other buyers. Even so, the shares fell, because the market feared it could signal a wider slowdown.",
+    "## Why one firm's problem becomes everyone's problem",
+    "One project involves many companies: the chip maker, the generator supplier, the power-equipment maker and the builder. If funding stalls at one point, the others' orders are at risk. This is supply chain dependency. That day, shares of AI-infrastructure names such as GE Vernova, Bloom Energy and Applied Digital also came under pressure.",
+    "## But demand is real too",
+    "In the same week Broadcom reported AI semiconductor sales up 245% to $22.3 billion and guided to $26 billion next quarter. Its shares rose about 2% even on a day of broad losses. So the market is holding two thoughts at once: AI demand is real, but how sustainable is the debt used to build the infrastructure for it?",
+    "## The link to interest rates",
+    "On 9 December the Fed raised rates to 4%–4.25% and signalled two more hikes in 2027. With the 10-year Treasury yield near 5%, borrowing is expensive. US inflation was 3.7% in November and core inflation 2.9%, leaving the Fed little room to cut. High rates plus tighter financing hit capex-heavy projects hardest.",
+    "## A practical lesson for BBA students",
+    "First, when analysing a company, do not look only at sales and profit; check capex and how it is financed (debt or internal cash). Second, know which customers a company depends on, because one customer's trouble can spread to yours. Third, even when demand for a technology is real, measure its financing risk separately. This is not investment advice, just a discussion to help you understand."
+   ],
+   "takeaways": [
+    "Capex is investment in long-lived assets; the cost comes first and the income later.",
+    "When rates rise, debt-funded capex projects find funding harder, and suppliers feel it too.",
+    "Even when demand is real, its financing has to be judged separately."
+   ]
+  },
+  "quiz": [
+   {
+    "q": "By how many points did the Dow Jones fall on 10 December?",
+    "options": [
+     "About 500",
+     "About 1,000",
+     "1,586.58",
+     "About 2,500"
+    ],
+    "answer": 2,
+    "explain": "Dow fell 1,586.58 points (3.13%) to 49,148.59."
+   },
+   {
+    "q": "What was US annual CPI inflation in November?",
+    "options": [
+     "2.9%",
+     "3.7%",
+     "4.1%",
+     "5.0%"
+    ],
+    "answer": 1,
+    "explain": "BLS says annual inflation was 3.7%; core inflation was 2.9%."
+   },
+   {
+    "q": "Which project's pause hit Caterpillar's shares?",
+    "options": [
+     "Nscale's West Virginia data centre",
+     "Tesla's factory",
+     "Micron's chip plant",
+     "Reliance's refinery"
+    ],
+    "answer": 0,
+    "explain": "Nscale paused its Monarch Compute Campus over financing delays."
+   },
+   {
+    "q": "What does capex mean?",
+    "options": [
+     "Staff salaries",
+     "Investment in long-lived assets",
+     "Dividends to shareholders",
+     "Advertising costs"
+    ],
+    "answer": 1,
+    "explain": "Capex is spending on assets such as factories, equipment and data centres."
+   },
+   {
+    "q": "By what percent did Broadcom's AI semiconductor sales rise?",
+    "options": [
+     "97%",
+     "209%",
+     "245%",
+     "26%"
+    ],
+    "answer": 2,
+    "explain": "AI semiconductor sales were $22.3 billion, up 245%; 97% is total revenue growth."
+   }
+  ],
+  "caseStudy": {
+   "week": "2026-W50",
+   "weekLabel": "7 – 13 December 2026",
+   "company": "IKEA",
+   "title": "IKEA: a cheap-furniture empire built by fixing the price before the design",
+   "concept": "Cost leadership and design-to-cost",
+   "intro": "Ingvar Kamprad founded IKEA in Sweden in 1943. Today it is one of the world's best-known furniture retailers. At its heart is an idea in which the price is set first and the product is then designed to be sold at that price.",
+   "sections": [
+    {
+     "h": "What it did",
+     "p": "IKEA sold furniture as flat packs: the customer buys the parts in a box and assembles them at home. This cuts transport and warehouse costs. It added self-service showrooms and catalogues showing prices upfront. Designers start with a target price and then pick materials and factories, an approach that can be called design-to-cost."
+    },
+    {
+     "h": "The result",
+     "p": "Low prices and large-volume production helped IKEA spread to many countries. In India it opened its first store in Hyderabad in 2018. Products such as the Billy bookcase have sold for decades and became part of the brand's identity."
+    },
+    {
+     "h": "Why it worked",
+     "p": "Cost leadership works when cost cutting is part of the whole business structure. IKEA did not just use cheap materials; it cut costs in design, packaging, transport and retail, and shared some tasks (assembly, carrying the box) with the customer. The promise of good design at a low price set the brand apart."
+    },
+    {
+     "h": "Risks and criticism",
+     "p": "A low-cost model keeps raising questions about wood and raw-material sourcing, worker conditions and the environment. There is also criticism about the hassle of self-assembly and how durable the furniture is. If products cannot be adapted to local tastes and budgets, competing in a new country is hard."
+    }
+   ],
+   "lesson": "Real cost leadership is not just cutting prices; it means redesigning the whole value chain so low cost goes together with value for the customer.",
+   "question": "At which steps of a brand you like could design-to-cost be applied, and what risks could it bring?"
+  }
+ }
+}

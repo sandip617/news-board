@@ -1,6 +1,23 @@
 {
  "terms": [
   {
+   "date": "2026-12-11",
+   "term": "Capex",
+   "bangla": "মূলধনী ব্যয় (Capital Expenditure)",
+   "definition": "Capex হলো কোম্পানির এমন ব্যয়, যা দিয়ে কারখানা, যন্ত্রপাতি, data center বা অন্য দীর্ঘস্থায়ী সম্পদ কেনা বা বানানো হয়। এই সম্পদ কয়েক বছর ধরে আয় আনে, তাই খরচটা এক বছরেই খরচ হিসেবে ধরা হয় না, বরং depreciation-এর মাধ্যমে ভাগ করে ধরা হয়। Capex বেশি হলে ভবিষ্যৎ প্রবৃদ্ধির সম্ভাবনা বাড়ে, কিন্তু অর্থায়ন আটকালে ঝুঁকিও বাড়ে।",
+   "example": "10 ডিসেম্বর Nscale অর্থায়নের দেরির কারণে West Virginia-র data center প্রকল্পের নির্মাণ থামিয়েছে, ফলে প্রকল্পের জন্য জেনারেটর-অর্ডার পাওয়া Caterpillar-এর শেয়ার প্রায় 6–7% পড়েছে।",
+   "formula": "Capex = সম্পদে শেষ বছরের নিট বিনিয়োগ + সেই বছরের depreciation",
+   "tip": "Interview-এ বলো: Capex মানে শুধু খরচ নয়, ভবিষ্যৎ আয়ের জন্য বিনিয়োগ; আর ঋণে চালানো capex-এ সুদ ও অর্থায়ন-ঝুঁকি দুটোই দেখতে হয়।",
+   "en": {
+    "term": "Capex",
+    "bangla": "Capital expenditure: spending on long-lived assets",
+    "definition": "Capex is spending a company makes to buy or build long-lived assets such as factories, equipment or data centres. These assets earn income for years, so the cost is spread over time through depreciation rather than charged in a single year. High capex can raise future growth, but it also raises financing risk if funding dries up.",
+    "example": "On 10 December Nscale paused a West Virginia data centre project over financing delays, and Caterpillar, which had generator orders for it, fell about 6–7%.",
+    "formula": "Capex = net investment in assets during the year + that year's depreciation",
+    "tip": "In an interview say: capex is not just a cost but an investment for future income; and with debt-funded capex you must watch both interest and financing risk."
+   }
+  },
+  {
    "date": "2026-12-10",
    "term": "Dot Plot",
    "bangla": "Fed কর্মকর্তাদের সুদ-পূর্বাভাসের বিন্দু-চিত্র",
