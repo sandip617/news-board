@@ -1,9 +1,8 @@
 {
  "date": "2026-12-12",
  "dateLabel": "১২ ডিসেম্বর ২০২৬, শনিবার",
- "edition": 1,
- "updatedAt": "2026-12-12T00:09:43+05:30",
- "generatedBy": "gemini-backup",
+ "edition": 2,
+ "updatedAt": "2026-12-12T07:30:00+05:30",
  "caseStudy": {
   "week": "2026-W50",
   "weekLabel": "৭ – ১৩ ডিসেম্বর ২০২৬",
@@ -35,90 +34,90 @@
  "news": [
   {
    "id": "n1",
-   "category": "আন্তর্জাতিক পণ্য",
-   "title": "মধ্যপ্রাচ্যে শান্তি আলোচনার আশায় অপরিশোধিত তেলের দাম কমে আগস্টের পর সর্বনিম্ন",
-   "summary": "মার্কিন যুক্তরাষ্ট্র ও ইসরায়েলের বিভিন্ন ঘটনার পর মধ্যপ্রাচ্যে সংঘাত কমার আশায় অপরিশোধিত তেলের আন্তর্জাতিক বেঞ্চমার্কের দাম কমে আগস্টের পর সর্বনিম্ন পর্যায়ে নেমেছে। শুক্রবার ব্রেন্ট ক্রুডের দাম প্রায় 3.8% কমেছে। বাজার বিশ্লেষকরা মনে করছেন, ভূ-রাজনৈতিক উত্তেজনা কিছুটা কমলে বৈশ্বিক জ্বালানি সরবরাহে বড় ধরনের বিঘ্ন ঘটার ঝুঁকি হ্রাস পায়।",
-   "why": "Commodity pricing এবং Geopolitical risk: আন্তর্জাতিক ভূ-রাজনৈতিক অস্থিরতা কমলে সাপ্লাই চেইনের ঝুঁকি কমে এবং পণ্যের দাম হ্রাস পায়।",
+   "category": "বাজার",
+   "title": "চিপ শেয়ারের জোরে Nasdaq 1.09% বেড়ে 23,587.96-এ; তবু S&P 500 সপ্তাহে 3.16% নিচে",
+   "summary": "শুক্রবার, 11 ডিসেম্বর Wall Street আগের দিনের ধসের পর সামান্য ঘুরে দাঁড়িয়েছে। Nasdaq Composite 253.62 পয়েন্ট (1.09%) বেড়ে 23,587.96-এ এবং S&P 500 প্রায় 0.28% বেড়ে 7,066.17-এ বন্ধ হয়েছে, কিন্তু Dow Jones 154.71 পয়েন্ট (0.31%) কমে 48,993.88-এ নেমেছে। চিপ শেয়ারে ক্রেতা ফেরায় PHLX Semiconductor Index প্রায় 4.24% বেড়েছে। সপ্তাহে S&P 500 3.16% এবং Dow 3.48% হারিয়েছে। কিছু সূত্রে সংখ্যায় সামান্য ফারাক আছে, তাই এখানে বেশিরভাগ সূত্রের মিল থাকা অঙ্ক দেওয়া হয়েছে।",
+   "why": "একদিনের উত্থান আর সাপ্তাহিক পতন একসঙ্গে দেখলে বোঝা যায়, short-term rebound মানেই trend বদল নয়; এটি market volatility ও sector rotation-এর পাঠ।",
    "source": {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss"
+    "name": "ceoeconomy",
+    "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-11"
    }
   },
   {
    "id": "n2",
-   "category": "মুদ্রাবাজার",
-   "title": "তেলের দাম হ্রাস ও বিদেশি পুঁজির প্রবাহে ডলারের বিপরীতে টাকা শক্তিশালী হয়ে 92.43-এ",
-   "summary": "অপরিশোধিত তেলের দরপতন এবং বিদেশি পোর্টফোলিও প্রবাহের ওপর ভর করে শুক্রবার ভারতীয় টাকা ডলারের বিপরীতে 0.37% শক্তিশালী হয়ে 92.43-এ দাঁড়িয়েছে। শুক্রবার ব্রেন্ট ক্রুডের দাম 3.8% কমায় ভারতের আমদানি বিল কমার অনুকূল পরিবেশ তৈরি হয়েছে। ইকুইটি লেনদেন সম্পর্কিত ডলার বিক্রি ও বিদেশি তহবিল প্রবেশের কারণে সামগ্রিকভাবে সপ্তাহজুড়ে টাকা লাভজনক অবস্থানে ছিল।",
-   "why": "Currency valuation ও Current Account Deficit (CAD): ভারত তেল আমদানিনির্ভর দেশ হওয়ায় তেলের দাম কমলে ডলারের চাহিদা কমে এবং স্থানীয় মুদ্রা শক্তিশালী হয়।",
+   "category": "পণ্য",
+   "title": "শান্তি-আলোচনার আশায় Brent $84.77-এ নামল, সপ্তাহে 7.49% পতন",
+   "summary": "11 ডিসেম্বর সপ্তাহের শেষে Brent crude $84.77 এবং WTI $77.20-এ বন্ধ হয়েছে। সপ্তাহে Brent প্রায় 7.49% এবং WTI প্রায় 7.16% কমেছে। মধ্যপ্রাচ্যে উত্তেজনা কমার প্রত্যাশায় তেল বিক্রির চাপ বেড়েছে; কয়েকটি প্রতিবেদন বলছে Brent দিনের মাঝামাঝি আগস্টের পর সর্বনিম্নে নেমেছিল। এক বিশ্লেষকের মন্তব্য, বাজার শান্তির সম্ভাবনার দাম ধরছে, শান্তি হয়ে যাওয়ার নয়।",
+   "why": "Risk premium আর supply-demand কীভাবে তেলের দাম নির্ধারণ করে, তা বোঝার ভালো উদাহরণ; তেলের দাম ভারতের আমদানি-খরচ ও মূল্যবৃদ্ধিকেও প্রভাবিত করে।",
    "source": {
-    "name": "Business Standard",
-    "url": "https://www.business-standard.com/economy/news/rupee-strengthens-to-92-43-per-dollar-on-softer-crude-foreign-inflows-126121101050_1.html"
+    "name": "EnergyNow",
+    "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/"
    }
   },
   {
    "id": "n3",
-   "category": "কর্পোরেট",
-   "title": "IRFC পেল 'মহারত্ন' মর্যাদা; 21 মাসে দ্রুততম পদোন্নতির রেকর্ড",
-   "summary": "Indian Railway Finance Corporation (IRFC) প্রথম রেলওয়ে পিএসইউ এবং ভারতের 15তম কেন্দ্রীয় পাবলিক সেক্টর এন্টারপ্রাইজ হিসেবে মর্যাদাপূর্ণ 'মহারত্ন' স্বীকৃতি লাভ করেছে। কোম্পানি জানিয়েছে, 2010 সালে এই বিভাগ চালুর পর থেকে মাত্র 21 মাসে মিনিমহারত্ন-I থেকে মহারত্ন পদে উন্নীত হওয়া সবচেয়ে দ্রুততম অগ্রগতির রেকর্ড। এই নতুন মর্যাদার ফলে প্রতিষ্ঠানটির আর্থিক সিদ্ধান্ত গ্রহণ ও বিনিয়োগে স্বায়ত্তশাসন বৃদ্ধি পাবে।",
-   "why": "Corporate governance ও Public Sector Enterprise (PSE) categorization: স্বায়ত্তশাসন বৃদ্ধির ফলে রাষ্ট্রায়ত্ত কোম্পানির প্রকল্প বাস্তবায়ন ও দ্রুত অর্থায়নের সক্ষমতা বাড়ে।",
+   "category": "M&A",
+   "title": "$11.75 বিলিয়ন enterprise value-র চুক্তিতে Organon-এর অধিগ্রহণ সম্পন্ন করল Sun Pharma",
+   "summary": "Sun Pharma 11 ডিসেম্বর Organon-এর সব শেয়ার নগদে শেয়ারপ্রতি $14.00 দামে কেনার প্রক্রিয়া শেষ করেছে। চুক্তির enterprise value $11.75 বিলিয়ন, আর এটি 26 এপ্রিল 2026-এ ঘোষিত চুক্তির অংশ। Organon এখন Sun-এর সম্পূর্ণ মালিকানাধীন subsidiary, এবং NYSE থেকে OGN-এর লেনদেন বন্ধ হবে। Business Standard জানাচ্ছে, চুক্তিতে Sun-এর ঋণ বাড়ল; S&P Global-এর অনুমান FY28-এ debt-to-EBITDA প্রায় 1.8x, যা অধিগ্রহণের 24 মাসের মধ্যে প্রায় 1.5x-এ নামতে পারে।",
+   "why": "বড় M&A-তে বাজার-সম্প্রসারণ আর ঋণ-ঝুঁকির টানাপোড়েন দেখার সুযোগ; integration ও leverage ratio এই অধ্যায়ের মূল ধারণা।",
    "source": {
-    "name": "Mint",
-    "url": "https://www.livemint.com/market/stock-market-news/irfc-gets-its-maharatna-crown-railway-psu-secures-coveted-status-in-record-time-stock-in-focus-on-monday-11797002644755.html"
+    "name": "Business Standard",
+    "url": "https://www.business-standard.com/amp/companies/news/sun-pharma-completes-11-75-bn-organon-buyout-focus-shifts-to-integration-126121101150_1.html"
    }
   },
   {
    "id": "n4",
-   "category": "এভিয়েশন",
-   "title": "BSE ট্রেডিং স্থগিতের বিরুদ্ধে SAT-এ SpiceJet; পদক্ষেপকে আখ্যা দিল ‘মৃত্যুঘণ্টা’",
-   "summary": "লিস্টিং সংক্রান্ত শর্ত পূরণে বিলম্ব হওয়ায় বোম্বে স্টক এক্সচেঞ্জ (BSE) SpiceJet-এর শেয়ার লেনদেন স্থগিত করেছে, যার ফলে আটকে পড়েছেন এয়ারলাইনটির 4.3 লাখেরও বেশি সাধারণ শেয়ারহোল্ডার। এই আদেশের বিরুদ্ধে কোম্পানিটি সিকিউরিটিজ অ্যাপেলেট ট্রাইব্যুনালে (SAT) আপিল করেছে। সংস্থাটি আদালতকে জানিয়েছে, এই স্থগিতাদেশ তাদের সম্ভাব্য ₹2,000 কোটি টাকার তহবিল সংগ্রহকে লাইনচ্যুত করতে পারে; তারা নিয়ম পূরণের জন্য 31 ডিসেম্বর পর্যন্ত সময় চেয়েছে।",
-   "why": "Regulatory compliance এবং Listing obligations: স্টক এক্সচেঞ্জের নিয়মকানুন সঠিকভাবে পরিপালন না করলে শেয়ারের তারল্য বন্ধ হয়ে যায় এবং কোম্পানির মূলধন সংগ্রহ বাধাগ্রস্ত হয়।",
+   "category": "প্রযুক্তি",
+   "title": "Micron-এর buyback-এর ওপর CHIPS Act-এর নিষেধ শেষ: বুধবার শেয়ার 11.11% বেড়ে $739.08-এ",
+   "summary": "প্রায় $6.2 বিলিয়নের CHIPS Act অনুদানের শর্তে Micron-এর বড় buyback-এ যে দুই বছরের নিষেধ ছিল, তা 9 ডিসেম্বর শেষ হয়েছে। বুধবার শেয়ার 11.11% বেড়ে $739.08-এ পৌঁছায়, আর শুক্রবার সকালের লেনদেনে আরও প্রায় 7% বেড়েছিল। কোম্পানির $35.16 বিলিয়নের buyback অনুমোদন এখন ব্যবহার করা যাবে। তবু শেয়ার 52 সপ্তাহের সর্বোচ্চ $1,255 থেকে প্রায় 40% নিচে, এবং Micron-এর ফল আসছে 17 ডিসেম্বর।",
+   "why": "Share buyback কীভাবে শেয়ারের চাহিদা ও EPS-কে প্রভাবিত করে, আর সরকারি অনুদানের শর্ত কোম্পানির আর্থিক সিদ্ধান্তে কী বদল আনে, তা এখানে বোঝা যায়।",
    "source": {
-    "name": "Mint",
-    "url": "https://www.livemint.com/companies/news/spicejet-calls-bse-trading-suspension-a-death-knell-moves-sat-11796984331890.html"
+    "name": "GuruFocus",
+    "url": "https://www.gurufocus.com/news/9252867/micron-stock-jumps-again-a-35-billion-buyback-is-back-in-play"
    }
   },
   {
    "id": "n5",
-   "category": "গ্লোবাল টেক",
-   "title": "$250 বিলিয়ন ভ্যালুয়েশনের লক্ষ্য নিয়ে Shanghai IPO-র প্রস্তুতি নিচ্ছে চীনা AI স্টার্টআপ DeepSeek",
-   "summary": "চীনা কৃত্রিম বুদ্ধিমত্তা স্টার্টআপ DeepSeek তাদের প্রস্তাবিত সাংহাই প্রাথমিক গণপ্রস্তাবের (IPO) জন্য $250 বিলিয়ন ভ্যালুয়েশনের লক্ষ্য নির্ধারণ করেছে। সূত্র অনুযায়ী, প্রতিষ্ঠানটি 2027 সালের ফেব্রুয়ারির শুরুর মধ্যে আনুষ্ঠানিকভাবে লিস্টিং সংক্রান্ত কাগজপত্র জমা দিতে পারে। এআই প্রযুক্তির বৈশ্বিক প্রতিযোগিতা ও বিপুল বিনিয়োগ চাহিদার প্রেক্ষাপটে এই সম্ভাব্য মেগা-লিস্টিং আন্তর্জাতিক বিনিয়োগকারীদের নজরে এসেছে।",
-   "why": "Startup valuation ও Mega-IPO: কৃত্রিম বুদ্ধিমত্তা খাতের স্টার্টআপগুলোর প্রি-আইপিও মূল্যায়ন এবং তাদের পাবলিক ফান্ডিং কৌশলের বাস্তব উদাহরণ।",
+   "category": "ভারতের বাজার",
+   "title": "Sensex 765.42 পয়েন্ট (0.91%) বেড়ে 84,605.19-এ; Nifty 25,921.80-এ",
+   "summary": "শুক্রবার দুর্বল শুরুর পর ভারতের শেয়ারবাজার ঘুরে দাঁড়িয়েছে। Sensex 765.42 পয়েন্ট (0.91%) বেড়ে 84,605.19-এ এবং Nifty 50 202.35 পয়েন্ট (0.79%) বেড়ে 25,921.80-এ বন্ধ হয়েছে। auto, bank ও financial services শেয়ার বাজারকে টেনেছে, আর IT ও metal শেয়ার পিছিয়ে ছিল। আগের দিন Sensex 83,839.77 এবং Nifty 25,719.45-এ বন্ধ হয়েছিল। একটি সূত্রে সামান্য আলাদা অঙ্ক আছে; এখানে বেশি সূত্রে মেলা অঙ্ক নেওয়া হয়েছে।",
+   "why": "সূচকের একদিনের ওঠানামা ও sector-wise contribution দেখে বাজারের গতি পড়া শেখা BBA-র investment analysis-এর অংশ।",
    "source": {
-    "name": "Economic Times",
-    "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/deepseek-ipo-ai-pioneer-eyes-250-billion-valuation-likely-to-file-papers-by-feb-2027/slideshow/136652338.cms"
+    "name": "Business Standard",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html"
    }
   },
   {
    "id": "n6",
-   "category": "ভারতের বাজার",
-   "title": "₹3,000 কোটি টাকার IPO-র জন্য SEBI-তে খসড়া নথি জমা দিল শচীন বনশলের Navi",
-   "summary": "Flipkart-এর সহ-প্রতিষ্ঠাতা শচীন বনশলের নেতৃত্বাধীন ফিনটেক সংস্থা Navi Ltd মূলধন বাজার নিয়ন্ত্রক Sebi-র কাছে ₹3,000 কোটি টাকার আইপিও-র জন্য খসড়া নথি জমা দিয়েছে। বেঙ্গালুরুভিত্তিক এই প্রতিষ্ঠানের পাবলিক অফারটি সম্পূর্ণরূপে নতুন ইকুইটি শেয়ারের ইস্যু (fresh issue)। কোনো অফার ফর সেল না থাকায় সংগৃহীত সমগ্র তহবিল কোম্পানির ভবিষ্যত প্রবৃদ্ধি ও মূলধন ভিত্তি মজবুত করতে ব্যবহৃত হবে।",
-   "why": "Capital structure ও Fresh Issue: ফ্রেশ ইস্যুর মাধ্যমে নতুন ইকুইটি শেয়ার বিক্রি করে অর্জিত অর্থ সরাসরি কোম্পানির ব্যালান্স শিট ও ব্যবসায়িক প্রবৃদ্ধিতে প্রবেশ করে।",
+   "category": "মুদ্রা",
+   "title": "তেলের দাম কমায় টাকা 0.37% শক্তিশালী হয়ে ডলারপ্রতি 92.43-এ",
+   "summary": "শুক্রবার ভারতীয় টাকা 0.37% শক্তিশালী হয়ে ডলারপ্রতি 92.43-এ পৌঁছেছে। কারণ হিসেবে বলা হয়েছে অপরিশোধিত তেলের দাম কমা এবং বিদেশি তহবিলের অন্তঃপ্রবাহ। Brent সস্তা হলে ভারতের জ্বালানি আমদানির জন্য ডলারের চাহিদা কমে। কিছু সূত্র টাকার ক্লোজিং 92.45 (তাৎক্ষণিক) বলেছে।",
+   "why": "Exchange rate আর current account-এর সম্পর্ক: আমদানি-খরচ কমলে ডলারের চাহিদা কমে, এতে টাকা শক্তিশালী হয়।",
    "source": {
     "name": "Business Standard",
-    "url": "https://www.business-standard.com/markets/ipo/sachin-bansal-led-navi-files-draft-papers-with-sebi-for-3-000-cr-ipo-126121100380_1.html"
+    "url": "https://www.business-standard.com/amp/economy/news/rupee-strengthens-to-92-43-per-dollar-on-softer-crude-foreign-inflows-126121101050_1.html"
    }
   },
   {
    "id": "n7",
-   "category": "কর্পোরেট",
-   "title": "ফেস ভ্যালু কমিয়ে 1:2 স্টক স্প্লিটের অনুমোদন দিল Navin Fluorine-এর পর্ষদ",
-   "summary": "স্পেশালিটি কেমিক্যাল কোম্পানি Navin Fluorine International-এর পর্ষদ 1:2 অনুপাতে স্টক স্প্লিটের সিদ্ধান্ত অনুমোদন করেছে, যার ফলে শেয়ারের ফেস ভ্যালু ₹2 থেকে কমে Re 1 হবে। শেয়ারহোল্ডারদের অনুমোদনের পর এর রেকর্ড ডেট ঘোষণা করা হবে। উল্লেখ্য, 2026 সালে এ পর্যন্ত কোম্পানিটির শেয়ারদর প্রায় 93% বৃদ্ধি পেয়েছে।",
-   "why": "Liquidity ও Stock Split: স্টক স্প্লিটের মাধ্যমে শেয়ারের সংখ্যা বাড়িয়ে খুচরা বিনিয়োগকারীদের কাছে দর সাশ্রয়ী রাখা হয়, যা বাজারে ট্রেডিং লিকুইডিটি উন্নত করে।",
+   "category": "অর্থনীতি",
+   "title": "ভারতে নভেম্বরের CPI সোমবার: অক্টোবরে 6.09%, Union Bank-এর পূর্বাভাস 6.33%",
+   "summary": "ভারতের নভেম্বরের খুচরা মূল্যবৃদ্ধি (CPI) 14 ডিসেম্বর, সোমবার প্রকাশিত হওয়ার কথা। অক্টোবরে CPI ছিল 6.09% (সেপ্টেম্বরে 5.54%), আর খাদ্য মূল্যবৃদ্ধি 8.94%। Union Bank of India-র পূর্বাভাস নভেম্বরে 6.33%, আর একটি WSJ poll-এ ছয়জন অর্থনীতিবিদের গড় অনুমান 6.3%; Ind-Ra তুলনায় কম, প্রায় 6.0% দেখছে। অনুমান সঠিক হলে মূল্যবৃদ্ধি RBI-র 6% সহনসীমার ওপরেই থাকবে।",
+   "why": "Inflation targeting ও monetary policy: CPI আর RBI-র 6% upper tolerance band-এর সম্পর্ক সুদের হার নির্ধারণের মূল ভিত্তি।",
    "source": {
-    "name": "Mint",
-    "url": "https://www.livemint.com/market/stock-market-news/93-rally-in-2026-so-far-navin-fluorine-international-announces-stock-split-check-ratio-record-date-other-details-11796980568146.html"
+    "name": "Retail News Asia",
+    "url": "https://retailnews.asia/india-retail-inflation-projected-to-hit-6-33-in-november"
    }
   },
   {
    "id": "n8",
-   "category": "আন্তর্জাতিক বাণিজ্য",
-   "title": "প্রধানমন্ত্রী মোদীর সফরের আগে ভারত ও কানাডার মধ্যে শিক্ষার্থী ও বাণিজ্য সংক্রান্ত চুক্তি স্বাক্ষর",
-   "summary": "প্রধানমন্ত্রী নরেন্দ্র মোদীর কানাডা সফরের প্রাক্কালে দুই দেশ শিক্ষার্থী, দক্ষ কর্মী, শুল্ক সহায়তা এবং খাদ্য নিরাপত্তা নিয়ন্ত্রণ সম্পর্কিত বেশ কয়েকটি চুক্তি স্বাক্ষর করেছে। অটোয়া সফরে তিনি কানাডার প্রধানমন্ত্রী মার্ক কার্নির সঙ্গে দ্বিপাক্ষিক অংশীদারিত্ব জোরদার করতে আলোচনা করবেন। এই সফরে গুরুত্বপূর্ণ খনিজ ও জ্বালানি সহযোগিতা এবং মুক্ত বাণিজ্য চুক্তি (CEPA) চূড়ান্তকরণের ওপর বিশেষ নজর থাকবে।",
-   "why": "Bilateral trade agreements ও Strategic resources: গুরুত্বপূর্ণ খনিজ ও দক্ষ মানবসম্পদ আদান-প্রদান আধুনিক ভূ-অর্থনীতির একটি প্রধান কৌশলগত উপাদান।",
+   "category": "সপ্তাহের প্রস্তুতি",
+   "title": "পরের সপ্তাহে Oracle-এর ফল আর ECB, Bank of England ও BoJ-এর সুদের সিদ্ধান্ত",
+   "summary": "পরের সপ্তাহে বাজারের নজর থাকবে তিনটি কেন্দ্রীয় ব্যাংকের সিদ্ধান্তে: ECB ও Bank of England বৃহস্পতিবার, 17 ডিসেম্বর, আর BoJ-এর সিদ্ধান্ত ওই সপ্তাহের শেষ দিকে। বেশিরভাগ preview-তে ECB ও BoE-তে 25 bps সুদ বাড়ানোর আশা করা হচ্ছে, যদিও কিছু অর্থনীতিবিদ BoE-তে স্থিতাবস্থার কথা বলছেন। Oracle সোমবার, 14 ডিসেম্বর বাজার বন্ধের পর ফল দেবে, আর বিনিয়োগকারীরা বিশেষ করে দেখবেন AI অবকাঠামোর অর্থায়ন নিয়ে কোম্পানির পরিকল্পনা। এর সঙ্গে আছে মার্কিন retail sales ও Micron-এর ফল।",
+   "why": "কেন্দ্রীয় ব্যাংকের সিদ্ধান্ত একই সপ্তাহে এলে বৈশ্বিক সুদের হারের গতিপথ ও মুদ্রা-বাজারে তার প্রভাব বোঝা যায়; এটি monetary policy আর capital flows-এর পাঠ।",
    "source": {
-    "name": "Business Standard",
-    "url": "https://www.business-standard.com/economy/news/india-canada-sign-series-of-agreements-ahead-of-modi-s-visit-126121101135_1.html"
+    "name": "CMC Markets",
+    "url": "https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-central-banks-us-retail-sales-oracle-earnings"
    }
   }
  ],
@@ -128,168 +127,430 @@
    {
     "name": "S&P 500",
     "region": "US",
-    "value": "7,108.69",
-    "change": "+0.88%",
+    "value": "7,066.17",
+    "change": "+0.28%",
     "dir": "up"
    },
    {
     "name": "Dow Jones",
     "region": "US",
-    "value": "49,309.42",
-    "change": "+0.33%",
-    "dir": "up"
+    "value": "48,993.88",
+    "change": "-0.31%",
+    "dir": "down"
    },
    {
     "name": "Nasdaq",
     "region": "US",
-    "value": "23,675.96",
-    "change": "+1.46%",
+    "value": "23,587.96",
+    "change": "+1.09%",
     "dir": "up"
    },
    {
     "name": "Sensex",
     "region": "ভারত",
-    "value": "83,839.77",
-    "change": "-0.80%",
-    "dir": "down"
+    "value": "84,605.19",
+    "change": "+0.91%",
+    "dir": "up"
    },
    {
     "name": "Nifty 50",
     "region": "ভারত",
-    "value": "25,719.45",
-    "change": "-0.94%",
-    "dir": "down"
+    "value": "25,921.80",
+    "change": "+0.79%",
+    "dir": "up"
    },
    {
     "name": "Brent Crude",
-    "region": "$ প্রতি ব্যারেল",
-    "value": "83.28",
-    "change": "-7.65%",
+    "region": "$/ব্যারেল",
+    "value": "84.77",
+    "change": "-7.49% (সপ্তাহে)",
     "dir": "down"
    },
    {
-    "name": "Gold",
-    "region": "$ প্রতি আউন্স",
-    "value": "3,744.40",
+    "name": "Gold (COMEX)",
+    "region": "$/আউন্স",
+    "value": "3,720.60",
     "change": "-0.04%",
-    "dir": "down"
+    "dir": "flat"
    },
    {
     "name": "USD/INR",
-    "region": "₹ প্রতি $",
-    "value": "92.32",
-    "change": "-0.19%",
+    "region": "₹ প্রতি ডলার",
+    "value": "92.43",
+    "change": "-0.37%",
     "dir": "down"
    }
   ]
  },
  "term": {
-  "term": "Stock Split",
-  "bangla": "স্টক স্প্লিট বা শেয়ার বিভাজন",
-  "definition": "স্টক স্প্লিট হলো এমন একটি কর্পোরেট পদক্ষেপ (corporate action), যেখানে একটি কোম্পানি তার বিদ্যমান শেয়ারগুলোকে নির্দিষ্ট অনুপাতে ভেঙে একাধিক শেয়ারে রূপান্তর করে। এতে প্রতিটি শেয়ারের ফেস ভ্যালু ও বাজারদর আনুপাতিক হারে কমে যায় এবং মোট শেয়ারের সংখ্যা বাড়ে; তবে কোম্পানির মোট বাজার মূলধন (market capitalization) বা বিদ্যমান বিনিয়োগকারীদের মোট বিনিয়োগ মূল্যে কোনো পরিবর্তন হয় না।",
-  "example": "11 ডিসেম্বর Navin Fluorine পর্ষদ 1:2 স্টক স্প্লিটের অনুমোদন দিয়েছে, যার মাধ্যমে বিদ্যমান ₹2 ফেস ভ্যালুর প্রতিটি শেয়ার ভেঙে Re 1 ফেস ভ্যালুর দুটি শেয়ারে রূপান্তরিত হবে।",
-  "formula": "নতুন শেয়ার দর = পুরাতন শেয়ার দর ÷ স্প্লিট রেশিও; নতুন মোট শেয়ার = পুরাতন শেয়ার × স্প্লিট রেশিও",
-  "tip": "ইন্টারভিউতে স্পষ্ট বলবে: Stock split কোনো নতুন ক্যাশ তৈরি করে না বা কোম্পানির অন্তর্নিহিত ভ্যালুয়েশন পরিবর্তন করে না; এটি কেবল ট্রেডিং তারল্য (liquidity) এবং খুচরা বিনিয়োগকারীদের অংশগ্রহণ বাড়াতে করা হয়।"
+  "term": "Risk Premium",
+  "bangla": "ঝুঁকির বাড়তি দাম (Risk Premium)",
+  "definition": "Risk premium হলো ঝুঁকিহীন বিনিয়োগের তুলনায় কোনো ঝুঁকিপূর্ণ সম্পদের কাছ থেকে বিনিয়োগকারীরা যে বাড়তি প্রতিদান চান। পণ্যের বাজারে একই ধারণায় যুদ্ধ বা সরবরাহ-সংকটের আশঙ্কা দামের সঙ্গে বাড়তি অংশ যোগ করে, যাকে geopolitical risk premium বলা হয়। আশঙ্কা কমলে এই অংশ বাদ পড়ে এবং দাম নামে।",
+  "example": "11 ডিসেম্বর মধ্যপ্রাচ্যে উত্তেজনা কমার আশায় Brent $84.77-এ নেমেছে এবং সপ্তাহে 7.49% কমেছে; বিশ্লেষকদের মতে এতে তেলের দামে জমে থাকা risk premium-এর একটি অংশ বেরিয়ে গেছে।",
+  "formula": "Risk Premium = প্রত্যাশিত প্রতিদান − ঝুঁকিহীন প্রতিদান (risk-free rate)",
+  "tip": "Interview-এ বলো: দাম মানে শুধু বর্তমান supply-demand নয়, ভবিষ্যৎ ঝুঁকির প্রত্যাশাও; প্রত্যাশা বদলালে দাম সঙ্গে সঙ্গে বদলায়।"
  },
  "gd": {
-  "topic": "লিস্টিং নিয়ম না মানায় শেয়ার লেনদেন স্থগিত (Trading Suspension): বিনিয়োগকারীদের সুরক্ষা, নাকি পুঁজি আটকে ফেলার ফাঁদ?",
-  "context": "BSE লিস্টিং শর্ত পূরণে ব্যর্থ হওয়ায় SpiceJet-এর শেয়ার ট্রেডিং স্থগিত করেছে, যার ফলে 4.3 লাখ খুচরা শেয়ারহোল্ডার শেয়ার বিক্রির সুযোগ হারিয়েছেন; কোম্পানিটি SAT-এ গিয়ে দাবি করেছে এটি তাদের ₹2,000 কোটি টাকার তহবিল সংগ্রহের পথে 'মৃত্যুঘণ্টা'।",
+  "topic": "Sun Pharma-র মতো ধারের টাকায় বড় বিদেশি অধিগ্রহণ: বিশ্বমানের হওয়ার পথ, না ঝুঁকির জুয়া?",
+  "context": "11 ডিসেম্বর Sun Pharma $11.75 বিলিয়ন enterprise value-তে Organon-এর অধিগ্রহণ সম্পন্ন করেছে; কোম্পানির ঋণ বাড়ায় এখন নজর integration ও debt reduction-এ।",
   "for": [
-   "নিয়ম ও আর্থিক স্বচ্ছতা বজায় রাখা: রেগুলেটরি কমপ্লায়েন্স ও সময়মতো আর্থিক তথ্য প্রকাশ না করলে লিস্টিং স্থগিত রাখা বাজারের সামগ্রিক শৃঙ্খলা রক্ষায় অপরিহার্য।",
-   "ভবিষ্যতের বড় কেলেঙ্কারি রোধ: অনিয়মকারী সংস্থার বিরুদ্ধে কঠোর পদক্ষেপ না নিলে সাধারণ বিনিয়োগকারীরা ভবিষ্যতে আরও বড় আর্থিক ধসের মুখে পড়তে পারেন।",
-   "কর্পোরেট দায়বদ্ধতা নিশ্চিতকরণ: ট্রেডিং স্থগিতের মতো কড়া পদক্ষেপ ম্যানেজমেন্টকে জবাবদিহি করতে এবং দ্রুত শর্ত পূরণ করতে বাধ্য করে।"
+   "অধিগ্রহণে Sun বিশ্বের শীর্ষ 25 ফার্মা কোম্পানির সারিতে আসার কথা বলেছে এবং নারীস্বাস্থ্য ও biosimilars-এ শক্তিশালী হয়েছে।",
+   "বড় বিক্রয়-কর্মী ও পণ্যের তালিকা একসঙ্গে পেলে নতুন বাজারে দ্রুত ঢোকা যায়, যা নিজে গড়তে অনেক সময় লাগত।",
+   "S&P Global-এর অনুমান অনুযায়ী ঋণ-অনুপাত FY28-এ প্রায় 1.8x থেকে 24 মাসের মধ্যে প্রায় 1.5x-এ নামতে পারে, অর্থাৎ ঋণ সামলানো সম্ভব।"
   ],
   "against": [
-   "খুচরা বিনিয়োগকারীদের তাৎক্ষণিক ক্ষতি: লেনদেন পুরোপুরি বন্ধ হয়ে গেলে সাধারণ বিনিয়োগকারীরা ডিম্যাট অ্যাকাউন্টে শেয়ার আটকে রেখে লোকসান সীমিত করার সুযোগ থেকেও বঞ্চিত হন।",
-   "কোম্পানির পুনরুজ্জীবন ব্যাহত: শেয়ার ট্রেডিং বন্ধ থাকলে কোম্পানি বাজার থেকে জরুরি মূলধন (যেমন SpiceJet-এর ₹2,000 কোটি) সংগ্রহ করতে পারে না, ফলে প্রতিষ্ঠান দেউলিয়া হওয়ার ঝুঁকি বেড়ে যায়।",
-   "বিকল্প জরিমানার অভাব: লেনদেন বন্ধ না করে নিয়ন্ত্রক সংস্থা প্রমোটারদের ভোটিং অধিকার বাতিল বা ব্যক্তিগত আর্থিক জরিমানা করার মতো বিকল্প ব্যবস্থা প্রয়োগ করতে পারত।"
+   "অধিগ্রহণে ঋণ বাড়ে, আর সুদের হার চড়া থাকলে সেই বোঝা ভারী হয়।",
+   "দুই কোম্পানির সংস্কৃতি, পরিচালনা ও পণ্য মেলাতে (integration) গিয়ে প্রত্যাশিত synergy না-ও মিলতে পারে।",
+   "বিপুল অর্থ ব্যয়ের ফলে ভবিষ্যতের গবেষণা বা অন্য বিনিয়োগের সুযোগ সংকুচিত হতে পারে।"
   ]
  },
  "blog": {
-  "title": "স্টক স্প্লিট (Stock Split) কী এবং কোম্পানি কেন শেয়ারকে টুকরো করে? Navin Fluorine-এর সিদ্ধান্ত থেকে পাঠ",
-  "topic": "Stock Split, Liquidity, Share Price Accessibility, and Market Psychology",
+  "title": "Risk premium: তেলের দাম কেন শান্তির আশাতেই নামে",
+  "topic": "Risk premium, তেলের দাম ও টাকার বিনিময় হার",
   "readMin": 5,
   "body": [
-   "পুঁজিবাজারে বিনিয়োগকারীদের নজরে প্রায়শই আসে এমন খবর—কোনো সফল কোম্পানি তাদের শেয়ার 'স্প্লিট' বা বিভাজন করার সিদ্ধান্ত নিয়েছে। 11 ডিসেম্বর ভারতীয় স্পেশালিটি কেমিক্যাল কোম্পানি Navin Fluorine International ঘোষণা করেছে যে তাদের পরিচালনা পর্ষদ 1:2 স্টক স্প্লিটের অনুমোদন দিয়েছে, যার মাধ্যমে বিদ্যমান ₹2 ফেস ভ্যালুর প্রতিটি শেয়ার ভেঙে Re 1 ফেস ভ্যালুর দুটি শেয়ারে রূপান্তরিত হবে। চলতি 2026 সালে কোম্পানিটির শেয়ারদর প্রায় 93% বৃদ্ধির পর এই ঘোষণা এলো। একজন সাধারণ ফাইন্যান্স বা বিবিএ শিক্ষার্থীর মনে স্বাভাবিকভাবেই প্রশ্ন জাগে: স্টক স্প্লিট করলে কি কোম্পানির কোনো লাভ হয়? শেয়ারহোল্ডাররাই বা এর মাধ্যমে কী পান?",
-   "## স্টক স্প্লিট (Stock Split) আসলে কী?",
-   "একটি সহজ বাস্তব উদাহরণ দিয়ে শুরু করা যাক। ধরুন, আপনার পকেটে একটি 100 টাকার নোট আছে। আপনি দোকানে গিয়ে সেটিকে ভাঙিয়ে দুটি 50 টাকার নোটে পরিণত করলেন। আপনার পকেটের মোট সম্পদ কি বাড়ল? একদমই না। আপনার সম্পদ 100 টাকাই রইল, কেবল কাগজের টুকরো একটি থেকে দুটি হলো। স্টক স্প্লিট ঠিক এই ধারণার ওপরই কাজ করে। এটি এমন একটি কর্পোরেট পদক্ষেপ (corporate action), যেখানে একটি কোম্পানি তার বর্তমান শেয়ার সংখ্যা নির্দিষ্ট অনুপাতে বাড়িয়ে দেয় এবং আনুপাতিক হারে প্রতিটি শেয়ারের ফেস ভ্যালু ও বাজারদর কমিয়ে দেয়। ফলে কোম্পানির মোট বাজার মূলধন (Market Capitalization) একদম অপরিবর্তিত থাকে।",
-   "## কীভাবে কাজ করে হিসাব?",
-   "ধরা যাক, Navin Fluorine-এর একটি শেয়ারের বাজারদর যদি কোনো নির্দিষ্ট দিনে ₹4,000 হয় এবং ফেস ভ্যালু ₹2 থাকে, তবে 1:2 স্প্লিটের পর ফেস ভ্যালু কমে হবে Re 1। একই সাথে বাজারে শেয়ারের দর স্বয়ংক্রিয়ভাবে অর্ধেক হয়ে দাঁড়াবে ₹2,000-এ। আপনার কাছে যদি পূর্বে 10টি শেয়ার থাকত (যার মোট বাজারমূল্য ₹40,000), স্প্লিটের পর আপনার ডিম্যাট অ্যাকাউন্টে থাকবে 20টি শেয়ার (প্রতিটি ₹2,000 করে, মোট মূল্য সেই ₹40,000-ই)। অর্থাৎ শেয়ারহোল্ডারের সম্পদের মোট মূল্যে এক পয়সাও লাভ বা ক্ষতি হয় না।",
-   "## তাহলে কোম্পানি কেন স্টক স্প্লিট করে?",
-   "যদি কোনো নতুন নগদ অর্থ কোম্পানির অ্যাকাউন্টে না আসে বা শেয়ারহোল্ডারের সম্পদ না বাড়ে, তবে পরিচালনা পর্ষদ এই সিদ্ধান্ত নেয় কেন? এর পেছনে প্রধান তিনটি অর্থনৈতিক ও মনস্তাত্ত্বিক কারণ কাজ করে:",
-   "1. তারল্য বা লিকুইডিটি বৃদ্ধি (Liquidity Improvement): যখন কোনো কোম্পানির শেয়ারদর অনেক উঁচুতে উঠে যায়, তখন বাজারে সেটির লেনদেনের ভলিউম কমে যেতে পারে। স্প্লিটের ফলে শেয়ারের সংখ্যা বৃদ্ধি পায় এবং হাতবদল সহজ হয়।",
-   "2. খুচরা বিনিয়োগকারীদের অংশগ্রহণ (Retail Participation): মনস্তাত্ত্বিকভাবে অনেক ছোট বিনিয়োগকারী ₹4,000 বা ₹5,000 মূল্যের একটি শেয়ার কিনতে ইতস্তত বোধ করেন। কিন্তু শেয়ারের দাম কমে ₹1,000 বা ₹2,000 হলে তারা সহজেই পোর্টফোলিওতে কয়েকটি শেয়ার যুক্ত করতে পারেন।",
-   "3. ইতিবাচক বাজার সংকেত (Signaling Effect): ঐতিহাসিকভাবে দেখা গেছে, ব্যবসা ভালো করছে এবং শেয়ারদর ক্রমাগত বাড়ছে এমন সংস্থাই স্টক স্প্লিট করে। ফলে এটি বাজারে ম্যানেজমেন্টের দীর্ঘমেয়াদী বৃদ্ধির আস্থার একটি ইতিবাচক বার্তা পৌঁছে দেয়।",
-   "## বোনাস শেয়ারের সাথে পার্থক্য",
-   "অনেক সময় শিক্ষার্থীরা স্টক স্প্লিট এবং বোনাস শেয়ারের (Bonus Shares) মধ্যে গুলিয়ে ফেলে। মনে রাখতে হবে, বোনাস শেয়ারে কোম্পানির অতিরিক্ত রিজার্ভ ক্যাপিটালাইজ করে বিনিয়োগকারীদের অতিরিক্ত শেয়ার দেওয়া হয়, যেখানে ফেস ভ্যালু পরিবর্তিত হয় না। কিন্তু স্টক স্প্লিটে কোনো অ্যাকাউন্টিং রিজার্ভ পরিবর্তন হয় না; সরাসরি শেয়ারের ফেস ভ্যালু ভেঙে কমানো হয়।",
-   "## একজন বিনিয়োগকারীর কী মনে রাখা উচিত?",
-   "স্টক স্প্লিট কোনো জাদুর কাঠি নয়। স্প্লিটের কারণে কোম্পানির মুনাফা, রাজস্ব বা অন্তর্নিহিত ব্যবসায়িক শক্তিতে কোনো পরিবর্তন ঘটে না। উপরন্তু, শেয়ারের সংখ্যা বাড়ায় কোম্পানির পার-শেয়ার আর্নিংস (EPS) আনুপাতিক হারে কমে যায়। তাই কোনো কোম্পানি স্টক স্প্লিট করছে শুধু এই খবরের ওপর ভিত্তি করে অন্ধভাবে বিনিয়োগ করা উচিত নয়; বিচার করতে হবে কোম্পানির ফান্ডামেন্টালস এবং ক্যাশ ফ্লো।"
+   "11 ডিসেম্বর Brent crude $84.77-এ বন্ধ হয়েছে এবং সপ্তাহে প্রায় 7.49% কমেছে। কারণ কোনো বড় নতুন তেলক্ষেত্র আবিষ্কার নয়, বরং মধ্যপ্রাচ্যে উত্তেজনা কমার আশা। এক বিশ্লেষক বলেছেন, বাজার শান্তির সম্ভাবনার দাম ধরছে, শান্তি হয়ে যাওয়ার নয়। এই এক বাক্যেই লুকিয়ে আছে আজকের ব্লগের মূল ধারণা: risk premium। চলো শূন্য থেকে বুঝি।",
+   "## Risk premium কী?",
+   "ধরো তুমি দুটি বিনিয়োগের মধ্যে বেছে নেবে। একটি সরকারি বন্ড, যা প্রায় নিশ্চিত সুদ দেয় (একে risk-free rate ধরা হয়)। অন্যটি একটি নতুন কোম্পানির শেয়ার, যেখানে টাকা বাড়তেও পারে, হারাতেও পারে। দ্বিতীয়টিতে তুমি তখনই টাকা ঢালবে, যখন প্রত্যাশিত প্রতিদান বন্ডের চেয়ে বেশি হবে। এই বাড়তি অংশটাই risk premium। ঝুঁকি যত বেশি, চাওয়া premium তত বেশি।",
+   "সূত্রটা সহজ: Risk Premium = প্রত্যাশিত প্রতিদান − ঝুঁকিহীন প্রতিদান। শেয়ারবাজারে একে equity risk premium বলা হয়, আর ঋণের বাজারে credit spread হিসেবে দেখা যায়। যে কোম্পানির ঋণ শোধ করার ক্ষমতা নিয়ে সন্দেহ বেশি, তাকে ঋণ নিতে বেশি সুদ দিতে হয়, কারণ ঋণদাতারা বাড়তি premium চান।",
+   "## তেলের দামে risk premium",
+   "পণ্যের বাজারেও একই যুক্তি খাটে। ধরো কোনো অঞ্চলে যুদ্ধের আশঙ্কা বাড়ল, যেখান দিয়ে বিশ্বের বড় অংশ তেল পরিবহন হয়। এখনো কোনো জাহাজ আটকায়নি, সরবরাহ কমেনি; তবু ব্যবসায়ীরা ভাবেন, যদি সরবরাহ বন্ধ হয়? তাঁরা আগেভাগে তেল কিনে রাখতে চান, এবং দাম বাড়ে। এই বাড়তি অংশটাকে বলে geopolitical risk premium।",
+   "এই premium বাস্তব supply-demand দিয়ে ব্যাখ্যা করা যায় না; এটি ভয় ও প্রত্যাশার দাম। তাই আশঙ্কা কমলে দাম দ্রুত নামে, সরবরাহে কোনো বদল না হলেও। এই সপ্তাহে ঠিক তাই দেখা গেছে: শান্তি-আলোচনার আশায় Brent সপ্তাহে প্রায় 7.49% কমেছে, আর কিছু প্রতিবেদন বলছে দিনের মাঝামাঝি দাম আগস্টের পর সর্বনিম্নে নেমেছিল।",
+   "## ভারতের ওপর প্রভাব",
+   "ভারত তার প্রয়োজনের বড় অংশ তেল আমদানি করে, আর সেই বিল ডলারে মেটাতে হয়। Brent সস্তা হলে ডলারের চাহিদা কমে, আর টাকা শক্তিশালী হয়। 11 ডিসেম্বর ঠিক তাই হয়েছে: টাকা 0.37% শক্তিশালী হয়ে ডলারপ্রতি 92.43-এ পৌঁছেছে, আর কারণ হিসেবে তেলের দাম কমা ও বিদেশি তহবিলের অন্তঃপ্রবাহের কথা বলা হয়েছে। একই দিনে Sensex 765.42 পয়েন্ট (0.91%) বেড়েছে।",
+   "এর পেছনে একটি শৃঙ্খল কাজ করে: তেল সস্তা হলে পরিবহন ও উৎপাদন-খরচ কমে, মূল্যবৃদ্ধির চাপ কমতে পারে, আর কেন্দ্রীয় ব্যাংকের সুদ বাড়ানোর তাগিদও কমতে পারে। অন্যদিকে, ভারতের নভেম্বরের CPI সোমবার প্রকাশিত হবে এবং পূর্বাভাস প্রায় 6.3%, যা RBI-র 6% সহনসীমার ওপরে। তাই তেলের দাম কমা স্বস্তির খবর হলেও একা যথেষ্ট নয়।",
+   "## সতর্কতা: premium ফিরেও আসতে পারে",
+   "Risk premium প্রত্যাশার ওপর দাঁড়িয়ে, আর প্রত্যাশা বদলায়। আলোচনা ভেঙে গেলে বা নতুন হুমকি এলে premium আবার যোগ হবে, এবং দাম লাফিয়ে উঠতে পারে। বিশ্লেষকের সেই মন্তব্য তাই গুরুত্বপূর্ণ: বাজার শান্তির সম্ভাবনার দাম ধরছে, শান্তির নয়। একটি সপ্তাহের পতন দেখে দীর্ঘমেয়াদি প্রবণতা ধরে নেওয়া ঠিক নয়।",
+   "## আরেকটি উদাহরণ: শেয়ারবাজারে premium",
+   "একই যুক্তি শেয়ারের দামেও কাজ করে। কোনো কোম্পানি বা খাত নিয়ে অনিশ্চয়তা বাড়লে বিনিয়োগকারীরা বেশি প্রতিদান চান, ফলে শেয়ারের দাম কমে। এই সপ্তাহে AI অর্থায়ন নিয়ে দুশ্চিন্তায় বাজার পড়েছিল, আর শুক্রবার চিপ শেয়ারে ক্রেতা ফিরতেই Nasdaq 1.09% বেড়েছে। অর্থাৎ ভয় বাড়লে premium বাড়ে ও দাম কমে, ভয় কমলে premium কমে ও দাম ফেরে। প্রতিটি ওঠানামার পেছনে এই প্রত্যাশার খেলা বোঝাই বিনিয়োগ-বিশ্লেষণের প্রথম ধাপ।",
+   "## BBA ছাত্রের জন্য ব্যবহারিক শিক্ষা",
+   "প্রথমত, কোনো সম্পদের দাম দেখলে ভাবো, এর কতটা বর্তমান বাস্তবতা আর কতটা ভবিষ্যৎ ঝুঁকির প্রত্যাশা। দ্বিতীয়ত, project বা বিনিয়োগ মূল্যায়নে discount rate নির্ধারণের সময় risk premium যোগ করতে ভুলো না; ঝুঁকি বেশি হলে চাওয়া প্রতিদানও বেশি হবে। তৃতীয়ত, কোম্পানির জ্বালানি-খরচ বা বিদেশি মুদ্রার ঝুঁকি থাকলে hedging নিয়ে ভাবো, কারণ premium হঠাৎ ঢুকতে বা বেরোতে পারে।",
+   "শেষে এক লাইনে মনে রাখো: দাম শুধু আজকের supply-demand-এর ছবি নয়, আগামী ঝুঁকি নিয়ে বাজারের মনের কথাও। interview-তে কেউ জিজ্ঞেস করলে, \"Brent কেন কমল?\"—শুধু চাহিদা বা সরবরাহ বলে থেমো না; risk premium-এর কথাও যোগ করো। তাহলেই তোমার উত্তর সাধারণ উত্তরের চেয়ে এক ধাপ এগিয়ে থাকবে। আর পরের সপ্তাহে Oracle ও Micron-এর ফল এবং ECB, Bank of England-এর সিদ্ধান্ত আসছে, তাই ওই খবরগুলো পড়ার সময় নিজেকে জিজ্ঞেস করো: এখানে কোন প্রত্যাশা দামে ঢুকে আছে, আর কোনটা নতুন তথ্যে বদলাতে পারে?"
   ],
   "takeaways": [
-   "স্টক স্প্লিটে কোম্পানির মোট বাজার মূলধন বা বিনিয়োগকারীর মোট বিনিয়োগ মূল্যে কোনো পরিবর্তন হয় না, কেবল শেয়ারের সংখ্যা বাড়ে ও ফেস ভ্যালু কমে।",
-   "কোম্পানিগুলো মূলত ট্রেডিং তারল্য বাড়াতে এবং উচ্চমূল্যের শেয়ারকে সাধারণ বিনিয়োগকারীদের কাছে সাশ্রয়ী করে তুলতে স্টক স্প্লিটের সাহায্য নেয়।",
-   "স্প্লিটের ফলে শেয়ার প্রতি আয় (EPS) কমে যায়, তাই বিনিয়োগের সিদ্ধান্ত কোম্পানির ব্যবসায়িক ভিত্তির (fundamentals) ওপর হওয়া উচিত।"
+   "Risk premium = প্রত্যাশিত প্রতিদান − ঝুঁকিহীন প্রতিদান; ঝুঁকি বেশি হলে premium বেশি।",
+   "আশঙ্কা কমলে তেলের দামের geopolitical risk premium বেরিয়ে যায়, সরবরাহ না বদলালেও দাম নামে।",
+   "Brent সস্তা হলে ভারতের ডলার-চাহিদা কমে ও টাকা শক্তিশালী হয়, তবে মূল্যবৃদ্ধির পূর্বাভাসও দেখতে হবে।"
   ]
  },
  "quiz": [
   {
-   "q": "IRFC-র 'মহারত্ন' মর্যাদা অর্জন সম্পর্কে নিচের কোন তথ্যটি সঠিক?",
+   "q": "11 ডিসেম্বর Brent crude কত ডলারে বন্ধ হয়েছে (EnergyNow অনুযায়ী)?",
    "options": [
-    "এটি ভারতের প্রথম কেন্দ্রীয় রাষ্ট্রায়ত্ত সংস্থা (CPSE) যা এই মর্যাদা পেল",
-    "এটি মাত্র 21 মাসে মিনিমহারত্ন-I থেকে মহারত্ন পদে উন্নীত হওয়া দ্রুততম CPSE",
-    "এটি ভারতের 25তম কেন্দ্রীয় পাবলিক সেক্টর এন্টারপ্রাইজ যা মহারত্ন হলো",
-    "এটি সড়ক পরিবহন মন্ত্রণালয়ের অধীনে প্রথম সংস্থা হিসেবে এই স্বীকৃতি পেল"
+    "$77.20",
+    "$84.77",
+    "$88.40",
+    "$92.43"
    ],
    "answer": 1,
-   "explain": "Mint-এর প্রতিবেদন অনুযায়ী, IRFC মাত্র 21 মাসে মিনিমহারত্ন-I থেকে মহারত্ন পদে উন্নীত হয়ে 2010 সালে বিভাগ চালুর পর থেকে দ্রুততম পদোন্নতির রেকর্ড গড়েছে এবং এটি 15তম CPSE।"
+   "explain": "Brent $84.77-এ বন্ধ হয়েছে; $77.20 হলো WTI, আর 92.43 হলো টাকার বিনিময় হার।"
   },
   {
-   "q": "স্টক স্প্লিট (Stock Split) কার্যকর হলে নিচের কোনটিতে কোনো পরিবর্তন হয় না?",
+   "q": "Risk premium-এর সঠিক সংজ্ঞা কোনটি?",
    "options": [
-    "শেয়ারের সংখ্যা",
-    "শেয়ারের ফেস ভ্যালু (Face Value)",
-    "কোম্পানির মোট বাজার মূলধন (Market Capitalization)",
-    "শেয়ার প্রতি আয় (Earnings Per Share)"
+    "সরকারি বন্ডের সুদ",
+    "কোম্পানির মোট মুনাফা",
+    "ঝুঁকির জন্য সম্পদের কাছ থেকে চাওয়া বাড়তি প্রতিদান",
+    "শেয়ারের মুখ্যমূল্য"
    ],
    "answer": 2,
-   "explain": "স্টক স্প্লিটের ফলে শেয়ারের সংখ্যা বাড়ে এবং ফেস ভ্যালু ও EPS আনুপাতিক হারে কমে, তবে কোম্পানির মোট বাজার মূলধন এবং শেয়ারহোল্ডারের মোট বিনিয়োগ মূল্য অপরিবর্তিত থাকে।"
+   "explain": "Risk premium হলো ঝুঁকিহীন প্রতিদানের ওপর ঝুঁকি নেওয়ার জন্য চাওয়া বাড়তি প্রতিদান।"
   },
   {
-   "q": "লিস্টিং শর্ত না মানায় বোম্বে স্টক এক্সচেঞ্জ (BSE) নিচের কোন এয়ারলাইন্সের শেয়ার লেনদেন স্থগিত করেছে?",
+   "q": "Sun Pharma Organon-এর শেয়ারপ্রতি কত নগদ দাম দিয়েছে?",
    "options": [
-    "SpiceJet",
-    "InterGlobe Aviation (IndiGo)",
-    "Air India",
-    "Akasa Air"
+    "$11.75",
+    "$12.50",
+    "$14.00",
+    "$35.16"
    ],
-   "answer": 0,
-   "explain": "লিস্টিং শর্ত পূরণে ব্যর্থ হওয়ায় BSE SpiceJet-এর শেয়ার ট্রেডিং স্থগিত করেছে, যার বিরুদ্ধে এয়ারলাইনটি সিকিউরিটিজ অ্যাপেলেট ট্রাইব্যুনালে (SAT) আপিল করেছে।"
+   "answer": 2,
+   "explain": "শেয়ারপ্রতি $14.00 নগদে; $11.75 বিলিয়ন হলো enterprise value।"
   },
   {
-   "q": "শচীন বনশলের নেতৃত্বাধীন Navi Ltd SEBI-র কাছে জমা দেওয়া খসড়া নথিতে (DRHP) কত টাকার IPO প্রস্তাব করেছে?",
+   "q": "11 ডিসেম্বর Sensex কত পয়েন্ট বেড়েছে?",
    "options": [
-    "₹1,500 কোটি",
-    "₹2,000 কোটি",
-    "₹2,500 কোটি",
-    "₹3,000 কোটি"
-   ],
-   "answer": 3,
-   "explain": "Business Standard অনুযায়ী, শচীন বনশলের Navi Ltd SEBI-র কাছে সম্পূর্ণ নতুন ইকুইটি শেয়ার ইস্যুর মাধ্যমে ₹3,000 কোটি টাকার আইপিও করার জন্য ড্রাফট পেপার জমা দিয়েছে।"
-  },
-  {
-   "q": "মধ্যপ্রাচ্যে সংঘাত কমার আশায় অপরিশোধিত তেলের আন্তর্জাতিক বেঞ্চমার্কের দাম কমে কোন মাসের পর সর্বনিম্ন স্তরে নেমেছে?",
-   "options": [
-    "মে",
-    "আগস্ট",
-    "অক্টোবর",
-    "জানুয়ারি"
+    "202.35",
+    "765.42",
+    "1,586.58",
+    "253.62"
    ],
    "answer": 1,
-   "explain": "BBC এবং অন্যান্য আন্তর্জাতিক সংবাদমাধ্যমের প্রতিবেদন অনুযায়ী, মধ্যপ্রাচ্যে শান্তি আলোচনার সম্ভাবনায় অপরিশোধিত তেলের আন্তর্জাতিক দাম কমে আগস্টের পর সর্বনিম্ন পর্যায়ে নেমেছে।"
+   "explain": "Sensex 765.42 পয়েন্ট (0.91%) বেড়ে 84,605.19-এ বন্ধ হয়েছে; 202.35 হলো Nifty-র বৃদ্ধি।"
+  },
+  {
+   "q": "তেলের দাম কমায় টাকা শক্তিশালী হয় কেন?",
+   "options": [
+    "তেল আমদানিতে ডলারের চাহিদা কমে",
+    "সরকার টাকা ছাপে",
+    "ডলারের সরবরাহ কমে",
+    "শেয়ারবাজার বন্ধ থাকে"
+   ],
+   "answer": 0,
+   "explain": "Brent সস্তা হলে জ্বালানি আমদানির জন্য ডলারের চাহিদা কমে, এতে টাকা শক্তিশালী হয়।"
   }
  ],
  "en": {
   "dateLabel": "Saturday, 12 December 2026",
+  "news": [
+   {
+    "id": "n1",
+    "category": "Markets",
+    "title": "Chip stocks lift Nasdaq 1.09% to 23,587.96, but S&P 500 still down 3.16% on the week",
+    "summary": "Wall Street recovered modestly on Friday, 11 December, after Thursday's rout. The Nasdaq Composite rose 253.62 points (1.09%) to 23,587.96 and the S&P 500 gained about 0.28% to 7,066.17, while the Dow Jones fell 154.71 points (0.31%) to 48,993.88. Buyers returned to chip stocks and the PHLX Semiconductor Index jumped about 4.24%. For the week, the S&P 500 lost 3.16% and the Dow 3.48%. Sources differ slightly on some figures, so the numbers most outlets agree on are used here.",
+    "why": "Seeing a one-day rally next to a weekly loss shows that a short-term rebound is not a change of trend: a lesson in market volatility and sector rotation.",
+    "source": {
+     "name": "ceoeconomy",
+     "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-11"
+    }
+   },
+   {
+    "id": "n2",
+    "category": "Commodities",
+    "title": "Brent falls to $84.77 on peace-talk hopes, down 7.49% on the week",
+    "summary": "At the close of the week on 11 December, Brent crude settled at $84.77 and WTI at $77.20. Over the week Brent fell about 7.49% and WTI about 7.16%. Selling pressure built as traders expected tension in the Middle East to ease, and several reports said Brent touched its lowest level since August during the day. One analyst noted that markets are pricing the possibility of peace, not peace itself.",
+    "why": "A good example of how a risk premium and supply-demand set oil prices, and why oil matters for India's import bill and inflation.",
+    "source": {
+     "name": "EnergyNow",
+     "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/"
+    }
+   },
+   {
+    "id": "n3",
+    "category": "M&A",
+    "title": "Sun Pharma completes Organon acquisition in an $11.75 billion enterprise-value deal",
+    "summary": "On 11 December Sun Pharma completed the purchase of all Organon shares for $14.00 each in cash. The deal has an enterprise value of $11.75 billion and follows the agreement announced on 26 April 2026. Organon is now a wholly owned subsidiary and will be delisted from the NYSE under the ticker OGN. Business Standard says the deal raises Sun's debt; S&P Global projects debt-to-EBITDA at about 1.8x in FY28, falling to about 1.5x within 24 months of the acquisition.",
+    "why": "A big M&A case showing the trade-off between market expansion and debt risk; integration and leverage ratio are the key ideas of this chapter.",
+    "source": {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/amp/companies/news/sun-pharma-completes-11-75-bn-organon-buyout-focus-shifts-to-integration-126121101150_1.html"
+    }
+   },
+   {
+    "id": "n4",
+    "category": "Tech",
+    "title": "CHIPS Act buyback limit ends: Micron jumps 11.11% on Wednesday to $739.08",
+    "summary": "A two-year limit on large buybacks, tied to Micron's roughly $6.2 billion CHIPS Act award, expired on 9 December. The shares rose 11.11% to $739.08 on Wednesday and gained about 7% more in Friday morning trade. Micron can now use its $35.16 billion buyback authorisation. Even so, the stock is about 40% below its 52-week high of $1,255, and results are due on 17 December.",
+    "why": "Shows how a share buyback affects demand for shares and EPS, and how conditions on government grants shape a company's financial decisions.",
+    "source": {
+     "name": "GuruFocus",
+     "url": "https://www.gurufocus.com/news/9252867/micron-stock-jumps-again-a-35-billion-buyback-is-back-in-play"
+    }
+   },
+   {
+    "id": "n5",
+    "category": "India markets",
+    "title": "Sensex gains 765.42 points (0.91%) to 84,605.19; Nifty closes at 25,921.80",
+    "summary": "Indian equities recovered after a weak start on Friday. The Sensex rose 765.42 points (0.91%) to 84,605.19 and the Nifty 50 rose 202.35 points (0.79%) to 25,921.80. Auto, banking and financial-services shares led, while IT and metal shares lagged. On the previous day the Sensex closed at 83,839.77 and the Nifty at 25,719.45. One source shows slightly different figures; the numbers most sources agree on are used here.",
+    "why": "Reading a day's index move and sector-wise contribution is a core skill in investment analysis.",
+    "source": {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html"
+    }
+   },
+   {
+    "id": "n6",
+    "category": "Currency",
+    "title": "Rupee gains 0.37% to 92.43 per dollar as crude eases",
+    "summary": "The Indian rupee strengthened 0.37% to 92.43 per dollar on Friday. Falling crude oil prices and foreign fund inflows were cited as the reasons. Cheaper Brent reduces India's need for dollars to pay for energy imports. Some sources put the close at 92.45 (provisional).",
+    "why": "Exchange rate and current account: lower import costs reduce demand for dollars, which strengthens the rupee.",
+    "source": {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/amp/economy/news/rupee-strengthens-to-92-43-per-dollar-on-softer-crude-foreign-inflows-126121101050_1.html"
+    }
+   },
+   {
+    "id": "n7",
+    "category": "Economy",
+    "title": "India's November CPI due Monday: 6.09% in October, Union Bank forecasts 6.33%",
+    "summary": "India's November retail inflation (CPI) is due on Monday, 14 December. October CPI was 6.09% (5.54% in September), with food inflation at 8.94%. Union Bank of India forecasts 6.33% for November, and a WSJ poll of six economists averaged 6.3%; Ind-Ra is lower at about 6.0%. If forecasts are right, inflation stays above the RBI's 6% tolerance limit.",
+    "why": "Inflation targeting and monetary policy: the link between CPI and the RBI's 6% upper tolerance band underpins interest-rate decisions.",
+    "source": {
+     "name": "Retail News Asia",
+     "url": "https://retailnews.asia/india-retail-inflation-projected-to-hit-6-33-in-november"
+    }
+   },
+   {
+    "id": "n8",
+    "category": "Week ahead",
+    "title": "Next week: Oracle results and ECB, Bank of England and BoJ rate decisions",
+    "summary": "Next week markets watch three central banks: the ECB and the Bank of England on Thursday, 17 December, and the Bank of Japan later that week. Most previews expect 25 bps hikes from the ECB and BoE, though some economists see the BoE holding. Oracle reports after the close on Monday, 14 December, and investors will focus on its plan to finance its AI build-out. US retail sales and Micron's results also fall in the week.",
+    "why": "Several central bank decisions in one week show the global interest-rate path and its effect on currencies: monetary policy and capital flows in practice.",
+    "source": {
+     "name": "CMC Markets",
+     "url": "https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-central-banks-us-retail-sales-oracle-earnings"
+    }
+   }
+  ],
+  "market": {
+   "asOf": "Close of Friday, 11 December 2026",
+   "items": [
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": "7,066.17",
+     "change": "+0.28%",
+     "dir": "up"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": "48,993.88",
+     "change": "-0.31%",
+     "dir": "down"
+    },
+    {
+     "name": "Nasdaq",
+     "region": "US",
+     "value": "23,587.96",
+     "change": "+1.09%",
+     "dir": "up"
+    },
+    {
+     "name": "Sensex",
+     "region": "India",
+     "value": "84,605.19",
+     "change": "+0.91%",
+     "dir": "up"
+    },
+    {
+     "name": "Nifty 50",
+     "region": "India",
+     "value": "25,921.80",
+     "change": "+0.79%",
+     "dir": "up"
+    },
+    {
+     "name": "Brent Crude",
+     "region": "$ per barrel",
+     "value": "84.77",
+     "change": "-7.49% (week)",
+     "dir": "down"
+    },
+    {
+     "name": "Gold (COMEX)",
+     "region": "$ per ounce",
+     "value": "3,720.60",
+     "change": "-0.04%",
+     "dir": "flat"
+    },
+    {
+     "name": "USD/INR",
+     "region": "₹ per dollar",
+     "value": "92.43",
+     "change": "-0.37%",
+     "dir": "down"
+    }
+   ]
+  },
+  "term": {
+   "term": "Risk Premium",
+   "bangla": "The extra return demanded for taking on risk",
+   "definition": "A risk premium is the extra return investors demand from a risky asset compared with a risk-free investment. In commodity markets the same idea means that fear of war or supply disruption adds an extra amount to the price, often called a geopolitical risk premium. When the fear fades, that extra amount drains out and the price falls.",
+   "example": "On 11 December, hopes of easing tension in the Middle East pushed Brent down to $84.77 and 7.49% lower on the week; analysts say part of the risk premium built into oil prices came out.",
+   "formula": "Risk Premium = expected return − risk-free rate",
+   "tip": "In an interview say: a price reflects not just today's supply and demand but expectations about future risk; when expectations change, the price moves at once."
+  },
+  "gd": {
+   "topic": "Debt-funded mega foreign acquisitions like Sun Pharma's: route to global scale, or a gamble?",
+   "context": "On 11 December Sun Pharma completed the Organon acquisition at an enterprise value of $11.75 billion; with debt now higher, attention turns to integration and debt reduction.",
+   "for": [
+    "Sun says the deal places it among the top 25 global pharma companies and strengthens it in women's health and biosimilars.",
+    "Buying a large sales force and product portfolio at once gives faster entry to new markets than building them from scratch.",
+    "S&P Global projects debt-to-EBITDA at about 1.8x in FY28, falling to about 1.5x within 24 months, so the debt looks manageable."
+   ],
+   "against": [
+    "An acquisition adds debt, and the burden is heavy if interest rates stay high.",
+    "Merging two companies' cultures, management and products (integration) may not deliver the synergies expected.",
+    "Spending so much can squeeze future R&D or other investment opportunities."
+   ]
+  },
+  "blog": {
+   "title": "Risk premium: why oil falls on hopes of peace alone",
+   "topic": "Risk premium, oil prices and the rupee exchange rate",
+   "readMin": 5,
+   "body": [
+    "On 11 December Brent crude settled at $84.77 and fell about 7.49% over the week. The reason was not a big new oilfield but hope that tension in the Middle East will ease. One analyst said markets are pricing the possibility of peace, not peace itself. That one sentence holds today's key idea: the risk premium. Let's understand it from scratch.",
+    "## What is a risk premium?",
+    "Suppose you choose between two investments. One is a government bond that pays an almost certain return (treated as the risk-free rate). The other is a new company's shares, where your money may grow or vanish. You will put money into the second only if its expected return is higher than the bond's. That extra part is the risk premium. The higher the risk, the higher the premium you demand.",
+    "The formula is simple: Risk Premium = expected return − risk-free return. In equity markets it is called the equity risk premium, and in debt markets it appears as the credit spread. A company whose ability to repay is doubtful must pay more interest, because lenders want an extra premium.",
+    "## The risk premium in oil",
+    "The same logic works in commodities. Suppose fear of war rises in a region through which a large share of the world's oil travels. No ship has been stopped and supply has not fallen, yet traders think: what if supply is cut? They rush to buy oil in advance and the price rises. That extra part is called the geopolitical risk premium.",
+    "This premium cannot be explained by actual supply and demand; it is the price of fear and expectation. So when fear fades, the price falls quickly even if supply has not changed. That is what happened this week: on hopes of peace talks Brent fell about 7.49% over the week, and some reports said it touched its lowest level since August during the day.",
+    "## The effect on India",
+    "India imports a large share of its oil and pays the bill in dollars. When Brent gets cheaper, demand for dollars falls and the rupee strengthens. That is what happened on 11 December: the rupee gained 0.37% to 92.43 per dollar, with falling oil prices and foreign fund inflows cited as reasons. On the same day the Sensex rose 765.42 points (0.91%).",
+    "A chain runs behind this: cheaper oil lowers transport and production costs, may ease inflation pressure, and may reduce the urge of central banks to raise rates. On the other hand, India's November CPI is due on Monday with forecasts near 6.3%, above the RBI's 6% tolerance limit. So falling oil is welcome news but not enough on its own.",
+    "## A warning: the premium can return",
+    "A risk premium stands on expectations, and expectations change. If talks collapse or a new threat appears, the premium will be added back and prices can jump. That is why the analyst's remark matters: markets are pricing the possibility of peace, not peace. One week's fall is not proof of a long-term trend.",
+    "## Another example: the premium in equities",
+    "The same logic works for share prices. When uncertainty about a company or sector rises, investors demand a higher return, so the share price falls. This week markets slid on worries about AI financing, and on Friday Nasdaq rose 1.09% as buyers returned to chip stocks. In short, when fear rises the premium rises and prices fall; when fear eases the premium falls and prices recover. Understanding this play of expectations behind each move is the first step in investment analysis.",
+    "## A practical lesson for BBA students",
+    "First, when you see an asset's price, ask how much is present reality and how much is expectation of future risk. Second, when you value a project or investment, do not forget to add a risk premium to the discount rate; higher risk means a higher required return. Third, if a company faces fuel-cost or currency risk, think about hedging, because a premium can enter or leave suddenly.",
+    "In one line to remember: a price is not only a picture of today's supply and demand but also the market's view of coming risk. If an interviewer asks, \"Why did Brent fall?\", do not stop at demand or supply; add the risk premium. That will put your answer a step ahead of the ordinary one."
+   ],
+   "takeaways": [
+    "Risk premium = expected return − risk-free return; higher risk means a higher premium.",
+    "When fear fades, the geopolitical risk premium leaves oil prices, so prices fall even if supply is unchanged.",
+    "Cheaper Brent lowers India's dollar demand and strengthens the rupee, but inflation forecasts must also be watched."
+   ]
+  },
+  "quiz": [
+   {
+    "q": "At what price did Brent crude close on 11 December (per EnergyNow)?",
+    "options": [
+     "$77.20",
+     "$84.77",
+     "$88.40",
+     "$92.43"
+    ],
+    "answer": 1,
+    "explain": "Brent closed at $84.77; $77.20 is WTI and 92.43 is the exchange rate."
+   },
+   {
+    "q": "Which is the correct definition of a risk premium?",
+    "options": [
+     "The interest on a government bond",
+     "A company's total profit",
+     "The extra return demanded for bearing risk",
+     "A share's face value"
+    ],
+    "answer": 2,
+    "explain": "A risk premium is the extra return demanded over the risk-free return for taking on risk."
+   },
+   {
+    "q": "How much cash per share did Sun Pharma pay for Organon?",
+    "options": [
+     "$11.75",
+     "$12.50",
+     "$14.00",
+     "$35.16"
+    ],
+    "answer": 2,
+    "explain": "$14.00 per share in cash; $11.75 billion is the enterprise value."
+   },
+   {
+    "q": "By how many points did the Sensex rise on 11 December?",
+    "options": [
+     "202.35",
+     "765.42",
+     "1,586.58",
+     "253.62"
+    ],
+    "answer": 1,
+    "explain": "The Sensex gained 765.42 points (0.91%) to 84,605.19; 202.35 is the Nifty's gain."
+   },
+   {
+    "q": "Why does a fall in oil prices strengthen the rupee?",
+    "options": [
+     "India needs fewer dollars to import oil",
+     "The government prints money",
+     "The supply of dollars falls",
+     "The stock market is closed"
+    ],
+    "answer": 0,
+    "explain": "Cheaper Brent reduces the demand for dollars to pay for energy imports, which strengthens the rupee."
+   }
+  ],
   "caseStudy": {
    "week": "2026-W50",
    "weekLabel": "7 – 13 December 2026",
@@ -317,262 +578,6 @@
    ],
    "lesson": "Real cost leadership is not just cutting prices; it means redesigning the whole value chain so low cost goes together with value for the customer.",
    "question": "At which steps of a brand you like could design-to-cost be applied, and what risks could it bring?"
-  },
-  "news": [
-   {
-    "id": "n1",
-    "category": "Commodities",
-    "title": "Crude oil falls to lowest since August on Middle East peace hopes",
-    "summary": "Benchmark oil prices fell to their lowest level since August as recent political developments prompted hopes of an easing in Middle East hostilities. On Friday, Brent crude prices declined by roughly 3.8%. Analysts noted that de-escalating war tensions significantly reduces the perceived risk of global energy supply disruptions.",
-    "why": "Commodity pricing and Geopolitical risk: Easing political tension reduces supply chain vulnerability and tempers commodity price shocks.",
-    "source": {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss"
-    }
-   },
-   {
-    "id": "n2",
-    "category": "Forex",
-    "title": "Rupee strengthens to 92.43 against dollar on softer crude, foreign inflows",
-    "summary": "The Indian rupee gained 0.37% on Friday to close at 92.43 per dollar, aided by a 3.8% drop in Brent crude prices and continued foreign portfolio inflows. Dollar sales tied to equity market transactions further lent support. Over the week, softer oil prices helped alleviate pressure on India's import bills.",
-    "why": "Currency valuation and Current Account Deficit (CAD): Because India is heavily import-dependent for crude oil, lower crude prices reduce dollar outflows and support local currency stability.",
-    "source": {
-     "name": "Business Standard",
-     "url": "https://www.business-standard.com/economy/news/rupee-strengthens-to-92-43-per-dollar-on-softer-crude-foreign-inflows-126121101050_1.html"
-    }
-   },
-   {
-    "id": "n3",
-    "category": "Corporate",
-    "title": "IRFC receives Maharatna status in record 21 months",
-    "summary": "Indian Railway Finance Corporation (IRFC) has become the first railway PSU and the 15th central public sector enterprise (CPSE) to receive coveted Maharatna status. The company stated that advancing from Miniratna-I to Maharatna in just 21 months represents the fastest rise since the category was introduced in 2010. The status grants the company expanded financial and investment autonomy.",
-    "why": "Corporate governance and Public Sector Enterprise (PSE) categorization: Enhanced financial autonomy empowers state-run firms to make swifter investment decisions and execute projects faster.",
-    "source": {
-     "name": "Mint",
-     "url": "https://www.livemint.com/market/stock-market-news/irfc-gets-its-maharatna-crown-railway-psu-secures-coveted-status-in-record-time-stock-in-focus-on-monday-11797002644755.html"
-    }
-   },
-   {
-    "id": "n4",
-    "category": "Aviation",
-    "title": "SpiceJet moves SAT against BSE trading suspension, calls it ‘death knell’",
-    "summary": "The BSE has suspended trading in SpiceJet shares over pending listing compliances, leaving over 4.3 lakh shareholders unable to trade on the exchange. The cash-strapped carrier appealed to the Securities Appellate Tribunal (SAT) on Friday, arguing that the suspension could derail a planned ₹2,000-crore fundraise. The airline has requested until 31 December to meet regulatory requirements.",
-    "why": "Regulatory compliance and Listing obligations: Failure to comply with exchange listing rules triggers trading suspension, paralyzing retail liquidity and obstructing corporate fundraising.",
-    "source": {
-     "name": "Mint",
-     "url": "https://www.livemint.com/companies/news/spicejet-calls-bse-trading-suspension-a-death-knell-moves-sat-11796984331890.html"
-    }
-   },
-   {
-    "id": "n5",
-    "category": "Global Tech",
-    "title": "Chinese AI startup DeepSeek eyes $250 billion valuation for Shanghai IPO",
-    "summary": "Chinese artificial intelligence pioneer DeepSeek is reportedly targeting a valuation of $250 billion for its proposed initial public offering on the Shanghai stock exchange. Reports suggest the startup could file its listing documents by early February 2027. The proposed public listing comes amidst intense global competition and massive capital requirements in the frontier AI sector.",
-    "why": "Startup valuation and Mega-IPOs: Demonstrates how cutting-edge technology ventures price future cash flows and tap domestic equity markets to fund intensive R&D.",
-    "source": {
-     "name": "Economic Times",
-     "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/deepseek-ipo-ai-pioneer-eyes-250-billion-valuation-likely-to-file-papers-by-feb-2027/slideshow/136652338.cms"
-    }
-   },
-   {
-    "id": "n6",
-    "category": "Indian Markets",
-    "title": "Sachin Bansal-led Navi files draft papers with SEBI for ₹3,000 cr IPO",
-    "summary": "Sachin Bansal-led fintech company Navi Ltd has filed draft papers with capital markets regulator SEBI to raise ₹3,000 crore through an initial public offering. The public offer of the Bengaluru-based company consists entirely of a fresh issue of equity shares with no offer for sale (OFS). The proceeds will directly bolster the company's capital base and fund future growth.",
-    "why": "Capital structure and Fresh Issue: Raising capital via a 100% fresh issue infuses funds directly onto the balance sheet, expanding operations without rewarding promoter exits.",
-    "source": {
-     "name": "Business Standard",
-     "url": "https://www.business-standard.com/markets/ipo/sachin-bansal-led-navi-files-draft-papers-with-sebi-for-3-000-cr-ipo-126121100380_1.html"
-    }
-   },
-   {
-    "id": "n7",
-    "category": "Corporate",
-    "title": "Navin Fluorine board approves 1:2 stock split to halve face value",
-    "summary": "The board of Navin Fluorine International has approved a 1:2 stock split, reducing the face value of each equity share from ₹2 to Re 1. The record date will be determined following shareholder approval. The decision comes after the stock recorded a strong rally of nearly 93% in 2026.",
-    "why": "Liquidity and Stock Split: Splitting shares expands the floating pool and makes individual unit prices more accessible to retail investors without altering underlying business valuation.",
-    "source": {
-     "name": "Mint",
-     "url": "https://www.livemint.com/market/stock-market-news/93-rally-in-2026-so-far-navin-fluorine-international-announces-stock-split-check-ratio-record-date-other-details-11796980568146.html"
-    }
-   },
-   {
-    "id": "n8",
-    "category": "Trade Policy",
-    "title": "India, Canada sign agreements ahead of PM Modi's Ottawa visit",
-    "summary": "India and Canada signed a series of bilateral agreements on Friday covering students, skilled workers, customs assistance, and food safety regulations ahead of Prime Minister Narendra Modi's official visit. Modi will hold bilateral talks with Canadian Prime Minister Mark Carney in Ottawa, focusing on energy partnerships, critical mineral supply chains, and concluding the proposed trade agreement (CEPA).",
-    "why": "Bilateral trade agreements and Strategic resource partnerships: Securing access to critical minerals and institutionalizing skilled labor movement are vital pillars of modern foreign economic policy.",
-    "source": {
-     "name": "Business Standard",
-     "url": "https://www.business-standard.com/economy/news/india-canada-sign-series-of-agreements-ahead-of-modi-s-visit-126121101135_1.html"
-    }
-   }
-  ],
-  "market": {
-   "asOf": "Close of Friday, 11 December 2026",
-   "items": [
-    {
-     "name": "S&P 500",
-     "region": "US",
-     "value": "7,108.69",
-     "change": "+0.88%",
-     "dir": "up"
-    },
-    {
-     "name": "Dow Jones",
-     "region": "US",
-     "value": "49,309.42",
-     "change": "+0.33%",
-     "dir": "up"
-    },
-    {
-     "name": "Nasdaq",
-     "region": "US",
-     "value": "23,675.96",
-     "change": "+1.46%",
-     "dir": "up"
-    },
-    {
-     "name": "Sensex",
-     "region": "India",
-     "value": "83,839.77",
-     "change": "-0.80%",
-     "dir": "down"
-    },
-    {
-     "name": "Nifty 50",
-     "region": "India",
-     "value": "25,719.45",
-     "change": "-0.94%",
-     "dir": "down"
-    },
-    {
-     "name": "Brent Crude",
-     "region": "$ per barrel",
-     "value": "83.28",
-     "change": "-7.65%",
-     "dir": "down"
-    },
-    {
-     "name": "Gold",
-     "region": "$ per ounce",
-     "value": "3,744.40",
-     "change": "-0.04%",
-     "dir": "down"
-    },
-    {
-     "name": "USD/INR",
-     "region": "₹ per $",
-     "value": "92.32",
-     "change": "-0.19%",
-     "dir": "down"
-    }
-   ]
-  },
-  "term": {
-   "term": "Stock Split",
-   "bangla": "Stock Split (Share Sub-division)",
-   "definition": "A stock split is a corporate action in which a company divides its existing shares into multiple new shares according to a set ratio. While the face value and market price per share decrease proportionally, the total number of shares increases. Critically, the overall market capitalization of the company and the total investment value of existing shareholders remain unchanged.",
-   "example": "On 11 December, Navin Fluorine's board approved a 1:2 stock split, converting each existing share with a face value of ₹2 into two shares with a face value of Re 1.",
-   "formula": "New Share Price = Old Share Price ÷ Split Ratio; New Total Shares = Old Shares × Split Ratio",
-   "tip": "In an interview, emphasize: A stock split creates no new cash flows and does not change fundamental company valuation; its primary objectives are improving trading liquidity and enhancing retail accessibility."
-  },
-  "gd": {
-   "topic": "Exchange Trading Suspensions for Non-Compliance: Necessary Investor Protection or Trapping Retail Capital?",
-   "context": "The BSE suspended trading in SpiceJet shares after it failed to meet listing requirements, leaving 4.3 lakh retail shareholders unable to sell; the airline appealed to SAT, describing the freeze as a 'death knell' for its ₹2,000-crore revival fundraise.",
-   "for": [
-    "Upholding market discipline: Rigorous enforcement of disclosure norms and listing compliance is essential to ensure institutional transparency and prevent systemic malpractice.",
-    "Preventing bigger fraud: Allowing persistent non-compliant entities to trade unimpeded risks exposing new, unsuspecting retail investors to catastrophic losses.",
-    "Enforcing managerial accountability: Strict punitive measures such as trading halts compel promoters and corporate boards to rectify compliance failures swiftly."
-   ],
-   "against": [
-    "Direct punishment of retail investors: Halting exchange trading traps ordinary shareholders, depriving them of the liquidity needed to exit and cut losses.",
-    "Jeopardizing corporate turnarounds: Freezing trading cripples a distressed company's ability to raise fresh rescue capital (such as SpiceJet's ₹2,000-crore plan), raising bankruptcy risks.",
-    "Availability of targeted alternatives: Regulators could penalize non-compliance through direct promoter fines, forensic audits, or voting curbs rather than freezing public market liquidity."
-   ]
-  },
-  "blog": {
-   "title": "What is a Stock Split and Why Do Companies Break Shares? Lessons from Navin Fluorine",
-   "topic": "Stock Split, Liquidity, Share Price Accessibility, and Market Psychology",
-   "readMin": 5,
-   "body": [
-    "Headlines about successful companies splitting their shares are common in equity markets. On 11 December, Indian specialty chemical manufacturer Navin Fluorine International announced that its board approved a 1:2 stock split, halving the face value of its shares from ₹2 to Re 1. This corporate action arrived after an impressive ~93% rally in the stock during 2026. For a business or finance student, this raises fundamental questions: Does a stock split generate actual financial value? Why do boards choose to divide their shares?",
-    "## What is a Stock Split?",
-    "Consider a simple everyday analogy. Suppose you hold a single ₹100 note in your wallet. You visit a cashier and exchange it for two ₹50 notes. Did your net wealth increase? Not at all. Your wealth remains exactly ₹100; only the number of paper units changed from one to two. A stock split functions on the exact same premise. It is a corporate action in which a company increases its total share count by a specified ratio while proportionally reducing the face value and unit market price of each share. The total market capitalization of the firm remains unaltered.",
-    "## How the Math Works",
-    "Assume a company's share trades at ₹4,000 with a face value of ₹2. Under a 1:2 split, the face value is reduced to Re 1, and the market trading price automatically adjusts downwards to ₹2,000. If an investor previously owned 10 shares worth a collective ₹40,000, post-split they will own 20 shares trading at ₹2,000 each—retaining an aggregate value of ₹40,000. There is neither an immediate financial gain nor a loss for the shareholder.",
-    "## Why Do Companies Split Their Shares?",
-    "If a split creates no new cash and does not alter enterprise value, why do corporate boards execute them? Three economic and behavioral factors explain the rationale:",
-    "1. Improving Market Liquidity: When a company's stock price rallies to lofty figures, trading volume can dry up. A split broadens the floating pool of shares, making daily transactions smoother and narrowing bid-ask spreads.",
-    "2. Enhancing Retail Accessibility: High absolute share prices (e.g., ₹4,000–₹5,000) create a psychological barrier for small retail investors managing limited monthly savings. A reduced unit price of ₹1,000–₹2,000 invites broader retail participation.",
-    "3. Positive Market Signaling: Historically, stock splits are executed primarily by prosperous companies whose share prices have grown substantially. Consequently, the market often perceives a split as a signal of managerial confidence in future performance.",
-    "## Stock Split vs. Bonus Shares",
-    "Students frequently confuse stock splits with bonus shares. In a bonus issue, the company capitalizes its accumulated retained earnings or reserves to issue free additional shares, leaving the face value intact. In a stock split, internal reserves remain untouched; the nominal face value of the share is directly divided.",
-    "## The Investor's Takeaway",
-    "A stock split is not financial alchemy. It does not augment operating earnings, revenue, or underlying competitive advantage. Furthermore, because total shares expand, earnings per share (EPS) declines proportionally. Prudent investors must never buy an equity purely on the announcement of a split, but should instead evaluate operating margins, balance sheet health, and free cash flows."
-   ],
-   "takeaways": [
-    "A stock split alters neither a company's market capitalization nor an investor's total portfolio value; it merely increases share count while decreasing face value.",
-    "Companies utilize stock splits primarily to improve market liquidity and make high-priced shares psychologically accessible to retail investors.",
-    "Because earnings per share (EPS) declines proportionally following a split, investment decisions should always rest on business fundamentals."
-   ]
-  },
-  "quiz": [
-   {
-    "q": "Which of the following statements regarding IRFC's recent Maharatna status is correct?",
-    "options": [
-     "It is the first central public sector enterprise (CPSE) in India to receive this status",
-     "It became the fastest CPSE to advance from Miniratna-I to Maharatna in just 21 months",
-     "It is the 25th CPSE to receive Maharatna classification in India",
-     "It is the first company under the Ministry of Road Transport to receive this status"
-    ],
-    "answer": 1,
-    "explain": "According to Mint, IRFC progressed from Miniratna-I to Maharatna in 21 months, marking the fastest rise since the category was instituted in 2010, and is the 15th CPSE to achieve it."
-   },
-   {
-    "q": "Which of the following remains unchanged after a company executes a stock split?",
-    "options": [
-     "Total number of outstanding shares",
-     "Face value per share",
-     "Total market capitalization of the company",
-     "Earnings per share (EPS)"
-    ],
-    "answer": 2,
-    "explain": "A stock split increases the total number of shares and proportionally decreases face value and EPS, but leaves total market capitalization and overall shareholder value unchanged."
-   },
-   {
-    "q": "Due to failure to meet listing obligations, the BSE suspended trading in the shares of which airline?",
-    "options": [
-     "SpiceJet",
-     "InterGlobe Aviation (IndiGo)",
-     "Air India",
-     "Akasa Air"
-    ],
-    "answer": 0,
-    "explain": "The BSE suspended trading in SpiceJet shares after the airline failed to meet listing compliance requirements, prompting the carrier to approach the SAT."
-   },
-   {
-    "q": "What is the issue size of the initial public offering (IPO) proposed by Sachin Bansal-led Navi Ltd in its draft papers filed with SEBI?",
-    "options": [
-     "₹1,500 crore",
-     "₹2,000 crore",
-     "₹2,500 crore",
-     "₹3,000 crore"
-    ],
-    "answer": 3,
-    "explain": "According to Business Standard, Navi Ltd filed its draft red herring prospectus with SEBI for a ₹3,000 crore IPO consisting entirely of fresh equity shares."
-   },
-   {
-    "q": "Benchmark crude oil prices dropped to their lowest level since which month amid hopes of easing Middle East hostilities?",
-    "options": [
-     "May",
-     "August",
-     "October",
-     "January"
-    ],
-    "answer": 1,
-    "explain": "BBC reported that benchmark oil prices fell to their lowest level since August as developments in the US and Israel sparked hopes of de-escalating Middle East conflicts."
-   }
-  ]
+  }
  }
 }

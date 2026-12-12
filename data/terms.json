@@ -2,19 +2,19 @@
  "terms": [
   {
    "date": "2026-12-12",
-   "term": "Stock Split",
-   "bangla": "স্টক স্প্লিট বা শেয়ার বিভাজন",
-   "definition": "স্টক স্প্লিট হলো এমন একটি কর্পোরেট পদক্ষেপ (corporate action), যেখানে একটি কোম্পানি তার বিদ্যমান শেয়ারগুলোকে নির্দিষ্ট অনুপাতে ভেঙে একাধিক শেয়ারে রূপান্তর করে। এতে প্রতিটি শেয়ারের ফেস ভ্যালু ও বাজারদর আনুপাতিক হারে কমে যায় এবং মোট শেয়ারের সংখ্যা বাড়ে; তবে কোম্পানির মোট বাজার মূলধন (market capitalization) বা বিদ্যমান বিনিয়োগকারীদের মোট বিনিয়োগ মূল্যে কোনো পরিবর্তন হয় না।",
-   "example": "11 ডিসেম্বর Navin Fluorine পর্ষদ 1:2 স্টক স্প্লিটের অনুমোদন দিয়েছে, যার মাধ্যমে বিদ্যমান ₹2 ফেস ভ্যালুর প্রতিটি শেয়ার ভেঙে Re 1 ফেস ভ্যালুর দুটি শেয়ারে রূপান্তরিত হবে।",
-   "formula": "নতুন শেয়ার দর = পুরাতন শেয়ার দর ÷ স্প্লিট রেশিও; নতুন মোট শেয়ার = পুরাতন শেয়ার × স্প্লিট রেশিও",
-   "tip": "ইন্টারভিউতে স্পষ্ট বলবে: Stock split কোনো নতুন ক্যাশ তৈরি করে না বা কোম্পানির অন্তর্নিহিত ভ্যালুয়েশন পরিবর্তন করে না; এটি কেবল ট্রেডিং তারল্য (liquidity) এবং খুচরা বিনিয়োগকারীদের অংশগ্রহণ বাড়াতে করা হয়।",
+   "term": "Risk Premium",
+   "bangla": "ঝুঁকির বাড়তি দাম (Risk Premium)",
+   "definition": "Risk premium হলো ঝুঁকিহীন বিনিয়োগের তুলনায় কোনো ঝুঁকিপূর্ণ সম্পদের কাছ থেকে বিনিয়োগকারীরা যে বাড়তি প্রতিদান চান। পণ্যের বাজারে একই ধারণায় যুদ্ধ বা সরবরাহ-সংকটের আশঙ্কা দামের সঙ্গে বাড়তি অংশ যোগ করে, যাকে geopolitical risk premium বলা হয়। আশঙ্কা কমলে এই অংশ বাদ পড়ে এবং দাম নামে।",
+   "example": "11 ডিসেম্বর মধ্যপ্রাচ্যে উত্তেজনা কমার আশায় Brent $84.77-এ নেমেছে এবং সপ্তাহে 7.49% কমেছে; বিশ্লেষকদের মতে এতে তেলের দামে জমে থাকা risk premium-এর একটি অংশ বেরিয়ে গেছে।",
+   "formula": "Risk Premium = প্রত্যাশিত প্রতিদান − ঝুঁকিহীন প্রতিদান (risk-free rate)",
+   "tip": "Interview-এ বলো: দাম মানে শুধু বর্তমান supply-demand নয়, ভবিষ্যৎ ঝুঁকির প্রত্যাশাও; প্রত্যাশা বদলালে দাম সঙ্গে সঙ্গে বদলায়।",
    "en": {
-    "term": "Stock Split",
-    "bangla": "Stock Split (Share Sub-division)",
-    "definition": "A stock split is a corporate action in which a company divides its existing shares into multiple new shares according to a set ratio. While the face value and market price per share decrease proportionally, the total number of shares increases. Critically, the overall market capitalization of the company and the total investment value of existing shareholders remain unchanged.",
-    "example": "On 11 December, Navin Fluorine's board approved a 1:2 stock split, converting each existing share with a face value of ₹2 into two shares with a face value of Re 1.",
-    "formula": "New Share Price = Old Share Price ÷ Split Ratio; New Total Shares = Old Shares × Split Ratio",
-    "tip": "In an interview, emphasize: A stock split creates no new cash flows and does not change fundamental company valuation; its primary objectives are improving trading liquidity and enhancing retail accessibility."
+    "term": "Risk Premium",
+    "bangla": "The extra return demanded for taking on risk",
+    "definition": "A risk premium is the extra return investors demand from a risky asset compared with a risk-free investment. In commodity markets the same idea means that fear of war or supply disruption adds an extra amount to the price, often called a geopolitical risk premium. When the fear fades, that extra amount drains out and the price falls.",
+    "example": "On 11 December, hopes of easing tension in the Middle East pushed Brent down to $84.77 and 7.49% lower on the week; analysts say part of the risk premium built into oil prices came out.",
+    "formula": "Risk Premium = expected return − risk-free rate",
+    "tip": "In an interview say: a price reflects not just today's supply and demand but expectations about future risk; when expectations change, the price moves at once."
    }
   },
   {
