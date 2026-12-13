@@ -1,0 +1,805 @@
+{
+ "date": "2026-12-13",
+ "dateLabel": "১৩ ডিসেম্বর ২০২৬, রবিবার",
+ "edition": 1,
+ "updatedAt": "2026-12-13T07:00:00+05:30",
+ "caseStudy": {
+  "week": "2026-W50",
+  "weekLabel": "৭ – ১৩ ডিসেম্বর ২০২৬",
+  "company": "IKEA",
+  "title": "IKEA: ডিজাইনের শুরুতেই দাম ঠিক করে সস্তা আসবাবের সাম্রাজ্য",
+  "concept": "Cost leadership ও design-to-cost",
+  "intro": "1943 সালে সুইডেনে Ingvar Kamprad IKEA প্রতিষ্ঠা করেন। আজ এটি বিশ্বের সবচেয়ে পরিচিত আসবাব-খুচরা ব্র্যান্ডগুলির একটি। এর সাফল্যের মূলে আছে এমন এক ধারণা, যেখানে পণ্যের দাম আগে ঠিক হয়, তারপর সেই দামে বিক্রির মতো করে পণ্যটি ডিজাইন করা হয়।",
+  "sections": [
+   {
+    "h": "কী করেছিল",
+    "p": "IKEA আসবাব flat-pack করে বিক্রি শুরু করে, অর্থাৎ ক্রেতা বাক্সে খোলা অংশ কিনে নিজেই জোড়া লাগান। এতে পরিবহন ও গুদামের খরচ কমে। সঙ্গে ছিল self-service শোরুম আর ক্যাটালগে দাম আগে থেকে দেখানো। ডিজাইনাররা আগে লক্ষ্য-দাম ধরে তারপর উপকরণ ও কারখানা বেছে নেন, একে design-to-cost বলা যায়।"
+   },
+   {
+    "h": "ফলাফল",
+    "p": "কম দাম আর বড় পরিমাণে উৎপাদনের কারণে IKEA বিশ্বের বহু দেশে ছড়িয়ে পড়ে। ভারতে তারা 2018 সালে হায়দরাবাদে প্রথম স্টোর খোলে। Billy বুককেসের মতো কিছু পণ্য দশকের পর দশক ধরে বিক্রি হচ্ছে এবং ব্র্যান্ডের পরিচয় হয়ে উঠেছে।"
+   },
+   {
+    "h": "কেন কাজ করল",
+    "p": "Cost leadership তখনই কাজ করে যখন খরচ কমানো পুরো ব্যবসার কাঠামোর অংশ হয়। IKEA শুধু সস্তা উপকরণ ব্যবহার করেনি; ডিজাইন, প্যাকেজিং, পরিবহন ও খুচরা বিক্রি, প্রতিটি ধাপে খরচ কমিয়েছে এবং ক্রেতাকেও কিছু কাজ (জোড়া লাগানো, নিজে বাক্স তোলা) ভাগ করে দিয়েছে। কম দামে ভালো ডিজাইন, এই প্রতিশ্রুতি ব্র্যান্ডকে আলাদা করেছে।"
+   },
+   {
+    "h": "ঝুঁকি আর সমালোচনা",
+    "p": "কম দামের মডেলে কাঠ ও কাঁচামালের জোগান, শ্রমিকের অবস্থা ও পরিবেশের প্রশ্ন বারবার উঠেছে। ক্রেতার নিজে জোড়া লাগানোর ঝামেলা, আর আসবাব টেকসই কি না, সেই সমালোচনাও আছে। স্থানীয় রুচি ও বাজেট অনুযায়ী পণ্য বদলানো না গেলে নতুন দেশে প্রতিযোগিতা কঠিন হয়।"
+   }
+  ],
+  "lesson": "সত্যিকারের cost leadership মানে দাম কমানো নয়, পুরো value chain নতুন করে সাজানো, যাতে কম খরচের সঙ্গে ক্রেতার জন্য মূল্যও থাকে।",
+  "question": "তোমার পছন্দের একটি ব্র্যান্ডের কোন কোন ধাপে design-to-cost ধারণা বসানো যায়? এতে কোন ঝুঁকিগুলো আসতে পারে?"
+ },
+ "news": [
+  {
+   "id": "n1",
+   "category": "প্রযুক্তি",
+   "title": "সোমবার Oracle-এর ফল: নজরে $664 বিলিয়নের contracted backlog, capex আর অর্থায়ন",
+   "summary": "Oracle সোমবার, 14 ডিসেম্বর অর্থবছর 2027-এর দ্বিতীয় কোয়ার্টারের ফল প্রকাশ করবে। বিশ্লেষকরা শেয়ারপ্রতি আয় (EPS) প্রায় $1.90 এবং রাজস্ব প্রায় $21.32 বিলিয়ন আশা করছেন। কোম্পানির remaining performance obligations (ভবিষ্যতে রাজস্বে রূপ নেওয়া চুক্তির মূল্য) রেকর্ড $664 বিলিয়নে পৌঁছেছে, যার প্রায় অর্ধেক নাকি OpenAI-এর ওপর নির্ভরশীল। অর্থবছরের capex-এর পূর্বাভাস $90–95 বিলিয়ন, আর FY2026-এ Oracle $43 বিলিয়ন ঋণ ও $5 বিলিয়ন equity তুলেছে। এ বছর শেয়ারটি প্রায় অর্ধেক পড়েছে।",
+   "why": "Backlog বিশাল হলেও capex আর ঋণ-অর্থায়ন একসঙ্গে দেখলে বোঝা যায়, free cash flow ঋণাত্মক হলে বিনিয়োগকারীরা কেন চিন্তিত হন; এটি capital budgeting ও financing risk-এর পাঠ।",
+   "source": {
+    "name": "The Bay Area Brief",
+    "url": "https://thebayareabrief.com/articles/oracle-earnings-preview-fiscal-q2-2027-dec-14-stock-down-50-percent-capex-664-billion-backlog-openai"
+   }
+  },
+  {
+   "id": "n2",
+   "category": "কেন্দ্রীয় ব্যাংক",
+   "title": "এই সপ্তাহে ECB, Bank of England ও BoJ-এর সুদের সিদ্ধান্ত; বাজার হার বাড়ানোর আশায়",
+   "summary": "বিভিন্ন preview অনুযায়ী ECB, Bank of England ও Bank of Japan এই সপ্তাহে সুদের হার বাড়াতে পারে। একটি preview-তে ECB ও BoE-র সিদ্ধান্ত বৃহস্পতিবার, 17 ডিসেম্বর এবং BoJ-এর সিদ্ধান্ত শুক্রবার, 18 ডিসেম্বর বলা হয়েছে; তবে সূত্রভেদে তারিখ ও হারের অনুমানে পার্থক্য আছে। একই সপ্তাহে ইউকের CPI এবং আমেরিকার retail sales-এর তথ্যও আসবে। ফলে বিশ্ব জুড়ে সুদের হার আরও চড়ার প্রবণতা বাজারের নজরে।",
+   "why": "একসঙ্গে একাধিক কেন্দ্রীয় ব্যাংক হার বাড়ালে মুদ্রার বিনিময় হার ও মূলধন-প্রবাহে কী প্রভাব পড়ে, তা বোঝা যায়; এটি monetary policy ও interest rate transmission-এর পাঠ।",
+   "source": {
+    "name": "Bloomingbit",
+    "url": "https://en.bloomingbit.io/feed/news/126475"
+   }
+  },
+  {
+   "id": "n3",
+   "category": "বাজার",
+   "title": "Wall Street-এর সপ্তাহ: Nasdaq 1.09% বেড়ে 23,587.96-এ, কিন্তু S&P 500 সপ্তাহে 3.16% নিচে",
+   "summary": "শুক্রবার, 11 ডিসেম্বর S&P 500 0.28% বেড়ে 7,066.17-এ, Nasdaq 1.09% বেড়ে 23,587.96-এ এবং Dow 0.31% কমে 48,993.88-এ বন্ধ হয়েছে। semiconductor index 4.2% বেড়েছে, আগের দিন কমেছিল 4.7%। অপরিশোধিত তেলের দাম কমায় energy শেয়ার দুর্বল ছিল, তাই Dow পিছিয়েছে। সপ্তাহে S&P 500 প্রায় 3.2%, Dow 3.5% এবং Nasdaq 2.5% কমেছে। S&P 500 এখন 6 অক্টোবরের শীর্ষ থেকে 9.6% নিচে, অর্থাৎ 10% correction-এর সামান্য আগে।",
+   "why": "একদিনের উত্থান আর সাপ্তাহিক পতন একসঙ্গে দেখলে বোঝা যায়, short-term rebound মানেই trend বদল নয়; এটি market volatility ও sector rotation-এর পাঠ।",
+   "source": {
+    "name": "ceoeconomy",
+    "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-11"
+   }
+  },
+  {
+   "id": "n4",
+   "category": "পণ্য",
+   "title": "Brent $84.77-এ; সপ্তাহে 7.49% পতন, 7 আগস্টের পর সর্বনিম্ন",
+   "summary": "11 ডিসেম্বর Brent crude $84.77-এ এবং WTI $77.20-এ বন্ধ হয়েছে। শুক্রবার Brent প্রায় 6% কমেছে এবং সপ্তাহে কমেছে 7.49%, যা 7 আগস্টের পর সর্বনিম্ন স্তর। ইরানের সঙ্গে উত্তেজনা কমার আশাকে পতনের কারণ হিসেবে বলা হয়েছে। বিভিন্ন সূত্রে অন্যান্য সংখ্যায় সামান্য ফারাক আছে, তবে Brent-এর settlement প্রায় সবখানে একই।",
+   "why": "তেলের দামে বর্তমান supply-demand-এর পাশাপাশি ভবিষ্যৎ ঝুঁকির প্রত্যাশাও কাজ করে; তেল ভারতের import bill ও মূল্যবৃদ্ধিকেও প্রভাবিত করে।",
+   "source": {
+    "name": "FinanceFeeds",
+    "url": "https://financefeeds.com/oil-price-today-brent-84-77-saturday-week-ahead-after-6-percent-drop-lowest-since-august-bull-90-bear-79/"
+   }
+  },
+  {
+   "id": "n5",
+   "category": "অর্থনীতি",
+   "title": "সোমবার ভারতের নভেম্বরের CPI: Reuters poll-এ অর্থনীতিবিদদের গড় পূর্বাভাস 6.30%",
+   "summary": "Reuters-এর 3–9 ডিসেম্বরের জরিপে 36 জন অর্থনীতিবিদের median পূর্বাভাস: নভেম্বরে ভারতের খুচরা মূল্যবৃদ্ধি 6.30%, অক্টোবরে ছিল 6.09%। খাদ্য-মূল্যবৃদ্ধি 9.20% হতে পারে (আগে 8.94%), আর core inflation 4.5%-এ স্থির থাকতে পারে। পূর্বাভাস ঠিক হলে হার RBI-র 2–6% tolerance band-এর ওপরেই থাকবে। পাইকারি মূল্যবৃদ্ধি (WPI) 12.29% থেকে নেমে 11.95% হতে পারে। আসল সংখ্যা সোমবার, 14 ডিসেম্বর প্রকাশ পাবে।",
+   "why": "Inflation targeting ও monetary policy: CPI আর RBI-র 6% upper tolerance band-এর সম্পর্ক সুদের হার নির্ধারণের মূল ভিত্তি।",
+   "source": {
+    "name": "Business Standard",
+    "url": "https://www.business-standard.com/economy/news/india-s-retail-inflation-likely-rose-to-6-3-in-nov-above-rbi-target-poll-126120900305_1.html"
+   }
+  },
+  {
+   "id": "n6",
+   "category": "বাণিজ্য",
+   "title": "ট্রাম্প: চীনের সঙ্গে trade truce বাড়ানো হবে; বর্তমান truce 10 জানুয়ারি 2027-এ শেষ",
+   "summary": "10 ডিসেম্বর Trump বলেছেন, মিয়ামির G20 সম্মেলনে Xi-র সঙ্গে বৈঠকের আগে আমেরিকা চীনের সঙ্গে trade truce বাড়াবে: \"We'll extend it. We'll do better.\" নতুন মেয়াদ তিনি জানাননি। বর্তমান truce 10 জানুয়ারি 2027-এ শেষ হচ্ছে। বেইজিং জানিয়েছে Xi সম্মেলনে যাবেন, কিন্তু truce বাড়ানোর প্রতিশ্রুতি প্রকাশ্যে সমর্থন করেনি। উন্নত AI chip-এর ওপর US export control-এর মতো বিরোধ এখনও রয়ে গেছে।",
+   "why": "Tariff ও export control কীভাবে দুই দেশের বাণিজ্য ও supply chain-কে প্রভাবিত করে, তা বোঝা যায়; এটি international trade ও protectionism-এর পাঠ।",
+   "source": {
+    "name": "Particle News",
+    "url": "https://particle.news/story/trump-announces-extension-of-us-china-trade-truce-ahead-of-g20-meeting"
+   }
+  },
+  {
+   "id": "n7",
+   "category": "অর্থনীতি",
+   "title": "ভারতের forex reserve 4 ডিসেম্বরের সপ্তাহে $802 মিলিয়ন কমে $698.59 বিলিয়নে",
+   "summary": "RBI-র তথ্য অনুযায়ী 4 ডিসেম্বরে শেষ হওয়া সপ্তাহে ভারতের বৈদেশিক মুদ্রার ভান্ডার $802 মিলিয়ন কমে $698.59 বিলিয়নে নেমেছে। 4 সেপ্টেম্বরে শেষ হওয়া সপ্তাহের সর্বকালীন শীর্ষ $785.7 বিলিয়নের তুলনায় এটি প্রায় $87.1 বিলিয়ন কম।",
+   "why": "Forex reserve কেন্দ্রীয় ব্যাংককে মুদ্রা-বাজারে হস্তক্ষেপ ও আমদানি-বিল মেটানোর শক্তি দেয়; এটি balance of payments বোঝার একটি মূল সূচক।",
+   "source": {
+    "name": "Business Standard",
+    "url": "https://business-standard.com/amp/finance/news/india-s-forex-kitty-drops-by-802-million-to-698-59-billion-rbi-data-126121100874_1.html"
+   }
+  }
+ ],
+ "market": {
+  "asOf": "১১ ডিসেম্বর ২০২৬, শুক্রবারের ক্লোজিং",
+  "items": [
+   {
+    "name": "S&P 500",
+    "region": "US",
+    "value": "7,066.17",
+    "change": "+0.28%",
+    "dir": "up"
+   },
+   {
+    "name": "Dow Jones",
+    "region": "US",
+    "value": "48,993.88",
+    "change": "-0.31%",
+    "dir": "down"
+   },
+   {
+    "name": "Nasdaq",
+    "region": "US",
+    "value": "23,587.96",
+    "change": "+1.09%",
+    "dir": "up"
+   },
+   {
+    "name": "Sensex",
+    "region": "ভারত",
+    "value": "84,605.19",
+    "change": "+0.91%",
+    "dir": "up"
+   },
+   {
+    "name": "Nifty 50",
+    "region": "ভারত",
+    "value": "25,921.80",
+    "change": "+0.79%",
+    "dir": "up"
+   },
+   {
+    "name": "Brent Crude",
+    "region": "$/ব্যারেল",
+    "value": "84.77",
+    "change": "-7.49% (সপ্তাহে)",
+    "dir": "down"
+   },
+   {
+    "name": "Gold (COMEX)",
+    "region": "$/আউন্স",
+    "value": "3,720.60",
+    "change": "-0.04%",
+    "dir": "flat"
+   },
+   {
+    "name": "USD/INR",
+    "region": "₹ প্রতি ডলার",
+    "value": "92.43",
+    "change": "-0.37%",
+    "dir": "down"
+   }
+  ]
+ },
+ "term": {
+  "term": "Free Cash Flow",
+  "bangla": "মুক্ত নগদ প্রবাহ (Free Cash Flow)",
+  "definition": "Free cash flow (FCF) হলো ব্যবসা চালিয়ে যে নগদ আসে, তা থেকে মূলধনী ব্যয় (capex) বাদ দিলে হাতে যা থাকে। এটি দেখায় কোম্পানি ঋণ শোধ, লভ্যাংশ, buyback বা নতুন বিনিয়োগের জন্য নিজের ক্ষমতায় কত নগদ পেল। মুনাফা থাকলেও FCF ঋণাত্মক হতে পারে, যদি capex খুব বেশি হয়।",
+  "example": "Oracle-এর অর্থবছরের capex-এর পূর্বাভাস $90–95 বিলিয়ন, আর এক প্রতিবেদন অনুযায়ী অর্থবছরের প্রথম কোয়ার্টারে তাদের free cash flow ছিল ঋণাত্মক $5 বিলিয়ন; তাই কোম্পানিকে ঋণ ও equity-র ওপর নির্ভর করতে হচ্ছে।",
+  "formula": "Free Cash Flow = পরিচালন-কার্যক্রমের নগদ প্রবাহ (Operating Cash Flow) − Capex",
+  "tip": "Interview-এ বলো: \"Profit is an opinion, cash is a fact\" — মুনাফার পাশাপাশি cash flow statement দেখা জরুরি, কারণ বড় capex-এ মুনাফা থাকলেও নগদ ঘাটতি হতে পারে।"
+ },
+ "gd": {
+  "topic": "AI-র যুগে বিশাল backlog থাকলেও ঋণ ও বাইরের অর্থে data centre বানানো কি বুদ্ধিমান কৌশল?",
+  "context": "Oracle-এর remaining performance obligations রেকর্ড $664 বিলিয়ন, কিন্তু অর্থবছরের capex-এর পূর্বাভাস $90–95 বিলিয়ন এবং free cash flow ঋণাত্মক বলে এক প্রতিবেদনে বলা হয়েছে। সোমবারের ফলের আগে বাজার এই অর্থায়ন নিয়েই সবচেয়ে বেশি চিন্তিত।",
+  "for": [
+   "রেকর্ড $664 বিলিয়নের চুক্তি-backlog থাকায় ভবিষ্যতের রাজস্ব অনেকটা নিশ্চিত, তাই এখন বিনিয়োগ করলে চাহিদা ধরা সহজ।",
+   "অর্থবছরের $90–95 বিলিয়ন capex-এর মধ্যে সর্বোচ্চ $70 বিলিয়ন নিট নগদ ব্যয়; বাকিটা গ্রাহকের অগ্রিম ও সরবরাহকারীর অর্থায়নে মেটার কথা, অর্থাৎ ঝুঁকি আংশিক ভাগ হয়।",
+   "AI-র মতো দ্রুত বাড়তে থাকা বাজারে আগে সক্ষমতা তৈরি করলে প্রতিদ্বন্দ্বীর আগেই গ্রাহক ধরা যায়।"
+  ],
+  "against": [
+   "প্রতিবেদন অনুযায়ী backlog-এর মাত্র প্রায় 13% (প্রায় $86 বিলিয়ন) 12 মাসের মধ্যে রাজস্বে রূপ নেবে, অথচ capex-এর খরচ এখনই করতে হচ্ছে।",
+   "Backlog-এর প্রায় অর্ধেক নাকি OpenAI-এর ওপর নির্ভরশীল; একটি গ্রাহক সমস্যায় পড়লে concentration risk বড় হয়।",
+   "FY2026-এ $43 বিলিয়ন ঋণ তোলা হয়েছে, আর সুদের হার বাড়তে থাকলে ঋণের খরচ আরও চড়বে; এ বছর শেয়ার প্রায় অর্ধেক পড়েছে।"
+  ]
+ },
+ "blog": {
+  "title": "Free cash flow: মুনাফা থাকলেও কোম্পানির হাতে নগদ কেন থাকে না",
+  "topic": "Free cash flow, capex ও অর্থায়ন-ঝুঁকি",
+  "readMin": 6,
+  "body": [
+   "ধরো একটি কোম্পানি খাতায় লাভ দেখাচ্ছে, অথচ ব্যাংকে নগদ নেই, উল্টে নতুন ঋণ নিতে হচ্ছে। শুনতে অদ্ভুত, কিন্তু বাস্তবে এটা প্রায়ই ঘটে। সোমবার, 14 ডিসেম্বর Oracle অর্থবছর 2027-এর দ্বিতীয় কোয়ার্টারের ফল প্রকাশ করবে, আর বিশ্লেষকরা শুধু মুনাফা নয়, কোম্পানির নগদ প্রবাহ, capex এবং অর্থায়নের দিকেও নজর রাখবেন। আজ আমরা free cash flow ধারণাটি একদম গোড়া থেকে বুঝব।",
+   "## Free cash flow কী?",
+   "Free cash flow (FCF) হলো ব্যবসা চালিয়ে যে নগদ আসে, তা থেকে ভবিষ্যৎ ব্যবসার জন্য করা মূলধনী ব্যয় (capex) বাদ দিলে হাতে যা থাকে। সূত্রটা সহজ: Free Cash Flow = পরিচালন-কার্যক্রমের নগদ প্রবাহ − Capex। এই টাকাটাই কোম্পানি ঋণ শোধ, লভ্যাংশ, শেয়ার buyback বা নতুন বিনিয়োগে খরচ করতে পারে।",
+   "একটা ছোট উপমা নাও। তুমি একটি দোকান চালাও। মাসে বিক্রির টাকা থেকে কর্মচারীর বেতন, ভাড়া আর মালের দাম মিটিয়ে হাতে এল 50,000 টাকা। কিন্তু এ মাসেই নতুন ফ্রিজ কিনতে 60,000 টাকা খরচ হলো। তাহলে তোমার 'মুক্ত' নগদ হলো −10,000 টাকা। দোকান ভালোই চলছে, কিন্তু নিজের টাকায় আর কুলোচ্ছে না, তাই ধার করতে হবে।",
+   "## মুনাফা আর নগদ এক জিনিস নয়",
+   "Net profit হিসাব হয় accrual নিয়মে। এতে বিক্রির টাকা হাতে না এলেও আয় ধরা হয়, আর বড় সম্পদের খরচ এক বছরে নয়, কয়েক বছরে ভাগ হয়ে depreciation হিসেবে যায়। তাই একটা বিশাল data centre বানাতে আজ প্রচুর নগদ বেরিয়ে গেলেও income statement-এ সেই ধাক্কা তখনই পুরো দেখা যায় না। ফলে কোম্পানির মুনাফা থাকতে পারে, অথচ cash flow statement-এ নগদ ঋণাত্মক। এজন্য বিশ্লেষকরা তিনটি বিবরণী একসঙ্গে পড়েন: income statement, balance sheet আর cash flow statement।",
+   "## দুটি কোম্পানির তুলনা",
+   "ধরো কোম্পানি A ও B-র মুনাফা দুটিই 100 কোটি টাকা। A-র operating cash flow 120 কোটি, capex 40 কোটি, তাই FCF = 80 কোটি। B-র operating cash flow 90 কোটি, কিন্তু capex 150 কোটি, তাই FCF = −60 কোটি। একই মুনাফা, অথচ A নিজের টাকায় লভ্যাংশ দিতে পারে, আর B-কে ঋণ বা নতুন শেয়ারের কাছে যেতে হবে। (সংখ্যাগুলি শেখার জন্য কাল্পনিক।)",
+   "## Oracle কেন আলোচনায়",
+   "আজকের খবরে Oracle-এর ছবিটা এমন। কোম্পানির remaining performance obligations, অর্থাৎ ভবিষ্যতে রাজস্বে রূপ নেওয়া চুক্তির মূল্য, রেকর্ড $664 বিলিয়ন। অথচ একটি প্রতিবেদন বলছে, এর মাত্র প্রায় 13% (প্রায় $86 বিলিয়ন) 12 মাসের মধ্যে রাজস্ব হবে। অন্যদিকে অর্থবছরের capex-এর পূর্বাভাস $90–95 বিলিয়ন, যার মধ্যে নিট নগদ capex সর্বোচ্চ $70 বিলিয়ন; বাকিটা গ্রাহকের অগ্রিম আর সরবরাহকারীর অর্থায়নে মেটার কথা। অর্থবছরের প্রথম কোয়ার্টারে free cash flow ঋণাত্মক $5 বিলিয়ন ছিল বলেও প্রতিবেদনে এসেছে, আর FY2026-এ কোম্পানি $43 বিলিয়ন ঋণ ও $5 বিলিয়ন equity তুলেছে।",
+   "অর্থাৎ ভবিষ্যতের চাহিদা বিশাল, কিন্তু সেই চাহিদা মেটাতে আজ বিপুল টাকা ঢালতে হচ্ছে। এই ফাঁকটাই বাজারের চিন্তা, আর প্রতিবেদন অনুযায়ী এ বছর শেয়ারটি প্রায় অর্ধেক পড়েছে।",
+   "## FCF দিয়ে কী বোঝা যায়?",
+   "FCF ধনাত্মক ও ধারাবাহিকভাবে বাড়লে কোম্পানি নিজের টাকায় ঋণ শোধ, লভ্যাংশ বা বিনিয়োগ করতে পারে। ঋণাত্মক হলে তাকে বাইরে থেকে, মানে ঋণ বা নতুন শেয়ারের মাধ্যমে, টাকা তুলতে হয়। সুদের হার যখন বাড়ছে (Fed এ সপ্তাহে হার 4%–4.25% করেছে, আর এ সপ্তাহে ECB, BoE ও BoJ-এর সিদ্ধান্ত আসছে), তখন ঋণের খরচ চড়ে, ফলে ঋণাত্মক FCF-এর ঝুঁকি আরও বাড়ে। তবে ঋণাত্মক FCF সবসময় খারাপ নয়। দ্রুত বাড়তে থাকা কোম্পানি ইচ্ছে করেই আজ বেশি বিনিয়োগ করে, ভবিষ্যতে বেশি আয়ের আশায়। আসল প্রশ্ন হলো, সেই বিনিয়োগ থেকে যথেষ্ট নগদ শেষ পর্যন্ত ফিরবে কি না।",
+   "## একটি সহজ পরীক্ষা",
+   "কোনো কোম্পানি দেখলে নিজেকে তিনটি প্রশ্ন করো। এক, operating cash flow কি ধারাবাহিকভাবে ধনাত্মক? দুই, capex কি রাজস্ব আর গ্রাহকের চুক্তির সঙ্গে তাল মিলিয়ে বাড়ছে? তিন, ঘাটতি মেটাতে কোম্পানি কতটা ঋণ বা নতুন শেয়ারের ওপর নির্ভর করছে? কয়েকটি গ্রাহকের ওপর নির্ভরতা (concentration risk) থাকলে ঝুঁকি আরও বাড়ে, যেমন Oracle-এর backlog-এর প্রায় অর্ধেক নাকি OpenAI-এর ওপর নির্ভরশীল।",
+   "## BBA ছাত্রের জন্য ব্যবহারিক শিক্ষা",
+   "প্রথমত, কোম্পানি বিশ্লেষণে শুধু EPS দেখো না, cash flow statement-ও পড়ো। দ্বিতীয়ত, বড় backlog মানে নিশ্চিত নগদ নয়; কত দ্রুত তা রাজস্ব ও নগদে রূপ নেয়, সেটাই আসল। তৃতীয়ত, interview-এ FCF-এর সূত্রটি উদাহরণসহ বোঝাতে পারলে তোমার উত্তর আলাদা হয়ে দাঁড়াবে। সোমবার Oracle-এর ফল দেখার সময় ওপরের তিনটি প্রশ্ন মনে রেখো, আর মনে রেখো: মুনাফা একটি মত, নগদ একটি তথ্য।"
+  ],
+  "takeaways": [
+   "Free Cash Flow = Operating Cash Flow − Capex; এটি দেখায় কোম্পানির হাতে নিজের ক্ষমতায় কত নগদ থাকল।",
+   "মুনাফা থাকলেও বড় capex-এর কারণে FCF ঋণাত্মক হতে পারে, তাই income statement-এর পাশাপাশি cash flow statement পড়ো।",
+   "বড় backlog মানে নিশ্চিত নগদ নয়; কত দ্রুত তা রাজস্বে রূপ নেয় এবং অর্থায়ন কোথা থেকে আসছে, তা দেখা জরুরি।"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Oracle-এর remaining performance obligations কত রেকর্ড স্তরে পৌঁছেছে (The Bay Area Brief অনুযায়ী)?",
+   "options": [
+    "$86 বিলিয়ন",
+    "$209 বিলিয়ন",
+    "$664 বিলিয়ন",
+    "$785.7 বিলিয়ন"
+   ],
+   "answer": 2,
+   "explain": "RPO $664 বিলিয়ন; $209 বিলিয়ন হলো তার বৃদ্ধি আর $86 বিলিয়ন হলো 12 মাসে রাজস্ব হওয়া অংশের আনুমানিক অঙ্ক।"
+  },
+  {
+   "q": "Free cash flow-এর সঠিক সূত্র কোনটি?",
+   "options": [
+    "রাজস্ব − খরচ",
+    "Operating cash flow − Capex",
+    "মুনাফা + ঋণ",
+    "Capex − Depreciation"
+   ],
+   "answer": 1,
+   "explain": "FCF = পরিচালন-কার্যক্রমের নগদ প্রবাহ − মূলধনী ব্যয় (capex)।"
+  },
+  {
+   "q": "11 ডিসেম্বর শেষ হওয়া সপ্তাহে Brent crude কত শতাংশ কমেছে?",
+   "options": [
+    "3.16%",
+    "1.09%",
+    "0.28%",
+    "7.49%"
+   ],
+   "answer": 3,
+   "explain": "Brent সপ্তাহে 7.49% কমেছে; 3.16% হলো S&P 500-এর সাপ্তাহিক পতন, 1.09% Nasdaq-এর শুক্রবারের বৃদ্ধি।"
+  },
+  {
+   "q": "Reuters poll অনুযায়ী ভারতের নভেম্বরের CPI মূল্যবৃদ্ধির median পূর্বাভাস কত?",
+   "options": [
+    "6.30%",
+    "6.09%",
+    "5.54%",
+    "9.20%"
+   ],
+   "answer": 0,
+   "explain": "পূর্বাভাস 6.30%; 6.09% ছিল অক্টোবরের হার আর 9.20% খাদ্য-মূল্যবৃদ্ধির পূর্বাভাস।"
+  },
+  {
+   "q": "আমেরিকা-চীনের বর্তমান trade truce কবে শেষ হচ্ছে?",
+   "options": [
+    "14 ডিসেম্বর 2026",
+    "10 জানুয়ারি 2027",
+    "17 ডিসেম্বর 2026",
+    "18 ডিসেম্বর 2026"
+   ],
+   "answer": 1,
+   "explain": "বর্তমান truce 10 জানুয়ারি 2027-এ শেষ হচ্ছে; Trump বলেছেন তা বাড়ানো হবে।"
+  }
+ ],
+ "weekly": {
+  "title": "এই সপ্তাহের সারকথা: Fed-এর সুদবৃদ্ধি, Tesla-SpaceX আলোচনা ভাঙা, AI-অর্থায়নের ভয় ও তেলের পতন",
+  "summary": [
+   "Fed 9 ডিসেম্বর সুদ 25 bps বাড়িয়ে 4%–4.25% করেছে এবং 2027-এ আরও দুই দফা বাড়ানোর পূর্বাভাস দিয়েছে; 10 ডিসেম্বর Dow 3.13% পড়ে 49,148.59-এ বন্ধ হয়।",
+   "Tesla ও SpaceX 7 ডিসেম্বর মূল্য-নির্ধারণে মতভেদের কারণে মার্জার আলোচনা শেষ করেছে; Tesla-র শেয়ার প্রায় 10% পড়ে।",
+   "Nvidia 10-Q জমা দিতে দেরি করেছে এবং internal control-এ material weakness স্বীকার করেছে; AI-অর্থায়নের ঝুঁকি নিয়ে বাজারে ভয় বেড়েছে।",
+   "আমেরিকার নভেম্বরের মূল্যবৃদ্ধি 3.7%, core 2.9%; তেলের দাম কমায় Brent সপ্তাহে 7.49% পড়ে $84.77-এ।",
+   "RBI 4 ডিসেম্বর repo rate 50 bps বাড়িয়ে 6% করেছে; এ সপ্তাহে ECB, BoE ও BoJ-এর সুদের সিদ্ধান্ত এবং Oracle-এর ফল আসছে।"
+  ],
+  "quiz": [
+   {
+    "q": "Tesla ও SpaceX মার্জার আলোচনা কেন শেষ হলো?",
+    "options": [
+     "নিয়ন্ত্রক অনুমতি দেয়নি",
+     "মূল্য-নির্ধারণে মতভেদের কারণে",
+     "SpaceX IPO করেছে বলে",
+     "Musk পদত্যাগ করায়"
+    ],
+    "answer": 1,
+    "explain": "Tesla-র SEC filing অনুযায়ী special committee-গুলি valuation-সহ শর্তে একমত হতে পারেনি।"
+   },
+   {
+    "q": "Fed 9 ডিসেম্বর সুদের লক্ষ্যসীমা কত করেছে?",
+    "options": [
+     "3.75%–4%",
+     "4.25%–4.5%",
+     "4.5%–4.75%",
+     "4%–4.25%"
+    ],
+    "answer": 3,
+    "explain": "25 bps বাড়িয়ে 4%–4.25% করা হয়েছে; ভোট ছিল 12-0।"
+   },
+   {
+    "q": "RBI 4 ডিসেম্বর repo rate কতটা বাড়িয়েছে?",
+    "options": [
+     "25 bps",
+     "75 bps",
+     "50 bps",
+     "100 bps"
+    ],
+    "answer": 2,
+    "explain": "50 bps বাড়িয়ে repo rate 6% করা হয়েছে; ভোট 5-1।"
+   },
+   {
+    "q": "Nvidia তার 10-Q-তে কোন সমস্যা স্বীকার করেছে?",
+    "options": [
+     "Financial reporting-এর internal control-এ material weakness",
+     "রাজস্ব শূন্য",
+     "লভ্যাংশ বাতিল",
+     "কারখানায় আগুন"
+    ],
+    "answer": 0,
+    "explain": "Nvidia জানিয়েছে financial reporting-এর ওপর কার্যকর internal control পরিবেশ গড়া হয়নি, যা material weakness।"
+   },
+   {
+    "q": "10 ডিসেম্বর Dow কত শতাংশ কমে বন্ধ হয়?",
+    "options": [
+     "0.70%",
+     "3.13%",
+     "1.02%",
+     "0.31%"
+    ],
+    "answer": 1,
+    "explain": "Dow 1,586.58 পয়েন্ট (3.13%) কমে 49,148.59-এ বন্ধ হয়।"
+   },
+   {
+    "q": "আমেরিকার নভেম্বরের বার্ষিক CPI মূল্যবৃদ্ধি কত?",
+    "options": [
+     "2.9%",
+     "6.09%",
+     "8.6%",
+     "3.7%"
+    ],
+    "answer": 3,
+    "explain": "বার্ষিক হার 3.7%; 2.9% হলো core CPI আর 8.6% হলো gasoline-এর মাসিক পতন।"
+   },
+   {
+    "q": "Broadcom-এর AI semiconductor বিক্রি বার্ষিক ভিত্তিতে কত শতাংশ বেড়েছে?",
+    "options": [
+     "97%",
+     "103%",
+     "245%",
+     "31%"
+    ],
+    "answer": 2,
+    "explain": "AI chip বিক্রি 245% বেড়ে $22.3 বিলিয়ন হয়েছে; 97% হলো মোট রাজস্ব বৃদ্ধি।"
+   },
+   {
+    "q": "11 ডিসেম্বরের সপ্তাহে Brent crude কত শতাংশ কমেছে?",
+    "options": [
+     "7.49%",
+     "1.9%",
+     "13%",
+     "3.13%"
+    ],
+    "answer": 0,
+    "explain": "Brent সপ্তাহে 7.49% কমে $84.77-এ বন্ধ হয়।"
+   },
+   {
+    "q": "Dot plot কী দেখায়?",
+    "options": [
+     "শেয়ারের দামের চার্ট",
+     "মূল্যবৃদ্ধির সূচক",
+     "কোম্পানির capex পরিকল্পনা",
+     "প্রতিটি Fed কর্মকর্তার সুদের হার-সংক্রান্ত পূর্বাভাস"
+    ],
+    "answer": 3,
+    "explain": "Dot plot-এ প্রতিটি কর্মকর্তার ভবিষ্যৎ সুদের হারের পূর্বাভাস আলাদা বিন্দু হিসেবে দেখানো হয়।"
+   },
+   {
+    "q": "Capex বলতে কী বোঝায়?",
+    "options": [
+     "দৈনিক পরিচালন-খরচ",
+     "কর্মীর বেতন",
+     "দীর্ঘমেয়াদি সম্পদে বিনিয়োগ-ব্যয়",
+     "শেয়ারের লভ্যাংশ"
+    ],
+    "answer": 2,
+    "explain": "Capex হলো কারখানা, data centre-এর মতো দীর্ঘমেয়াদি সম্পদে করা মূলধনী ব্যয়।"
+   }
+  ]
+ },
+ "en": {
+  "dateLabel": "Sunday, 13 December 2026",
+  "news": [
+   {
+    "id": "n1",
+    "category": "Technology",
+    "title": "Oracle reports Monday: $664 billion contracted backlog, capex and financing in focus",
+    "summary": "Oracle reports fiscal 2027 second-quarter results on Monday, 14 December. Analysts expect earnings per share (EPS) of about $1.90 and revenue of about $21.32 billion. Its remaining performance obligations (the value of contracts still to become revenue) hit a record $664 billion, and about half reportedly depends on OpenAI. Fiscal-year capex guidance is $90–95 billion, and in FY2026 Oracle raised $43 billion of debt and $5 billion of equity. The stock is down about half this year.",
+    "why": "A huge backlog sits next to heavy capex and debt financing, which shows why negative free cash flow worries investors; a lesson in capital budgeting and financing risk.",
+    "source": {
+     "name": "The Bay Area Brief",
+     "url": "https://thebayareabrief.com/articles/oracle-earnings-preview-fiscal-q2-2027-dec-14-stock-down-50-percent-capex-664-billion-backlog-openai"
+    }
+   },
+   {
+    "id": "n2",
+    "category": "Central banks",
+    "title": "ECB, Bank of England and BoJ decide on rates this week; markets expect hikes",
+    "summary": "Several previews expect the ECB, the Bank of England and the Bank of Japan to raise interest rates this week. One preview puts the ECB and BoE decisions on Thursday, 17 December and the BoJ on Friday, 18 December, but dates and rate expectations differ by source. UK CPI and US retail sales data also arrive this week. Markets are watching for a broader global push towards higher interest rates.",
+    "why": "When several central banks hike together, it shows how exchange rates and capital flows react; a lesson in monetary policy and interest rate transmission.",
+    "source": {
+     "name": "Bloomingbit",
+     "url": "https://en.bloomingbit.io/feed/news/126475"
+    }
+   },
+   {
+    "id": "n3",
+    "category": "Markets",
+    "title": "Wall Street's week: Nasdaq gains 1.09% to 23,587.96, but S&P 500 down 3.16% on the week",
+    "summary": "On Friday, 11 December the S&P 500 rose 0.28% to 7,066.17, the Nasdaq rose 1.09% to 23,587.96 and the Dow fell 0.31% to 48,993.88. The semiconductor index gained 4.2% after falling 4.7% the day before. Energy shares were weak as crude fell, which held the Dow back. For the week, the S&P 500 fell about 3.2%, the Dow 3.5% and the Nasdaq 2.5%. The S&P 500 is now 9.6% below its 6 October high, just short of a 10% correction.",
+    "why": "Seeing a one-day rally next to a weekly loss shows that a short-term rebound is not a trend reversal; a lesson in market volatility and sector rotation.",
+    "source": {
+     "name": "ceoeconomy",
+     "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-11"
+    }
+   },
+   {
+    "id": "n4",
+    "category": "Commodities",
+    "title": "Brent at $84.77, down 7.49% on the week, lowest since 7 August",
+    "summary": "On 11 December Brent crude settled at $84.77 and WTI at $77.20. Brent fell about 6% on Friday and 7.49% over the week, its lowest level since 7 August. Hopes of easing tension with Iran were cited as the reason. Other figures differ slightly between sources, but the Brent settlement is nearly the same everywhere.",
+    "why": "Oil prices reflect not only current supply and demand but also expectations about future risk; oil also affects India's import bill and inflation.",
+    "source": {
+     "name": "FinanceFeeds",
+     "url": "https://financefeeds.com/oil-price-today-brent-84-77-saturday-week-ahead-after-6-percent-drop-lowest-since-august-bull-90-bear-79/"
+    }
+   },
+   {
+    "id": "n5",
+    "category": "Economy",
+    "title": "India November CPI on Monday: Reuters poll median forecast is 6.30%",
+    "summary": "In a Reuters poll of 36 economists taken 3–9 December, the median forecast for India's November retail inflation is 6.30%, up from 6.09% in October. Food inflation may be 9.20% (up from 8.94%), and core inflation may hold at 4.5%. If the forecast is right, inflation stays above the top of the RBI's 2–6% tolerance band. Wholesale inflation (WPI) may ease from 12.29% to 11.95%. The actual number is due on Monday, 14 December.",
+    "why": "Inflation targeting and monetary policy: the link between CPI and the RBI's 6% upper tolerance band is the basis for interest rate decisions.",
+    "source": {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/economy/news/india-s-retail-inflation-likely-rose-to-6-3-in-nov-above-rbi-target-poll-126120900305_1.html"
+    }
+   },
+   {
+    "id": "n6",
+    "category": "Trade",
+    "title": "Trump says US-China trade truce will be extended; current truce ends 10 January 2027",
+    "summary": "On 10 December Trump said the US will extend its trade truce with China before meeting Xi at the G20 in Miami: \"We'll extend it. We'll do better.\" He gave no new end date. The current truce ends on 10 January 2027. Beijing says Xi will attend the summit but has not publicly matched the pledge to renew the truce. Frictions such as US export controls on advanced AI chips remain.",
+    "why": "Shows how tariffs and export controls affect trade and supply chains between two countries; a lesson in international trade and protectionism.",
+    "source": {
+     "name": "Particle News",
+     "url": "https://particle.news/story/trump-announces-extension-of-us-china-trade-truce-ahead-of-g20-meeting"
+    }
+   },
+   {
+    "id": "n7",
+    "category": "Economy",
+    "title": "India's forex reserves fall $802 million to $698.59 billion in the week to 4 December",
+    "summary": "RBI data show India's foreign exchange reserves fell by $802 million to $698.59 billion in the week ended 4 December. That is about $87.1 billion below the all-time high of $785.7 billion reached in the week ended 4 September.",
+    "why": "Forex reserves give the central bank the power to step into the currency market and pay for imports; a key indicator in balance of payments.",
+    "source": {
+     "name": "Business Standard",
+     "url": "https://business-standard.com/amp/finance/news/india-s-forex-kitty-drops-by-802-million-to-698-59-billion-rbi-data-126121100874_1.html"
+    }
+   }
+  ],
+  "market": {
+   "asOf": "Close of Friday, 11 December 2026",
+   "items": [
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": "7,066.17",
+     "change": "+0.28%",
+     "dir": "up"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": "48,993.88",
+     "change": "-0.31%",
+     "dir": "down"
+    },
+    {
+     "name": "Nasdaq",
+     "region": "US",
+     "value": "23,587.96",
+     "change": "+1.09%",
+     "dir": "up"
+    },
+    {
+     "name": "Sensex",
+     "region": "India",
+     "value": "84,605.19",
+     "change": "+0.91%",
+     "dir": "up"
+    },
+    {
+     "name": "Nifty 50",
+     "region": "India",
+     "value": "25,921.80",
+     "change": "+0.79%",
+     "dir": "up"
+    },
+    {
+     "name": "Brent Crude",
+     "region": "$ per barrel",
+     "value": "84.77",
+     "change": "-7.49% (week)",
+     "dir": "down"
+    },
+    {
+     "name": "Gold (COMEX)",
+     "region": "$ per ounce",
+     "value": "3,720.60",
+     "change": "-0.04%",
+     "dir": "flat"
+    },
+    {
+     "name": "USD/INR",
+     "region": "₹ per dollar",
+     "value": "92.43",
+     "change": "-0.37%",
+     "dir": "down"
+    }
+   ]
+  },
+  "term": {
+   "term": "Free Cash Flow",
+   "bangla": "Cash left after investing in the business",
+   "definition": "Free cash flow (FCF) is the cash a business generates from operations minus its capital expenditure (capex). It shows how much cash the company has, on its own strength, to repay debt, pay dividends, buy back shares or invest further. A company can be profitable and still have negative FCF if capex is very high.",
+   "example": "Oracle guides fiscal-year capex of $90–95 billion, and one report puts its free cash flow in the first fiscal quarter at negative $5 billion; so the company relies on debt and equity.",
+   "formula": "Free Cash Flow = Operating Cash Flow − Capex",
+   "tip": "In interviews say: \"Profit is an opinion, cash is a fact\" — read the cash flow statement next to profit, because heavy capex can leave a profitable firm short of cash."
+  },
+  "gd": {
+   "topic": "Is building data centres with debt and outside funding a smart strategy when the backlog is huge in the AI era?",
+   "context": "Oracle's remaining performance obligations are a record $664 billion, but fiscal-year capex is guided at $90–95 billion and one report says free cash flow is negative. Ahead of Monday's results, the market's biggest worry is this financing.",
+   "for": [
+    "A record $664 billion contracted backlog makes future revenue fairly visible, so investing now to meet demand is easier to justify.",
+    "Of $90–95 billion capex, net cash capex is capped at $70 billion; the rest is meant to be covered by customer prepayments and supplier financing, so some risk is shared.",
+    "In a fast-growing market like AI, building capacity first helps win customers before rivals do."
+   ],
+   "against": [
+    "A report says only about 13% (about $86 billion) of the backlog turns into revenue within 12 months, yet the capex must be spent now.",
+    "About half of the backlog reportedly depends on OpenAI; if one customer struggles, concentration risk is large.",
+    "Oracle raised $43 billion of debt in FY2026, and rising interest rates make debt costlier; the stock is down about half this year."
+   ]
+  },
+  "blog": {
+   "title": "Free cash flow: why a profitable company can still run short of cash",
+   "topic": "Free cash flow, capex and financing risk",
+   "readMin": 6,
+   "body": [
+    "Imagine a company shows a profit on paper, yet has no cash in the bank and has to borrow again. It sounds odd, but it happens often. On Monday, 14 December Oracle reports its fiscal 2027 second-quarter results, and analysts will look not only at profit but also at cash flow, capex and financing. Today we learn free cash flow from the ground up.",
+    "## What is free cash flow?",
+    "Free cash flow (FCF) is the cash a business earns from running its operations minus the capital expenditure (capex) it spends on future growth. The formula is simple: Free Cash Flow = Operating Cash Flow − Capex. This is the money a company can use to repay debt, pay dividends, buy back shares or invest further.",
+    "Take a small example. You run a shop. After paying wages, rent and stock from monthly sales, you have 50,000 taka left. But this month you also spend 60,000 taka on a new fridge. Your 'free' cash is −10,000 taka. The shop is doing well, but your own cash no longer stretches, so you must borrow.",
+    "## Profit and cash are not the same thing",
+    "Net profit follows accrual accounting. Income counts even if the money has not arrived, and the cost of a big asset is spread over several years as depreciation instead of hitting in one year. So even if a huge data centre drains a lot of cash today, the income statement does not show the full hit at once. A company can show profit while its cash flow statement is negative. That is why analysts read three statements together: the income statement, the balance sheet and the cash flow statement.",
+    "## Comparing two companies",
+    "Say companies A and B both earn a profit of 100 crore taka. A has operating cash flow of 120 crore and capex of 40 crore, so FCF = 80 crore. B has operating cash flow of 90 crore but capex of 150 crore, so FCF = −60 crore. Same profit, yet A can pay dividends from its own cash, while B must turn to debt or new shares. (The numbers are made up for learning.)",
+    "## Why Oracle is in the news",
+    "Here is Oracle's picture in today's news. Its remaining performance obligations, the value of contracts still to become revenue, are a record $664 billion. Yet one report says only about 13% (about $86 billion) will become revenue within 12 months. Meanwhile fiscal-year capex is guided at $90–95 billion, of which net cash capex is at most $70 billion; the rest is meant to be covered by customer prepayments and supplier financing. Reports also say free cash flow was negative $5 billion in the first fiscal quarter, and that Oracle raised $43 billion of debt and $5 billion of equity in FY2026.",
+    "In other words, future demand is huge, but meeting it means spending heavily today. That gap is the market's worry, and reports say the stock is down about half this year.",
+    "## What FCF tells you",
+    "If FCF is positive and growing, a company can repay debt, pay dividends or invest from its own cash. If it is negative, the company must raise money from outside, through debt or new shares. When interest rates are rising (the Fed lifted its rate to 4%–4.25% recently, and the ECB, BoE and BoJ decide this week), borrowing costs go up and the risk of negative FCF grows. Still, negative FCF is not always bad. A fast-growing company may invest heavily today on purpose, hoping for bigger earnings later. The real question is whether enough cash eventually comes back from that investment.",
+    "## A simple test",
+    "When you look at any company, ask three questions. One, is operating cash flow consistently positive? Two, is capex growing in step with revenue and customer contracts? Three, how much does the company rely on debt or new shares to fill the gap? Dependence on a few customers (concentration risk) raises the risk further, as with Oracle, whose backlog is reportedly about half dependent on OpenAI.",
+    "## A practical lesson for BBA students",
+    "First, do not look only at EPS when analysing a company; read the cash flow statement too. Second, a big backlog does not mean guaranteed cash; what matters is how fast it turns into revenue and cash. Third, in interviews, explaining the FCF formula with an example will set your answer apart. When you watch Oracle's results on Monday, keep the three questions above in mind, and remember: profit is an opinion, cash is a fact."
+   ],
+   "takeaways": [
+    "Free Cash Flow = Operating Cash Flow − Capex; it shows how much cash a company keeps from its own operations.",
+    "A company can be profitable yet have negative FCF because of heavy capex, so read the cash flow statement next to the income statement.",
+    "A big backlog is not guaranteed cash; what matters is how fast it converts to revenue and where the financing comes from."
+   ]
+  },
+  "quiz": [
+   {
+    "q": "How high have Oracle's remaining performance obligations reached, a record (per The Bay Area Brief)?",
+    "options": [
+     "$86 billion",
+     "$209 billion",
+     "$664 billion",
+     "$785.7 billion"
+    ],
+    "answer": 2,
+    "explain": "RPO is $664 billion; $209 billion is the increase and $86 billion is the approximate part turning into revenue within 12 months."
+   },
+   {
+    "q": "Which is the correct formula for free cash flow?",
+    "options": [
+     "Revenue − Expenses",
+     "Operating cash flow − Capex",
+     "Profit + Debt",
+     "Capex − Depreciation"
+    ],
+    "answer": 1,
+    "explain": "FCF = operating cash flow − capital expenditure (capex)."
+   },
+   {
+    "q": "By what percentage did Brent crude fall in the week ending 11 December?",
+    "options": [
+     "3.16%",
+     "1.09%",
+     "0.28%",
+     "7.49%"
+    ],
+    "answer": 3,
+    "explain": "Brent fell 7.49% on the week; 3.16% was the S&P 500's weekly loss and 1.09% the Nasdaq's Friday gain."
+   },
+   {
+    "q": "According to the Reuters poll, what is the median forecast for India's November CPI inflation?",
+    "options": [
+     "6.30%",
+     "6.09%",
+     "5.54%",
+     "9.20%"
+    ],
+    "answer": 0,
+    "explain": "The forecast is 6.30%; 6.09% was October's rate and 9.20% the food inflation forecast."
+   },
+   {
+    "q": "When does the current US-China trade truce end?",
+    "options": [
+     "14 December 2026",
+     "10 January 2027",
+     "17 December 2026",
+     "18 December 2026"
+    ],
+    "answer": 1,
+    "explain": "The current truce ends on 10 January 2027; Trump says it will be extended."
+   }
+  ],
+  "caseStudy": {
+   "week": "2026-W50",
+   "weekLabel": "7 – 13 December 2026",
+   "company": "IKEA",
+   "title": "IKEA: a cheap-furniture empire built by fixing the price before the design",
+   "concept": "Cost leadership and design-to-cost",
+   "intro": "Ingvar Kamprad founded IKEA in Sweden in 1943. Today it is one of the world's best-known furniture retailers. At its heart is an idea in which the price is set first and the product is then designed to be sold at that price.",
+   "sections": [
+    {
+     "h": "What it did",
+     "p": "IKEA sold furniture as flat packs: the customer buys the parts in a box and assembles them at home. This cuts transport and warehouse costs. It added self-service showrooms and catalogues showing prices upfront. Designers start with a target price and then pick materials and factories, an approach that can be called design-to-cost."
+    },
+    {
+     "h": "The result",
+     "p": "Low prices and large-volume production helped IKEA spread to many countries. In India it opened its first store in Hyderabad in 2018. Products such as the Billy bookcase have sold for decades and became part of the brand's identity."
+    },
+    {
+     "h": "Why it worked",
+     "p": "Cost leadership works when cost cutting is part of the whole business structure. IKEA did not just use cheap materials; it cut costs in design, packaging, transport and retail, and shared some tasks (assembly, carrying the box) with the customer. The promise of good design at a low price set the brand apart."
+    },
+    {
+     "h": "Risks and criticism",
+     "p": "A low-cost model keeps raising questions about wood and raw-material sourcing, worker conditions and the environment. There is also criticism about the hassle of self-assembly and how durable the furniture is. If products cannot be adapted to local tastes and budgets, competing in a new country is hard."
+    }
+   ],
+   "lesson": "Real cost leadership is not just cutting prices; it means redesigning the whole value chain so low cost goes together with value for the customer.",
+   "question": "At which steps of a brand you like could design-to-cost be applied, and what risks could it bring?"
+  },
+  "weekly": {
+   "title": "This week in review: the Fed hike, the Tesla-SpaceX talks collapse, AI-financing fears and the oil slide",
+   "summary": [
+    "The Fed raised rates 25 bps to 4%–4.25% on 9 December and projected two more hikes in 2027; on 10 December the Dow fell 3.13% to 49,148.59.",
+    "Tesla and SpaceX ended merger talks on 7 December over a valuation gap; Tesla shares fell about 10%.",
+    "Nvidia delayed its 10-Q and admitted a material weakness in internal control; fears about AI financing grew in the market.",
+    "US November inflation was 3.7% with core at 2.9%; as oil fell, Brent dropped 7.49% on the week to $84.77.",
+    "The RBI raised the repo rate by 50 bps to 6% on 4 December; this week brings ECB, BoE and BoJ rate decisions and Oracle's results."
+   ],
+   "quiz": [
+    {
+     "q": "Why did the Tesla-SpaceX merger talks end?",
+     "options": [
+      "A regulator refused approval",
+      "They could not agree on valuation",
+      "SpaceX held an IPO",
+      "Musk resigned"
+     ],
+     "answer": 1,
+     "explain": "Per Tesla's SEC filing, the special committees could not agree on terms including valuation."
+    },
+    {
+     "q": "What target range did the Fed set on 9 December?",
+     "options": [
+      "3.75%–4%",
+      "4.25%–4.5%",
+      "4.5%–4.75%",
+      "4%–4.25%"
+     ],
+     "answer": 3,
+     "explain": "It raised the range by 25 bps to 4%–4.25%; the vote was 12-0."
+    },
+    {
+     "q": "By how much did the RBI raise the repo rate on 4 December?",
+     "options": [
+      "25 bps",
+      "75 bps",
+      "50 bps",
+      "100 bps"
+     ],
+     "answer": 2,
+     "explain": "A 50 bps hike took the repo rate to 6%; the vote was 5-1."
+    },
+    {
+     "q": "Which problem did Nvidia admit in its 10-Q?",
+     "options": [
+      "A material weakness in internal control over financial reporting",
+      "Zero revenue",
+      "A cancelled dividend",
+      "A factory fire"
+     ],
+     "answer": 0,
+     "explain": "Nvidia said it had not maintained an effective control environment over financial reporting, a material weakness."
+    },
+    {
+     "q": "By what percentage did the Dow fall on 10 December?",
+     "options": [
+      "0.70%",
+      "3.13%",
+      "1.02%",
+      "0.31%"
+     ],
+     "answer": 1,
+     "explain": "The Dow fell 1,586.58 points (3.13%) to 49,148.59."
+    },
+    {
+     "q": "What was the annual US CPI inflation rate for November?",
+     "options": [
+      "2.9%",
+      "6.09%",
+      "8.6%",
+      "3.7%"
+     ],
+     "answer": 3,
+     "explain": "The annual rate was 3.7%; 2.9% is core CPI and 8.6% is the monthly fall in gasoline."
+    },
+    {
+     "q": "By what percentage did Broadcom's AI semiconductor sales grow year on year?",
+     "options": [
+      "97%",
+      "103%",
+      "245%",
+      "31%"
+     ],
+     "answer": 2,
+     "explain": "AI chip sales rose 245% to $22.3 billion; 97% was total revenue growth."
+    },
+    {
+     "q": "By what percentage did Brent crude fall in the week to 11 December?",
+     "options": [
+      "7.49%",
+      "1.9%",
+      "13%",
+      "3.13%"
+     ],
+     "answer": 0,
+     "explain": "Brent fell 7.49% on the week and closed at $84.77."
+    },
+    {
+     "q": "What does a dot plot show?",
+     "options": [
+      "A chart of share prices",
+      "An inflation index",
+      "A company's capex plan",
+      "Each Fed official's interest-rate projection"
+     ],
+     "answer": 3,
+     "explain": "A dot plot shows each official's projection of future interest rates as a separate dot."
+    },
+    {
+     "q": "What does capex mean?",
+     "options": [
+      "Daily running costs",
+      "Staff salaries",
+      "Spending on long-term assets",
+      "Share dividends"
+     ],
+     "answer": 2,
+     "explain": "Capex is capital spending on long-term assets such as factories and data centres."
+    }
+   ]
+  }
+ }
+}

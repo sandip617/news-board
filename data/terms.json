@@ -1,6 +1,23 @@
 {
  "terms": [
   {
+   "date": "2026-12-13",
+   "term": "Free Cash Flow",
+   "bangla": "মুক্ত নগদ প্রবাহ (Free Cash Flow)",
+   "definition": "Free cash flow (FCF) হলো ব্যবসা চালিয়ে যে নগদ আসে, তা থেকে মূলধনী ব্যয় (capex) বাদ দিলে হাতে যা থাকে। এটি দেখায় কোম্পানি ঋণ শোধ, লভ্যাংশ, buyback বা নতুন বিনিয়োগের জন্য নিজের ক্ষমতায় কত নগদ পেল। মুনাফা থাকলেও FCF ঋণাত্মক হতে পারে, যদি capex খুব বেশি হয়।",
+   "example": "Oracle-এর অর্থবছরের capex-এর পূর্বাভাস $90–95 বিলিয়ন, আর এক প্রতিবেদন অনুযায়ী অর্থবছরের প্রথম কোয়ার্টারে তাদের free cash flow ছিল ঋণাত্মক $5 বিলিয়ন; তাই কোম্পানিকে ঋণ ও equity-র ওপর নির্ভর করতে হচ্ছে।",
+   "formula": "Free Cash Flow = পরিচালন-কার্যক্রমের নগদ প্রবাহ (Operating Cash Flow) − Capex",
+   "tip": "Interview-এ বলো: \"Profit is an opinion, cash is a fact\" — মুনাফার পাশাপাশি cash flow statement দেখা জরুরি, কারণ বড় capex-এ মুনাফা থাকলেও নগদ ঘাটতি হতে পারে।",
+   "en": {
+    "term": "Free Cash Flow",
+    "bangla": "Cash left after investing in the business",
+    "definition": "Free cash flow (FCF) is the cash a business generates from operations minus its capital expenditure (capex). It shows how much cash the company has, on its own strength, to repay debt, pay dividends, buy back shares or invest further. A company can be profitable and still have negative FCF if capex is very high.",
+    "example": "Oracle guides fiscal-year capex of $90–95 billion, and one report puts its free cash flow in the first fiscal quarter at negative $5 billion; so the company relies on debt and equity.",
+    "formula": "Free Cash Flow = Operating Cash Flow − Capex",
+    "tip": "In interviews say: \"Profit is an opinion, cash is a fact\" — read the cash flow statement next to profit, because heavy capex can leave a profitable firm short of cash."
+   }
+  },
+  {
    "date": "2026-12-12",
    "term": "Risk Premium",
    "bangla": "ঝুঁকির বাড়তি দাম (Risk Premium)",
