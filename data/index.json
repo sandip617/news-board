@@ -1,6 +1,13 @@
 {
- "latest": "2026-12-13",
+ "latest": "2026-12-14",
  "days": [
+  {
+   "date": "2026-12-14",
+   "label": "১৪ ডিসেম্বর ২০২৬, সোমবার",
+   "labelEn": "Monday, 14 December 2026",
+   "headline": "সোমবার বাজার বন্ধের পর Oracle-এর ফল; options বাজারে প্রায় 14% নড়াচড়ার আশঙ্কা",
+   "headlineEn": "Oracle reports Monday after the close; options imply a move of about 14%"
+  },
   {
    "date": "2026-12-13",
    "label": "১৩ ডিসেম্বর ২০২৬, রবিবার",

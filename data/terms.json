@@ -1,6 +1,23 @@
 {
  "terms": [
   {
+   "date": "2026-12-14",
+   "term": "Milestone Payment",
+   "bangla": "মাইলফলক-ভিত্তিক পরিশোধ (Milestone Payment)",
+   "definition": "Milestone payment (contingent consideration) হলো অধিগ্রহণ বা লাইসেন্সিং চুক্তির দামের সেই অংশ, যা শুরুতে নয়, ভবিষ্যতে নির্দিষ্ট লক্ষ্য পূরণ হলে দেওয়া হয়, যেমন ওষুধের পরীক্ষায় সাফল্য, নিয়ন্ত্রকের অনুমোদন বা বিক্রির লক্ষ্য। এতে ক্রেতার ঝুঁকি কমে, আর বিক্রেতা সফল হলে বাড়তি টাকা পায়।",
+   "example": "Bristol Myers Squibb Halia-কে কিনতে closing-এর সময় $1.8 বিলিয়ন নগদ দেবে, আর ভবিষ্যৎ milestone পূরণ হলে আরও অর্থ দিতে পারে; তাই চূড়ান্ত দাম $1.8 বিলিয়নের বেশিও হতে পারে।",
+   "formula": "মোট দাম = শুরুতে নগদ (Upfront) + পূরণ হওয়া milestone-এর অর্থ",
+   "tip": "Interview-এ বলো: অনিশ্চিত সম্পদের দাম নিয়ে দর-কষাকষিতে milestone payment ক্রেতা ও বিক্রেতার মধ্যে ঝুঁকি ভাগ করে দেয়।",
+   "en": {
+    "term": "Milestone Payment",
+    "bangla": "Price paid only if targets are met",
+    "definition": "A milestone payment (contingent consideration) is the part of an acquisition or licensing price paid later, only if set targets are met, such as clinical-trial success, regulatory approval or a sales goal. It lowers the buyer's risk, and the seller earns more if things go well.",
+    "example": "Bristol Myers Squibb will pay $1.8 billion in cash at closing for Halia and may pay more if future milestones are met, so the final price could be above $1.8 billion.",
+    "formula": "Total price = Upfront cash + milestone payments actually triggered",
+    "tip": "In interviews say: when an asset's value is uncertain, milestone payments let buyer and seller share the risk."
+   }
+  },
+  {
    "date": "2026-12-13",
    "term": "Free Cash Flow",
    "bangla": "মুক্ত নগদ প্রবাহ (Free Cash Flow)",

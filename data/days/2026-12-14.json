@@ -1,0 +1,561 @@
+{
+ "date": "2026-12-14",
+ "dateLabel": "১৪ ডিসেম্বর ২০২৬, সোমবার",
+ "edition": 1,
+ "updatedAt": "2026-12-14T07:00:00+05:30",
+ "caseStudy": {
+  "week": "2026-W51",
+  "weekLabel": "১৪ – ২০ ডিসেম্বর ২০২৬",
+  "company": "Toyota",
+  "title": "Toyota: অপচয় কমিয়ে গুণমান বাড়ানোর Toyota Production System",
+  "concept": "Lean operations ও just-in-time (JIT)",
+  "intro": "Toyota জাপানের একটি গাড়ি-নির্মাতা, যার উৎপাদন-পদ্ধতি Toyota Production System (TPS) বিশ্বের বহু কারখানায় আদর্শ হিসেবে ধরা হয়। যুদ্ধ-পরবর্তী জাপানে সম্পদ কম ছিল, তাই কোম্পানির প্রকৌশলীরা এমন ব্যবস্থা গড়েছিলেন যেখানে অপচয় ধরে ধরে বাদ দেওয়া যায়।",
+  "sections": [
+   {
+    "h": "কী করেছিল",
+    "p": "TPS-এর দুটি স্তম্ভ হলো just-in-time ও jidoka। Just-in-time মানে যতটুকু দরকার, ততটুকুই, দরকারের সময়ে তৈরি করা বা আনা, যাতে গুদামে মজুত কম থাকে। Jidoka মানে কোনো সমস্যা ধরা পড়লে উৎপাদন থামিয়ে সঙ্গে সঙ্গে সমাধান করা, যাতে ত্রুটিপূর্ণ পণ্য এগিয়ে না যায়। কর্মীরা নিয়মিত kaizen বা ধারাবাহিক ছোট উন্নতির প্রস্তাব দেন। Kanban কার্ড সরবরাহ ও উৎপাদনের মধ্যে সংকেতের কাজ করে।"
+   },
+   {
+    "h": "ফলাফল",
+    "p": "এই পদ্ধতি Toyota-কে মজুতের খরচ কমিয়ে ও গুণমান ধরে রেখে বিশ্বের বৃহত্তম গাড়ি-নির্মাতাদের একটিতে পরিণত হতে সাহায্য করেছে। 'Lean manufacturing' ধারণাটি বহু শিল্পে, এমনকি হাসপাতাল ও সফটওয়্যার-দলেও ছড়িয়েছে।"
+   },
+   {
+    "h": "কেন কাজ করল",
+    "p": "TPS শুধু যন্ত্রের পদ্ধতি নয়, একটি সংস্কৃতিও। সমস্যা লুকানোর বদলে সামনে আনাকে উৎসাহ দেওয়া হয়, আর সরবরাহকারীদের সঙ্গে দীর্ঘমেয়াদি সম্পর্ক রাখা হয়। কম মজুত রাখলে সমস্যা দ্রুত ধরা পড়ে, কারণ বাফার দিয়ে ঢেকে রাখার সুযোগ থাকে না।"
+   },
+   {
+    "h": "ঝুঁকি আর সমালোচনা",
+    "p": "JIT-এর দুর্বলতা হলো সরবরাহ-শৃঙ্খলে কোথাও বাধা এলে কারখানা থেমে যেতে পারে। প্রাকৃতিক দুর্যোগ বা যন্ত্রাংশের ঘাটতির সময় এ ঝুঁকি দেখা গেছে, তাই অনেক নির্মাতা গুরুত্বপূর্ণ যন্ত্রাংশে বাড়তি মজুত রাখার কথা ভাবছে। কর্মীদের ওপর চাপ বাড়ানোর সমালোচনাও আছে, আর মডেলটি অন্য দেশ বা শিল্পে হুবহু নকল করা কঠিন।"
+   }
+  ],
+  "lesson": "Efficiency আর resilience-এর মধ্যে ভারসাম্য রাখাই আসল কৌশল: অপচয় কমাও, কিন্তু যেখানে বাধা এলে পুরো ব্যবসা থেমে যায়, সেখানে বাফার রাখো।",
+  "question": "তোমার পছন্দের একটি ব্যবসায় কোথায় just-in-time কাজ করবে আর কোথায় বাফার রাখা বুদ্ধিমানের কাজ হবে? কেন?"
+ },
+ "news": [
+  {
+   "id": "n1",
+   "category": "প্রযুক্তি",
+   "title": "সোমবার বাজার বন্ধের পর Oracle-এর ফল; options বাজারে প্রায় 14% নড়াচড়ার আশঙ্কা",
+   "summary": "Oracle সোমবার, 14 ডিসেম্বর বাজার বন্ধের পর কোয়ার্টারের ফল প্রকাশ করবে। সূত্র অনুযায়ী বিশ্লেষকদের গড় পূর্বাভাস শেয়ারপ্রতি আয় (EPS) প্রায় $1.89 এবং রাজস্ব প্রায় $21.3 বিলিয়ন। options বাজারের হিসাবে ফলের পর শেয়ারের দাম যেকোনো দিকে প্রায় 14% নড়তে পারে। বিনিয়োগকারীরা বিশেষ করে ক্লাউড ব্যবসা আর AI অবকাঠামোয় খরচের হালনাগাদ তথ্যের দিকে তাকিয়ে আছেন।",
+   "why": "Earnings-এর পর শেয়ারের বড় নড়াচড়া দেখায় বাজার কতটা অনিশ্চয়তা ধরে রেখেছে; এটি market expectations ও volatility-র পাঠ।",
+   "source": {
+    "name": "CMC Markets",
+    "url": "https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-central-banks-us-retail-sales-oracle-earnings"
+   }
+  },
+  {
+   "id": "n2",
+   "category": "কেন্দ্রীয় ব্যাংক",
+   "title": "এই সপ্তাহে BoE, ECB ও BoJ-এর সিদ্ধান্ত; প্রায় সব preview-তে 25 bps বাড়ানোর আশা",
+   "summary": "বেশিরভাগ preview অনুযায়ী Bank of England ও ECB বৃহস্পতিবার, 17 ডিসেম্বর এবং Bank of Japan শুক্রবার, 18 ডিসেম্বর সুদের হার ঘোষণা করবে। BoE-র Bank Rate 4.00% থেকে 4.25% হতে পারে বলে বেশিরভাগ preview মনে করে; Bloomberg-এর জরিপে 47 জন অর্থনীতিবিদের 30 জন হার বাড়ানোর পক্ষে। BoJ 1.25% থেকে 1.50%-এ যেতে পারে। ECB-র ক্ষেত্রে সিদ্ধান্ত সিকি শতাংশ বাড়ানোর আশা, তবে হারের স্তর নিয়ে সূত্রে ফারাক আছে, তাই সরকারি ঘোষণার অপেক্ষা করা ভালো।",
+   "why": "একসঙ্গে একাধিক কেন্দ্রীয় ব্যাংকের হার বাড়ানো মুদ্রার বিনিময় হার ও মূলধন-প্রবাহে প্রভাব ফেলে; এটি monetary policy ও interest rate transmission-এর পাঠ।",
+   "source": {
+    "name": "investingLive",
+    "url": "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/"
+   }
+  },
+  {
+   "id": "n3",
+   "category": "ভূ-রাজনীতি",
+   "title": "Hormuz-এ পাঁচটি ট্যাংকারে মাইন হামলার ইরানি দাবি 'মিথ্যা', বলল মার্কিন CENTCOM",
+   "summary": "ইরানের IRGC নৌবাহিনী দাবি করেছে, রবিবার থেকে Strait of Hormuz-এ পাঁচটি ট্যাংকার মাইনে আঘাত পেয়ে আগুন ধরেছে। মার্কিন Central Command দাবিটিকে 'FALSE' বলেছে এবং জানিয়েছে প্রধান যাতায়াতপথগুলি মাইনমুক্ত রয়েছে। সামুদ্রিক নিরাপত্তা সংস্থা JMIC-ও বলেছে দাবিটি এখনও যাচাই হয়নি। ইরান কোনো জাহাজ বা নাবিকের নাম জানায়নি। শুক্রবার Brent $84.77-এ বন্ধ হয়েছিল, যা আগস্টের পর সর্বনিম্ন ক্লোজিং।",
+   "why": "অযাচাই করা খবরও তেলের দামে কতটা প্রভাব ফেলতে পারে, তা এখানে দেখা যায়; এটি commodity price risk ও geopolitical risk-এর পাঠ।",
+   "source": {
+    "name": "investingLive",
+    "url": "https://investinglive.com/commodities/iran-claims-five-tankers-hit-hormuz-mines-us-denies-it-two-stories-for-oil-traders/"
+   }
+  },
+  {
+   "id": "n4",
+   "category": "M&A",
+   "title": "$11.75 বিলিয়নে Organon কিনে নেওয়া সম্পূর্ণ করল Sun Pharma",
+   "summary": "Sun Pharma 11 ডিসেম্বর Organon অধিগ্রহণ সম্পূর্ণ করেছে। প্রতি শেয়ারের নগদ দাম $14.00 এবং enterprise value $11.75 বিলিয়ন; চুক্তিটি এপ্রিলে ঘোষণা হয়েছিল। Organon এখন Sun-এর পুরোপুরি মালিকানাধীন সহায়ক সংস্থা, আর NYSE থেকে OGN ticker delist হচ্ছে। Sun বলছে এতে তাদের dermatology ও biosimilars ব্যবসায় Organon-এর women's health পোর্টফোলিও যোগ হলো। Business Standard জানিয়েছে, এতে Sun-এর ঋণের বোঝা বাড়বে।",
+   "why": "বড় অধিগ্রহণে কোম্পানি কীভাবে বৃদ্ধি কেনে কিন্তু ঋণের ঝুঁকি বাড়ায়, তা বোঝা যায়; এটি M&A ও financial leverage-এর পাঠ।",
+   "source": {
+    "name": "Business Standard",
+    "url": "https://www.business-standard.com/companies/news/sun-pharma-completes-11-75-bn-organon-buyout-focus-shifts-to-integration-126121101150_1.html"
+   }
+  },
+  {
+   "id": "n5",
+   "category": "M&A",
+   "title": "Halia Therapeutics কিনছে Bristol Myers Squibb: $1.8 বিলিয়ন নগদ, সঙ্গে ভবিষ্যৎ milestone payment",
+   "summary": "Bristol Myers Squibb ব্যক্তিমালিকানাধীন বায়োটেক Halia Therapeutics-কে কিনতে রাজি হয়েছে। closing-এর সময় $1.8 বিলিয়ন নগদ দেওয়া হবে, সঙ্গে ভবিষ্যতের কিছু milestone-এর শর্তে অতিরিক্ত অর্থ দেওয়ার সম্ভাবনা আছে। মূল আকর্ষণ ofirnoflast নামের একটি মুখে খাওয়ার পরীক্ষামূলক ওষুধ, যা lower-risk myelodysplastic syndromes-এ রক্তশূন্যতার জন্য। চুক্তি Hart-Scott-Rodino অপেক্ষার সময়সহ প্রচলিত শর্ত পূরণ সাপেক্ষ; কবে শেষ হবে, তা জানানো হয়নি।",
+   "why": "এই চুক্তি দেখায়, অনিশ্চিত ফলাফলের ক্ষেত্রে দাম আংশিক নগদে ও আংশিক milestone-এ ভাগ করা হয়; এটি M&A valuation ও contingent consideration-এর পাঠ।",
+   "source": {
+    "name": "BioPharma Dive",
+    "url": "https://www.biopharmadive.com/news/bristol-myers-halia-deal-acquire-myelodysplastic-syndromes-drug/"
+   }
+  },
+  {
+   "id": "n6",
+   "category": "ভারত",
+   "title": "Sensex সপ্তাহে 0.96% বাড়ল; সোমবার নভেম্বরের CPI-র দিকে নজর, পূর্বাভাস 6.30%",
+   "summary": "Sensex শুক্রবার 0.91% বেড়ে 84,605.19-এ বন্ধ হয়েছে এবং সপ্তাহে বেড়েছে 0.96%। Nifty50 প্রায় 0.8% বেড়ে 25,921-এ পৌঁছেছে। এক প্রতিবেদন অনুযায়ী সপ্তাহে FPI নিট ₹1,593 কোটির শেয়ার বেচেছে, আর DII কিনেছে নিট ₹22,786 কোটির। সোমবার, 14 ডিসেম্বর নভেম্বরের CPI মূল্যবৃদ্ধি প্রকাশ পাবে; বিশেষজ্ঞরা 6.09% থেকে বেড়ে 6.30% আশা করছেন, আর WPI প্রায় 11.9%-এ নামার কথা। RBI-র নীতি-বৈঠকের minutes আসবে 18 ডিসেম্বর।",
+   "why": "Foreign ও domestic investor-দের বিপরীত চালচলন বাজারকে কীভাবে স্থিতিশীল রাখে এবং CPI কেন সুদের হারের দিক ঠিক করে, তা বোঝা যায়; এটি market flows ও inflation targeting-এর পাঠ।",
+   "source": {
+    "name": "Upstox",
+    "url": "https://upstox.com/news/market-news/trading/week-ahead-india-inflation-rbi-minutes-us-tech-earnings-and-global-rate-decisions-in-focus/article-204952/"
+   }
+  },
+  {
+   "id": "n7",
+   "category": "বাজার",
+   "title": "S&P 500 অক্টোবরের রেকর্ড থেকে 9.6% নিচে; এ সপ্তাহে Oracle, Micron, PPI ও retail sales",
+   "summary": "এক সাপ্তাহিক preview অনুযায়ী S&P 500 অক্টোবরের রেকর্ড-উচ্চতা থেকে প্রায় 9.6% নিচে, অর্থাৎ 10% correction-এর কাছাকাছি। federal funds futures ইঙ্গিত দিচ্ছে, 2027 সালের মধ্যে Fed মোট 50 bps আরও বাড়াতে পারে। মঙ্গলবার US producer prices (PPI), বুধবার retail sales আসবে, বৃহস্পতিবার Micron ফল দেবে এবং শুক্রবার triple witching। বাজারে Fed-এর কড়া সুর আর AI-বিনিয়োগ নিয়ে সংশয় একসঙ্গে চাপ দিচ্ছে।",
+   "why": "Rate hike-এর প্রত্যাশা আর AI-বিনিয়োগের সংশয় একসঙ্গে শেয়ারবাজারের valuation-এ কীভাবে চাপ দেয়, তা বোঝা যায়; এটি discount rate ও equity valuation-এর পাঠ।",
+   "source": {
+    "name": "CoinCentral",
+    "url": "https://coincentral.com/the-week-ahead-sp-500-near-correction-territory-as-oracle-and-micron-report-earnings/"
+   }
+  }
+ ],
+ "market": {
+  "asOf": "১১ ডিসেম্বর ২০২৬, শুক্রবারের ক্লোজিং",
+  "items": [
+   {
+    "name": "S&P 500",
+    "region": "US",
+    "value": "7,066.17",
+    "change": "+0.28%",
+    "dir": "up"
+   },
+   {
+    "name": "Dow Jones",
+    "region": "US",
+    "value": "48,993.88",
+    "change": "-0.31%",
+    "dir": "down"
+   },
+   {
+    "name": "Nasdaq",
+    "region": "US",
+    "value": "23,587.96",
+    "change": "+1.09%",
+    "dir": "up"
+   },
+   {
+    "name": "Sensex",
+    "region": "ভারত",
+    "value": "84,605.19",
+    "change": "+0.91%",
+    "dir": "up"
+   },
+   {
+    "name": "Nifty 50",
+    "region": "ভারত",
+    "value": "25,921.80",
+    "change": "+0.79%",
+    "dir": "up"
+   },
+   {
+    "name": "Brent Crude",
+    "region": "$/ব্যারেল",
+    "value": "84.77",
+    "change": "-7.49% (সপ্তাহে)",
+    "dir": "down"
+   },
+   {
+    "name": "Gold (COMEX)",
+    "region": "$/আউন্স",
+    "value": "3,720.60",
+    "change": "-0.04%",
+    "dir": "flat"
+   },
+   {
+    "name": "USD/INR",
+    "region": "₹ প্রতি ডলার",
+    "value": "92.43",
+    "change": "-0.37%",
+    "dir": "down"
+   }
+  ]
+ },
+ "term": {
+  "term": "Milestone Payment",
+  "bangla": "মাইলফলক-ভিত্তিক পরিশোধ (Milestone Payment)",
+  "definition": "Milestone payment (contingent consideration) হলো অধিগ্রহণ বা লাইসেন্সিং চুক্তির দামের সেই অংশ, যা শুরুতে নয়, ভবিষ্যতে নির্দিষ্ট লক্ষ্য পূরণ হলে দেওয়া হয়, যেমন ওষুধের পরীক্ষায় সাফল্য, নিয়ন্ত্রকের অনুমোদন বা বিক্রির লক্ষ্য। এতে ক্রেতার ঝুঁকি কমে, আর বিক্রেতা সফল হলে বাড়তি টাকা পায়।",
+  "example": "Bristol Myers Squibb Halia-কে কিনতে closing-এর সময় $1.8 বিলিয়ন নগদ দেবে, আর ভবিষ্যৎ milestone পূরণ হলে আরও অর্থ দিতে পারে; তাই চূড়ান্ত দাম $1.8 বিলিয়নের বেশিও হতে পারে।",
+  "formula": "মোট দাম = শুরুতে নগদ (Upfront) + পূরণ হওয়া milestone-এর অর্থ",
+  "tip": "Interview-এ বলো: অনিশ্চিত সম্পদের দাম নিয়ে দর-কষাকষিতে milestone payment ক্রেতা ও বিক্রেতার মধ্যে ঝুঁকি ভাগ করে দেয়।"
+ },
+ "gd": {
+  "topic": "নতুন ওষুধ-অধিগ্রহণে পুরো দাম আগে না দিয়ে milestone-এ ভাগ করা কি বুদ্ধিমান কৌশল?",
+  "context": "Bristol Myers Squibb Halia-কে $1.8 বিলিয়ন নগদে কিনছে, সঙ্গে ভবিষ্যৎ milestone payment-এর সম্ভাবনা আছে। অন্যদিকে Sun Pharma $11.75 বিলিয়নে Organon কিনে ঋণের চাপ বাড়িয়েছে।",
+  "for": [
+   "পরীক্ষামূলক ওষুধ ব্যর্থ হতে পারে; milestone-এ দাম ভাগ করলে ক্রেতা ব্যর্থতার ঝুঁকি কমায়।",
+   "বিক্রেতা সফল হলে বাড়তি টাকা পায়, তাই দুই পক্ষের লক্ষ্য একমুখী হয়।",
+   "শুরুতে কম নগদ লাগে, ফলে ঋণ বা নগদ-সংকটের চাপ কমে।"
+  ],
+  "against": [
+   "Milestone-এর সংজ্ঞা নিয়ে পরে বিরোধ বা মামলা হতে পারে।",
+   "সফল হলে শেষ পর্যন্ত মোট দাম বেড়ে যায়, ফলে সস্তা ভাবা চুক্তি দামি হয়ে ওঠে।",
+   "বিক্রেতা বেশি অনিশ্চয়তা নিতে চায় না, তাই ভালো সম্পদ অন্য ক্রেতার কাছে চলে যেতে পারে।"
+  ]
+ },
+ "blog": {
+  "title": "Milestone payment: অনিশ্চিত সম্পদের দাম ভাগ করার কৌশল",
+  "topic": "Milestone payment, contingent consideration ও M&A valuation",
+  "readMin": 5,
+  "body": [
+   "ধরো তুমি একটি ছোট কোম্পানি কিনতে চাও, যার মূল সম্পদ একটি নতুন ওষুধ, যেটা এখনও পরীক্ষার পর্যায়ে। ওষুধটি সফল হলে কোটি কোটি টাকার ব্যবসা হবে, আর ব্যর্থ হলে প্রায় কিছুই না। এই অবস্থায় কত দাম দেবে? এই প্রশ্নের একটি জনপ্রিয় উত্তর হলো milestone payment। গত সপ্তাহে Bristol Myers Squibb ঠিক এমন চুক্তি করেছে Halia Therapeutics-এর সঙ্গে, আর আজ আমরা ধারণাটি একদম গোড়া থেকে বুঝব।",
+   "## Milestone payment কী?",
+   "Milestone payment, যাকে হিসাবশাস্ত্রে contingent consideration-ও বলা হয়, হলো অধিগ্রহণের দামের সেই অংশ যা শুরুতে নয়, ভবিষ্যতে কোনো নির্দিষ্ট লক্ষ্য পূরণ হলে দেওয়া হয়। লক্ষ্য হতে পারে ওষুধের ক্লিনিক্যাল ট্রায়ালে সাফল্য, নিয়ন্ত্রকের অনুমোদন, অথবা একটি নির্দিষ্ট বিক্রির পরিমাণ। সূত্রটা সহজ: মোট দাম = শুরুতে নগদ (upfront) + পূরণ হওয়া milestone-এর অর্থ।",
+   "## আজকের খবরে উদাহরণ",
+   "BioPharma Dive-এর প্রতিবেদন অনুযায়ী Bristol Myers Squibb ব্যক্তিমালিকানাধীন বায়োটেক Halia Therapeutics-কে কিনতে closing-এর সময় $1.8 বিলিয়ন নগদ দেবে, সঙ্গে ভবিষ্যৎ milestone-এর শর্তে অতিরিক্ত অর্থের সম্ভাবনা আছে। Halia-র মূল সম্পদ ofirnoflast নামের একটি মুখে খাওয়ার পরীক্ষামূলক ওষুধ, যা lower-risk myelodysplastic syndromes-এ রক্তশূন্যতার জন্য। চুক্তি Hart-Scott-Rodino অপেক্ষার সময়সহ প্রচলিত শর্ত পূরণ সাপেক্ষ। ওষুধটি পরীক্ষার মাঝপথে, তাই ভবিষ্যৎ ঠিক কেমন হবে কেউ জানে না। এ কারণেই পুরো দাম আজ না দিয়ে একটা অংশ ভবিষ্যতের সাফল্যের সঙ্গে জুড়ে দেওয়া হয়েছে।",
+   "## ক্রেতা ও বিক্রেতার সুবিধা",
+   "ক্রেতার দিক থেকে সুবিধা হলো ঝুঁকি কমে। ওষুধ ব্যর্থ হলে milestone-এর টাকা আর দিতে হয় না। বিক্রেতার দিক থেকে সুবিধা হলো, সে নিজের সম্পদের ওপর আস্থা দেখাতে পারে এবং সফল হলে বেশি টাকা পায়। এতে দুই পক্ষই চায় প্রকল্পটা সফল হোক। এক কথায়, milestone payment হলো অনিশ্চয়তার দাম ভাগ করে নেওয়ার একটি উপায়।",
+   "## একটি সহজ উদাহরণ",
+   "মনে করো একটি স্টার্টআপের সম্ভাব্য মূল্য নিয়ে ক্রেতা ও বিক্রেতার মত মেলেনি। বিক্রেতা চায় 500 কোটি টাকা, ক্রেতা দিতে চায় 300 কোটি। তখন তারা রাজি হলো: শুরুতে 300 কোটি, আর পণ্যটি অনুমোদন পেলে আরও 150 কোটি, এবং বিক্রি একটি নির্দিষ্ট স্তর ছাড়ালে আরও 50 কোটি। সব লক্ষ্য পূরণ হলে মোট দাম 500 কোটি, না হলে 300 কোটির কাছাকাছি। (সংখ্যাগুলি শেখার জন্য কাল্পনিক।) দেখো, আগের মতভেদ কীভাবে একটি কাঠামোয় মিটে গেল।",
+   "## বিপরীত ছবি: Sun Pharma ও Organon",
+   "আজকের আরেকটি খবর Sun Pharma-র। তারা 11 ডিসেম্বর Organon অধিগ্রহণ সম্পূর্ণ করেছে, প্রতি শেয়ার $14.00 নগদে, enterprise value $11.75 বিলিয়ন। এখানে দাম নির্দিষ্ট, ভবিষ্যৎ লক্ষ্যের ওপর নির্ভর করে না। ফলে ক্রেতাকে শুরুতেই পুরো টাকা জোগাড় করতে হয়েছে, আর Business Standard জানিয়েছে এতে Sun-এর ঋণের বোঝা বাড়বে। অর্থাৎ নির্দিষ্ট দামের বড় চুক্তি আর milestone-ভিত্তিক ছোট চুক্তি, দুটোতে ঝুঁকির চেহারা আলাদা: প্রথমটিতে আর্থিক বোঝা বেশি, দ্বিতীয়টিতে ফলাফলের অনিশ্চয়তা বেশি।",
+   "## সীমাবদ্ধতা ও ঝুঁকি",
+   "Milestone payment সব সমস্যার সমাধান নয়। প্রথমত, milestone-এর সংজ্ঞা অস্পষ্ট হলে পরে বিরোধ বাঁধতে পারে: 'অনুমোদন পাওয়া' বলতে ঠিক কী বোঝায়, কে মাপবে? দ্বিতীয়ত, সবকিছু ভালো হলে মোট দাম বেড়ে যায়, ফলে শুরুতে সস্তা মনে হওয়া চুক্তি শেষে দামি হয়ে ওঠে। তৃতীয়ত, হিসাবের দিক থেকে ক্রেতাকে এই সম্ভাব্য দায় আনুমানিক মূল্যে খাতায় ধরতে হয়, আর অনুমান বদলালে মুনাফায় প্রভাব পড়ে।",
+   "## হিসাবের দিক থেকে কীভাবে ধরা হয়?",
+   "অধিগ্রহণের হিসাবে ক্রেতাকে milestone-এর সম্ভাব্য অর্থ অনুমান করে একটি দায় হিসেবে খাতায় তুলতে হয়, যাকে fair value বলে। ধরো ওষুধটি অনুমোদন পাওয়ার সম্ভাবনা 40% এবং সেজন্য দেয় অর্থ 150 কোটি টাকা। তাহলে মোটামুটি সম্ভাবনা-ভারিত মান হয় 60 কোটি টাকা (কাল্পনিক সংখ্যা)। পরে অনুমান বদলালে, যেমন সম্ভাবনা বেড়ে 70% হলে, দায় বাড়ে এবং সেই বাড়তি অংশ মুনাফা থেকে কাটা যায়। তাই বিশ্লেষকরা এই ধরনের চুক্তিতে শুধু নগদ নয়, সম্ভাব্য দায়ের দিকেও নজর রাখেন।",
+   "## BBA ছাত্রের জন্য ব্যবহারিক শিক্ষা",
+   "প্রথমত, কোনো অধিগ্রহণের খবর পড়লে শুধু headline-এর অঙ্ক দেখো না; কতটা শুরুতে নগদ আর কতটা শর্তসাপেক্ষ, তা খুঁজে বের করো। দ্বিতীয়ত, মনে রেখো, দাম নিয়ে মতভেদ থাকলে চুক্তি ভেঙে যাওয়ার বদলে কাঠামো বদলে সমাধান করা যায়। তৃতীয়ত, valuation-এর প্রশ্নে interview-এ বলতে পারলে ভালো: 'অনিশ্চয়তা বেশি হলে আমি দাম ভাগ করব, কারণ তাতে ঝুঁকি দুই পক্ষে ভাগ হয়।' এই বাক্যটি বোঝাতে পারলে তোমার উত্তরে বাস্তব বোধ ফুটে উঠবে।"
+  ],
+  "takeaways": [
+   "Milestone payment হলো দামের সেই অংশ, যা ভবিষ্যতে নির্দিষ্ট লক্ষ্য পূরণ হলে দেওয়া হয়; মোট দাম = upfront নগদ + পূরণ হওয়া milestone-এর অর্থ।",
+   "এটি অনিশ্চয়তার ঝুঁকি ক্রেতা ও বিক্রেতার মধ্যে ভাগ করে, কিন্তু সংজ্ঞা অস্পষ্ট হলে বিরোধ হতে পারে।",
+   "অধিগ্রহণের খবরে headline-এর অঙ্কের পাশাপাশি দেখো কতটা শুরুতে নগদ আর কতটা শর্তসাপেক্ষ।"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Bristol Myers Squibb Halia Therapeutics-কে কিনতে closing-এর সময় কত নগদ দেবে?",
+   "options": [
+    "$664 মিলিয়ন",
+    "$11.75 বিলিয়ন",
+    "$1.8 বিলিয়ন",
+    "$14 বিলিয়ন"
+   ],
+   "answer": 2,
+   "explain": "closing-এর সময় $1.8 বিলিয়ন নগদ; $11.75 বিলিয়ন হলো Sun-Organon চুক্তির enterprise value।"
+  },
+  {
+   "q": "Milestone payment কখন দেওয়া হয়?",
+   "options": [
+    "ভবিষ্যতে নির্দিষ্ট লক্ষ্য পূরণ হলে",
+    "সবসময় চুক্তির দিনেই",
+    "শুধু কোম্পানি লোকসানে থাকলে",
+    "শেয়ার delist হলে"
+   ],
+   "answer": 0,
+   "explain": "Milestone payment শর্তসাপেক্ষ: ট্রায়াল সাফল্য, অনুমোদন বা বিক্রির লক্ষ্য পূরণ হলে দেওয়া হয়।"
+  },
+  {
+   "q": "Sun Pharma Organon-এর জন্য প্রতি শেয়ারে কত নগদ দিয়েছে?",
+   "options": [
+    "$11.75",
+    "$1.89",
+    "$84.77",
+    "$14.00"
+   ],
+   "answer": 3,
+   "explain": "প্রতি শেয়ার $14.00 নগদ; $11.75 বিলিয়ন হলো enterprise value।"
+  },
+  {
+   "q": "এই সপ্তাহে বেশিরভাগ preview অনুযায়ী Bank of England-এর Bank Rate কত থেকে কত হতে পারে?",
+   "options": [
+    "3.75% থেকে 4.00%",
+    "4.00% থেকে 4.25%",
+    "1.25% থেকে 1.50%",
+    "4.25% থেকে 4.50%"
+   ],
+   "answer": 1,
+   "explain": "বেশিরভাগ preview 4.00% থেকে 4.25% আশা করছে; 1.25% থেকে 1.50% হলো BoJ-এর প্রত্যাশা।"
+  },
+  {
+   "q": "Strait of Hormuz-এ পাঁচটি ট্যাংকারে মাইন হামলার ইরানি দাবি সম্পর্কে US CENTCOM কী বলেছে?",
+   "options": [
+    "দাবিটি সত্য",
+    "Hormuz বন্ধ করা হয়েছে",
+    "পাঁচটি জাহাজ উদ্ধার হয়েছে",
+    "দাবিটি 'FALSE' এবং প্রধান পথ মাইনমুক্ত"
+   ],
+   "answer": 3,
+   "explain": "CENTCOM দাবিটিকে 'FALSE' বলেছে এবং জানিয়েছে প্রধান পথগুলি মাইনমুক্ত; JMIC-ও বলেছে দাবি অযাচাইকৃত।"
+  }
+ ],
+ "en": {
+  "dateLabel": "Monday, 14 December 2026",
+  "news": [
+   {
+    "id": "n1",
+    "category": "Technology",
+    "title": "Oracle reports Monday after the close; options imply a move of about 14%",
+    "summary": "Oracle reports quarterly results after the market closes on Monday, 14 December. Per the preview, the average analyst forecast is earnings per share (EPS) of about $1.89 on revenue of about $21.3 billion. The options market implies the stock could move about 14% in either direction after the results. Investors are watching closely for updates on its cloud business and spending on AI infrastructure.",
+    "why": "A big expected move after earnings shows how much uncertainty the market is holding; a lesson in market expectations and volatility.",
+    "source": {
+     "name": "CMC Markets",
+     "url": "https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-central-banks-us-retail-sales-oracle-earnings"
+    }
+   },
+   {
+    "id": "n2",
+    "category": "Central banks",
+    "title": "BoE, ECB and BoJ decide this week; nearly every preview expects a 25 bps hike",
+    "summary": "Most previews put the Bank of England and ECB decisions on Thursday, 17 December and the Bank of Japan on Friday, 18 December. Most previews expect the BoE's Bank Rate to rise from 4.00% to 4.25%, and in a Bloomberg survey 30 of 47 economists expect a hike. The BoJ is expected to move from 1.25% to 1.50%. A quarter-point ECB hike is widely expected, but sources differ on the exact rate levels, so wait for the official announcement.",
+    "why": "Several central banks hiking together affects exchange rates and capital flows; a lesson in monetary policy and interest rate transmission.",
+    "source": {
+     "name": "investingLive",
+     "url": "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/"
+    }
+   },
+   {
+    "id": "n3",
+    "category": "Geopolitics",
+    "title": "US CENTCOM calls Iran's claim of mine strikes on five tankers in Hormuz 'false'",
+    "summary": "Iran's IRGC Navy claims five tankers hit mines and caught fire in the Strait of Hormuz since Sunday. US Central Command called the claim 'FALSE' and said the main transit routes remain clear of mines. The maritime security centre JMIC also says the claim is unconfirmed. Iran has not named any vessel or crew. On Friday Brent closed at $84.77, its lowest close since August.",
+    "why": "This shows how even an unverified report can move oil prices; a lesson in commodity price risk and geopolitical risk.",
+    "source": {
+     "name": "investingLive",
+     "url": "https://investinglive.com/commodities/iran-claims-five-tankers-hit-hormuz-mines-us-denies-it-two-stories-for-oil-traders/"
+    }
+   },
+   {
+    "id": "n4",
+    "category": "M&A",
+    "title": "Sun Pharma completes its $11.75 billion purchase of Organon",
+    "summary": "Sun Pharma completed its Organon acquisition on 11 December. It paid $14.00 per share in cash at an enterprise value of $11.75 billion; the deal was announced in April. Organon is now a wholly owned subsidiary and its OGN ticker is being delisted from the NYSE. Sun says the deal adds Organon's women's health portfolio to its dermatology and biosimilars businesses. Business Standard notes the deal raises Sun's debt burden.",
+    "why": "It shows how a company buys growth but adds debt risk in a big acquisition; a lesson in M&A and financial leverage.",
+    "source": {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/companies/news/sun-pharma-completes-11-75-bn-organon-buyout-focus-shifts-to-integration-126121101150_1.html"
+    }
+   },
+   {
+    "id": "n5",
+    "category": "M&A",
+    "title": "Bristol Myers Squibb to buy Halia Therapeutics: $1.8 billion in cash plus future milestone payments",
+    "summary": "Bristol Myers Squibb has agreed to buy the privately held biotech Halia Therapeutics. It will pay $1.8 billion in cash at closing, with further payments possible if certain future milestones are met. The main draw is ofirnoflast, an oral experimental drug for anemia in lower-risk myelodysplastic syndromes. Closing is subject to customary conditions including the Hart-Scott-Rodino waiting period; no closing date was given.",
+    "why": "When outcomes are uncertain, the price is split between cash now and milestone payments later; a lesson in M&A valuation and contingent consideration.",
+    "source": {
+     "name": "BioPharma Dive",
+     "url": "https://www.biopharmadive.com/news/bristol-myers-halia-deal-acquire-myelodysplastic-syndromes-drug/"
+    }
+   },
+   {
+    "id": "n6",
+    "category": "India",
+    "title": "Sensex gains 0.96% on the week; November CPI due Monday, forecast 6.30%",
+    "summary": "The Sensex rose 0.91% on Friday to close at 84,605.19 and gained 0.96% over the week. The Nifty50 rose about 0.8% to 25,921. One report says FPIs were net sellers of ₹1,593 crore on the week while DIIs were net buyers of ₹22,786 crore. November CPI inflation is due on Monday, 14 December; experts expect it to rise to 6.30% from 6.09%, with WPI easing to about 11.9%. The RBI policy minutes arrive on 18 December.",
+    "why": "It shows how opposite moves by foreign and domestic investors steady the market, and why CPI shapes the direction of interest rates; a lesson in market flows and inflation targeting.",
+    "source": {
+     "name": "Upstox",
+     "url": "https://upstox.com/news/market-news/trading/week-ahead-india-inflation-rbi-minutes-us-tech-earnings-and-global-rate-decisions-in-focus/article-204952/"
+    }
+   },
+   {
+    "id": "n7",
+    "category": "Markets",
+    "title": "S&P 500 sits 9.6% below its October record; Oracle, Micron, PPI and retail sales this week",
+    "summary": "A weekly preview says the S&P 500 is about 9.6% below its October record, close to a 10% correction. Federal funds futures suggest the Fed could add a cumulative 50 bps by 2027. US producer prices (PPI) arrive Tuesday and retail sales Wednesday, Micron reports Thursday, and Friday is triple witching. A hawkish Fed and doubts about AI spending are weighing on the market together.",
+    "why": "It shows how rate-hike expectations and doubts about AI investment together press on equity valuations; a lesson in discount rates and equity valuation.",
+    "source": {
+     "name": "CoinCentral",
+     "url": "https://coincentral.com/the-week-ahead-sp-500-near-correction-territory-as-oracle-and-micron-report-earnings/"
+    }
+   }
+  ],
+  "market": {
+   "asOf": "Close of Friday, 11 December 2026",
+   "items": [
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": "7,066.17",
+     "change": "+0.28%",
+     "dir": "up"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": "48,993.88",
+     "change": "-0.31%",
+     "dir": "down"
+    },
+    {
+     "name": "Nasdaq",
+     "region": "US",
+     "value": "23,587.96",
+     "change": "+1.09%",
+     "dir": "up"
+    },
+    {
+     "name": "Sensex",
+     "region": "India",
+     "value": "84,605.19",
+     "change": "+0.91%",
+     "dir": "up"
+    },
+    {
+     "name": "Nifty 50",
+     "region": "India",
+     "value": "25,921.80",
+     "change": "+0.79%",
+     "dir": "up"
+    },
+    {
+     "name": "Brent Crude",
+     "region": "$ per barrel",
+     "value": "84.77",
+     "change": "-7.49% (week)",
+     "dir": "down"
+    },
+    {
+     "name": "Gold (COMEX)",
+     "region": "$ per ounce",
+     "value": "3,720.60",
+     "change": "-0.04%",
+     "dir": "flat"
+    },
+    {
+     "name": "USD/INR",
+     "region": "₹ per dollar",
+     "value": "92.43",
+     "change": "-0.37%",
+     "dir": "down"
+    }
+   ]
+  },
+  "term": {
+   "term": "Milestone Payment",
+   "bangla": "Price paid only if targets are met",
+   "definition": "A milestone payment (contingent consideration) is the part of an acquisition or licensing price paid later, only if set targets are met, such as clinical-trial success, regulatory approval or a sales goal. It lowers the buyer's risk, and the seller earns more if things go well.",
+   "example": "Bristol Myers Squibb will pay $1.8 billion in cash at closing for Halia and may pay more if future milestones are met, so the final price could be above $1.8 billion.",
+   "formula": "Total price = Upfront cash + milestone payments actually triggered",
+   "tip": "In interviews say: when an asset's value is uncertain, milestone payments let buyer and seller share the risk."
+  },
+  "gd": {
+   "topic": "Is splitting the price of a new-drug acquisition into milestones, instead of paying it all upfront, a smart strategy?",
+   "context": "Bristol Myers Squibb is buying Halia for $1.8 billion in cash, with possible future milestone payments. Meanwhile Sun Pharma bought Organon for $11.75 billion and took on more debt.",
+   "for": [
+    "An experimental drug can fail; splitting the price into milestones lowers the buyer's failure risk.",
+    "The seller earns more if it succeeds, so both sides pull in the same direction.",
+    "Less cash is needed upfront, which eases debt and cash-flow pressure."
+   ],
+   "against": [
+    "Disputes or lawsuits can follow over whether a milestone was actually met.",
+    "If things go well, the final price rises, so a deal that looked cheap becomes expensive.",
+    "Sellers may not want so much uncertainty, so a good asset may go to another buyer."
+   ]
+  },
+  "blog": {
+   "title": "Milestone payment: a way to split the price of an uncertain asset",
+   "topic": "Milestone payment, contingent consideration and M&A valuation",
+   "readMin": 5,
+   "body": [
+    "Suppose you want to buy a small company whose main asset is a new drug still in testing. If it works, it is worth billions; if it fails, almost nothing. What price do you offer? One popular answer is the milestone payment. Last week Bristol Myers Squibb struck exactly such a deal with Halia Therapeutics, and today we learn the idea from the ground up.",
+    "## What is a milestone payment?",
+    "A milestone payment, called contingent consideration in accounting, is the part of an acquisition price paid not at the start but later, if a set target is met. The target can be success in clinical trials, regulatory approval or a certain sales level. The formula is simple: total price = upfront cash + milestone payments actually triggered.",
+    "## An example from today's news",
+    "BioPharma Dive reports that Bristol Myers Squibb will pay $1.8 billion in cash at closing to buy the privately held biotech Halia Therapeutics, with further payments possible if future milestones are met. Halia's main asset is ofirnoflast, an oral experimental drug for anemia in lower-risk myelodysplastic syndromes. Closing is subject to customary conditions including the Hart-Scott-Rodino waiting period. The drug is mid-testing, so no one knows how it will turn out. That is why part of the price is tied to future success instead of being paid in full today.",
+    "## Benefits for buyer and seller",
+    "For the buyer, risk falls. If the drug fails, the milestone money is never paid. For the seller, it shows confidence in its own asset and earns more if it succeeds. Both sides want the project to succeed. In short, a milestone payment is a way of sharing the price of uncertainty.",
+    "## A simple example",
+    "Say a buyer and seller disagree on a startup's value. The seller wants 500 crore taka, the buyer will pay 300 crore. They agree: 300 crore upfront, another 150 crore if the product gets approved, and another 50 crore if sales pass a set level. If every target is hit, the total is 500 crore; if not, it stays near 300 crore. (The numbers are made up for learning.) See how a disagreement was settled by structure.",
+    "## The opposite picture: Sun Pharma and Organon",
+    "Another story today is Sun Pharma, which completed its Organon acquisition on 11 December at $14.00 per share in cash, an enterprise value of $11.75 billion. Here the price is fixed and does not depend on future targets. So the buyer had to arrange the full money at the start, and Business Standard notes the deal raises Sun's debt burden. A big fixed-price deal and a smaller milestone-based deal carry different risks: the first has more financial burden, the second more uncertainty about results.",
+    "## Limits and risks",
+    "Milestone payments are not a cure-all. First, if a milestone is vaguely defined, disputes can follow: what exactly counts as 'approval', and who measures it? Second, when everything goes well the total price rises, so a deal that looked cheap ends up expensive. Third, in accounting the buyer must record this possible liability at an estimated value, and changes in the estimate hit profit.",
+    "## How is it treated in the books?",
+    "In acquisition accounting the buyer must estimate the possible milestone money and record it as a liability at fair value. Say the chance of the drug being approved is 40% and the payment would be 150 crore taka. The probability-weighted value is roughly 60 crore (made-up numbers). If the estimate later changes, for example the chance rises to 70%, the liability grows and the extra amount can be charged against profit. So analysts watch not only cash but also the possible liability in such deals.",
+    "## A practical lesson for BBA students",
+    "First, when you read about an acquisition, do not stop at the headline figure; find out how much is upfront cash and how much is conditional. Second, remember that a pricing disagreement can be solved by changing the structure instead of walking away. Third, in an interview on valuation you can say: 'When uncertainty is high, I would split the price, because that shares the risk between both sides.' Explaining that sentence will make your answer sound practical."
+   ],
+   "takeaways": [
+    "A milestone payment is the part of the price paid later if set targets are met; total price = upfront cash + milestone payments triggered.",
+    "It shares the risk of uncertainty between buyer and seller, but vague definitions can cause disputes.",
+    "In acquisition news, look beyond the headline figure to how much is upfront cash and how much is conditional."
+   ]
+  },
+  "quiz": [
+   {
+    "q": "How much cash will Bristol Myers Squibb pay at closing for Halia Therapeutics?",
+    "options": [
+     "$664 million",
+     "$11.75 billion",
+     "$1.8 billion",
+     "$14 billion"
+    ],
+    "answer": 2,
+    "explain": "$1.8 billion in cash at closing; $11.75 billion is the enterprise value of the Sun-Organon deal."
+   },
+   {
+    "q": "When is a milestone payment made?",
+    "options": [
+     "When set future targets are met",
+     "Always on the day of signing",
+     "Only if the company is making a loss",
+     "When shares are delisted"
+    ],
+    "answer": 0,
+    "explain": "A milestone payment is conditional: it is paid when trial success, approval or a sales target is met."
+   },
+   {
+    "q": "How much cash per share did Sun Pharma pay for Organon?",
+    "options": [
+     "$11.75",
+     "$1.89",
+     "$84.77",
+     "$14.00"
+    ],
+    "answer": 3,
+    "explain": "$14.00 per share in cash; $11.75 billion is the enterprise value."
+   },
+   {
+    "q": "According to most previews this week, the Bank of England's Bank Rate could move from what to what?",
+    "options": [
+     "3.75% to 4.00%",
+     "4.00% to 4.25%",
+     "1.25% to 1.50%",
+     "4.25% to 4.50%"
+    ],
+    "answer": 1,
+    "explain": "Most previews expect 4.00% to 4.25%; 1.25% to 1.50% is the BoJ expectation."
+   },
+   {
+    "q": "What did US CENTCOM say about Iran's claim that five tankers hit mines in Hormuz?",
+    "options": [
+     "The claim is true",
+     "Hormuz has been closed",
+     "Five ships were rescued",
+     "The claim is 'FALSE' and main routes are clear of mines"
+    ],
+    "answer": 3,
+    "explain": "CENTCOM called the claim 'FALSE' and said main routes are clear; JMIC also says it is unconfirmed."
+   }
+  ],
+  "caseStudy": {
+   "week": "2026-W51",
+   "weekLabel": "14 – 20 December 2026",
+   "company": "Toyota",
+   "title": "Toyota: the Toyota Production System of cutting waste to raise quality",
+   "concept": "Lean operations and just-in-time (JIT)",
+   "intro": "Toyota is a Japanese carmaker whose Toyota Production System (TPS) is treated as a model in factories around the world. Resources were scarce in post-war Japan, so the company's engineers built a system that finds waste step by step and removes it.",
+   "sections": [
+    {
+     "h": "What it did",
+     "p": "TPS rests on two pillars: just-in-time and jidoka. Just-in-time means making or bringing in only what is needed, when it is needed, so little stock sits in warehouses. Jidoka means stopping production the moment a problem is spotted and fixing it, so defective products do not move on. Workers regularly suggest kaizen, small continuous improvements. Kanban cards act as signals between supply and production."
+    },
+    {
+     "h": "The result",
+     "p": "The system helped Toyota cut inventory costs while holding quality, and become one of the world's largest carmakers. The idea of lean manufacturing has spread to many industries, even hospitals and software teams."
+    },
+    {
+     "h": "Why it worked",
+     "p": "TPS is not just a method with machines; it is also a culture. Bringing problems into the open is encouraged instead of hiding them, and long-term relationships with suppliers are kept. With low stock, problems show up fast because there is no buffer to hide them."
+    },
+    {
+     "h": "Risks and criticism",
+     "p": "The weakness of JIT is that if the supply chain breaks anywhere, a factory can stop. This risk has shown up during natural disasters and parts shortages, so many makers now think about extra stock of critical parts. There is also criticism that it raises pressure on workers, and the model is hard to copy exactly in other countries or industries."
+    }
+   ],
+   "lesson": "The real strategy is balancing efficiency with resilience: cut waste, but keep a buffer where a break would stop the whole business.",
+   "question": "In a business you like, where would just-in-time work and where would it be wise to keep a buffer? Why?"
+  }
+ }
+}
