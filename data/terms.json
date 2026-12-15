@@ -1,6 +1,23 @@
 {
  "terms": [
   {
+   "date": "2026-12-15",
+   "term": "Wholesale Price Index (WPI)",
+   "bangla": "পাইকারি মূল্য সূচক (WPI)",
+   "definition": "Wholesale Price Index (WPI) হলো পাইকারি পর্যায়ে পণ্যের দামের গড় পরিবর্তন মাপার সূচক। এটি খুচরা ক্রেতার দাম নয়, উৎপাদক ও পাইকারদের মধ্যে লেনদেনের দাম ধরে। ভারতে এটি বাণিজ্য ও শিল্প মন্ত্রক প্রকাশ করে। WPI-তে খাদ্য, জ্বালানি ও manufactured products আলাদা ভাগে দেখানো হয়।",
+   "example": "নভেম্বর 2026-এ ভারতের WPI মূল্যবৃদ্ধি 11.92%, অক্টোবরে ছিল 12.29%। জ্বালানি ও বিদ্যুতের অংশে মূল্যবৃদ্ধি 31.22%, তাই খরচের চাপ মূলত জ্বালানি থেকেই আসছে।",
+   "formula": "মূল্যবৃদ্ধির হার = (এই সময়ের সূচক − গত বছরের একই সময়ের সূচক) ÷ গত বছরের সূচক × 100",
+   "tip": "Interview-এ বলো: WPI পাইকারি দাম মাপে আর CPI খুচরা দাম; WPI-র চাপ সময়ের সঙ্গে খুচরা দামে গড়াতে পারে, তাই এটি আগাম সংকেত হিসেবে কাজ করে।",
+   "en": {
+    "term": "Wholesale Price Index (WPI)",
+    "bangla": "Price changes at the wholesale level",
+    "definition": "The Wholesale Price Index (WPI) measures the average change in the prices of goods at the wholesale level. It tracks prices in trade between producers and wholesalers, not the prices shoppers pay. In India it is published by the Ministry of Commerce and Industry and is split into primary articles, fuel and power, and manufactured products.",
+    "example": "India's WPI inflation was 11.92% in November 2026 against 12.29% in October. Fuel and power inflation was 31.22%, so most of the cost pressure is coming from fuel.",
+    "formula": "Inflation rate = (index now − index a year ago) ÷ index a year ago × 100",
+    "tip": "In an interview say: WPI tracks wholesale prices and CPI tracks retail prices; WPI pressure can pass on to retail prices over time, so it works as an early signal."
+   }
+  },
+  {
    "date": "2026-12-14",
    "term": "Milestone Payment",
    "bangla": "মাইলফলক-ভিত্তিক পরিশোধ (Milestone Payment)",

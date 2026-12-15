@@ -1,0 +1,573 @@
+{
+ "date": "2026-12-15",
+ "dateLabel": "১৫ ডিসেম্বর ২০২৬, মঙ্গলবার",
+ "edition": 1,
+ "updatedAt": "2026-12-15T07:10:00+05:30",
+ "caseStudy": {
+  "week": "2026-W51",
+  "weekLabel": "১৪ – ২০ ডিসেম্বর ২০২৬",
+  "company": "Toyota",
+  "title": "Toyota: অপচয় কমিয়ে গুণমান বাড়ানোর Toyota Production System",
+  "concept": "Lean operations ও just-in-time (JIT)",
+  "intro": "Toyota জাপানের একটি গাড়ি-নির্মাতা, যার উৎপাদন-পদ্ধতি Toyota Production System (TPS) বিশ্বের বহু কারখানায় আদর্শ হিসেবে ধরা হয়। যুদ্ধ-পরবর্তী জাপানে সম্পদ কম ছিল, তাই কোম্পানির প্রকৌশলীরা এমন ব্যবস্থা গড়েছিলেন যেখানে অপচয় ধরে ধরে বাদ দেওয়া যায়।",
+  "sections": [
+   {
+    "h": "কী করেছিল",
+    "p": "TPS-এর দুটি স্তম্ভ হলো just-in-time ও jidoka। Just-in-time মানে যতটুকু দরকার, ততটুকুই, দরকারের সময়ে তৈরি করা বা আনা, যাতে গুদামে মজুত কম থাকে। Jidoka মানে কোনো সমস্যা ধরা পড়লে উৎপাদন থামিয়ে সঙ্গে সঙ্গে সমাধান করা, যাতে ত্রুটিপূর্ণ পণ্য এগিয়ে না যায়। কর্মীরা নিয়মিত kaizen বা ধারাবাহিক ছোট উন্নতির প্রস্তাব দেন। Kanban কার্ড সরবরাহ ও উৎপাদনের মধ্যে সংকেতের কাজ করে।"
+   },
+   {
+    "h": "ফলাফল",
+    "p": "এই পদ্ধতি Toyota-কে মজুতের খরচ কমিয়ে ও গুণমান ধরে রেখে বিশ্বের বৃহত্তম গাড়ি-নির্মাতাদের একটিতে পরিণত হতে সাহায্য করেছে। 'Lean manufacturing' ধারণাটি বহু শিল্পে, এমনকি হাসপাতাল ও সফটওয়্যার-দলেও ছড়িয়েছে।"
+   },
+   {
+    "h": "কেন কাজ করল",
+    "p": "TPS শুধু যন্ত্রের পদ্ধতি নয়, একটি সংস্কৃতিও। সমস্যা লুকানোর বদলে সামনে আনাকে উৎসাহ দেওয়া হয়, আর সরবরাহকারীদের সঙ্গে দীর্ঘমেয়াদি সম্পর্ক রাখা হয়। কম মজুত রাখলে সমস্যা দ্রুত ধরা পড়ে, কারণ বাফার দিয়ে ঢেকে রাখার সুযোগ থাকে না।"
+   },
+   {
+    "h": "ঝুঁকি আর সমালোচনা",
+    "p": "JIT-এর দুর্বলতা হলো সরবরাহ-শৃঙ্খলে কোথাও বাধা এলে কারখানা থেমে যেতে পারে। প্রাকৃতিক দুর্যোগ বা যন্ত্রাংশের ঘাটতির সময় এ ঝুঁকি দেখা গেছে, তাই অনেক নির্মাতা গুরুত্বপূর্ণ যন্ত্রাংশে বাড়তি মজুত রাখার কথা ভাবছে। কর্মীদের ওপর চাপ বাড়ানোর সমালোচনাও আছে, আর মডেলটি অন্য দেশ বা শিল্পে হুবহু নকল করা কঠিন।"
+   }
+  ],
+  "lesson": "Efficiency আর resilience-এর মধ্যে ভারসাম্য রাখাই আসল কৌশল: অপচয় কমাও, কিন্তু যেখানে বাধা এলে পুরো ব্যবসা থেমে যায়, সেখানে বাফার রাখো।",
+  "question": "তোমার পছন্দের একটি ব্যবসায় কোথায় just-in-time কাজ করবে আর কোথায় বাফার রাখা বুদ্ধিমানের কাজ হবে? কেন?"
+ },
+ "news": [
+  {
+   "id": "n1",
+   "category": "প্রযুক্তি",
+   "title": "Oracle-এর cloud revenue 80% বেড়ে $14.3 বিলিয়ন; তবে backlog $664 বিলিয়ন থেকে কমে $638 বিলিয়ন",
+   "summary": "Oracle সোমবার, 14 ডিসেম্বর বাজার বন্ধের পর আর্থিক বছরের দ্বিতীয় কোয়ার্টারের ফল দিয়েছে। মোট রাজস্ব প্রায় $22.1 বিলিয়ন, যা এক বছর আগের চেয়ে 38% বেশি এবং বিশ্লেষকদের পূর্বাভাসের ওপরে। Cloud revenue 80% বেড়ে $14.3 বিলিয়ন হয়েছে, এর মধ্যে cloud infrastructure বেড়েছে 146%। তবে remaining performance obligations (RPO) আগের কোয়ার্টারের $664 বিলিয়ন থেকে কমে $638 বিলিয়ন হয়েছে, যা বিশ্লেষকদের গড় পূর্বাভাস প্রায় $691.83 বিলিয়নের নিচে। ফলের পর extended trading-এ শেয়ার বেড়েছে; সূত্রভেদে বৃদ্ধির হার প্রায় 3% থেকে 6%।",
+   "why": "Backlog (RPO) হলো ভবিষ্যতের নিশ্চিত আয়ের সূচক; রাজস্ব বাড়লেও backlog কমলে বিনিয়োগকারী কেন চিন্তিত হন, তা বোঝার জন্য এটি revenue recognition ও growth valuation-এর ভালো পাঠ।",
+   "source": {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+   }
+  },
+  {
+   "id": "n2",
+   "category": "প্রযুক্তি",
+   "title": "চীনা ক্রেতাদের জন্য নতুন মার্কিন chip-নিয়মে কিছু চুক্তি বাদ: Oracle-এর backlog কমার কারণ জানালেন CFO",
+   "summary": "একটি প্রতিবেদন অনুযায়ী Oracle-এর CFO বলেছেন, নভেম্বরে আসা নতুন মার্কিন নিয়মের কারণে কিছু চুক্তি backlog থেকে বাদ গেছে। ওই নিয়মে বিদেশের data center-এ মার্কিন তৈরি উন্নত AI chip পাঠানোর আগে, বড় চীনা গ্রাহকদের সেবা দিলে, লাইসেন্স লাগে। কোয়ার্টারে $42 বিলিয়নের নতুন cloud চুক্তি যোগ হলেও backlog কমেছে। Oracle কোন চুক্তি বা কত টাকার চুক্তি বাদ গেছে তা জানায়নি। সূত্রটি সেকেন্ডারি, তাই নিয়মের পূর্ণ পরিধি সরকারি নথিতে মিলিয়ে নেওয়া দরকার।",
+   "why": "Export control ও regulation কীভাবে একটি কোম্পানির ভবিষ্যৎ আয় বদলে দিতে পারে, তা দেখায়; এটি regulatory risk ও country risk-এর উদাহরণ।",
+   "source": {
+    "name": "Chip Dispatch",
+    "url": "https://chipdispatch.com/articles/oracle-backlog-shrinks-to-638-billion-despite-42-billion-in-new-deals"
+   }
+  },
+  {
+   "id": "n3",
+   "category": "বিশ্ব বাজার",
+   "title": "Oracle-এর ফলের আগে Wall Street-এ পতন: S&P 500 1.15% কমে 6,984.58-এ, Nasdaq 1.18% কমল",
+   "summary": "সোমবার, 14 ডিসেম্বর মার্কিন শেয়ারবাজার নিচে বন্ধ হয়েছে। S&P 500 প্রায় 1.15% কমে 6,984.58-এ এবং Nasdaq Composite প্রায় 1.18% কমে 23,308.75-এ থেমেছে। Dow Jones প্রায় 494 পয়েন্ট (প্রায় 1.01%) পড়ে প্রায় 48,500-এ বন্ধ হয়েছে। Nvidia-র শেয়ার প্রায় 3.07% কমেছে। প্রতিবেদনগুলোতে কারণ হিসেবে AI-তে অর্থায়নের উদ্বেগ, Fed-এর আরও সুদ বাড়ানোর আশঙ্কা আর Oracle-এর ফলের আগের অনিশ্চয়তার কথা বলা হয়েছে।",
+   "why": "একসঙ্গে অনেক বড় tech শেয়ার পড়লে index কেন দ্রুত নামে, তা বোঝায়; এটি market concentration ও investor sentiment-এর পাঠ।",
+   "source": {
+    "name": "Around Prague (market report)",
+    "url": "https://aroundprague.cz/en/news/us/why-the-stock-market-fell-today-dow-drops-494-points-s-p-500-slides-1-15-as"
+   }
+  },
+  {
+   "id": "n4",
+   "category": "ভারতের অর্থনীতি",
+   "title": "ভারতে নভেম্বরে wholesale (WPI) মূল্যবৃদ্ধি কমে 11.92%, অক্টোবরে ছিল 12.29%",
+   "summary": "বাণিজ্য ও শিল্প মন্ত্রকের 14 ডিসেম্বরের তথ্য অনুযায়ী নভেম্বর 2026-এ ভারতের WPI মূল্যবৃদ্ধি বছরভিত্তিতে 11.92%। অক্টোবরে এটি ছিল 12.29%। জ্বালানি ও বিদ্যুতের মূল্যবৃদ্ধি 32.84% থেকে কমে 31.22% হয়েছে। Manufactured products-এর মূল্যবৃদ্ধি 9.54% থেকে কমে 9.05%। তবে primary articles-এর মূল্যবৃদ্ধি সামান্য বেড়ে 9.24% থেকে 9.35% হয়েছে। কমলেও সংখ্যাটি এখনও দুই অঙ্কে, তাই নীতিনির্ধারকদের চিন্তা পুরোপুরি কাটেনি।",
+   "why": "WPI ও CPI-র তফাত আর inflation কীভাবে উৎপাদন-খরচ ও মুনাফায় প্রভাব ফেলে, তা বোঝার জন্য এটি সরাসরি macroeconomics-এর syllabus-এর বিষয়।",
+   "source": {
+    "name": "ANI",
+    "url": "https://www.aninews.in/news/business/indias-wholesale-inflation-moderates-to-1192-in-november-202620261214123110/"
+   }
+  },
+  {
+   "id": "n5",
+   "category": "ভারতের বাজার",
+   "title": "Sensex প্রায় অপরিবর্তিত 84,602.55-এ, Nifty 9.70 পয়েন্ট বেড়ে 25,931.50-এ; FMCG-তে চাপ, pharma-য় লাভ",
+   "summary": "সোমবার ভারতের শেয়ারবাজার প্রায় স্থির বন্ধ হয়েছে। Sensex 2.64 পয়েন্ট কমে 84,602.55-এ এবং Nifty 50 9.70 পয়েন্ট (0.04%) বেড়ে 25,931.50-এ থেমেছে। দিনের মধ্যে Nifty-র সর্বোচ্চ ছিল 26,046.40 এবং সর্বনিম্ন 25,798.10। Pharma ও healthcare সূচক লাভে ছিল, আর FMCG ও সরকারি ব্যাংকের শেয়ার পিছিয়েছে। শুক্রবার Sensex 765.42 পয়েন্ট লাফিয়ে 84,605.19-এ বন্ধ হয়েছিল।",
+   "why": "বড় লাফের পরের দিন বাজার কেন স্থির থাকে (profit booking ও consolidation) এবং sector rotation কী, তা বোঝার জন্য উপযোগী।",
+   "source": {
+    "name": "Business Standard",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-14-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-oyo-ipo-today-126121400075_1.html"
+   }
+  },
+  {
+   "id": "n6",
+   "category": "মুদ্রা",
+   "title": "টাকা 32 পয়সা বেড়ে প্রতি ডলারে 92.19-এ, Business Standard-এর মতে নয় মাসের সর্বোচ্চ",
+   "summary": "সোমবার টাকা মার্কিন ডলারের বিপরীতে 32 পয়সা বেড়ে 92.19-এ বন্ধ হয়েছে (provisional)। একটি সূত্রে বন্ধের দাম 92.17 বলা হয়েছে, তাই সামান্য ফারাক আছে। Business Standard একে নয় মাসের সর্বোচ্চ স্তর বলেছে। কারণ হিসেবে বিদেশি ডলার-প্রবাহ, অপরিশোধিত তেলের দাম কমা আর RBI-র সাম্প্রতিক সুদ-বৃদ্ধির কথা বলা হয়েছে। দিনের মধ্যে টাকা 92.00 থেকে 92.43-এর মধ্যে ঘুরেছে।",
+   "why": "Exchange rate কীভাবে আমদানি-রপ্তানির খরচ ও inflation বদলায় এবং তেলের দাম টাকার ওপর কী প্রভাব ফেলে, তা এখান থেকে বোঝা যায়।",
+   "source": {
+    "name": "Business Standard",
+    "url": "https://business-standard.com/finance/news/rupee-closes-at-9-month-high-emerges-as-best-performing-asian-currency-126121401211_1.html"
+   }
+  },
+  {
+   "id": "n7",
+   "category": "তেল ও জ্বালানি",
+   "title": "IEA 2027-এর তেল-উদ্বৃত্তের পূর্বাভাস 3.8 থেকে কমিয়ে 2.5 মিলিয়ন ব্যারেল/দিন করেছে; Brent $84.78-এ স্থির",
+   "summary": "IEA-র ডিসেম্বরের প্রতিবেদনে 2027 সালে বিশ্বে তেলের উদ্বৃত্তের (surplus) পূর্বাভাস কমিয়ে দিনে 2.5 মিলিয়ন ব্যারেল করা হয়েছে, আগে ছিল 3.8 মিলিয়ন। নভেম্বরে সৌদি আরবের অপরিশোধিত তেলের উৎপাদন 740,000 ব্যারেল কমে দিনে 9.25 মিলিয়ন ব্যারেলে নেমেছে। হরমুজ প্রণালীর কাছে ট্যাংকার হামলার ঝুঁকিও বাজারকে অস্থির রেখেছে। সোমবার Brent প্রায় অপরিবর্তিত থেকে ব্যারেলপ্রতি $84.78-এ settle করেছে।",
+   "why": "Supply-demand ও surplus কীভাবে দাম ঠিক করে, আর geopolitical risk কীভাবে commodity price-এ risk premium যোগ করে, তার ভালো উদাহরণ।",
+   "source": {
+    "name": "Argus Media",
+    "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2915775-iea-cuts-2027-oil-surplus-forecast-on-supply-risks"
+   }
+  },
+  {
+   "id": "n8",
+   "category": "কেন্দ্রীয় ব্যাংক",
+   "title": "এই সপ্তাহে ECB, Bank of England ও Bank of Japan-এর সুদের সিদ্ধান্ত; বুধবার US retail sales",
+   "summary": "ECB ও Bank of England-এর সিদ্ধান্ত বৃহস্পতিবার, 17 ডিসেম্বর, আর Bank of Japan-এর সিদ্ধান্ত শুক্রবার, 18 ডিসেম্বর। বিভিন্ন preview-তে ECB-র 25 bps বাড়ানোর প্রত্যাশা বেশি, তবে Bank of England নিয়ে মত ভিন্ন: কেউ বাড়ানো, কেউ স্থির রাখার কথা বলছেন। BoJ সুদ 1.25% থেকে 1.50% করতে পারে বলে একটি preview-তে আছে। বুধবার, 16 ডিসেম্বর নভেম্বরের US retail sales আর UK-র মূল্যবৃদ্ধির তথ্য আসবে। পূর্বাভাস বদলাতে পারে, তাই চূড়ান্ত সিদ্ধান্তের অপেক্ষা করা ভালো।",
+   "why": "একাধিক কেন্দ্রীয় ব্যাংক একসঙ্গে সুদ বাড়ালে বৈশ্বিক মূলধন-প্রবাহ ও মুদ্রার দাম কীভাবে বদলায়, তা monetary policy-র মূল বিষয়।",
+   "source": {
+    "name": "CMC Markets",
+    "url": "https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-central-banks-us-retail-sales-oracle-earnings"
+   }
+  }
+ ],
+ "market": {
+  "asOf": "১৪ ডিসেম্বর ২০২৬, সোমবারের ক্লোজিং",
+  "items": [
+   {
+    "name": "S&P 500",
+    "region": "US",
+    "value": "6,984.58",
+    "change": "-1.15%",
+    "dir": "down"
+   },
+   {
+    "name": "Dow Jones",
+    "region": "US",
+    "value": "~48,500",
+    "change": "-1.01%",
+    "dir": "down"
+   },
+   {
+    "name": "Nasdaq",
+    "region": "US",
+    "value": "23,308.75",
+    "change": "-1.18%",
+    "dir": "down"
+   },
+   {
+    "name": "Sensex",
+    "region": "ভারত",
+    "value": "84,602.55",
+    "change": "-2.64 পয়েন্ট",
+    "dir": "flat"
+   },
+   {
+    "name": "Nifty 50",
+    "region": "ভারত",
+    "value": "25,931.50",
+    "change": "+0.04%",
+    "dir": "up"
+   },
+   {
+    "name": "Brent Crude",
+    "region": "$/ব্যারেল",
+    "value": "84.78",
+    "change": "+0.01",
+    "dir": "flat"
+   },
+   {
+    "name": "USD/INR",
+    "region": "₹ প্রতি ডলার",
+    "value": "92.19",
+    "change": "-32 পয়সা",
+    "dir": "down"
+   }
+  ]
+ },
+ "term": {
+  "term": "Wholesale Price Index (WPI)",
+  "bangla": "পাইকারি মূল্য সূচক (WPI)",
+  "definition": "Wholesale Price Index (WPI) হলো পাইকারি পর্যায়ে পণ্যের দামের গড় পরিবর্তন মাপার সূচক। এটি খুচরা ক্রেতার দাম নয়, উৎপাদক ও পাইকারদের মধ্যে লেনদেনের দাম ধরে। ভারতে এটি বাণিজ্য ও শিল্প মন্ত্রক প্রকাশ করে। WPI-তে খাদ্য, জ্বালানি ও manufactured products আলাদা ভাগে দেখানো হয়।",
+  "example": "নভেম্বর 2026-এ ভারতের WPI মূল্যবৃদ্ধি 11.92%, অক্টোবরে ছিল 12.29%। জ্বালানি ও বিদ্যুতের অংশে মূল্যবৃদ্ধি 31.22%, তাই খরচের চাপ মূলত জ্বালানি থেকেই আসছে।",
+  "formula": "মূল্যবৃদ্ধির হার = (এই সময়ের সূচক − গত বছরের একই সময়ের সূচক) ÷ গত বছরের সূচক × 100",
+  "tip": "Interview-এ বলো: WPI পাইকারি দাম মাপে আর CPI খুচরা দাম; WPI-র চাপ সময়ের সঙ্গে খুচরা দামে গড়াতে পারে, তাই এটি আগাম সংকেত হিসেবে কাজ করে।"
+ },
+ "gd": {
+  "topic": "পাইকারি মূল্যবৃদ্ধি দুই অঙ্কে থাকলেও কি কেন্দ্রীয় ব্যাংকের উচিত সুদ বাড়ানো চালিয়ে যাওয়া?",
+  "context": "ভারতে নভেম্বরে WPI মূল্যবৃদ্ধি 11.92%, যা অক্টোবরের 12.29% থেকে কম হলেও দুই অঙ্কে। এই সপ্তাহে ECB, Bank of England ও Bank of Japan সুদ নিয়ে সিদ্ধান্ত নেবে।",
+  "for": [
+   "উচ্চ মূল্যবৃদ্ধি চলতে দিলে মানুষের ক্রয়ক্ষমতা কমে ও inflation expectation শক্ত হয়ে যায়; সুদ বাড়ালে তা ঠেকানো যায়।",
+   "সুদ বাড়ালে মুদ্রা শক্ত হয় (টাকা 92.19-এ উঠেছে), ফলে আমদানি করা জ্বালানির খরচ কমে।",
+   "আগেভাগে কঠোর হলে পরে আরও বড় সুদ-বৃদ্ধির দরকার পড়ে না।"
+  ],
+  "against": [
+   "WPI-র বড় অংশ জ্বালানির দাম থেকে আসে; সেটা সরবরাহ-সমস্যা, সুদ বাড়ালে তা কমে না।",
+   "সুদ বেশি হলে ঋণ ব্যয়বহুল হয়, বিনিয়োগ ও প্রবৃদ্ধি ধীর হয়।",
+   "Wall Street-এর পতনের মতো আর্থিক বাজারের চাপ আরও বাড়তে পারে।"
+  ]
+ },
+ "blog": {
+  "title": "WPI আর CPI: পাইকারি আর খুচরা মূল্যবৃদ্ধির তফাত কী?",
+  "topic": "Wholesale Price Index (WPI), Consumer Price Index (CPI) ও inflation",
+  "readMin": 5,
+  "body": [
+   "ধরো তুমি পাড়ার দোকানে এক প্যাকেট বিস্কুট কিনতে গেলে। আজ দাম 10 টাকা, আগে ছিল 9 টাকা। কিন্তু দোকানদার ওই প্যাকেট কারখানা বা পাইকারের কাছ থেকে কত দামে কিনেছিলেন? সেই দামটাও তো বদলায়। দাম দুই জায়গায় মাপা হয়, আর সেখান থেকেই দুটি আলাদা সূচকের জন্ম: WPI আর CPI। এই দুটির তফাত বোঝা BBA-র macroeconomics ও interview, দুই জায়গাতেই কাজে লাগে।",
+   "## WPI কী?",
+   "Wholesale Price Index (WPI) পাইকারি পর্যায়ে, অর্থাৎ ব্যবসায়ীদের মধ্যে লেনদেন হওয়া পণ্যের দামের পরিবর্তন মাপে। ভারতে এটি প্রকাশ করে বাণিজ্য ও শিল্প মন্ত্রক। WPI-তে সাধারণত তিনটি বড় ভাগ থাকে: primary articles (যেমন কৃষিপণ্য, খনিজ), fuel and power (জ্বালানি ও বিদ্যুৎ) এবং manufactured products (কারখানায় তৈরি পণ্য)। এখানে সেবার দাম ধরা হয় না।",
+   "## CPI কী?",
+   "Consumer Price Index (CPI) মাপে সাধারণ ক্রেতা বাজারে যে দামে কেনে সেই দাম। এখানে খাবার, বাড়িভাড়া, পরিবহন, শিক্ষা, চিকিৎসার মতো সেবাও থাকে। কেন্দ্রীয় ব্যাংক, যেমন RBI, সাধারণত সুদের হার ঠিক করার সময় CPI-কে বেশি গুরুত্ব দেয়, কারণ সেটাই মানুষের জীবনযাত্রার খরচ সরাসরি দেখায়।",
+   "## দুটির মধ্যে মূল তফাত",
+   "প্রথম তফাত হলো কার দাম মাপা হচ্ছে: WPI-তে পাইকারের দাম, CPI-তে ক্রেতার দাম। দ্বিতীয়ত, WPI-তে সেবা নেই, CPI-তে আছে। তৃতীয়ত, দুটির ওজন (weight) আলাদা। যেমন জ্বালানির দাম WPI-তে বড় ভূমিকা রাখে, আর CPI-তে খাবারের ওজন বেশি। তাই একই সময়ে দুটি সূচক আলাদা সংখ্যা দেখাতে পারে।",
+   "## আজকের খবরের সঙ্গে সংযোগ",
+   "14 ডিসেম্বর প্রকাশিত তথ্য অনুযায়ী ভারতে নভেম্বর 2026-এ WPI মূল্যবৃদ্ধি 11.92%, অক্টোবরে ছিল 12.29%। জ্বালানি ও বিদ্যুতের মূল্যবৃদ্ধি 31.22%, অর্থাৎ এক বছর আগের তুলনায় প্রায় এক-তৃতীয়াংশ বেশি। Manufactured products-এর মূল্যবৃদ্ধি 9.05%। এই তথ্য থেকে বোঝা যায়, কারখানার খরচ বাড়ছে। প্রশ্ন হলো, এই বাড়তি খরচ কি খুচরা দামে গড়াবে?",
+   "## Pass-through: পাইকারি থেকে খুচরায়",
+   "কোম্পানির কাঁচামালের খরচ বাড়লে তারা হয় নিজের মুনাফা কমিয়ে ক্ষতি সামলায়, নয়তো দাম বাড়িয়ে ক্রেতার ওপর চাপ দেয়। এই চাপ ক্রেতার ওপর যাওয়াকেই cost pass-through বলে। যে কোম্পানির পণ্যের চাহিদা বেশি অনমনীয় (inelastic), সে সহজে দাম বাড়াতে পারে। আর যেখানে প্রতিযোগিতা বেশি, সেখানে কোম্পানি মুনাফা কমিয়েই চালাতে বাধ্য হয়। তাই WPI বেশি থাকা মানেই CPI সমান হারে বাড়বে, এমন নয়, তবে তা একটি আগাম সতর্কবার্তা।",
+   "## জ্বালানি আর মুদ্রার ভূমিকা",
+   "আজকের অন্য খবরগুলোও এর সঙ্গে জড়িত। Brent এখন ব্যারেলপ্রতি $84.78-এর কাছাকাছি, আর টাকা ডলারের বিপরীতে 92.19-এ উঠেছে। ভারত বেশির ভাগ অপরিশোধিত তেল আমদানি করে, তাই তেলের দাম কমা আর টাকা শক্ত হওয়া, দুটোই আমদানি-খরচ কমায়। সময়ের সঙ্গে এর প্রভাব WPI-র জ্বালানি অংশে দেখা যেতে পারে। অবশ্য এটি অনুমান, নিশ্চিত ফল নয়।",
+   "## কেন্দ্রীয় ব্যাংকের কী করণীয়?",
+   "কেন্দ্রীয় ব্যাংক সুদের হার বাড়িয়ে চাহিদা কমিয়ে মূল্যবৃদ্ধি ঠান্ডা করতে চায়। কিন্তু WPI-র চাপ যদি সরবরাহের সমস্যা থেকে আসে, যেমন তেলের জোগান কমা, তাহলে সুদ বাড়িয়ে তার পুরোটা সামলানো যায় না। এই সপ্তাহে ECB, Bank of England ও Bank of Japan-এর সিদ্ধান্ত আসছে। প্রতিটি সিদ্ধান্তের আগে তারা তাদের দেশের মূল্যবৃদ্ধির তথ্যই দেখবে।",
+   "## একটি সহজ হিসাব",
+   "ধরো এক বছর আগে একটি পণ্যের WPI সূচক ছিল 100 আর এখন 111.92। তাহলে মূল্যবৃদ্ধির হার (111.92 − 100) ÷ 100 × 100 = 11.92%। এখন কল্পনা করো কোনো কারখানার মোট খরচের অর্ধেক জ্বালানি ও কাঁচামালে যায়। জ্বালানির দাম খুব বাড়লে তার মোট খরচ বেশ বাড়ে। সে যদি পুরো বাড়তি খরচ দামে যোগ করে, তাহলে বিক্রি কমতে পারে। আবার যদি কিছুই না যোগ করে, মুনাফা কমে যায়। ব্যবসায়িক সিদ্ধান্ত তাই সবসময় এই দুইয়ের ভারসাম্য। শিক্ষার্থী হিসেবে এই ভারসাম্য বোঝাই cost management-এর মূল কথা।",
+   "## BBA ছাত্রের জন্য ব্যবহারিক শিক্ষা",
+   "প্রথমত, কোনো খবরে 'মূল্যবৃদ্ধি' দেখলে আগে জিজ্ঞেস করো: এটা WPI না CPI? দ্বিতীয়ত, ব্যবসার খরচ-পরিকল্পনায় WPI-র প্রবণতা দেখো, কারণ তা তোমার কাঁচামালের দামের ইঙ্গিত দেয়। তৃতীয়ত, price-setting-এর সময় ভাবো তোমার পণ্যের চাহিদা কতটা elastic; সেটাই ঠিক করে খরচ ক্রেতার ওপর চাপানো যাবে কি না। আর interview-তে বললে মনে রেখো, দুটি সূচক একে অপরের প্রতিযোগী নয়, বরং একই ছবির দুটি আলাদা দিক।"
+  ],
+  "takeaways": [
+   "WPI পাইকারি দাম মাপে (সেবা বাদে), CPI খুচরা ক্রেতার দাম মাপে (সেবা সহ)।",
+   "নভেম্বরে ভারতের WPI মূল্যবৃদ্ধি 11.92%, জ্বালানি ও বিদ্যুতের অংশ 31.22%।",
+   "পাইকারি খরচ খুচরায় কতটা গড়ায় তা নির্ভর করে চাহিদার elasticity ও প্রতিযোগিতার ওপর।"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "ভারতে নভেম্বর 2026-এ WPI মূল্যবৃদ্ধি কত ছিল?",
+   "options": [
+    "12.29%",
+    "11.92%",
+    "9.35%",
+    "31.22%"
+   ],
+   "answer": 1,
+   "explain": "নভেম্বরে 11.92%; 12.29% ছিল অক্টোবরের হার।"
+  },
+  {
+   "q": "Oracle-এর RPO (backlog) আগের কোয়ার্টারের $664 বিলিয়ন থেকে কত হয়েছে?",
+   "options": [
+    "$691.83 বিলিয়ন",
+    "$42 বিলিয়ন",
+    "$14.3 বিলিয়ন",
+    "$638 বিলিয়ন"
+   ],
+   "answer": 3,
+   "explain": "RPO কমে $638 বিলিয়ন হয়েছে; $691.83 বিলিয়ন ছিল বিশ্লেষকদের গড় পূর্বাভাস।"
+  },
+  {
+   "q": "WPI-তে নিচের কোনটি সাধারণত ধরা হয় না?",
+   "options": [
+    "সেবার দাম",
+    "জ্বালানি ও বিদ্যুৎ",
+    "Manufactured products",
+    "Primary articles"
+   ],
+   "answer": 0,
+   "explain": "WPI পণ্যের পাইকারি দাম মাপে; সেবার দাম CPI-তে ধরা হয়।"
+  },
+  {
+   "q": "সোমবার Brent কত দামে settle করেছে বলে জানা গেছে?",
+   "options": [
+    "$91.49",
+    "$85.39",
+    "$84.78",
+    "$77.52"
+   ],
+   "answer": 2,
+   "explain": "Brent প্রায় অপরিবর্তিত থেকে $84.78-এ settle করেছে; $77.52 ছিল WTI।"
+  },
+  {
+   "q": "আজকের খবর অনুযায়ী IEA 2027-এর তেল-উদ্বৃত্তের পূর্বাভাস কত থেকে কত করেছে (মিলিয়ন ব্যারেল/দিন)?",
+   "options": [
+    "2.5 থেকে 3.8",
+    "3.8 থেকে 2.5",
+    "3.8 থেকে 5",
+    "5 থেকে 2.5"
+   ],
+   "answer": 1,
+   "explain": "পূর্বাভাস 3.8 থেকে কমে 2.5 মিলিয়ন ব্যারেল/দিন হয়েছে।"
+  }
+ ],
+ "en": {
+  "dateLabel": "Tuesday, 15 December 2026",
+  "news": [
+   {
+    "id": "n1",
+    "category": "Tech",
+    "title": "Oracle's cloud revenue jumps 80% to $14.3 billion, but backlog falls to $638 billion from $664 billion",
+    "summary": "Oracle reported fiscal second-quarter results after the market close on Monday, 14 December. Total revenue was about $22.1 billion, up 38% from a year earlier and above analyst estimates. Cloud revenue rose 80% to $14.3 billion, including 146% growth in cloud infrastructure. However, remaining performance obligations (RPO) fell to $638 billion from $664 billion in the previous quarter, below the analyst consensus of about $691.83 billion. Shares rose in extended trading; reports put the gain between about 3% and 6%.",
+    "why": "Backlog (RPO) is a signal of future contracted revenue. Why investors worry when revenue grows but backlog falls is a useful lesson in revenue recognition and growth valuation.",
+    "source": {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+    }
+   },
+   {
+    "id": "n2",
+    "category": "Tech",
+    "title": "New US chip rules on Chinese buyers removed some contracts: Oracle's CFO explains the backlog drop",
+    "summary": "According to one report, Oracle's CFO said some contracts were removed from backlog because of a new US rule issued in November. The rule requires licences before advanced US-made AI chips go to data centres abroad that serve large Chinese customers. Backlog fell even though $42 billion of new cloud contracts were added in the quarter. Oracle has not said which contracts were removed or how much they were worth. The source is secondary, so the rule's full scope should be checked against official documents.",
+    "why": "It shows how export controls and regulation can change a company's future revenue, an example of regulatory risk and country risk.",
+    "source": {
+     "name": "Chip Dispatch",
+     "url": "https://chipdispatch.com/articles/oracle-backlog-shrinks-to-638-billion-despite-42-billion-in-new-deals"
+    }
+   },
+   {
+    "id": "n3",
+    "category": "Global markets",
+    "title": "Wall Street falls ahead of Oracle's results: S&P 500 down 1.15% to 6,984.58, Nasdaq down 1.18%",
+    "summary": "US stocks closed lower on Monday, 14 December. The S&P 500 fell about 1.15% to 6,984.58 and the Nasdaq Composite fell about 1.18% to 23,308.75. The Dow Jones lost about 494 points (about 1.01%) to close near 48,500. Nvidia shares dropped about 3.07%. Reports cited worries over AI financing, fears of more Fed rate hikes and uncertainty before Oracle's results.",
+    "why": "It shows why indexes fall quickly when many large tech stocks drop together, a lesson in market concentration and investor sentiment.",
+    "source": {
+     "name": "Around Prague (market report)",
+     "url": "https://aroundprague.cz/en/news/us/why-the-stock-market-fell-today-dow-drops-494-points-s-p-500-slides-1-15-as"
+    }
+   },
+   {
+    "id": "n4",
+    "category": "India economy",
+    "title": "India's wholesale (WPI) inflation eases to 11.92% in November from 12.29% in October",
+    "summary": "Data released by the Ministry of Commerce and Industry on 14 December shows India's WPI inflation at 11.92% year on year in November 2026. In October it was 12.29%. Fuel and power inflation eased from 32.84% to 31.22%. Manufactured products inflation fell from 9.54% to 9.05%. Primary articles inflation rose slightly from 9.24% to 9.35%. Although lower, the figure is still in double digits, so policymakers' worries have not fully gone away.",
+    "why": "The difference between WPI and CPI, and how inflation affects production costs and profits, is directly part of the macroeconomics syllabus.",
+    "source": {
+     "name": "ANI",
+     "url": "https://www.aninews.in/news/business/indias-wholesale-inflation-moderates-to-1192-in-november-202620261214123110/"
+    }
+   },
+   {
+    "id": "n5",
+    "category": "India markets",
+    "title": "Sensex nearly unchanged at 84,602.55, Nifty up 9.70 points to 25,931.50; FMCG weighs, pharma gains",
+    "summary": "Indian equities ended almost flat on Monday. The Sensex slipped 2.64 points to 84,602.55 and the Nifty 50 gained 9.70 points (0.04%) to 25,931.50. During the day the Nifty hit a high of 26,046.40 and a low of 25,798.10. Pharma and healthcare indices gained, while FMCG and public-sector bank shares lagged. On Friday the Sensex had jumped 765.42 points to close at 84,605.19.",
+    "why": "It helps explain why markets pause after a big jump (profit booking and consolidation) and what sector rotation means.",
+    "source": {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-14-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-oyo-ipo-today-126121400075_1.html"
+    }
+   },
+   {
+    "id": "n6",
+    "category": "Currency",
+    "title": "Rupee gains 32 paise to 92.19 per dollar, a nine-month high according to Business Standard",
+    "summary": "The rupee closed 32 paise higher at 92.19 against the US dollar on Monday (provisional). One source puts the close at 92.17, so there is a small gap. Business Standard called it a nine-month high. Reasons cited were foreign dollar inflows, lower crude oil prices and the RBI's recent rate hike. During the day the rupee traded between 92.00 and 92.43.",
+    "why": "You can see how exchange rates change import and export costs and inflation, and how oil prices affect the rupee.",
+    "source": {
+     "name": "Business Standard",
+     "url": "https://business-standard.com/finance/news/rupee-closes-at-9-month-high-emerges-as-best-performing-asian-currency-126121401211_1.html"
+    }
+   },
+   {
+    "id": "n7",
+    "category": "Oil and energy",
+    "title": "IEA trims its 2027 oil surplus forecast to 2.5 million barrels a day from 3.8 million; Brent steady at $84.78",
+    "summary": "The IEA's December report cut its 2027 forecast for the global oil surplus to 2.5 million barrels per day from 3.8 million. Saudi Arabia's crude output fell by 740,000 barrels per day to 9.25 million barrels per day in November. The risk of tanker attacks near the Strait of Hormuz also keeps the market jumpy. On Monday Brent was almost unchanged and settled at $84.78 a barrel.",
+    "why": "A good example of how supply and demand, and surplus, set prices, and how geopolitical risk adds a risk premium to commodity prices.",
+    "source": {
+     "name": "Argus Media",
+     "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2915775-iea-cuts-2027-oil-surplus-forecast-on-supply-risks"
+    }
+   },
+   {
+    "id": "n8",
+    "category": "Central banks",
+    "title": "ECB, Bank of England and Bank of Japan decide on rates this week; US retail sales on Wednesday",
+    "summary": "The ECB and the Bank of England decide on Thursday, 17 December, and the Bank of Japan on Friday, 18 December. Previews mostly expect the ECB to raise rates by 25 bps, but views differ on the Bank of England: some expect a hike, others a hold. One preview says the BoJ could lift its rate to 1.50% from 1.25%. On Wednesday, 16 December, November US retail sales and UK inflation data are due. Forecasts can change, so it is wise to wait for the actual decisions.",
+    "why": "It is core monetary policy: when several central banks raise rates together, global capital flows and currency values change.",
+    "source": {
+     "name": "CMC Markets",
+     "url": "https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-central-banks-us-retail-sales-oracle-earnings"
+    }
+   }
+  ],
+  "market": {
+   "asOf": "Close of Monday, 14 December 2026",
+   "items": [
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": "6,984.58",
+     "change": "-1.15%",
+     "dir": "down"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": "~48,500",
+     "change": "-1.01%",
+     "dir": "down"
+    },
+    {
+     "name": "Nasdaq",
+     "region": "US",
+     "value": "23,308.75",
+     "change": "-1.18%",
+     "dir": "down"
+    },
+    {
+     "name": "Sensex",
+     "region": "India",
+     "value": "84,602.55",
+     "change": "-2.64 points",
+     "dir": "flat"
+    },
+    {
+     "name": "Nifty 50",
+     "region": "India",
+     "value": "25,931.50",
+     "change": "+0.04%",
+     "dir": "up"
+    },
+    {
+     "name": "Brent Crude",
+     "region": "$ per barrel",
+     "value": "84.78",
+     "change": "+0.01",
+     "dir": "flat"
+    },
+    {
+     "name": "USD/INR",
+     "region": "₹ per dollar",
+     "value": "92.19",
+     "change": "-32 paise",
+     "dir": "down"
+    }
+   ]
+  },
+  "term": {
+   "term": "Wholesale Price Index (WPI)",
+   "bangla": "Price changes at the wholesale level",
+   "definition": "The Wholesale Price Index (WPI) measures the average change in the prices of goods at the wholesale level. It tracks prices in trade between producers and wholesalers, not the prices shoppers pay. In India it is published by the Ministry of Commerce and Industry and is split into primary articles, fuel and power, and manufactured products.",
+   "example": "India's WPI inflation was 11.92% in November 2026 against 12.29% in October. Fuel and power inflation was 31.22%, so most of the cost pressure is coming from fuel.",
+   "formula": "Inflation rate = (index now − index a year ago) ÷ index a year ago × 100",
+   "tip": "In an interview say: WPI tracks wholesale prices and CPI tracks retail prices; WPI pressure can pass on to retail prices over time, so it works as an early signal."
+  },
+  "gd": {
+   "topic": "With wholesale inflation still in double digits, should central banks keep raising interest rates?",
+   "context": "India's WPI inflation was 11.92% in November, down from 12.29% in October but still in double digits. This week the ECB, the Bank of England and the Bank of Japan decide on rates.",
+   "for": [
+    "Letting high inflation run erodes purchasing power and hardens inflation expectations; higher rates can stop that.",
+    "Higher rates strengthen the currency (the rupee rose to 92.19), which lowers the cost of imported fuel.",
+    "Acting early avoids the need for even bigger rate hikes later."
+   ],
+   "against": [
+    "Much of WPI comes from fuel prices, a supply problem that higher rates do not fix.",
+    "Higher rates make loans costlier and slow investment and growth.",
+    "They can add to financial-market stress like the Wall Street fall."
+   ]
+  },
+  "blog": {
+   "title": "WPI vs CPI: what is the difference between wholesale and retail inflation?",
+   "topic": "Wholesale Price Index (WPI), Consumer Price Index (CPI) and inflation",
+   "readMin": 5,
+   "body": [
+    "Say you go to a corner shop to buy a packet of biscuits. Today it costs 10 rupees; earlier it was 9. But what did the shopkeeper pay the wholesaler or factory for it? That price also changes. Prices are measured at two places, and that gives two different indexes: WPI and CPI. Understanding the difference helps in BBA macroeconomics and in interviews.",
+    "## What is WPI?",
+    "The Wholesale Price Index (WPI) measures changes in the prices of goods traded between businesses at the wholesale level. In India it is published by the Ministry of Commerce and Industry. WPI usually has three big groups: primary articles (such as farm products and minerals), fuel and power, and manufactured products. Services are not included.",
+    "## What is CPI?",
+    "The Consumer Price Index (CPI) measures the prices an ordinary shopper pays. It includes food, rent, transport, education and health care, and services too. Central banks such as the RBI usually give CPI more weight when setting interest rates, because it shows the cost of living directly.",
+    "## The main differences",
+    "First, whose price is measured: WPI looks at the wholesaler's price, CPI at the buyer's price. Second, WPI has no services, CPI does. Third, the weights differ. Fuel plays a big role in WPI, while food has a larger weight in CPI. So the two indexes can show different numbers at the same time.",
+    "## Link to today's news",
+    "Data released on 14 December shows India's WPI inflation at 11.92% in November 2026, against 12.29% in October. Fuel and power inflation is 31.22%, meaning prices are about a third higher than a year ago. Manufactured products inflation is 9.05%. This shows that factory costs are rising. The question is whether that extra cost will reach retail prices.",
+    "## Pass-through: from wholesale to retail",
+    "When a company's raw-material costs rise, it either absorbs the hit by cutting its profit margin or raises prices and passes the cost on to buyers. This is called cost pass-through. A company whose product has inelastic demand can raise prices easily. Where competition is stiff, firms are forced to absorb the cost. So high WPI does not mean CPI will rise by the same amount, but it is an early warning.",
+    "## The role of fuel and currency",
+    "Other news today is connected. Brent is near $84.78 a barrel and the rupee rose to 92.19 per dollar. India imports most of its crude oil, so lower oil prices and a stronger rupee both reduce import costs. Over time, the effect could show up in the fuel part of WPI. That is an inference, not a certain outcome.",
+    "## What should a central bank do?",
+    "Central banks raise interest rates to cool demand and slow inflation. But if WPI pressure comes from supply problems, such as less oil supply, higher rates cannot fix all of it. This week the ECB, the Bank of England and the Bank of Japan decide on rates. Each will look at inflation data in its own country.",
+    "## A simple calculation",
+    "Suppose a product's WPI index was 100 a year ago and is 111.92 now. Inflation is (111.92 − 100) ÷ 100 × 100 = 11.92%. Now imagine a factory where half of total costs go to fuel and raw materials. If fuel prices jump, its total costs rise a lot. If it adds the whole extra cost to its prices, sales may fall. If it adds nothing, profit shrinks. Business decisions are always a balance between the two. Understanding this balance is the heart of cost management.",
+    "## A practical lesson for BBA students",
+    "First, when a news item says 'inflation', ask: is it WPI or CPI? Second, watch the WPI trend in cost planning, since it hints at raw-material prices. Third, when setting prices, think about how elastic your product's demand is, because that decides whether costs can be passed on. And in an interview, remember that the two indexes are not rivals but two views of the same picture."
+   ],
+   "takeaways": [
+    "WPI measures wholesale prices (no services); CPI measures retail prices paid by buyers (with services).",
+    "India's WPI inflation in November was 11.92%, with the fuel and power group at 31.22%.",
+    "How much wholesale cost reaches retail depends on demand elasticity and competition."
+   ]
+  },
+  "quiz": [
+   {
+    "q": "What was India's WPI inflation in November 2026?",
+    "options": [
+     "12.29%",
+     "11.92%",
+     "9.35%",
+     "31.22%"
+    ],
+    "answer": 1,
+    "explain": "WPI inflation was 11.92% in November; 12.29% was October's rate."
+   },
+   {
+    "q": "To what did Oracle's RPO (backlog) fall from $664 billion in the previous quarter?",
+    "options": [
+     "$691.83 billion",
+     "$42 billion",
+     "$14.3 billion",
+     "$638 billion"
+    ],
+    "answer": 3,
+    "explain": "RPO fell to $638 billion; $691.83 billion was the analyst consensus."
+   },
+   {
+    "q": "Which of these is usually NOT included in WPI?",
+    "options": [
+     "Services prices",
+     "Fuel and power",
+     "Manufactured products",
+     "Primary articles"
+    ],
+    "answer": 0,
+    "explain": "WPI tracks wholesale prices of goods; services are covered in CPI."
+   },
+   {
+    "q": "At what level did Brent settle on Monday, according to reports?",
+    "options": [
+     "$91.49",
+     "$85.39",
+     "$84.78",
+     "$77.52"
+    ],
+    "answer": 2,
+    "explain": "Brent was almost unchanged and settled at $84.78; $77.52 was WTI."
+   },
+   {
+    "q": "According to today's news, the IEA changed its 2027 oil surplus forecast from what to what (million barrels per day)?",
+    "options": [
+     "2.5 to 3.8",
+     "3.8 to 2.5",
+     "3.8 to 5",
+     "5 to 2.5"
+    ],
+    "answer": 1,
+    "explain": "The forecast was cut from 3.8 to 2.5 million barrels per day."
+   }
+  ],
+  "caseStudy": {
+   "week": "2026-W51",
+   "weekLabel": "14 – 20 December 2026",
+   "company": "Toyota",
+   "title": "Toyota: the Toyota Production System of cutting waste to raise quality",
+   "concept": "Lean operations and just-in-time (JIT)",
+   "intro": "Toyota is a Japanese carmaker whose Toyota Production System (TPS) is treated as a model in factories around the world. Resources were scarce in post-war Japan, so the company's engineers built a system that finds waste step by step and removes it.",
+   "sections": [
+    {
+     "h": "What it did",
+     "p": "TPS rests on two pillars: just-in-time and jidoka. Just-in-time means making or bringing in only what is needed, when it is needed, so little stock sits in warehouses. Jidoka means stopping production the moment a problem is spotted and fixing it, so defective products do not move on. Workers regularly suggest kaizen, small continuous improvements. Kanban cards act as signals between supply and production."
+    },
+    {
+     "h": "The result",
+     "p": "The system helped Toyota cut inventory costs while holding quality, and become one of the world's largest carmakers. The idea of lean manufacturing has spread to many industries, even hospitals and software teams."
+    },
+    {
+     "h": "Why it worked",
+     "p": "TPS is not just a method with machines; it is also a culture. Bringing problems into the open is encouraged instead of hiding them, and long-term relationships with suppliers are kept. With low stock, problems show up fast because there is no buffer to hide them."
+    },
+    {
+     "h": "Risks and criticism",
+     "p": "The weakness of JIT is that if the supply chain breaks anywhere, a factory can stop. This risk has shown up during natural disasters and parts shortages, so many makers now think about extra stock of critical parts. There is also criticism that it raises pressure on workers, and the model is hard to copy exactly in other countries or industries."
+    }
+   ],
+   "lesson": "The real strategy is balancing efficiency with resilience: cut waste, but keep a buffer where a break would stop the whole business.",
+   "question": "In a business you like, where would just-in-time work and where would it be wise to keep a buffer? Why?"
+  }
+ }
+}

@@ -1,6 +1,13 @@
 {
- "latest": "2026-12-14",
+ "latest": "2026-12-15",
  "days": [
+  {
+   "date": "2026-12-15",
+   "label": "১৫ ডিসেম্বর ২০২৬, মঙ্গলবার",
+   "labelEn": "Tuesday, 15 December 2026",
+   "headline": "Oracle-এর cloud revenue 80% বেড়ে $14.3 বিলিয়ন; তবে backlog $664 বিলিয়ন থেকে কমে $638 বিলিয়ন",
+   "headlineEn": "Oracle's cloud revenue jumps 80% to $14.3 billion, but backlog falls to $638 billion from $664 billion"
+  },
   {
    "date": "2026-12-14",
    "label": "১৪ ডিসেম্বর ২০২৬, সোমবার",
