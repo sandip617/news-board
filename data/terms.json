@@ -1,6 +1,23 @@
 {
  "terms": [
   {
+   "date": "2026-12-16",
+   "term": "Patent Cliff",
+   "bangla": "পেটেন্ট ক্লিফ (Patent Cliff)",
+   "definition": "পেটেন্ট ক্লিফ হলো এমন একটি পরিস্থিতি যখন কোনো ওষুধ বা প্রযুক্তি সংস্থার প্রধান পণ্যের পেটেন্ট সুরক্ষার মেয়াদ শেষ হয়ে যায়, যার ফলে সস্তা জেনেরিক বা বিকল্প পণ্যের প্রতিযোগিতা শুরু হয় এবং কোম্পানির আয় ও মুনাফায় হঠাৎ তীব্র পতন ঘটে।",
+   "example": "ফাইজার জানিয়েছে যে ২০২৭ সালে কিছু গুরুত্বপূর্ণ ওষুধের পেটেন্ট সুরক্ষার মেয়াদ (loss of exclusivity) শেষ হওয়ার কারণে তাদের বাৎসরিক রাজস্বে প্রায় ৫ বিলিয়ন ডলার ঘাটতি হতে পারে।",
+   "formula": "",
+   "tip": "ইন্টারভিউতে বলো: পেটেন্ট ক্লিফের ধাক্কা সামলাতে ফার্মা কোম্পানিগুলোকে শক্তিশালী R&D পাইপলাইন রাখতে হয় অথবা ছোট বায়োটেক স্টার্টআপ অধিগ্রহণ করে নতুন পণ্য আনতে হয়।",
+   "en": {
+    "term": "Patent Cliff",
+    "bangla": "Sharp drop in sales following patent expiry",
+    "definition": "A patent cliff refers to the sharp decline in a company's revenues and profitability that occurs when patent protections on one or more blockbuster products expire, allowing low-cost generic alternatives to enter the market and capture market share.",
+    "example": "Pfizer disclosed that loss of exclusivity on several mature drugs in 2027 will create an estimated $5 billion year-over-year revenue headwind.",
+    "formula": "",
+    "tip": "In interviews, note: Pharmaceutical companies hedge against patent cliffs by maintaining strong clinical R&D pipelines or acquiring late-stage biotech startups."
+   }
+  },
+  {
    "date": "2026-12-15",
    "term": "Wholesale Price Index (WPI)",
    "bangla": "পাইকারি মূল্য সূচক (WPI)",
