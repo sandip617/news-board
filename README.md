@@ -1,5 +1,13 @@
 # News Board
 
+<p>
+  <a href="https://news.itzsandippal.com/"><img src="https://img.shields.io/badge/Live-news.itzsandippal.com-2FA084?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live site" /></a>
+  <img src="https://img.shields.io/badge/Updated-every_morning-1F6F5F?style=for-the-badge" alt="Updated every morning" />
+  <img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="MIT License" />
+</p>
+
+<a href="https://news.itzsandippal.com/"><img src="docs/screenshot.png" alt="News Board home page" width="100%" /></a>
+
 A daily business newspaper for BBA students, in **Bangla and English**. Every morning it gets a new edition with the day's most important global business news, an AI-written blog, a business term, a GD topic, a 5-question quiz, a weekly case study and a market snapshot.
 
 **Live:** https://news.itzsandippal.com/ (a new edition every morning)
