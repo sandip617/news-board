@@ -1,0 +1,560 @@
+{
+ "date": "2026-12-17",
+ "dateLabel": "১৭ ডিসেম্বর ২০২৬, বৃহস্পতিবার",
+ "edition": 1,
+ "updatedAt": "2026-12-17T07:10:00+05:30",
+ "generatedBy": "claude",
+ "caseStudy": {
+  "week": "2026-W51",
+  "weekLabel": "১৪ – ২০ ডিসেম্বর ২০২৬",
+  "company": "Toyota",
+  "title": "Toyota: অপচয় কমিয়ে গুণমান বাড়ানোর Toyota Production System",
+  "concept": "Lean operations ও just-in-time (JIT)",
+  "intro": "Toyota জাপানের একটি গাড়ি-নির্মাতা, যার উৎপাদন-পদ্ধতি Toyota Production System (TPS) বিশ্বের বহু কারখানায় আদর্শ হিসেবে ধরা হয়। যুদ্ধ-পরবর্তী জাপানে সম্পদ কম ছিল, তাই কোম্পানির প্রকৌশলীরা এমন ব্যবস্থা গড়েছিলেন যেখানে অপচয় ধরে ধরে বাদ দেওয়া যায়।",
+  "sections": [
+   {
+    "h": "কী করেছিল",
+    "p": "TPS-এর দুটি স্তম্ভ হলো just-in-time ও jidoka। Just-in-time মানে যতটুকু দরকার, ততটুকুই, দরকারের সময়ে তৈরি করা বা আনা, যাতে গুদামে মজুত কম থাকে। Jidoka মানে কোনো সমস্যা ধরা পড়লে উৎপাদন থামিয়ে সঙ্গে সঙ্গে সমাধান করা, যাতে ত্রুটিপূর্ণ পণ্য এগিয়ে না যায়। কর্মীরা নিয়মিত kaizen বা ধারাবাহিক ছোট উন্নতির প্রস্তাব দেন। Kanban কার্ড সরবরাহ ও উৎপাদনের মধ্যে সংকেতের কাজ করে।"
+   },
+   {
+    "h": "ফলাফল",
+    "p": "এই পদ্ধতি Toyota-কে মজুতের খরচ কমিয়ে ও গুণমান ধরে রেখে বিশ্বের বৃহত্তম গাড়ি-নির্মাতাদের একটিতে পরিণত হতে সাহায্য করেছে। 'Lean manufacturing' ধারণাটি বহু শিল্পে, এমনকি হাসপাতাল ও সফটওয়্যার-দলেও ছড়িয়েছে।"
+   },
+   {
+    "h": "কেন কাজ করল",
+    "p": "TPS শুধু যন্ত্রের পদ্ধতি নয়, একটি সংস্কৃতিও। সমস্যা লুকানোর বদলে সামনে আনাকে উৎসাহ দেওয়া হয়, আর সরবরাহকারীদের সঙ্গে দীর্ঘমেয়াদি সম্পর্ক রাখা হয়। কম মজুত রাখলে সমস্যা দ্রুত ধরা পড়ে, কারণ বাফার দিয়ে ঢেকে রাখার সুযোগ থাকে না।"
+   },
+   {
+    "h": "ঝুঁকি আর সমালোচনা",
+    "p": "JIT-এর দুর্বলতা হলো সরবরাহ-শৃঙ্খলে কোথাও বাধা এলে কারখানা থেমে যেতে পারে। প্রাকৃতিক দুর্যোগ বা যন্ত্রাংশের ঘাটতির সময় এ ঝুঁকি দেখা গেছে, তাই অনেক নির্মাতা গুরুত্বপূর্ণ যন্ত্রাংশে বাড়তি মজুত রাখার কথা ভাবছে। কর্মীদের ওপর চাপ বাড়ানোর সমালোচনাও আছে, আর মডেলটি অন্য দেশ বা শিল্পে হুবহু নকল করা কঠিন।"
+   }
+  ],
+  "lesson": "Efficiency আর resilience-এর মধ্যে ভারসাম্য রাখাই আসল কৌশল: অপচয় কমাও, কিন্তু যেখানে বাধা এলে পুরো ব্যবসা থেমে যায়, সেখানে বাফার রাখো।",
+  "question": "তোমার পছন্দের একটি ব্যবসায় কোথায় just-in-time কাজ করবে আর কোথায় বাফার রাখা বুদ্ধিমানের কাজ হবে? কেন?"
+ },
+ "news": [
+  {
+   "id": "n1",
+   "category": "চিপ শিল্প",
+   "title": "Apple–Micron-এর $8.5 বিলিয়নের মার্কিন মেমরি চিপ চুক্তি, চিপ শেয়ারের লাফে ওয়াল স্ট্রিটে উত্থান",
+   "summary": "Apple ও Micron জানিয়েছে, তারা প্রায় $8.5 বিলিয়নের সরাসরি আর্থিক প্রতিশ্রুতিতে অংশীদারি বাড়াচ্ছে। Micron-এর ভার্জিনিয়ার Manassas প্ল্যান্টে তৈরি মার্কিন মেমরি চিপ Apple-এর নিজস্ব 5G মডেমে ব্যবহার হবে। Micron প্ল্যান্ট সম্প্রসারণে $1 বিলিয়নের বেশি খরচ করবে এবং ভার্জিনিয়ায় তাদের মোট বিনিয়োগ $3.5 বিলিয়ন ছাড়াবে; উৎপাদন শুরু হবে 2028 সালে। চুক্তির সময়সীমা বা চিপের দাম প্রকাশ করা হয়নি। চিপ শেয়ারের জোরে S&P 500 প্রায় 1.17% বেড়ে 6,974.08-এ এবং Nasdaq প্রায় 1.5% বেড়ে 23,448.50-এ বন্ধ হয়েছে।",
+   "why": "বড় কোম্পানি সরবরাহকারীর সঙ্গে দীর্ঘমেয়াদি চুক্তি করলে সাপ্লাই চেইন ঝুঁকি কমে (supply chain management, vertical integration)। এটি বোঝায় কেন কোম্পানিগুলো মূল উপাদানের জোগান নিশ্চিত করতে চায়।",
+   "source": {
+    "name": "Reuters (Investing.com)",
+    "url": "https://www.investing.com/news/stock-market-news/micron-apple-sign-85-billion-deal-for-usmade-memory-chips-5090289"
+   }
+  },
+  {
+   "id": "n2",
+   "category": "কেন্দ্রীয় ব্যাংক",
+   "title": "Fed-এর Williams বললেন আগামী বছর আরও সুদ বাড়ানো দরকার হতে পারে; Bowman তুলনায় সতর্ক",
+   "summary": "নিউ ইয়র্ক ফেডের প্রেসিডেন্ট John Williams বলেছেন, আগামী বছর \"কিছু আরও কড়াকড়ি (tightening)\" উপযুক্ত হবে এবং তিনি এখন 2% মূল্যস্ফীতির লক্ষ্য ছোঁয়ার আশা করছেন 2029 সালে। ভাইস চেয়ার Michelle Bowman তুলনায় সতর্ক সুরে বলেছেন, দাম আগের স্তরে ফিরলে মূল্যস্ফীতি দ্রুত লক্ষ্যে ফিরতে পারে। ফেডের সুদের হার এখন 4% থেকে 4.25%। Axios-এর মতে ফেডের পূর্বাভাসে একজন 2027-এ দুবার সুদ কমানোর কথা বলেছেন, বাকিরা দুই বা তিনবার সুদ বাড়ানোর পক্ষে।",
+   "why": "সুদের হার বাড়লে ঋণ ব্যয়বহুল হয়, বিনিয়োগ ও শেয়ারবাজারে চাপ পড়ে। এটি monetary policy (মুদ্রানীতি) ও মূল্যস্ফীতি নিয়ন্ত্রণের মূল উদাহরণ।",
+   "source": {
+    "name": "Axios",
+    "url": "https://www.axios.com/2026/12/16/fed-labor-market-bowman-williams"
+   }
+  },
+  {
+   "id": "n3",
+   "category": "রিয়েল এস্টেট",
+   "title": "Lennar-এর চতুর্থ কোয়ার্টারে মুনাফা তলানিতে, অর্ডার কমল 20%",
+   "summary": "মার্কিন হোমবিল্ডার Lennar-এর কোয়ার্টারে নিট মুনাফা দাঁড়িয়েছে $14 মিলিয়ন (শেয়ারপ্রতি $0.06), এক বছর আগে ছিল $490 মিলিয়ন। নতুন অর্ডার 20% কমে 15,954টি বাড়ি এবং ডেলিভারি 16% কমে 19,448টি হয়েছে। রাজস্ব $7.65 বিলিয়ন আর হোম সেলসে gross margin নেমেছে 12.2%-এ (ইনভেন্টরি রাইট-ডাউন বাদ দিলে 14.4%)। কোম্পানি 2027-এ প্রায় 70,000 বাড়ি ডেলিভারির আশা করছে, 2026-এ ছিল 77,670। CEO Stuart Miller বাজার \"উল্লেখযোগ্যভাবে খারাপ হয়েছে\" বলেছেন এবং বাড়তি মর্টগেজ রেট, মূল্যস্ফীতি ও ক্রেতার কম আস্থাকে দায়ী করেছেন।",
+   "why": "সুদের হার বাড়ার প্রভাব সরাসরি রিয়েল এস্টেটে পড়ে: চাহিদা কমলে gross margin ও মুনাফা দ্রুত কমে (demand elasticity, operating leverage)।",
+   "source": {
+    "name": "Lennar (SEC filing)",
+    "url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/ex991-20261130x8kq4.htm"
+   }
+  },
+  {
+   "id": "n4",
+   "category": "জ্বালানি",
+   "title": "তেলের দাম চার মাসের নিচু স্তর থেকে ফিরল: Brent $86.18",
+   "summary": "ট্যাংকারে হামলা এবং মার্কিন অপরিশোধিত তেলের মজুত 2.1 মিলিয়ন ব্যারেল কমায় Brent প্রায় 3.62% বেড়ে $86.18 এবং মার্কিন WTI প্রায় 2.97% বেড়ে $78.34-এ বন্ধ হয়েছে। দাম আগে চার মাসের সর্বনিম্নে নেমেছিল। তবে চাহিদা কমা ও অতিরিক্ত জোগানের (oversupply) আশঙ্কা এখনও লাভের গতি আটকে রাখছে। একই দিনে ডলার সূচক 21 মাসের সর্বোচ্চে পৌঁছায়।",
+   "why": "তেলের দাম সরবরাহ ও চাহিদার টানাপোড়েনে ওঠানামা করে (demand-supply, price elasticity)। ভারতের মতো আমদানিকারক দেশের আমদানি ব্যয় ও মূল্যস্ফীতিতে এর বড় প্রভাব পড়ে।",
+   "source": {
+    "name": "InvestingLive",
+    "url": "https://investinglive.com/commodities/oil-settles-circa-3-higher-as-tanker-attacks-and-a-us-stock-draw-trump-surplus-fears/"
+   }
+  },
+  {
+   "id": "n5",
+   "category": "ভারতের বাজার",
+   "title": "Sensex 923 পয়েন্ট পড়ে 83,537-এ, Nifty 25,667-এর কাছে; PSU ব্যাংক প্রায় 4% নিচে",
+   "summary": "বুধবার BSE Sensex 922.59 পয়েন্ট (1.09%) কমে 83,537.32-এ এবং Nifty 50 233.90 পয়েন্ট (0.9%) কমে 25,666.70-এ বন্ধ হয়েছে। Nifty PSU Bank প্রায় 4% পড়ে সবচেয়ে খারাপ সূচক হয়েছে। IT, ব্যাংক ও অটো শেয়ারেও বিক্রির চাপ ছিল। শুধু FMCG ও ধাতু (Metal) খাতের সূচক বেড়েছে।",
+   "why": "বিক্রির চাপ বাড়লে বাজার কোন খাতে দুর্বল আর কোন খাতে টিকে আছে তা sector rotation ও market breadth থেকে বোঝা যায়। FMCG-কে সাধারণত defensive খাত বলা হয়।",
+   "source": {
+    "name": "Business Standard",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html"
+   }
+  },
+  {
+   "id": "n6",
+   "category": "ভারতের অর্থনীতি",
+   "title": "নভেম্বরে ভারতের বাণিজ্য ঘাটতি রেকর্ড $49.6 বিলিয়ন",
+   "summary": "বাণিজ্য মন্ত্রণালয়ের তথ্য অনুযায়ী নভেম্বরে ভারতের পণ্য বাণিজ্য ঘাটতি রেকর্ড $49.63 বিলিয়নে পৌঁছেছে। আমদানি দাঁড়িয়েছে $91.71 বিলিয়ন আর রপ্তানি $42.08 বিলিয়ন (এক বছর আগে $37.85 বিলিয়ন)। সোনার আমদানি $9.68 বিলিয়ন, যা এক বছর আগের $4.02 বিলিয়নের চেয়ে অনেক বেশি। অর্থনীতিবিদদের গড় পূর্বাভাস ছিল প্রায় $32.5 বিলিয়ন।",
+   "why": "বাণিজ্য ঘাটতি বাড়লে ডলারের চাহিদা বাড়ে ও টাকার ওপর চাপ পড়ে। এটি balance of payments ও current account deficit বোঝার মূল বিষয়।",
+   "source": {
+    "name": "Informist Media",
+    "url": "https://www.informistmedia.com/EquityWire/66709/Data-Alert-India-Nov-goods-trade-deficit-widens-to-record-high-of-49-6-billion"
+   }
+  },
+  {
+   "id": "n7",
+   "category": "মুদ্রা",
+   "title": "ভারত–মার্কিন অন্তর্বর্তী বাণিজ্য চুক্তির পর টাকা 92-এ, মার্চ 10-এর পর সর্বোচ্চ ক্লোজিং",
+   "summary": "ভারত ও যুক্তরাষ্ট্রের অন্তর্বর্তী বাণিজ্য চুক্তি সইয়ের পর মঙ্গলবার টাকা প্রতি ডলারে 92-এ বন্ধ হয়েছে, আগের ক্লোজিং ছিল 92.19। এটি 10 মার্চের পর টাকার সবচেয়ে ভালো ক্লোজিং। ডিলারদের মতে RBI ডলার কিনে অতিরিক্ত অস্থিরতা সামলেছে। বুধবার ডলার শক্তিশালী হওয়ায় টাকা প্রতি ডলারে প্রায় 92.09-এ নেমেছে।",
+   "why": "মুদ্রার দাম নির্ধারণে বাণিজ্য চুক্তি, মূলধন প্রবাহ ও কেন্দ্রীয় ব্যাংকের হস্তক্ষেপ সবই ভূমিকা রাখে (exchange rate, foreign exchange intervention)।",
+   "source": {
+    "name": "Business Standard",
+    "url": "https://www.business-standard.com/finance/news/rupee-settles-at-92-highest-since-march-10-on-india-us-interim-deal-126121501142_1.html"
+   }
+  }
+ ],
+ "market": {
+  "asOf": "১৬ ডিসেম্বর ২০২৬, বুধবারের ক্লোজিং",
+  "items": [
+   {
+    "name": "S&P 500",
+    "region": "US",
+    "value": "6,974.08",
+    "change": "+1.17%",
+    "dir": "up"
+   },
+   {
+    "name": "Dow Jones",
+    "region": "US",
+    "value": "47,916.42",
+    "change": "+0.43%",
+    "dir": "up"
+   },
+   {
+    "name": "Nasdaq",
+    "region": "US",
+    "value": "23,448.50",
+    "change": "+1.48%",
+    "dir": "up"
+   },
+   {
+    "name": "Sensex",
+    "region": "ভারত",
+    "value": "83,537.32",
+    "change": "-1.09%",
+    "dir": "down"
+   },
+   {
+    "name": "Nifty 50",
+    "region": "ভারত",
+    "value": "25,666.70",
+    "change": "-0.90%",
+    "dir": "down"
+   },
+   {
+    "name": "Brent Crude",
+    "region": "$ প্রতি ব্যারেল",
+    "value": "86.18",
+    "change": "+3.62%",
+    "dir": "up"
+   },
+   {
+    "name": "Gold",
+    "region": "$ প্রতি আউন্স",
+    "value": "3,658.00",
+    "change": "-1.20%",
+    "dir": "down"
+   },
+   {
+    "name": "USD/INR",
+    "region": "₹ প্রতি $",
+    "value": "92.09",
+    "change": "+0.10%",
+    "dir": "up"
+   }
+  ]
+ },
+ "term": {
+  "term": "Trade Deficit",
+  "bangla": "বাণিজ্য ঘাটতি (Trade Deficit)",
+  "definition": "কোনো দেশ নির্দিষ্ট সময়ে যত টাকার পণ্য রপ্তানি করে তার চেয়ে বেশি আমদানি করলে যে পার্থক্য তৈরি হয়, তাকে বাণিজ্য ঘাটতি বলে। রপ্তানি বেশি হলে তাকে বাণিজ্য উদ্বৃত্ত (surplus) বলা হয়।",
+  "example": "নভেম্বরে ভারতের আমদানি $91.71 বিলিয়ন আর রপ্তানি $42.08 বিলিয়ন, তাই ঘাটতি রেকর্ড $49.63 বিলিয়ন।",
+  "formula": "Trade Balance = রপ্তানি (Exports) − আমদানি (Imports)",
+  "tip": "ইন্টারভিউতে বলো: বাণিজ্য ঘাটতি মানেই খারাপ নয়; ঘাটতি আসছে মূলধনী পণ্য বা ভবিষ্যৎ রপ্তানির কাঁচামাল থেকে নাকি সোনা ও ভোগ্যপণ্য থেকে, সেটাই আসল প্রশ্ন।"
+ },
+ "gd": {
+  "topic": "ভারতের রেকর্ড বাণিজ্য ঘাটতি কি টাকার জন্য বড় ঝুঁকি?",
+  "context": "নভেম্বরে ভারতের বাণিজ্য ঘাটতি রেকর্ড $49.63 বিলিয়নে পৌঁছেছে, অথচ অন্তর্বর্তী বাণিজ্য চুক্তির পর টাকা 92-এ শক্ত হয়েছিল। এখন প্রশ্ন, এই ঘাটতি কি টাকাকে আবার দুর্বল করবে?",
+  "for": [
+   "সোনা ও তেলের আমদানি বেশি হলে ডলারের চাহিদা বাড়ে, ফলে টাকা দুর্বল হয়।",
+   "ঘাটতি দীর্ঘ সময় চললে current account deficit বাড়ে এবং বিদেশি পুঁজির ওপর নির্ভরতা বাড়ে।",
+   "RBI-কে ডলার কিনে বাজার সামলাতে হলে তার রিজার্ভের ওপর চাপ পড়ে।"
+  ],
+  "against": [
+   "আমদানির একটি বড় অংশ ভবিষ্যৎ রপ্তানির কাঁচামাল, তাই পরে রপ্তানি বাড়তে পারে।",
+   "বাণিজ্য চুক্তি ও বিদেশি বিনিয়োগ ডলারের জোগান বাড়িয়ে টাকাকে সহায়তা দিতে পারে।",
+   "এক মাসের তথ্য ধারাবাহিক প্রবণতা নয়; উৎসবের মরসুমে সোনার আমদানি সাময়িকভাবে বাড়ে।"
+  ]
+ },
+ "blog": {
+  "title": "বাণিজ্য ঘাটতি কী এবং কেন তা টাকার দাম নিয়ে চিন্তা বাড়ায়",
+  "topic": "Trade Deficit, exchange rate ও RBI",
+  "readMin": 4,
+  "body": [
+   "আজ একটা প্রশ্ন দিয়ে শুরু করা যাক: ধরো তুমি মাসে 10,000 টাকা আয় করো, কিন্তু খরচ করো 15,000 টাকা। বাকি 5,000 টাকা তোমাকে ধার করতে হবে বা জমানো টাকা থেকে মেটাতে হবে। একটি দেশের বাণিজ্য ঘাটতি (Trade Deficit) ঠিক এভাবেই কাজ করে।",
+   "## বাণিজ্য ঘাটতি কী?",
+   "কোনো দেশ যখন একটি নির্দিষ্ট সময়ে যত পণ্য বিদেশে বিক্রি (রপ্তানি বা export) করে, তার চেয়ে বেশি পণ্য বিদেশ থেকে কেনে (আমদানি বা import), তখন সেই পার্থক্যকে বলে বাণিজ্য ঘাটতি। সূত্র সোজা: রপ্তানি বিয়োগ আমদানি। উত্তর ঋণাত্মক হলে ঘাটতি, ধনাত্মক হলে উদ্বৃত্ত (surplus)। মনে রাখো, এখানে সাধারণত শুধু পণ্যের হিসাব ধরা হয়, সেবা (যেমন IT সার্ভিস) ধরা হয় না। সেবা যোগ করলে পুরো ছবিকে বলে current account।",
+   "## আজকের খবরে কী ঘটল?",
+   "বাণিজ্য মন্ত্রণালয়ের তথ্য অনুযায়ী নভেম্বর মাসে ভারত বিদেশ থেকে কিনেছে $91.71 বিলিয়নের পণ্য, আর বিক্রি করেছে $42.08 বিলিয়নের। ফলে ঘাটতি দাঁড়িয়েছে রেকর্ড $49.63 বিলিয়ন। অর্থনীতিবিদরা আশা করেছিলেন প্রায় $32.5 বিলিয়ন, অর্থাৎ বাস্তব সংখ্যাটি অনেক বেশি। এর পেছনের একটি বড় কারণ সোনা: নভেম্বরে সোনার আমদানি হয়েছে $9.68 বিলিয়ন, এক বছর আগে যা ছিল $4.02 বিলিয়ন।",
+   "## ঘাটতির সঙ্গে টাকার সম্পর্ক কোথায়?",
+   "বিদেশ থেকে কিছু কিনতে হলে সাধারণত ডলারে দাম মেটাতে হয়। ভারত যত বেশি আমদানি করে, তত বেশি ডলারের চাহিদা তৈরি হয়। ডলারের চাহিদা বাড়লে সব কিছু অপরিবর্তিত থাকলে ডলারের দাম বাড়ে, অর্থাৎ টাকার মূল্য কমে। এখন টাকা ডলারপ্রতি প্রায় 92। গত মঙ্গলবার ভারত–মার্কিন অন্তর্বর্তী বাণিজ্য চুক্তির পর টাকা 92-এ বন্ধ হয়, যা 10 মার্চের পর সবচেয়ে ভালো ক্লোজিং। ডিলারদের মতে তখন RBI ডলার কিনে বাজারের অস্থিরতা সামলেছে। বুধবার ডলার শক্তিশালী হওয়ায় টাকা প্রায় 92.09-এ নেমেছে।",
+   "কেন্দ্রীয় ব্যাংক ডলার কিনলে তার বৈদেশিক মুদ্রার রিজার্ভ (foreign exchange reserves) বাড়ে আর টাকা খুব দ্রুত শক্ত হতে পারে না। উল্টো দিকে ডলার বিক্রি করলে রিজার্ভ কমে। অর্থাৎ ঘাটতি যত বাড়ে, বাজার সামলানো RBI-র জন্য তত কঠিন হতে পারে।",
+   "## ঘাটতি কি সব সময় খারাপ?",
+   "না। এখানে ঘাটতির ধরনটাই আসল। যদি আমদানির টাকায় যন্ত্রপাতি, কাঁচামাল বা প্রযুক্তি কেনা হয়, যা দিয়ে ভবিষ্যতে বেশি রপ্তানি করা যাবে, তাহলে ঘাটতি বিনিয়োগের মতো কাজ করে। কিন্তু আমদানির বড় অংশ যদি সোনা বা ভোগ্যপণ্য হয়, তাহলে তা থেকে নতুন উৎপাদন তৈরি হয় না। আবার ঘাটতি কীভাবে মেটানো হচ্ছে, সেটাও দেখার বিষয়: দীর্ঘমেয়াদি বিদেশি বিনিয়োগ (FDI) থেকে এলে ঝুঁকি কম, স্বল্পমেয়াদি 'হট মানি' থেকে এলে ঝুঁকি বেশি, কারণ তা হঠাৎ বেরিয়ে যেতে পারে।",
+   "## তেল ও ডলারের ভূমিকা",
+   "আজকের আরেকটি খবর মনে করিয়ে দেয়, ভারতের আমদানি বিলে তেলের ভূমিকা কত বড়। বুধবার Brent ক্রুড প্রায় 3.62% বেড়ে $86.18 হয়েছে, কারণ ট্যাংকারে হামলা ও মার্কিন মজুত কমেছে। একই দিনে ডলার সূচক 21 মাসের সর্বোচ্চে পৌঁছেছে। তেল ব্যয়বহুল হলে ভারতের আমদানি বিল বাড়ে, আবার ডলার শক্তিশালী হলে সেই ডলার জোগাড় করতে বেশি টাকা লাগে। দুটি মিলে টাকার ওপর চাপ বাড়াতে পারে।",
+   "## একটি ছোট হিসাব দিয়ে বোঝা যাক",
+   "ধরো, একজন ভারতীয় আমদানিকারক বিদেশ থেকে $1 লক্ষের যন্ত্রাংশ কিনবে। টাকা প্রতি ডলারে 92 হলে তাকে দিতে হয় 92 লক্ষ টাকা। টাকা দুর্বল হয়ে 95 হলে একই যন্ত্রাংশের দাম হয় 95 লক্ষ টাকা, অর্থাৎ কিছু না বদলেও খরচ 3 লক্ষ টাকা বাড়ল। উল্টো দিকে একজন রপ্তানিকারক $1 লক্ষ আয় করলে টাকা দুর্বল হলে তার হাতে বেশি টাকা আসে। তাই মুদ্রার ওঠানামা কোম্পানির মার্জিন ও দামনির্ধারণ, দুটোর ওপরই প্রভাব ফেলে। এজন্যই ভালো ম্যানেজাররা ফরোয়ার্ড কন্ট্রাক্টের মতো উপায়ে আগে থেকেই বিনিময় হার স্থির করে রাখেন, যাতে হঠাৎ দামের ধাক্কা না লাগে। এই কারণেই ঘাটতির খবর শুধু অর্থনীতিবিদদের নয়, প্রতিটি ব্যবসায়িক সিদ্ধান্তগ্রহণকারীর জন্যও জরুরি। আজকের সংখ্যাগুলো মনে রাখলে ভবিষ্যতে একই ধরনের খবর পড়লে তুমি দ্রুত বুঝতে পারবে কোন দিকে চাপ বাড়ছে।",
+   "## BBA শিক্ষার্থীদের জন্য ব্যবহারিক শিক্ষা",
+   "প্রথমত, কোনো একটি মাসের সংখ্যা দেখে সিদ্ধান্তে এসো না; প্রবণতা (trend) দেখো, কারণ উৎসবের মরসুমে সোনার চাহিদা সাময়িকভাবে বাড়ে। দ্বিতীয়ত, ঘাটতির কারণ খোঁজো: মূলধনী পণ্য নাকি ভোগ্যপণ্য? তৃতীয়ত, তুমি যদি আমদানিকারক বা রপ্তানিকারক ব্যবসার ম্যানেজার হও, তাহলে বিনিময় হারের ঝুঁকি সামলাতে hedging শেখা জরুরি। মনে রাখো, টাকার দাম ওঠানামা করলে আমদানিকারকের খরচ বাড়ে আর রপ্তানিকারকের আয় বদলে যায়। পরীক্ষায় বা ইন্টারভিউতে এই খবরটি ব্যবহার করে বলতে পারবে: রেকর্ড ঘাটতি, টাকার দৃঢ়তা আর RBI-র হস্তক্ষেপ একসঙ্গে দেখলে বোঝা যায় মুদ্রাবাজার কীভাবে কাজ করে।"
+  ],
+  "takeaways": [
+   "বাণিজ্য ঘাটতি = রপ্তানি − আমদানি; ঋণাত্মক হলে ঘাটতি।",
+   "বেশি আমদানি মানে বেশি ডলারের চাহিদা, যা টাকার ওপর চাপ ফেলতে পারে।",
+   "ঘাটতির কারণ ও অর্থায়নের উৎস (FDI নাকি hot money) দেখে ঝুঁকি বিচার করতে হয়।"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "নভেম্বরে ভারতের বাণিজ্য ঘাটতি কত ছিল?",
+   "options": [
+    "$32.5 বিলিয়ন",
+    "$49.63 বিলিয়ন",
+    "$42.08 বিলিয়ন",
+    "$91.71 বিলিয়ন"
+   ],
+   "answer": 1,
+   "explain": "আমদানি $91.71 বিলিয়ন থেকে রপ্তানি $42.08 বিলিয়ন বাদ দিলে ঘাটতি $49.63 বিলিয়ন।"
+  },
+  {
+   "q": "বাণিজ্য ঘাটতির সূত্র কোনটি?",
+   "options": [
+    "আমদানি + রপ্তানি",
+    "আমদানি ÷ রপ্তানি",
+    "রপ্তানি × আমদানি",
+    "রপ্তানি − আমদানি"
+   ],
+   "answer": 3,
+   "explain": "Trade Balance = Exports − Imports; ঋণাত্মক হলে ঘাটতি।"
+  },
+  {
+   "q": "Apple-Micron চুক্তির চিপ কোন কাজে ব্যবহার হবে?",
+   "options": [
+    "Apple-এর নিজস্ব 5G মডেমে",
+    "iPhone ক্যামেরায়",
+    "Mac-এর ডিসপ্লেতে",
+    "Apple Watch ব্যাটারিতে"
+   ],
+   "answer": 0,
+   "explain": "জানা গেছে Manassas প্ল্যান্টের মেমরি চিপ Apple-এর নিজস্ব 5G cellular modem-এ যাবে।"
+  },
+  {
+   "q": "Lennar-এর কোয়ার্টারে হোম সেলসে gross margin কত নেমেছে?",
+   "options": [
+    "17%",
+    "15.5%",
+    "12.2%",
+    "14.4%"
+   ],
+   "answer": 2,
+   "explain": "Gross margin নেমেছে 12.2%-এ; রাইট-ডাউন বাদ দিলে 14.4%।"
+  },
+  {
+   "q": "Fed-এর John Williams এখন কোন সালে 2% মূল্যস্ফীতির লক্ষ্য পূরণের আশা করছেন?",
+   "options": [
+    "2027",
+    "2029",
+    "2028",
+    "2030"
+   ],
+   "answer": 1,
+   "explain": "তিনি বলেছেন লক্ষ্য ছোঁয়া যাবে 2029 সালে।"
+  }
+ ],
+ "en": {
+  "dateLabel": "Thursday, 17 December 2026",
+  "news": [
+   {
+    "id": "n1",
+    "category": "Chips",
+    "title": "Apple–Micron $8.5 billion US memory-chip deal; chip stocks lift Wall Street",
+    "summary": "Apple and Micron said they are expanding their partnership with about $8.5 billion in direct financial commitments. Memory chips made at Micron's Manassas, Virginia plant will go into Apple's in-house 5G modems. Micron will spend more than $1 billion expanding the site, taking its Virginia total above $3.5 billion, with production starting in 2028. The companies did not disclose the time period or chip prices. Led by chip stocks, the S&P 500 rose about 1.17% to 6,974.08 and the Nasdaq about 1.5% to 23,448.50.",
+    "why": "Long-term supply deals cut supply-chain risk (supply chain management, vertical integration). It shows why firms lock in critical inputs.",
+    "source": {
+     "name": "Reuters (Investing.com)",
+     "url": "https://www.investing.com/news/stock-market-news/micron-apple-sign-85-billion-deal-for-usmade-memory-chips-5090289"
+    }
+   },
+   {
+    "id": "n2",
+    "category": "Central banks",
+    "title": "Fed's Williams sees more tightening next year; Bowman more cautious",
+    "summary": "New York Fed President John Williams said \"some further tightening\" will likely be appropriate next year and now sees inflation reaching the 2% goal only in 2029. Vice Chair Michelle Bowman took a more cautious line: if prices return to earlier levels, inflation could reach the goal soon after. The Fed's target range is now 4% to 4.25%. Per Axios, one official pencilled in two cuts for 2027 while the rest projected two or three hikes.",
+    "why": "Higher interest rates make borrowing costlier and weigh on investment and stocks. A core example of monetary policy and inflation control.",
+    "source": {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/16/fed-labor-market-bowman-williams"
+    }
+   },
+   {
+    "id": "n3",
+    "category": "Real estate",
+    "title": "Lennar's Q4 profit collapses, orders fall 20%",
+    "summary": "US homebuilder Lennar reported net earnings of $14 million ($0.06 a share) versus $490 million a year earlier. New orders fell 20% to 15,954 homes and deliveries fell 16% to 19,448. Revenue was $7.65 billion and the gross margin on home sales dropped to 12.2% (14.4% excluding inventory write-downs). Lennar expects about 70,000 deliveries in 2027, down from 77,670 in 2026. CEO Stuart Miller said the market \"continued to materially deteriorate\", citing higher mortgage rates, inflation and weaker buyer confidence.",
+    "why": "Rate rises hit real estate directly: when demand falls, gross margin and profit fall quickly (demand elasticity, operating leverage).",
+    "source": {
+     "name": "Lennar (SEC filing)",
+     "url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/ex991-20261130x8kq4.htm"
+    }
+   },
+   {
+    "id": "n4",
+    "category": "Energy",
+    "title": "Oil rebounds from four-month low: Brent at $86.18",
+    "summary": "Tanker attacks and a 2.1-million-barrel draw in US crude stocks lifted Brent about 3.62% to $86.18 and US WTI about 2.97% to $78.34. Prices had earlier slipped to four-month lows. Worries about weak demand and oversupply still cap the gains. The same day the dollar index reached a 21-month high.",
+    "why": "Oil prices swing on supply-demand tension (demand-supply, price elasticity). For importers like India it drives import bills and inflation.",
+    "source": {
+     "name": "InvestingLive",
+     "url": "https://investinglive.com/commodities/oil-settles-circa-3-higher-as-tanker-attacks-and-a-us-stock-draw-trump-surplus-fears/"
+    }
+   },
+   {
+    "id": "n5",
+    "category": "India markets",
+    "title": "Sensex falls 923 points to 83,537, Nifty near 25,667; PSU banks down about 4%",
+    "summary": "On Wednesday the BSE Sensex fell 922.59 points (1.09%) to 83,537.32 and the Nifty 50 fell 233.90 points (0.9%) to 25,666.70. Nifty PSU Bank dropped nearly 4%, the worst performer. IT, banking and auto stocks also saw selling. Only the FMCG and Metal indices rose.",
+    "why": "Sector moves reveal where a market is weak or resilient (sector rotation, market breadth). FMCG is usually called a defensive sector.",
+    "source": {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html"
+    }
+   },
+   {
+    "id": "n6",
+    "category": "India economy",
+    "title": "India's November trade deficit hits a record $49.6 billion",
+    "summary": "Commerce ministry data show India's goods trade deficit hit a record $49.63 billion in November. Imports were $91.71 billion and exports $42.08 billion (versus $37.85 billion a year earlier). Gold imports were $9.68 billion against $4.02 billion a year earlier. Economists had expected around $32.5 billion.",
+    "why": "A widening trade deficit raises demand for dollars and pressures the rupee. A key idea for balance of payments and the current account deficit.",
+    "source": {
+     "name": "Informist Media",
+     "url": "https://www.informistmedia.com/EquityWire/66709/Data-Alert-India-Nov-goods-trade-deficit-widens-to-record-high-of-49-6-billion"
+    }
+   },
+   {
+    "id": "n7",
+    "category": "Currency",
+    "title": "Rupee at 92 after India-US interim trade deal, best close since 10 March",
+    "summary": "After India and the US signed an interim trade agreement, the rupee settled at 92 per dollar on Tuesday, versus 92.19 before. It was the rupee's best close since 10 March. Dealers said the RBI bought dollars to curb volatility. On Wednesday a stronger dollar pushed the rupee to about 92.09.",
+    "why": "Trade deals, capital flows and central-bank intervention all shape exchange rates (exchange rate, foreign exchange intervention).",
+    "source": {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/finance/news/rupee-settles-at-92-highest-since-march-10-on-india-us-interim-deal-126121501142_1.html"
+    }
+   }
+  ],
+  "market": {
+   "asOf": "Close of Wednesday, 16 December 2026",
+   "items": [
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": "6,974.08",
+     "change": "+1.17%",
+     "dir": "up"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": "47,916.42",
+     "change": "+0.43%",
+     "dir": "up"
+    },
+    {
+     "name": "Nasdaq",
+     "region": "US",
+     "value": "23,448.50",
+     "change": "+1.48%",
+     "dir": "up"
+    },
+    {
+     "name": "Sensex",
+     "region": "India",
+     "value": "83,537.32",
+     "change": "-1.09%",
+     "dir": "down"
+    },
+    {
+     "name": "Nifty 50",
+     "region": "India",
+     "value": "25,666.70",
+     "change": "-0.90%",
+     "dir": "down"
+    },
+    {
+     "name": "Brent Crude",
+     "region": "$ per barrel",
+     "value": "86.18",
+     "change": "+3.62%",
+     "dir": "up"
+    },
+    {
+     "name": "Gold",
+     "region": "$ per ounce",
+     "value": "3,658.00",
+     "change": "-1.20%",
+     "dir": "down"
+    },
+    {
+     "name": "USD/INR",
+     "region": "₹ per $",
+     "value": "92.09",
+     "change": "+0.10%",
+     "dir": "up"
+    }
+   ]
+  },
+  "term": {
+   "term": "Trade Deficit",
+   "bangla": "When imports exceed exports",
+   "definition": "A trade deficit is the gap that appears when a country imports more goods than it exports in a given period. If exports are larger, it is called a trade surplus.",
+   "example": "In November India's imports were $91.71 billion and exports $42.08 billion, giving a record deficit of $49.63 billion.",
+   "formula": "Trade Balance = Exports − Imports",
+   "tip": "In interviews say a deficit is not automatically bad: what matters is whether it comes from capital goods and inputs for future exports, or from gold and consumer goods."
+  },
+  "gd": {
+   "topic": "Is India's record trade deficit a big risk for the rupee?",
+   "context": "India's November trade deficit hit a record $49.63 billion, even as the rupee strengthened to 92 after the interim trade deal. Will the gap weaken the rupee again?",
+   "for": [
+    "High gold and oil imports raise demand for dollars and weaken the rupee.",
+    "A long-running gap widens the current account deficit and raises reliance on foreign capital.",
+    "If the RBI must buy dollars to steady the market, it puts pressure on reserves."
+   ],
+   "against": [
+    "Part of the imports are inputs for future exports, so exports may rise later.",
+    "Trade deals and foreign investment can raise dollar supply and support the rupee.",
+    "One month is not a trend; gold imports rise temporarily in the festive season."
+   ]
+  },
+  "blog": {
+   "title": "What is a trade deficit and why it makes people worry about the rupee",
+   "topic": "Trade deficit, exchange rate and the RBI",
+   "readMin": 4,
+   "body": [
+    "Start with a question: suppose you earn 10,000 rupees a month but spend 15,000. You must borrow or draw down savings to cover the 5,000 gap. A country's trade deficit works the same way.",
+    "## What is a trade deficit?",
+    "When a country buys more goods from abroad (imports) than it sells abroad (exports) in a period, the difference is the trade deficit. The formula is simple: exports minus imports. A negative answer is a deficit and a positive one is a surplus. Note that this usually counts only goods, not services such as IT exports. Adding services gives the wider current account.",
+    "## What happened in today's news?",
+    "Commerce ministry data show India bought $91.71 billion of goods in November and sold $42.08 billion, so the deficit hit a record $49.63 billion. Economists had expected about $32.5 billion, so the real number was far higher. One big driver was gold: imports were $9.68 billion in November versus $4.02 billion a year earlier.",
+    "## How does the deficit link to the rupee?",
+    "Paying for foreign goods usually needs dollars. The more India imports, the more dollars it needs. Higher dollar demand, other things equal, pushes the dollar up and the rupee down. The rupee is now around 92 per dollar. On Tuesday, after the India-US interim trade deal, it closed at 92, its best close since 10 March, and dealers said the RBI bought dollars to curb volatility. On Wednesday a stronger dollar pushed it to about 92.09.",
+    "When a central bank buys dollars, its foreign exchange reserves rise and the currency cannot strengthen too fast. If it sells dollars, reserves fall. So the wider the gap, the harder it can be for the RBI to steady the market.",
+    "## Is a deficit always bad?",
+    "No. The type of deficit matters. If imports are machinery, raw materials or technology that enable more exports later, the deficit works like an investment. If most imports are gold or consumer goods, they add no new production. How the gap is financed matters too: long-term foreign direct investment (FDI) is safer, while short-term 'hot money' is riskier because it can leave suddenly.",
+    "## The role of oil and the dollar",
+    "Another story today shows how big oil is in India's import bill. On Wednesday Brent rose about 3.62% to $86.18 after tanker attacks and a fall in US stocks. The dollar index also hit a 21-month high. Costlier oil raises India's import bill, and a stronger dollar means more rupees are needed to buy each one. Together they can pressure the rupee.",
+    "## A small worked example",
+    "Say an Indian importer buys $100,000 of parts from abroad. At 92 rupees per dollar it pays 9.2 million rupees. If the rupee weakens to 95, the same parts cost 9.5 million rupees: 300,000 rupees more without anything else changing. An exporter earning $100,000 gains in the other direction, getting more rupees when the rupee is weaker. So currency swings affect both margins and pricing. That is why good managers lock in exchange rates early with tools like forward contracts. Trade-deficit news therefore matters to every business decision-maker, not only to economists.",
+    "## A practical lesson for BBA students",
+    "First, never judge from one month; look at the trend, because gold demand rises temporarily in the festive season. Second, ask why: capital goods or consumer goods? Third, if you manage an importing or exporting business, learn hedging to handle exchange-rate risk, since a moving rupee changes an importer's costs and an exporter's income. In an exam or interview you can use today's news to show how a record deficit, a firmer rupee and RBI intervention fit together in the currency market."
+   ],
+   "takeaways": [
+    "Trade balance = exports − imports; a negative value is a deficit.",
+    "More imports mean more demand for dollars, which can pressure the rupee.",
+    "Judge risk by the cause of the gap and how it is financed (FDI or hot money)."
+   ]
+  },
+  "quiz": [
+   {
+    "q": "What was India's trade deficit in November?",
+    "options": [
+     "$32.5 billion",
+     "$49.63 billion",
+     "$42.08 billion",
+     "$91.71 billion"
+    ],
+    "answer": 1,
+    "explain": "Imports $91.71 billion minus exports $42.08 billion gives a deficit of $49.63 billion."
+   },
+   {
+    "q": "Which is the trade deficit formula?",
+    "options": [
+     "Imports + Exports",
+     "Imports ÷ Exports",
+     "Exports × Imports",
+     "Exports − Imports"
+    ],
+    "answer": 3,
+    "explain": "Trade Balance = Exports − Imports; negative means a deficit."
+   },
+   {
+    "q": "What will the chips in the Apple-Micron deal be used for?",
+    "options": [
+     "Apple's in-house 5G modems",
+     "iPhone cameras",
+     "Mac displays",
+     "Apple Watch batteries"
+    ],
+    "answer": 0,
+    "explain": "Micron's Manassas memory chips will go into Apple's in-house 5G cellular modems."
+   },
+   {
+    "q": "How far did Lennar's gross margin on home sales fall?",
+    "options": [
+     "17%",
+     "15.5%",
+     "12.2%",
+     "14.4%"
+    ],
+    "answer": 2,
+    "explain": "The gross margin fell to 12.2% (14.4% excluding write-downs)."
+   },
+   {
+    "q": "In which year does Fed's John Williams now expect 2% inflation?",
+    "options": [
+     "2027",
+     "2029",
+     "2028",
+     "2030"
+    ],
+    "answer": 1,
+    "explain": "He said the 2% goal would be reached only in 2029."
+   }
+  ],
+  "caseStudy": {
+   "week": "2026-W51",
+   "weekLabel": "14 – 20 December 2026",
+   "company": "Toyota",
+   "title": "Toyota: the Toyota Production System of cutting waste to raise quality",
+   "concept": "Lean operations and just-in-time (JIT)",
+   "intro": "Toyota is a Japanese carmaker whose Toyota Production System (TPS) is treated as a model in factories around the world. Resources were scarce in post-war Japan, so the company's engineers built a system that finds waste step by step and removes it.",
+   "sections": [
+    {
+     "h": "What it did",
+     "p": "TPS rests on two pillars: just-in-time and jidoka. Just-in-time means making or bringing in only what is needed, when it is needed, so little stock sits in warehouses. Jidoka means stopping production the moment a problem is spotted and fixing it, so defective products do not move on. Workers regularly suggest kaizen, small continuous improvements. Kanban cards act as signals between supply and production."
+    },
+    {
+     "h": "The result",
+     "p": "The system helped Toyota cut inventory costs while holding quality, and become one of the world's largest carmakers. The idea of lean manufacturing has spread to many industries, even hospitals and software teams."
+    },
+    {
+     "h": "Why it worked",
+     "p": "TPS is not just a method with machines; it is also a culture. Bringing problems into the open is encouraged instead of hiding them, and long-term relationships with suppliers are kept. With low stock, problems show up fast because there is no buffer to hide them."
+    },
+    {
+     "h": "Risks and criticism",
+     "p": "The weakness of JIT is that if the supply chain breaks anywhere, a factory can stop. This risk has shown up during natural disasters and parts shortages, so many makers now think about extra stock of critical parts. There is also criticism that it raises pressure on workers, and the model is hard to copy exactly in other countries or industries."
+    }
+   ],
+   "lesson": "The real strategy is balancing efficiency with resilience: cut waste, but keep a buffer where a break would stop the whole business.",
+   "question": "In a business you like, where would just-in-time work and where would it be wise to keep a buffer? Why?"
+  }
+ }
+}

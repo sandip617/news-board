@@ -1,6 +1,23 @@
 {
  "terms": [
   {
+   "date": "2026-12-17",
+   "term": "Trade Deficit",
+   "bangla": "বাণিজ্য ঘাটতি (Trade Deficit)",
+   "definition": "কোনো দেশ নির্দিষ্ট সময়ে যত টাকার পণ্য রপ্তানি করে তার চেয়ে বেশি আমদানি করলে যে পার্থক্য তৈরি হয়, তাকে বাণিজ্য ঘাটতি বলে। রপ্তানি বেশি হলে তাকে বাণিজ্য উদ্বৃত্ত (surplus) বলা হয়।",
+   "example": "নভেম্বরে ভারতের আমদানি $91.71 বিলিয়ন আর রপ্তানি $42.08 বিলিয়ন, তাই ঘাটতি রেকর্ড $49.63 বিলিয়ন।",
+   "formula": "Trade Balance = রপ্তানি (Exports) − আমদানি (Imports)",
+   "tip": "ইন্টারভিউতে বলো: বাণিজ্য ঘাটতি মানেই খারাপ নয়; ঘাটতি আসছে মূলধনী পণ্য বা ভবিষ্যৎ রপ্তানির কাঁচামাল থেকে নাকি সোনা ও ভোগ্যপণ্য থেকে, সেটাই আসল প্রশ্ন।",
+   "en": {
+    "term": "Trade Deficit",
+    "bangla": "When imports exceed exports",
+    "definition": "A trade deficit is the gap that appears when a country imports more goods than it exports in a given period. If exports are larger, it is called a trade surplus.",
+    "example": "In November India's imports were $91.71 billion and exports $42.08 billion, giving a record deficit of $49.63 billion.",
+    "formula": "Trade Balance = Exports − Imports",
+    "tip": "In interviews say a deficit is not automatically bad: what matters is whether it comes from capital goods and inputs for future exports, or from gold and consumer goods."
+   }
+  },
+  {
    "date": "2026-12-16",
    "term": "Patent Cliff",
    "bangla": "পেটেন্ট ক্লিফ (Patent Cliff)",
