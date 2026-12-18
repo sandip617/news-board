@@ -1,6 +1,23 @@
 {
  "terms": [
   {
+   "date": "2026-12-18",
+   "term": "Policy Divergence",
+   "bangla": "নীতির ভিন্নতা (Policy Divergence)",
+   "definition": "বিভিন্ন দেশের কেন্দ্রীয় ব্যাংক যখন একই সময়ে আলাদা দিকে সুদ বা মুদ্রানীতি নেয়, তাকে policy divergence বলে। এর প্রভাব মুদ্রার বিনিময় হার ও মূলধন প্রবাহে পড়ে।",
+   "example": "আজ ECB সুদ বাড়িয়ে 2.75% করেছে, আর Bank of England 4%-এ সুদ অপরিবর্তিত রেখেছে। দুই ব্যাংকের সিদ্ধান্ত আলাদা হওয়ায় Fed-এর সঙ্গেও পার্থক্য তৈরির সম্ভাবনা আলোচিত হচ্ছে।",
+   "formula": "",
+   "tip": "ইন্টারভিউতে বলো: সুদ বেশি হলে সাধারণত মুদ্রা শক্ত হয়, কারণ বিনিয়োগকারী বেশি রিটার্নের খোঁজে সেই মুদ্রায় যায়। তবে সুদ বাড়ার কারণ মুদ্রাস্ফীতি হলে প্রভাব মিশ্র হতে পারে।",
+   "en": {
+    "term": "Policy Divergence",
+    "bangla": "When central banks move in different directions",
+    "definition": "Policy divergence happens when central banks in different economies take different paths on interest rates or monetary policy at the same time. It affects exchange rates and capital flows.",
+    "example": "The ECB raised its rate to 2.75% while the Bank of England held at 4%. The split raises the possibility of a gap with the Fed too.",
+    "formula": "",
+    "tip": "In interviews say: higher rates usually support a currency because investors seek better returns, but if rates are rising because of inflation the effect can be mixed."
+   }
+  },
+  {
    "date": "2026-12-17",
    "term": "Trade Deficit",
    "bangla": "বাণিজ্য ঘাটতি (Trade Deficit)",

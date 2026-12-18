@@ -1,0 +1,548 @@
+{
+ "date": "2026-12-18",
+ "dateLabel": "১৮ ডিসেম্বর ২০২৬, শুক্রবার",
+ "edition": 1,
+ "updatedAt": "2026-12-18T07:30:00+05:30",
+ "generatedBy": "claude",
+ "caseStudy": {
+  "week": "2026-W51",
+  "weekLabel": "১৪ – ২০ ডিসেম্বর ২০২৬",
+  "company": "Toyota",
+  "title": "Toyota: অপচয় কমিয়ে গুণমান বাড়ানোর Toyota Production System",
+  "concept": "Lean operations ও just-in-time (JIT)",
+  "intro": "Toyota জাপানের একটি গাড়ি-নির্মাতা, যার উৎপাদন-পদ্ধতি Toyota Production System (TPS) বিশ্বের বহু কারখানায় আদর্শ হিসেবে ধরা হয়। যুদ্ধ-পরবর্তী জাপানে সম্পদ কম ছিল, তাই কোম্পানির প্রকৌশলীরা এমন ব্যবস্থা গড়েছিলেন যেখানে অপচয় ধরে ধরে বাদ দেওয়া যায়।",
+  "sections": [
+   {
+    "h": "কী করেছিল",
+    "p": "TPS-এর দুটি স্তম্ভ হলো just-in-time ও jidoka। Just-in-time মানে যতটুকু দরকার, ততটুকুই, দরকারের সময়ে তৈরি করা বা আনা, যাতে গুদামে মজুত কম থাকে। Jidoka মানে কোনো সমস্যা ধরা পড়লে উৎপাদন থামিয়ে সঙ্গে সঙ্গে সমাধান করা, যাতে ত্রুটিপূর্ণ পণ্য এগিয়ে না যায়। কর্মীরা নিয়মিত kaizen বা ধারাবাহিক ছোট উন্নতির প্রস্তাব দেন। Kanban কার্ড সরবরাহ ও উৎপাদনের মধ্যে সংকেতের কাজ করে।"
+   },
+   {
+    "h": "ফলাফল",
+    "p": "এই পদ্ধতি Toyota-কে মজুতের খরচ কমিয়ে ও গুণমান ধরে রেখে বিশ্বের বৃহত্তম গাড়ি-নির্মাতাদের একটিতে পরিণত হতে সাহায্য করেছে। 'Lean manufacturing' ধারণাটি বহু শিল্পে, এমনকি হাসপাতাল ও সফটওয়্যার-দলেও ছড়িয়েছে।"
+   },
+   {
+    "h": "কেন কাজ করল",
+    "p": "TPS শুধু যন্ত্রের পদ্ধতি নয়, একটি সংস্কৃতিও। সমস্যা লুকানোর বদলে সামনে আনাকে উৎসাহ দেওয়া হয়, আর সরবরাহকারীদের সঙ্গে দীর্ঘমেয়াদি সম্পর্ক রাখা হয়। কম মজুত রাখলে সমস্যা দ্রুত ধরা পড়ে, কারণ বাফার দিয়ে ঢেকে রাখার সুযোগ থাকে না।"
+   },
+   {
+    "h": "ঝুঁকি আর সমালোচনা",
+    "p": "JIT-এর দুর্বলতা হলো সরবরাহ-শৃঙ্খলে কোথাও বাধা এলে কারখানা থেমে যেতে পারে। প্রাকৃতিক দুর্যোগ বা যন্ত্রাংশের ঘাটতির সময় এ ঝুঁকি দেখা গেছে, তাই অনেক নির্মাতা গুরুত্বপূর্ণ যন্ত্রাংশে বাড়তি মজুত রাখার কথা ভাবছে। কর্মীদের ওপর চাপ বাড়ানোর সমালোচনাও আছে, আর মডেলটি অন্য দেশ বা শিল্পে হুবহু নকল করা কঠিন।"
+   }
+  ],
+  "lesson": "Efficiency আর resilience-এর মধ্যে ভারসাম্য রাখাই আসল কৌশল: অপচয় কমাও, কিন্তু যেখানে বাধা এলে পুরো ব্যবসা থেমে যায়, সেখানে বাফার রাখো।",
+  "question": "তোমার পছন্দের একটি ব্যবসায় কোথায় just-in-time কাজ করবে আর কোথায় বাফার রাখা বুদ্ধিমানের কাজ হবে? কেন?"
+ },
+ "news": [
+  {
+   "id": "n1",
+   "category": "চিপ শিল্প",
+   "title": "চিপ শেয়ারের লাফে ওয়াল স্ট্রিটে বড় উত্থান: S&P 500 প্রায় 3.2% বাড়ল, Nvidia +11.75%",
+   "summary": "বৃহস্পতিবার মার্কিন শেয়ারবাজারে চিপ কোম্পানির নেতৃত্বে বড় উত্থান হয়। S&P 500 প্রায় 3.19% বেড়ে 7,196.60-এ, Nasdaq প্রায় 4.14% বেড়ে 24,420.18-এ এবং Dow প্রায় 2.21% বেড়ে 48,973.79-এ বন্ধ হয়। Nvidia 11.75% ও AMD 11.60% বেড়েছে, Philadelphia Semiconductor Index বেড়েছে প্রায় 8.7%। কারণ হিসেবে বলা হচ্ছে চীনে চিপ বিক্রি নিয়ে আশা এবং Anthropic-এর Nvidia চিপ কেনার জন্য প্রায় $17 বিলিয়ন ঋণ জোগাড়ের খবর। তবে চীনে রপ্তানি খুলবে কি না তা এখনও অনিশ্চিত।",
+   "why": "শেয়ারবাজারে এক দিনে এত বড় লাফ দেখায় market sentiment কীভাবে খুব দ্রুত বদলায়। BBA-র market efficiency ও investor psychology অধ্যায়ের সঙ্গে এটি মেলে।",
+   "source": {
+    "name": "The Motley Fool",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/"
+   }
+  },
+  {
+   "id": "n2",
+   "category": "কেন্দ্রীয় ব্যাংক",
+   "title": "ECB সুদ বাড়িয়ে 2.75% করল, অপ্রত্যাশিতভাবে সুদ অপরিবর্তিত রাখল Bank of England",
+   "summary": "ইউরোপীয় কেন্দ্রীয় ব্যাংক (ECB) প্রধান সুদের হার 2.5% থেকে বাড়িয়ে 2.75% করেছে; এটি 2026 সালে তৃতীয়বার সুদ বৃদ্ধি। ECB 2027-এর মুদ্রাস্ফীতির পূর্বাভাস 0.6 পয়েন্ট বাড়িয়ে 3.1% করেছে এবং মুদ্রাস্ফীতি 2%-এ ফিরবে 2029 সালে বলে ধরেছে। অন্যদিকে Bank of England 5-4 ভোটে সুদ 4%-এই রেখেছে, যদিও বাজার 25 basis point বৃদ্ধির আশা করছিল। দুই ব্যাংকের ভিন্ন পথ Fed-এর থেকেও আলাদা নীতির সম্ভাবনা খুলছে।",
+   "why": "একই সময়ে একই সমস্যা (মুদ্রাস্ফীতি) নিয়ে তিন কেন্দ্রীয় ব্যাংকের আলাদা সিদ্ধান্ত monetary policy ও exchange rate অধ্যায়ের ভালো উদাহরণ।",
+   "source": {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+   }
+  },
+  {
+   "id": "n3",
+   "category": "বাণিজ্য চুক্তি",
+   "title": "ভারত–EU মুক্ত বাণিজ্য চুক্তি ব্রাসেলসে স্বাক্ষরিত",
+   "summary": "ভারত ও ইউরোপীয় ইউনিয়ন 16 ডিসেম্বর ব্রাসেলসে মুক্ত বাণিজ্য চুক্তি (FTA) স্বাক্ষর করেছে। প্রতিবেদন অনুযায়ী চুক্তির আওতায় দুই পক্ষের বছরে প্রায় €180 বিলিয়নের বাণিজ্য সম্পর্ক এবং বিশ্ব GDP-র প্রায় এক-চতুর্থাংশ জড়িত। ইউরোপের ওয়াইন ও গাড়ির উপর উচ্চ আমদানি শুল্ক কমবে বলে AP জানিয়েছে। প্রায় দুই দশকের আলোচনার পর এই চুক্তি হলো, আর ভারতীয় বাজারে এর আশাবাদ বৃহস্পতিবার শেয়ারে কিছুটা সহায়তা দিয়েছে।",
+   "why": "FTA ও আন্তর্জাতিক বাণিজ্যের তুলনামূলক সুবিধা (comparative advantage) তত্ত্ব বাস্তবে কীভাবে কাজ করে, এটি তার উদাহরণ।",
+   "source": {
+    "name": "The Washington Times (AP)",
+    "url": "https://www.washingtontimes.com/news/2026/dec/16/india-eu-sign-mother-deals-build-trade-partnerships-away-united/"
+   }
+  },
+  {
+   "id": "n4",
+   "category": "জ্বালানি",
+   "title": "উপসাগরে ট্যাংকার হামলায় টানা দ্বিতীয় দিন তেল প্রায় 4% বাড়ল: Brent $89.66",
+   "summary": "রয়টার্সের প্রতিবেদন অনুযায়ী বৃহস্পতিবার তেলের দাম প্রায় 4% বেড়ে Brent $89.66 এবং WTI $81.51 প্রতি ব্যারেলে বন্ধ হয়েছে। আগের দিনও দাম বেড়েছিল। UAE-র Fujairah-এর কাছে ট্যাংকারে ড্রোন হামলা এবং Strait of Hormuz-এ আরও হামলার খবরে সরবরাহ নিয়ে উদ্বেগ বেড়েছে। মার্কিন অপরিশোধিত তেলের মজুত অপ্রত্যাশিতভাবে 2.1 মিলিয়ন ব্যারেল কমাও দামকে সমর্থন দিয়েছে।",
+   "why": "সরবরাহ ধাক্কা (supply shock) কীভাবে দাম ও মুদ্রাস্ফীতিকে প্রভাবিত করে এবং তেল আমদানিকারক ভারতের জন্য এর অর্থ কী, তা বোঝার জন্য এটি দরকারি।",
+   "source": {
+    "name": "LSE.co.uk",
+    "url": "https://www.lse.co.uk/news/oil-prices-extend-gains-as-middle-east-tanker-attacks-fan-supply-concerns-41mhueztv60r4nn.html"
+   }
+  },
+  {
+   "id": "n5",
+   "category": "প্রযুক্তি ও অর্থায়ন",
+   "title": "Nvidia চিপ কিনতে Anthropic-এর প্রায় $17 বিলিয়ন ঋণের আলোচনা",
+   "summary": "Bloomberg-এর প্রতিবেদন অনুযায়ী Anthropic Nvidia-র AI চিপ কিনতে প্রায় $17 বিলিয়ন ঋণ জোগাড়ের আলোচনা করছে; ঋণদাতা হিসেবে Blackstone, Apollo ও Goldman Sachs-এর নাম এসেছে। আলোচনা প্রাথমিক পর্যায়ে এবং কাঠামো বদলাতে পারে। এটি হবে Nvidia-র আগস্টে ঘোষিত $500 বিলিয়নের financing initiative-এর অধীনে প্রথম চুক্তি। কোনো চুক্তি এখনও সই বা ঘোষণা হয়নি এবং Anthropic মন্তব্য করেনি।",
+   "why": "চিপকে জামানত (collateral) রেখে ঋণ নেওয়া asset-backed financing ও capital structure অধ্যায়ের সঙ্গে সরাসরি যুক্ত।",
+   "source": {
+    "name": "Business Standard",
+    "url": "https://www.business-standard.com/companies/news/anthropic-in-talks-for-17bn-financing-to-purchase-nvidia-ai-chips-126121601675_1.html"
+   }
+  },
+  {
+   "id": "n6",
+   "category": "ভারতের বাজার",
+   "title": "Sensex 49 পয়েন্ট বেড়ে 83,586.55-এ, Nifty 25,660.25-এ; IT শেয়ারে চাপ",
+   "summary": "তিন দিনের পতনের পর Sensex 49.23 পয়েন্ট (0.06%) বেড়ে 83,586.55-এ এবং Nifty 50 6.45 পয়েন্ট (0.03%) কমে 25,660.25-এ বন্ধ হয়। দিনের শুরুতে Sensex 82,946.72 পর্যন্ত নেমেছিল। স্বাস্থ্যসেবা ও ব্যাংক শেয়ারের কেনাকাটা IT শেয়ারের বিক্রির ক্ষতি পুষিয়ে দিয়েছে। ভারত–EU বাণিজ্য চুক্তির আশাবাদও বাজারকে সহায়তা করেছে।",
+   "why": "সূচক প্রায় স্থির থাকলেও ভেতরে sector rotation চলছে। এটি portfolio diversification ও sectoral analysis বোঝায়।",
+   "source": {
+    "name": "Business Today",
+    "url": "https://www.businesstoday.in/markets/stocks/story/closing-bell-sensex-rises-49-points-nifty-ends-at-25660-it-shares-top-losers-574074-2026-12-17"
+   }
+  },
+  {
+   "id": "n7",
+   "category": "মুদ্রা",
+   "title": "তেল ও শক্ত ডলারের চাপে টাকা 15 পয়সা পড়ে 92.28",
+   "summary": "বৃহস্পতিবার টাকা ডলারের বিপরীতে 15 পয়সা কমে 92.28-এ বন্ধ হয়েছে (PTI-র প্রাথমিক তথ্য)। দিনের মধ্যে টাকা 92.12 থেকে 92.43-এর মধ্যে ওঠানামা করেছে। অপরিশোধিত তেলের দাম বাড়া এবং আন্তর্জাতিকভাবে ডলার শক্ত হওয়ায় টাকার উপর চাপ পড়ে। বিদেশি বিনিয়োগকারীদের প্রবাহ ও বাণিজ্য চুক্তির আশাবাদ পতন কিছুটা সীমিত রেখেছে।",
+   "why": "তেলের দাম বাড়লে আমদানি বিল বাড়ে, ফলে ডলারের চাহিদা বাড়ে এবং টাকা দুর্বল হয়। এটি exchange rate ও balance of payments-এর ভালো উদাহরণ।",
+   "source": {
+    "name": "ThePrint (PTI)",
+    "url": "https://theprint.in/economy/rupee-settles-15-paise-lower-at-92-28-against-us-dollar/3129387/"
+   }
+  }
+ ],
+ "market": {
+  "asOf": "১৭ ডিসেম্বর ২০২৬, বৃহস্পতিবারের ক্লোজিং",
+  "items": [
+   {
+    "name": "S&P 500",
+    "region": "US",
+    "value": "7,196.60",
+    "change": "+3.19%",
+    "dir": "up"
+   },
+   {
+    "name": "Dow Jones",
+    "region": "US",
+    "value": "48,973.79",
+    "change": "+2.21%",
+    "dir": "up"
+   },
+   {
+    "name": "Nasdaq",
+    "region": "US",
+    "value": "24,420.18",
+    "change": "+4.14%",
+    "dir": "up"
+   },
+   {
+    "name": "Sensex",
+    "region": "ভারত",
+    "value": "83,586.55",
+    "change": "+0.06%",
+    "dir": "up"
+   },
+   {
+    "name": "Nifty 50",
+    "region": "ভারত",
+    "value": "25,660.25",
+    "change": "-0.03%",
+    "dir": "down"
+   },
+   {
+    "name": "Brent Crude",
+    "region": "$ প্রতি ব্যারেল",
+    "value": "89.66",
+    "change": "+4.04%",
+    "dir": "up"
+   },
+   {
+    "name": "USD/INR",
+    "region": "₹ প্রতি $",
+    "value": "92.28",
+    "change": "+0.16%",
+    "dir": "up"
+   }
+  ]
+ },
+ "term": {
+  "term": "Policy Divergence",
+  "bangla": "নীতির ভিন্নতা (Policy Divergence)",
+  "definition": "বিভিন্ন দেশের কেন্দ্রীয় ব্যাংক যখন একই সময়ে আলাদা দিকে সুদ বা মুদ্রানীতি নেয়, তাকে policy divergence বলে। এর প্রভাব মুদ্রার বিনিময় হার ও মূলধন প্রবাহে পড়ে।",
+  "example": "আজ ECB সুদ বাড়িয়ে 2.75% করেছে, আর Bank of England 4%-এ সুদ অপরিবর্তিত রেখেছে। দুই ব্যাংকের সিদ্ধান্ত আলাদা হওয়ায় Fed-এর সঙ্গেও পার্থক্য তৈরির সম্ভাবনা আলোচিত হচ্ছে।",
+  "formula": "",
+  "tip": "ইন্টারভিউতে বলো: সুদ বেশি হলে সাধারণত মুদ্রা শক্ত হয়, কারণ বিনিয়োগকারী বেশি রিটার্নের খোঁজে সেই মুদ্রায় যায়। তবে সুদ বাড়ার কারণ মুদ্রাস্ফীতি হলে প্রভাব মিশ্র হতে পারে।"
+ },
+ "gd": {
+  "topic": "আন্তর্জাতিক মুদ্রাস্ফীতির সময় কেন্দ্রীয় ব্যাংকের আলাদা পথ কি ভালো?",
+  "context": "ECB সুদ বাড়িয়েছে, Bank of England 5-4 ভোটে সুদ ধরে রেখেছে। প্রশ্ন হলো, প্রতিটি দেশ নিজের পরিস্থিতি অনুযায়ী চললে সুবিধা না ঝুঁকি বেশি।",
+  "for": [
+   "প্রতিটি অর্থনীতির মুদ্রাস্ফীতি ও প্রবৃদ্ধির অবস্থা আলাদা, তাই একই সিদ্ধান্ত সবার জন্য ঠিক নয়।",
+   "স্বাধীন নীতি কেন্দ্রীয় ব্যাংকের বিশ্বাসযোগ্যতা বাড়ায়।",
+   "ভিন্ন সিদ্ধান্ত বাজারে বৈচিত্র্য আনে এবং অতিরিক্ত সমন্বয়ের চাপ কমায়।"
+  ],
+  "against": [
+   "বড় ব্যবধান মুদ্রার বিনিময় হারে হঠাৎ ওঠানামা ঘটাতে পারে।",
+   "মূলধন এক দেশ থেকে আরেক দেশে দ্রুত সরে গিয়ে ছোট অর্থনীতিকে অস্থির করতে পারে।",
+   "আন্তর্জাতিক সমন্বয়ের অভাবে বৈশ্বিক মুদ্রাস্ফীতি দমন কঠিন হতে পারে।"
+  ]
+ },
+ "blog": {
+  "title": "কেন্দ্রীয় ব্যাংকের আলাদা পথ: ECB সুদ বাড়াল, Bank of England থামল",
+  "topic": "Monetary Policy ও Policy Divergence",
+  "readMin": 5,
+  "body": [
+   "## সুদের হার কেন্দ্রীয় ব্যাংকের প্রধান হাতিয়ার",
+   "কেন্দ্রীয় ব্যাংক হলো দেশের মুদ্রা ও ঋণব্যবস্থার নিয়ন্ত্রক। তাদের সবচেয়ে পরিচিত হাতিয়ার হলো নীতি সুদের হার (policy interest rate)। মুদ্রাস্ফীতি (inflation) বেশি হলে ব্যাংক সুদ বাড়ায়, ফলে ঋণ নেওয়া ব্যয়বহুল হয়, মানুষ ও কোম্পানি খরচ কমায় এবং দামের চাপ ধীরে ধীরে কমে। অর্থনীতি দুর্বল হলে ব্যাংক উল্টোটা করে, অর্থাৎ সুদ কমায়। এই পুরো প্রক্রিয়াকে monetary policy বলে।",
+   "## আজকের খবর: তিন ব্যাংক, তিন পথ",
+   "বৃহস্পতিবার ECB প্রধান সুদের হার 2.5% থেকে বাড়িয়ে 2.75% করেছে। এটি 2026 সালে তাদের তৃতীয় সুদ বৃদ্ধি। ECB-র হিসাবে 2027 সালে মুদ্রাস্ফীতি 3.1% থাকবে এবং তা 2%-এ ফিরবে 2029 সালে। অর্থাৎ তারা মনে করছে মুদ্রাস্ফীতি সহজে যাবে না, তাই কঠোর থাকা দরকার।",
+   "একই দিনে Bank of England সুদ 4%-এই রেখেছে, ভোট হয়েছে 5-4। বাজার 25 basis point বৃদ্ধি ধরে নিয়েছিল, তাই এটি চমক ছিল। চার সদস্য সুদ বাড়াতে চেয়েছিলেন, অর্থাৎ ব্যাংকের ভেতরেও মতভেদ আছে। আর Fed ডিসেম্বরের শুরুতে সিদ্ধান্ত নিয়েছে এবং প্রতিবেদন অনুযায়ী বাজার জানুয়ারিতে আরও এক দফা বৃদ্ধির সম্ভাবনা দেখছে।",
+   "## Policy divergence কী এবং কেন গুরুত্বপূর্ণ",
+   "যখন বিভিন্ন দেশের কেন্দ্রীয় ব্যাংক একই সময়ে আলাদা সিদ্ধান্ত নেয়, তাকে policy divergence বলে। এর প্রধান প্রভাব মুদ্রার বিনিময় হারে। ধরো, ইউরোপে সুদ বাড়ছে কিন্তু ব্রিটেনে বাড়ছে না। তখন বিনিয়োগকারীরা বেশি রিটার্নের আশায় ইউরোতে অর্থ রাখতে চাইবে, ফলে ইউরোর চাহিদা বাড়তে পারে। এজন্য আজ ECB-র সিদ্ধান্তের পর ইউরো শক্ত হয়েছে বলে প্রতিবেদনে এসেছে।",
+   "আরেকটি প্রভাব মূলধন প্রবাহে। উচ্চ সুদের দেশে বিদেশি অর্থ আসে, আর কম সুদের দেশ থেকে বেরিয়ে যায়। ভারতের মতো উদীয়মান অর্থনীতির জন্য এটি গুরুত্বপূর্ণ, কারণ উন্নত দেশে সুদ বাড়লে বিদেশি বিনিয়োগকারীরা ভারত থেকে অর্থ সরিয়ে নিতে পারে এবং টাকা দুর্বল হতে পারে। আজ টাকা 92.28-এ নেমেছে, যদিও এর সরাসরি কারণ হিসেবে তেলের দাম ও শক্ত ডলারের কথা বলা হয়েছে।",
+   "## তেলের দামের সঙ্গে সম্পর্ক",
+   "আজ Brent প্রায় 4% বেড়ে $89.66 হয়েছে। জ্বালানির দাম বাড়লে মুদ্রাস্ফীতি বাড়ে, আর কেন্দ্রীয় ব্যাংকের কাজ কঠিন হয়। কারণ এটি সরবরাহের দিক থেকে আসা ধাক্কা (supply shock)। সুদ বাড়িয়ে তেলের দাম কমানো যায় না, কিন্তু বাড়তি জ্বালানি খরচ যেন সব পণ্যের দামে ছড়িয়ে না পড়ে, সেজন্য ব্যাংক সতর্ক থাকে। এই কারণে ECB নিজের মুদ্রাস্ফীতির পূর্বাভাস বাড়িয়েছে।",
+   "## একটি সহজ উদাহরণ",
+   "ধরো, বাংলাদেশ বা ভারতের একটি কোম্পানি ইউরোপ থেকে যন্ত্রপাতি আমদানি করে এবং দাম ইউরোতে দিতে হয়। ইউরো শক্ত হলে একই যন্ত্রের জন্য বেশি টাকা লাগবে। আবার কোম্পানি যদি ডলারে ঋণ নিয়ে থাকে এবং ডলার শক্ত হয়, তাহলে কিস্তির বোঝা বাড়বে। তাই কেন্দ্রীয় ব্যাংকের একটি সিদ্ধান্ত বহু দূরের ব্যবসার খরচ বদলে দিতে পারে। এজন্য CFO-রা সুদের হার ও বিনিময় হার নিয়মিত পর্যবেক্ষণ করেন এবং forward contract-এর মতো হাতিয়ারে ঝুঁকি কমান।",
+   "ভারতের জন্য সবচেয়ে বড় শিক্ষা হলো, বিদেশের কেন্দ্রীয় ব্যাংকের সিদ্ধান্তকে 'দূরের খবর' ভাবা ঠিক নয়। রিজার্ভ ব্যাংকের (RBI) নিজের সিদ্ধান্ত নেওয়ার সময়ও এসব বিষয় বিবেচনা করতে হয়: টাকার মান, বিদেশি বিনিয়োগের গতি এবং আমদানি করা মুদ্রাস্ফীতি। তাই খবর পড়ার সময় সবসময় জিজ্ঞেস করো, এর সঙ্গে আমার ব্যবসা বা বিনিয়োগের খরচ কীভাবে জড়িত।",
+   "আরও একটি বিষয়: সুদ বাড়লে শেয়ারবাজারেও প্রভাব পড়ে। উচ্চ সুদে ভবিষ্যৎ আয়ের বর্তমান মূল্য কমে, তাই বিশেষ করে প্রযুক্তি কোম্পানির মতো যাদের আয় ভবিষ্যতে আসবে, তাদের শেয়ারের দাম চাপে পড়ে। এজন্য সুদ নিয়ে খবর শেয়ারবাজারে এত গুরুত্বপূর্ণ।",
+   "## BBA শিক্ষার্থীর জন্য ব্যবহারিক শিক্ষা",
+   "প্রথমত, কোনো কোম্পানির আন্তর্জাতিক পরিকল্পনা করার সময় শুধু নিজের দেশের সুদ নয়, অন্য দেশের নীতিও দেখতে হবে, কারণ বিনিময় হার ও ঋণের খরচ দুটোই প্রভাবিত হয়। দ্বিতীয়ত, রপ্তানি বা আমদানি করলে মুদ্রা ঝুঁকি (currency risk) থেকে বাঁচতে hedging নিয়ে ভাবা উচিত। তৃতীয়ত, কেন্দ্রীয় ব্যাংকের বিবৃতি পড়ার অভ্যাস করো: কত ভোটে সিদ্ধান্ত হলো, পূর্বাভাস কী, আর বাজার কী আশা করেছিল। প্রত্যাশা আর বাস্তবের ব্যবধানই প্রায়ই বাজারকে নাড়া দেয়, শুধু সিদ্ধান্ত নয়।",
+   "আগামী সপ্তাহে Bank of Japan-এর সিদ্ধান্ত নিয়ে খবর দেখো এবং নিজে অনুমান করার চেষ্টা করো: তারা সুদ বাড়াবে, কমাবে নাকি ধরে রাখবে, এবং কেন। এটি ইন্টারভিউয়ের জন্য ভালো অনুশীলন।"
+  ],
+  "takeaways": [
+   "Policy divergence মানে একই সময়ে বিভিন্ন কেন্দ্রীয় ব্যাংকের আলাদা সুদনীতি, যা বিনিময় হার ও মূলধন প্রবাহে প্রভাব ফেলে।",
+   "তেলের মতো supply shock মুদ্রাস্ফীতি বাড়ালে কেন্দ্রীয় ব্যাংকের সিদ্ধান্ত কঠিন হয়।",
+   "সিদ্ধান্তের সঙ্গে বাজারের প্রত্যাশা ও ভোটের বিভাজনও দেখো; ব্যবসায় currency risk ও hedging বিবেচনা করো।"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "ECB প্রধান সুদের হার বাড়িয়ে কত করেছে?",
+   "options": [
+    "2.5%",
+    "2.75%",
+    "3.1%",
+    "4%"
+   ],
+   "answer": 1,
+   "explain": "ECB সুদ 2.5% থেকে বাড়িয়ে 2.75% করেছে।"
+  },
+  {
+   "q": "Bank of England কত ভোটে সুদ 4%-এ ধরে রেখেছে?",
+   "options": [
+    "7-2",
+    "6-3",
+    "5-4",
+    "9-0"
+   ],
+   "answer": 2,
+   "explain": "ভোট ছিল 5-4।"
+  },
+  {
+   "q": "বৃহস্পতিবার Brent crude কত ডলারে বন্ধ হয়েছে বলে রয়টার্স জানিয়েছে?",
+   "options": [
+    "$86.18",
+    "$88.86",
+    "$81.51",
+    "$89.66"
+   ],
+   "answer": 3,
+   "explain": "Brent $89.66 এবং WTI $81.51।"
+  },
+  {
+   "q": "বিভিন্ন কেন্দ্রীয় ব্যাংকের একই সময়ে আলাদা সুদনীতিকে কী বলে?",
+   "options": [
+    "Policy divergence",
+    "Dilution",
+    "Hedging",
+    "Synergy"
+   ],
+   "answer": 0,
+   "explain": "এটিই policy divergence।"
+  },
+  {
+   "q": "Anthropic-এর প্রস্তাবিত প্রায় $17 বিলিয়ন ঋণ কীসের জন্য?",
+   "options": [
+    "Apple-এর চিপ কিনতে",
+    "Nvidia-র AI চিপ কিনতে",
+    "Micron কেনার জন্য",
+    "ভারত–EU FTA-র জন্য"
+   ],
+   "answer": 1,
+   "explain": "Bloomberg অনুযায়ী Nvidia-র AI চিপ কেনার জন্য।"
+  }
+ ],
+ "en": {
+  "dateLabel": "Friday, 18 December 2026",
+  "news": [
+   {
+    "id": "n1",
+    "category": "Chip stocks",
+    "title": "Chip Stocks Spark Big Wall Street Rally: S&P 500 Up About 3.2%, Nvidia +11.75%",
+    "summary": "Wall Street surged on Thursday, led by chipmakers. The S&P 500 gained about 3.19% to close at 7,196.60, the Nasdaq rose about 4.14% to 24,420.18 and the Dow added about 2.21% to 48,973.79. Nvidia jumped 11.75% and AMD 11.60%, and the Philadelphia Semiconductor Index rose about 8.7%. Reports pointed to hopes for chip sales in China and news that Anthropic is seeking about $17 billion of financing to buy Nvidia chips. Whether China will open up to exports is still uncertain.",
+    "why": "A one-day jump this large shows how quickly market sentiment can turn. It links to the market efficiency and investor psychology topics in your syllabus.",
+    "source": {
+     "name": "The Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/"
+    }
+   },
+   {
+    "id": "n2",
+    "category": "Central banks",
+    "title": "ECB Raises Rates to 2.75% While Bank of England Surprises With a Hold",
+    "summary": "The European Central Bank raised its key rate from 2.5% to 2.75%, its third hike in 2026. It lifted its 2027 inflation forecast by 0.6 points to 3.1% and sees inflation back at 2% only in 2029. The Bank of England held its rate at 4% on a 5-4 vote, even though markets expected a 25 basis point rise. The split opens the door to policy that differs from the Fed's.",
+    "why": "Three central banks facing the same inflation problem made different choices. It is a good example for the monetary policy and exchange rate chapters.",
+    "source": {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+    }
+   },
+   {
+    "id": "n3",
+    "category": "Trade deal",
+    "title": "India and EU Sign Free Trade Agreement in Brussels",
+    "summary": "India and the European Union signed a free trade agreement (FTA) in Brussels on 16 December. Reports say it covers a trade relationship worth about €180 billion a year and nearly a quarter of global GDP. AP reports it will cut high import taxes on European wine and cars. It comes after almost two decades of talks, and optimism about it supported Indian markets on Thursday.",
+    "why": "This shows how the theory of comparative advantage and FTAs work in the real world.",
+    "source": {
+     "name": "The Washington Times (AP)",
+     "url": "https://www.washingtontimes.com/news/2026/dec/16/india-eu-sign-mother-deals-build-trade-partnerships-away-united/"
+    }
+   },
+   {
+    "id": "n4",
+    "category": "Energy",
+    "title": "Oil Up Nearly 4% for a Second Day on Gulf Tanker Attacks: Brent $89.66",
+    "summary": "Reuters reports oil rose about 4% on Thursday, with Brent settling at $89.66 and WTI at $81.51 a barrel, after gains the day before. Drone attacks on tankers near Fujairah in the UAE and more attacks around the Strait of Hormuz raised supply fears. An unexpected 2.1 million barrel drop in US crude stocks also supported prices.",
+    "why": "This is a supply shock in action: it affects prices, inflation and oil-importing countries like India.",
+    "source": {
+     "name": "LSE.co.uk",
+     "url": "https://www.lse.co.uk/news/oil-prices-extend-gains-as-middle-east-tanker-attacks-fan-supply-concerns-41mhueztv60r4nn.html"
+    }
+   },
+   {
+    "id": "n5",
+    "category": "Tech & finance",
+    "title": "Anthropic in Talks for About $17 Billion Loan to Buy Nvidia Chips",
+    "summary": "Bloomberg reports that Anthropic is in talks to raise about $17 billion from lenders to buy Nvidia AI chips, with Blackstone, Apollo and Goldman Sachs named. Talks are at an early stage and the structure could change. It would be the first deal under Nvidia's $500 billion financing initiative announced in August. Nothing has been signed or announced, and Anthropic did not comment.",
+    "why": "Borrowing against chips as collateral is asset-backed financing, a core capital structure idea.",
+    "source": {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/companies/news/anthropic-in-talks-for-17bn-financing-to-purchase-nvidia-ai-chips-126121601675_1.html"
+    }
+   },
+   {
+    "id": "n6",
+    "category": "India markets",
+    "title": "Sensex Up 49 Points at 83,586.55, Nifty at 25,660.25; IT Stocks Drag",
+    "summary": "After three days of falls, the Sensex rose 49.23 points (0.06%) to 83,586.55, while the Nifty 50 slipped 6.45 points (0.03%) to 25,660.25. The Sensex had fallen as low as 82,946.72 early in the day. Buying in healthcare and bank shares offset heavy selling in IT stocks, and optimism over the India-EU trade deal helped.",
+    "why": "Flat indices hide sector rotation inside the market, which is a lesson in diversification and sector analysis.",
+    "source": {
+     "name": "Business Today",
+     "url": "https://www.businesstoday.in/markets/stocks/story/closing-bell-sensex-rises-49-points-nifty-ends-at-25660-it-shares-top-losers-574074-2026-12-17"
+    }
+   },
+   {
+    "id": "n7",
+    "category": "Currency",
+    "title": "Rupee Falls 15 Paise to 92.28 on Higher Oil and Firm Dollar",
+    "summary": "The rupee closed 15 paise lower at 92.28 per dollar on Thursday (provisional, PTI), moving between 92.12 and 92.43 during the day. Higher crude prices and a firmer dollar weighed on it. Foreign investor inflows and trade-deal optimism limited the fall.",
+    "why": "Higher oil raises India's import bill and demand for dollars, which weakens the rupee: a clear exchange rate and balance of payments example.",
+    "source": {
+     "name": "ThePrint (PTI)",
+     "url": "https://theprint.in/economy/rupee-settles-15-paise-lower-at-92-28-against-us-dollar/3129387/"
+    }
+   }
+  ],
+  "market": {
+   "asOf": "Close of Thursday, 17 December 2026",
+   "items": [
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": "7,196.60",
+     "change": "+3.19%",
+     "dir": "up"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": "48,973.79",
+     "change": "+2.21%",
+     "dir": "up"
+    },
+    {
+     "name": "Nasdaq",
+     "region": "US",
+     "value": "24,420.18",
+     "change": "+4.14%",
+     "dir": "up"
+    },
+    {
+     "name": "Sensex",
+     "region": "India",
+     "value": "83,586.55",
+     "change": "+0.06%",
+     "dir": "up"
+    },
+    {
+     "name": "Nifty 50",
+     "region": "India",
+     "value": "25,660.25",
+     "change": "-0.03%",
+     "dir": "down"
+    },
+    {
+     "name": "Brent Crude",
+     "region": "$ per barrel",
+     "value": "89.66",
+     "change": "+4.04%",
+     "dir": "up"
+    },
+    {
+     "name": "USD/INR",
+     "region": "₹ per $",
+     "value": "92.28",
+     "change": "+0.16%",
+     "dir": "up"
+    }
+   ]
+  },
+  "term": {
+   "term": "Policy Divergence",
+   "bangla": "When central banks move in different directions",
+   "definition": "Policy divergence happens when central banks in different economies take different paths on interest rates or monetary policy at the same time. It affects exchange rates and capital flows.",
+   "example": "The ECB raised its rate to 2.75% while the Bank of England held at 4%. The split raises the possibility of a gap with the Fed too.",
+   "formula": "",
+   "tip": "In interviews say: higher rates usually support a currency because investors seek better returns, but if rates are rising because of inflation the effect can be mixed."
+  },
+  "gd": {
+   "topic": "Is it good for central banks to take different paths during a global inflation episode?",
+   "context": "The ECB raised rates while the Bank of England held on a 5-4 vote. The question is whether each country acting on its own conditions brings more benefit or more risk.",
+   "for": [
+    "Each economy has different inflation and growth, so one decision does not fit all.",
+    "Independent policy builds a central bank's credibility.",
+    "Different decisions add diversity and reduce the pressure for forced coordination."
+   ],
+   "against": [
+    "Big gaps can cause sudden swings in exchange rates.",
+    "Capital can move quickly between countries and unsettle smaller economies.",
+    "Lack of coordination can make fighting global inflation harder."
+   ]
+  },
+  "blog": {
+   "title": "Different Paths for Central Banks: ECB Hikes, Bank of England Pauses",
+   "topic": "Monetary Policy and Policy Divergence",
+   "readMin": 5,
+   "body": [
+    "## Interest Rates: The Central Bank's Main Tool",
+    "A central bank regulates a country's money and credit. Its best-known tool is the policy interest rate. When inflation is high the bank raises rates, so borrowing becomes costlier, households and firms spend less and price pressure slowly eases. When the economy is weak it does the opposite and cuts rates. This whole process is called monetary policy.",
+    "## Today's News: Three Banks, Three Paths",
+    "On Thursday the ECB raised its key rate from 2.5% to 2.75%, its third hike in 2026. It expects inflation of 3.1% in 2027 and a return to 2% only in 2029. In other words it thinks inflation will not fade easily, so it needs to stay firm.",
+    "On the same day the Bank of England kept its rate at 4% on a 5-4 vote. Markets had expected a 25 basis point hike, so this was a surprise. Four members wanted to raise, so the bank itself is split. The Fed decided earlier in December and, according to reports, markets see another increase possible in January.",
+    "## What Is Policy Divergence and Why Does It Matter?",
+    "When central banks in different economies take different decisions at the same time, it is called policy divergence. Its main effect is on exchange rates. Suppose rates are rising in Europe but not in Britain. Investors seeking better returns may want to hold euros, so demand for the euro can rise. Reports said the euro gained after today's ECB decision.",
+    "A second effect is on capital flows. Foreign money moves toward high-rate countries and away from low-rate ones. This matters for emerging economies like India: if rates rise in advanced economies, foreign investors may pull money out and the rupee can weaken. Today the rupee fell to 92.28, although reports blamed higher oil prices and a firmer dollar directly.",
+    "## The Link With Oil Prices",
+    "Brent rose nearly 4% today to $89.66. Higher energy prices push up inflation and make a central bank's job harder, because this is a supply shock. Raising rates cannot bring oil prices down, but banks stay cautious so that higher fuel costs do not spread into the prices of everything else. This is one reason the ECB raised its inflation forecast.",
+    "## A Simple Example",
+    "Suppose a company in India or Bangladesh imports machinery from Europe and must pay in euros. If the euro gets stronger, the same machine costs more in local currency. If the company has borrowed in dollars and the dollar strengthens, its repayments get heavier. So one central bank decision can change the costs of a business far away. This is why CFOs watch interest rates and exchange rates closely and use tools like forward contracts to reduce the risk.",
+    "The biggest lesson for India is that a foreign central bank's decision is not distant news. The Reserve Bank of India also has to weigh the rupee, the pace of foreign investment and imported inflation when it decides. So when you read the news, always ask how it connects to the cost of your business or your investment.",
+    "One more point: higher rates also affect the stock market. When rates are high, the present value of future earnings falls, so shares of companies whose profits come later, such as technology firms, come under pressure. That is why interest rate news matters so much to equity markets.",
+    "## Practical Lessons for BBA Students",
+    "First, when planning internationally, watch other countries' policies and not just your own, because both exchange rates and borrowing costs are affected. Second, if you import or export, think about hedging to protect against currency risk. Third, make a habit of reading central bank statements: how many voted, what the forecasts are, and what the market expected. The gap between expectation and reality often moves markets more than the decision itself.",
+    "Next week, follow the Bank of Japan's decision and try to predict it yourself: raise, cut or hold, and why. It is good interview practice."
+   ],
+   "takeaways": [
+    "Policy divergence means central banks taking different rate paths at the same time, which affects exchange rates and capital flows.",
+    "Supply shocks like oil make inflation and the central bank's decision harder.",
+    "Look at market expectations and vote splits as well as the decision; consider currency risk and hedging in business."
+   ]
+  },
+  "quiz": [
+   {
+    "q": "To what level did the ECB raise its key rate?",
+    "options": [
+     "2.5%",
+     "2.75%",
+     "3.1%",
+     "4%"
+    ],
+    "answer": 1,
+    "explain": "The ECB raised its rate from 2.5% to 2.75%."
+   },
+   {
+    "q": "By what vote did the Bank of England hold its rate at 4%?",
+    "options": [
+     "7-2",
+     "6-3",
+     "5-4",
+     "9-0"
+    ],
+    "answer": 2,
+    "explain": "The vote was 5-4."
+   },
+   {
+    "q": "At what price did Brent crude settle on Thursday, according to Reuters?",
+    "options": [
+     "$86.18",
+     "$88.86",
+     "$81.51",
+     "$89.66"
+    ],
+    "answer": 3,
+    "explain": "Brent settled at $89.66 and WTI at $81.51."
+   },
+   {
+    "q": "What is it called when central banks take different rate paths at the same time?",
+    "options": [
+     "Policy divergence",
+     "Dilution",
+     "Hedging",
+     "Synergy"
+    ],
+    "answer": 0,
+    "explain": "This is policy divergence."
+   },
+   {
+    "q": "What is Anthropic's proposed ~$17 billion financing for?",
+    "options": [
+     "Buying Apple's chips",
+     "Buying Nvidia AI chips",
+     "Buying Micron",
+     "The India-EU FTA"
+    ],
+    "answer": 1,
+    "explain": "According to Bloomberg, to buy Nvidia AI chips."
+   }
+  ],
+  "caseStudy": {
+   "week": "2026-W51",
+   "weekLabel": "14 – 20 December 2026",
+   "company": "Toyota",
+   "title": "Toyota: the Toyota Production System of cutting waste to raise quality",
+   "concept": "Lean operations and just-in-time (JIT)",
+   "intro": "Toyota is a Japanese carmaker whose Toyota Production System (TPS) is treated as a model in factories around the world. Resources were scarce in post-war Japan, so the company's engineers built a system that finds waste step by step and removes it.",
+   "sections": [
+    {
+     "h": "What it did",
+     "p": "TPS rests on two pillars: just-in-time and jidoka. Just-in-time means making or bringing in only what is needed, when it is needed, so little stock sits in warehouses. Jidoka means stopping production the moment a problem is spotted and fixing it, so defective products do not move on. Workers regularly suggest kaizen, small continuous improvements. Kanban cards act as signals between supply and production."
+    },
+    {
+     "h": "The result",
+     "p": "The system helped Toyota cut inventory costs while holding quality, and become one of the world's largest carmakers. The idea of lean manufacturing has spread to many industries, even hospitals and software teams."
+    },
+    {
+     "h": "Why it worked",
+     "p": "TPS is not just a method with machines; it is also a culture. Bringing problems into the open is encouraged instead of hiding them, and long-term relationships with suppliers are kept. With low stock, problems show up fast because there is no buffer to hide them."
+    },
+    {
+     "h": "Risks and criticism",
+     "p": "The weakness of JIT is that if the supply chain breaks anywhere, a factory can stop. This risk has shown up during natural disasters and parts shortages, so many makers now think about extra stock of critical parts. There is also criticism that it raises pressure on workers, and the model is hard to copy exactly in other countries or industries."
+    }
+   ],
+   "lesson": "The real strategy is balancing efficiency with resilience: cut waste, but keep a buffer where a break would stop the whole business.",
+   "question": "In a business you like, where would just-in-time work and where would it be wise to keep a buffer? Why?"
+  }
+ }
+}
