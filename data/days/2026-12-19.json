@@ -1,0 +1,570 @@
+{
+ "date": "2026-12-19",
+ "dateLabel": "১৯ ডিসেম্বর ২০২৬, শনিবার",
+ "edition": 1,
+ "updatedAt": "2026-12-19T07:10:00+05:30",
+ "generatedBy": "claude",
+ "caseStudy": {
+  "week": "2026-W51",
+  "weekLabel": "১৪ – ২০ ডিসেম্বর ২০২৬",
+  "company": "Toyota",
+  "title": "Toyota: অপচয় কমিয়ে গুণমান বাড়ানোর Toyota Production System",
+  "concept": "Lean operations ও just-in-time (JIT)",
+  "intro": "Toyota জাপানের একটি গাড়ি-নির্মাতা, যার উৎপাদন-পদ্ধতি Toyota Production System (TPS) বিশ্বের বহু কারখানায় আদর্শ হিসেবে ধরা হয়। যুদ্ধ-পরবর্তী জাপানে সম্পদ কম ছিল, তাই কোম্পানির প্রকৌশলীরা এমন ব্যবস্থা গড়েছিলেন যেখানে অপচয় ধরে ধরে বাদ দেওয়া যায়।",
+  "sections": [
+   {
+    "h": "কী করেছিল",
+    "p": "TPS-এর দুটি স্তম্ভ হলো just-in-time ও jidoka। Just-in-time মানে যতটুকু দরকার, ততটুকুই, দরকারের সময়ে তৈরি করা বা আনা, যাতে গুদামে মজুত কম থাকে। Jidoka মানে কোনো সমস্যা ধরা পড়লে উৎপাদন থামিয়ে সঙ্গে সঙ্গে সমাধান করা, যাতে ত্রুটিপূর্ণ পণ্য এগিয়ে না যায়। কর্মীরা নিয়মিত kaizen বা ধারাবাহিক ছোট উন্নতির প্রস্তাব দেন। Kanban কার্ড সরবরাহ ও উৎপাদনের মধ্যে সংকেতের কাজ করে।"
+   },
+   {
+    "h": "ফলাফল",
+    "p": "এই পদ্ধতি Toyota-কে মজুতের খরচ কমিয়ে ও গুণমান ধরে রেখে বিশ্বের বৃহত্তম গাড়ি-নির্মাতাদের একটিতে পরিণত হতে সাহায্য করেছে। 'Lean manufacturing' ধারণাটি বহু শিল্পে, এমনকি হাসপাতাল ও সফটওয়্যার-দলেও ছড়িয়েছে।"
+   },
+   {
+    "h": "কেন কাজ করল",
+    "p": "TPS শুধু যন্ত্রের পদ্ধতি নয়, একটি সংস্কৃতিও। সমস্যা লুকানোর বদলে সামনে আনাকে উৎসাহ দেওয়া হয়, আর সরবরাহকারীদের সঙ্গে দীর্ঘমেয়াদি সম্পর্ক রাখা হয়। কম মজুত রাখলে সমস্যা দ্রুত ধরা পড়ে, কারণ বাফার দিয়ে ঢেকে রাখার সুযোগ থাকে না।"
+   },
+   {
+    "h": "ঝুঁকি আর সমালোচনা",
+    "p": "JIT-এর দুর্বলতা হলো সরবরাহ-শৃঙ্খলে কোথাও বাধা এলে কারখানা থেমে যেতে পারে। প্রাকৃতিক দুর্যোগ বা যন্ত্রাংশের ঘাটতির সময় এ ঝুঁকি দেখা গেছে, তাই অনেক নির্মাতা গুরুত্বপূর্ণ যন্ত্রাংশে বাড়তি মজুত রাখার কথা ভাবছে। কর্মীদের ওপর চাপ বাড়ানোর সমালোচনাও আছে, আর মডেলটি অন্য দেশ বা শিল্পে হুবহু নকল করা কঠিন।"
+   }
+  ],
+  "lesson": "Efficiency আর resilience-এর মধ্যে ভারসাম্য রাখাই আসল কৌশল: অপচয় কমাও, কিন্তু যেখানে বাধা এলে পুরো ব্যবসা থেমে যায়, সেখানে বাফার রাখো।",
+  "question": "তোমার পছন্দের একটি ব্যবসায় কোথায় just-in-time কাজ করবে আর কোথায় বাফার রাখা বুদ্ধিমানের কাজ হবে? কেন?"
+ },
+ "news": [
+  {
+   "id": "n1",
+   "category": "ওয়াল স্ট্রিট",
+   "title": "টানা তৃতীয় দিন ওয়াল স্ট্রিটে উত্থান: S&P 500 1.46% বাড়ল, সপ্তাহে প্রায় 3.3%",
+   "summary": "শুক্রবার মার্কিন শেয়ারবাজার টানা তৃতীয় দিন ঊর্ধ্বমুখী থাকে। S&P 500 1.46% বেড়ে 7,301.33, Nasdaq Composite 1.92% বেড়ে 24,888.18 ও Dow Jones 1.23% বেড়ে 49,574.63-এ বন্ধ হয়। সপ্তাহে S&P 500 প্রায় 3.33% বেড়েছে। সেদিন S&P সূচকের quarterly rebalance ও Nasdaq-100-এর বার্ষিক রদবদল ছিল, আর Citigroup-এর অনুমানে ছিল রেকর্ড আকারের options expiration। তবু রেকর্ড ক্লোজিংয়ের চেয়ে S&P 500 এখনও প্রায় 8% নিচে।",
+   "why": "বাজারে মেয়াদ-শেষের দিনে লেনদেন কেন অস্থির হয়, আর সূচক কীভাবে ফান্ডের কেনাবেচায় প্রভাবিত হয়, সেটা investment ও market microstructure পড়ার সময় কাজে লাগবে।",
+   "source": {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
+   }
+  },
+  {
+   "id": "n2",
+   "category": "টেক ও চিপ",
+   "title": "রেকর্ড ত্রৈমাসিকের পরও Micron-এর শেয়ার প্রায় 6.2% পড়ল, গাইডেন্স নিয়ে হতাশা",
+   "summary": "Micron-এর আর্থিক ফল বিশ্লেষকদের অনুমানের চেয়ে ভালো হয়েছিল, তবু শুক্রবার শেয়ার প্রায় 6.2% কমে। কোম্পানি পরের প্রান্তিকের জন্য $66.5–69.5 বিলিয়ন রাজস্ব, 87% gross margin ও $36 বিলিয়ন বাড়তি buyback অনুমোদনের কথা জানায়। কিছু বিশ্লেষক গাইডেন্সকে \"underwhelming\" বলেছেন। আগের দিনগুলোতে চিপ শেয়ার দ্রুত বেড়েছিল, তাই প্রত্যাশা ছিল অনেক উঁচু।",
+   "why": "ভালো ফলের পরও শেয়ার পড়ে কেন, তা বোঝায় expectations ও earnings guidance-এর ভূমিকা। শেয়ারের দাম শুধু বর্তমান লাভে নয়, ভবিষ্যৎ প্রত্যাশায় নির্ধারিত হয়।",
+   "source": {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-slumps-as-wall-street-says-some-guidance-was-underwhelming-171536827.html"
+   }
+  },
+  {
+   "id": "n3",
+   "category": "কেন্দ্রীয় ব্যাংক",
+   "title": "Bank of Japan সুদ 0.25 শতাংশ-পয়েন্ট বাড়িয়ে 1.5% করল, 31 বছরের মধ্যে সর্বোচ্চ",
+   "summary": "Bank of Japan নীতিগত সুদের হার 0.25 শতাংশ-পয়েন্ট বাড়িয়ে 1.5% করেছে, যা 1995 সালের পর সর্বোচ্চ। ভোট ছিল 7-2, দুজন সদস্য সুদ অপরিবর্তিত রাখার পক্ষে ছিলেন। নভেম্বরে জাপানের core inflation 2.6%, যা 2% লক্ষ্যমাত্রার ওপরে। সুদ বাড়ানোর খবর আগে থেকেই প্রত্যাশিত ছিল, তাই ইয়েন প্রথমে শক্ত হলেও পরে লাভ ছেড়ে দেয় এবং প্রতি ডলারে প্রায় 161-এর কাছে ঘোরে।",
+   "why": "এটা monetary tightening ও exchange rate-এর সম্পর্কের ভালো উদাহরণ: সুদ বাড়ে, কিন্তু বাজার আগেই তা ধরে নিলে মুদ্রা তেমন শক্ত হয় না।",
+   "source": {
+    "name": "investingLive",
+    "url": "https://investinglive.com/technical-analysis/morning-kickstart-boj-hikes-rates-the-usd-is-mixed-and-stocks-mixed-too/"
+   }
+  },
+  {
+   "id": "n4",
+   "category": "জ্বালানি",
+   "title": "ইরানের ট্যাংকার হামলায় তেলের দাম সপ্তাহে প্রায় 5% বাড়ার পথে",
+   "summary": "শুক্রবার সকালের লেনদেনে Brent crude প্রায় $88–89 প্রতি ব্যারেলে ছিল এবং সপ্তাহে প্রায় 5% বাড়ার পথে ছিল। প্রতিবেদন অনুযায়ী ইরান একদিনে অন্তত আটটি ট্যাংকারে হামলা চালিয়েছে, যা ফেব্রুয়ারিতে যুদ্ধ শুরুর পর একদিনের সর্বোচ্চ সংখ্যা। অক্টোবরের শেষে প্রায় $118-এর শীর্ষ থেকে Brent ডিসেম্বরে 7%-এর বেশি কমেছে।",
+   "why": "তেলের দাম supply shock-এ কীভাবে বদলায় আর তা মুদ্রাস্ফীতি ও আমদানিকারক দেশ, যেমন ভারত ও বাংলাদেশ, কীভাবে প্রভাবিত করে, সেটা macroeconomics-এর মূল বিষয়।",
+   "source": {
+    "name": "The National",
+    "url": "https://www.thenationalnews.com/business/energy/2026/12/18/oil-prices-on-pace-for-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/"
+   }
+  },
+  {
+   "id": "n5",
+   "category": "কমোডিটি",
+   "title": "সোনা প্রায় 1% কমে $3,657.35, টানা দ্বিতীয় সপ্তাহে পতনের পথে",
+   "summary": "Spot gold শুক্রবার 0.97% কমে প্রতি আউন্স $3,657.35-এ নামে, সপ্তাহে পতন প্রায় 1.99%। ডলার টানা অষ্টম সপ্তাহে শক্ত হওয়ার পথে এবং ট্রেডাররা জানুয়ারিতে Fed-এর সুদ বাড়ানোর উচ্চ সম্ভাবনা ধরছেন। সুদ বাড়ার আশঙ্কায় সোনার মতো সুদহীন সম্পদের আকর্ষণ কমে।",
+   "why": "Opportunity cost-এর ধারণা এখানে সরাসরি খাটে: সুদ বাড়লে সুদহীন সম্পদ ধরে রাখার খরচ বাড়ে।",
+   "source": {
+    "name": "Kitco",
+    "url": "https://www.kitco.com/news/off-the-wire/2026-12-18/gold-heads-second-straight-weekly-fall-hawkish-fed-signals-dollar"
+   }
+  },
+  {
+   "id": "n6",
+   "category": "IPO",
+   "title": "Atomberg-এর জোরালো লিস্টিং, OYO-র সামান্য প্রিমিয়ামে অভিষেক",
+   "summary": "Atomberg Technologies-এর শেয়ার NSE-তে ₹166-এ লিস্ট হয়েছে, ₹127 ইস্যু মূল্যের চেয়ে 30.71% বেশি। IPO-টি প্রায় 132.6 গুণ সাবস্ক্রাইব হয়েছিল। OYO-র মূল কোম্পানি Oravel Stays ₹13.50-এ লিস্ট হয়েছে, ₹13 ইস্যু মূল্যের চেয়ে সামান্য প্রিমিয়ামে। দুই ইস্যু মিলিয়ে প্রায় ₹4,680 কোটি তোলা হয়েছিল।",
+   "why": "Listing gain, oversubscription ও IPO pricing কীভাবে চাহিদা-জোগানের সঙ্গে সম্পর্কিত, তা এই দুই লিস্টিংয়ের তুলনায় পরিষ্কার বোঝা যায়।",
+   "source": {
+    "name": "Business Today",
+    "url": "https://www.businesstoday.in/markets/trending-stocks/story/atomberg-technologies-shares-deliver-strong-listing-oyo-rooms-make-positive-debut-574170-2026-12-18"
+   }
+  },
+  {
+   "id": "n7",
+   "category": "ভারতের বাজার",
+   "title": "Sensex 68 পয়েন্ট বেড়ে 83,654.40, Nifty 25,728.55-এ বন্ধ",
+   "summary": "শুক্রবার BSE Sensex 67.85 পয়েন্ট বা 0.08% বেড়ে 83,654.40-এ এবং NSE Nifty 50 68.30 পয়েন্ট বা 0.27% বেড়ে 25,728.55-এ বন্ধ হয়েছে। Nifty PSU Bank সূচক ছিল সেক্টরগুলোর মধ্যে সবচেয়ে বেশি লাভের।",
+   "why": "সূচকের ছোট নড়াচড়ার পেছনেও সেক্টর-ভিত্তিক পার্থক্য থাকে। এটা বোঝা portfolio diversification-এর জন্য জরুরি।",
+   "source": {
+    "name": "Business Standard",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
+   }
+  },
+  {
+   "id": "n8",
+   "category": "মুদ্রা",
+   "title": "টাকা 8 পয়সা কমে 92.35 প্রতি ডলার, টানা তৃতীয় সেশনে পতন",
+   "summary": "ভারতীয় টাকা শুক্রবার 8 পয়সা কমে প্রতি ডলারে 92.35-এ বন্ধ হয়েছে (প্রাথমিক হিসাব), টানা তৃতীয় সেশনে পতন। অশোধিত তেলের দাম, শক্ত ডলার ও মার্কিন Treasury yield-এর চাপ ছিল। তিন সেশনে টাকা 36 পয়সা হারিয়েছে, তবে সপ্তাহে 16 পয়সা বেড়েছে।",
+   "why": "তেলের দাম ও ডলার শক্ত হলে আমদানি-নির্ভর দেশের মুদ্রা কেন চাপে পড়ে, তা balance of payments বোঝার জন্য জরুরি।",
+   "source": {
+    "name": "Deccan Herald",
+    "url": "https://www.deccanherald.com/business/markets/rupee-falls-8-paise-to-9235-against-us-dollar-for-third-straight-session-4259334"
+   }
+  }
+ ],
+ "market": {
+  "asOf": "১৮ ডিসেম্বর ২০২৬, শুক্রবারের ক্লোজিং",
+  "items": [
+   {
+    "name": "S&P 500",
+    "region": "US",
+    "value": "7,301.33",
+    "change": "+1.46%",
+    "dir": "up"
+   },
+   {
+    "name": "Dow Jones",
+    "region": "US",
+    "value": "49,574.63",
+    "change": "+1.23%",
+    "dir": "up"
+   },
+   {
+    "name": "Nasdaq",
+    "region": "US",
+    "value": "24,888.18",
+    "change": "+1.92%",
+    "dir": "up"
+   },
+   {
+    "name": "Sensex",
+    "region": "India",
+    "value": "83,654.40",
+    "change": "+0.08%",
+    "dir": "up"
+   },
+   {
+    "name": "Nifty 50",
+    "region": "India",
+    "value": "25,728.55",
+    "change": "+0.27%",
+    "dir": "up"
+   },
+   {
+    "name": "Gold",
+    "region": "$ প্রতি আউন্স",
+    "value": "3,657.35",
+    "change": "-0.97%",
+    "dir": "down"
+   },
+   {
+    "name": "USD/INR",
+    "region": "₹ প্রতি ডলার",
+    "value": "92.35",
+    "change": "+8 পয়সা",
+    "dir": "up"
+   }
+  ]
+ },
+ "term": {
+  "term": "Priced In",
+  "bangla": "আগেই দামে ধরা (Priced In)",
+  "definition": "কোনো খবর বা ঘটনার সম্ভাবনা বাজার আগে থেকেই ধরে নিয়ে শেয়ার, মুদ্রা বা পণ্যের দামে প্রতিফলিত করে ফেললে বলা হয় খবরটি priced in। তখন খবরটি সত্যি প্রকাশ পেলেও দাম তেমন নড়ে না, কখনও উল্টো দিকেও যায়।",
+  "example": "Bank of Japan সুদ বাড়ানোর খবর আগে থেকেই প্রত্যাশিত ছিল, তাই ইয়েন প্রথমে শক্ত হয়ে পরে লাভ ছেড়ে দেয়। Micron-এর ফল ভালো হলেও প্রত্যাশা উঁচু থাকায় শেয়ার প্রায় 6.2% পড়ে।",
+  "formula": "",
+  "tip": "ইন্টারভিউতে বলো: দাম নির্ধারিত হয় প্রত্যাশা ও বাস্তবের ফারাকে, শুধু ভালো বা খারাপ খবরে নয়। \"Buy the rumour, sell the news\" এই ধারণারই জনপ্রিয় রূপ।"
+ },
+ "gd": {
+  "topic": "ভালো ফলের পরও শেয়ার পড়লে কি বাজারকে অযৌক্তিক বলা যায়?",
+  "context": "Micron-এর ফল অনুমানের চেয়ে ভালো হলেও গাইডেন্স নিয়ে হতাশায় শেয়ার প্রায় 6.2% পড়েছে। প্রশ্ন হলো, এটা কি বাজারের অতি-প্রতিক্রিয়া, নাকি যুক্তিসংগত প্রত্যাশা-সমন্বয়?",
+  "for": [
+   "প্রত্যাশা আগেই দামে ধরা থাকলে ভালো খবরেও নতুন কিছু পাওয়ার থাকে না, তাই পতন যুক্তিসংগত।",
+   "ভবিষ্যৎ লাভের ধারা আসল মূল্য ঠিক করে, তাই গাইডেন্স অতীত ফলের চেয়ে বেশি গুরুত্বপূর্ণ।",
+   "লাভ তুলে নেওয়া (profit-taking) বাজারের স্বাভাবিক প্রক্রিয়া।"
+  ],
+  "against": [
+   "এক দিনে বড় পতন সাময়িক আবেগ ও options expiry-র মতো কারণেও হতে পারে, মৌলিক মূল্যের কারণে নয়।",
+   "প্রত্যাশা মাপা কঠিন, তাই \"priced in\" ব্যাখ্যা পরে দিয়ে সব কিছু মেলানো সহজ।",
+   "অতি-প্রতিক্রিয়া ক্ষুদ্র বিনিয়োগকারীদের ক্ষতি করতে পারে।"
+  ]
+ },
+ "blog": {
+  "title": "ভালো খবর, তবু শেয়ার পড়ে কেন? Priced In-এর ধারণা",
+  "topic": "Market Expectations ও Priced In",
+  "readMin": 5,
+  "body": [
+   "## ভালো খবর, তবু শেয়ার পড়ল কেন?",
+   "শুক্রবার Micron-এর ফল বিশ্লেষকদের অনুমানের চেয়ে ভালো হয়েছিল। তবু শেয়ারের দাম প্রায় 6.2% কমে গেল। প্রথম দেখায় এটা অদ্ভুত লাগে: কোম্পানি বেশি লাভ করলে তো দাম বাড়ার কথা। এই ধাঁধার উত্তর লুকিয়ে আছে একটি ধারণায়, যার নাম priced in।",
+   "## Priced in মানে কী",
+   "শেয়ারবাজারে দাম শুধু আজকের অবস্থা দেখে ঠিক হয় না, ঠিক হয় ভবিষ্যৎ সম্পর্কে বিনিয়োগকারীদের প্রত্যাশা দিয়ে। কোনো ঘটনা ঘটবে বলে সবাই আগেই ধরে নিলে সেই প্রত্যাশা আগেই দামে ঢুকে যায়। একে বলে priced in। তখন ঘটনাটা সত্যি ঘটলেও নতুন তথ্য কিছু থাকে না, তাই দামও আলাদা করে নড়ে না।",
+   "ধরো, তুমি জানো পরীক্ষায় তোমার বন্ধু নিশ্চিত 80 পাবে। ফল বেরোলে সে 80 পেলে কেউ অবাক হবে না। কিন্তু সবাই যদি 90 আশা করে থাকে, তাহলে 80 পাওয়াটা হতাশার। দামও ঠিক এভাবে চলে: আসল ফল আর প্রত্যাশার ফারাকই দামকে নাড়ায়।",
+   "## আজকের দুটি উদাহরণ",
+   "প্রথম উদাহরণ Micron। চিপ শেয়ার আগের কয়েক দিনে দ্রুত বেড়েছিল, তাই প্রত্যাশা ছিল অনেক উঁচু। কোম্পানি পরের প্রান্তিকের জন্য $66.5–69.5 বিলিয়ন রাজস্ব ও 87% gross margin-এর কথা জানাল। কিছু বিশ্লেষক এই earnings guidance-কে \"underwhelming\" বললেন। ফল ভালো, কিন্তু প্রত্যাশার চেয়ে কম ভালো, তাই দাম পড়ল।",
+   "দ্বিতীয় উদাহরণ Bank of Japan। তারা সুদ 0.25 শতাংশ-পয়েন্ট বাড়িয়ে 1.5% করল। সাধারণ নিয়মে সুদ বাড়লে মুদ্রা শক্ত হয়, কারণ বিনিয়োগকারীরা বেশি সুদ পেতে সেই মুদ্রা কেনে। ইয়েন প্রথমে শক্ত হলেও, পরে লাভ ছেড়ে দিল। কারণ সুদ বাড়ানোর খবর বাজার আগেই ধরে নিয়েছিল, নতুন চমক ছিল না।",
+   "## এর পেছনের অর্থনীতি",
+   "এই ধারণা efficient market hypothesis-এর সঙ্গে জড়িত, যেখানে বলা হয় প্রকাশিত তথ্য দ্রুত দামে প্রতিফলিত হয়। বাস্তবে বাজার সবসময় নিখুঁত নয়, কিন্তু প্রত্যাশা যে দামের বড় চালিকা, তা আজকের দুই ঘটনাতেই দেখা গেল। তাই \"buy the rumour, sell the news\" প্রবাদটি বাজারে এত জনপ্রিয়: গুজবের সময় কিনে খবর প্রকাশ হলে বেচে দেওয়া।",
+   "আরেকটি বিষয় মনে রাখা দরকার: দাম পড়া মানে কোম্পানি খারাপ, এমন নয়। Micron-এর ব্যবসা এখনও শক্তিশালী, ম্যানেজমেন্ট 2027 ও 2028 সালেও সরবরাহ-চাহিদা টানটান থাকবে বলে আশা করছে। দাম পড়েছে কারণ আগের দামে এর চেয়েও বেশি ভালো ভবিষ্যৎ ধরা ছিল। ভালো কোম্পানি আর ভালো বিনিয়োগ এক জিনিস নয়, কারণ ভালো বিনিয়োগ মানে এমন দামে কেনা যেখানে প্রত্যাশা এখনও পুরো ধরা হয়নি।",
+   "## বাজার কীভাবে প্রত্যাশা তৈরি করে",
+   "প্রত্যাশা তৈরি হয় বিশ্লেষকদের পূর্বাভাস, কোম্পানির আগের গাইডেন্স, সংবাদ ও সাম্প্রতিক দামের গতি থেকে। যখন কোনো সেক্টরের শেয়ার কয়েক দিনে অনেক বেড়ে যায়, তখন বোঝা যায় বিনিয়োগকারীরা বড় সুখবর আগেই ধরে নিয়েছেন। এ কারণে কোম্পানির কাছে শুধু ভালো ফল যথেষ্ট থাকে না, তাকে প্রত্যাশার চেয়েও ভালো কিছু দেখাতে হয়। এটাকেই বাজারের ভাষায় \"beating the whisper number\" বলা হয়, অর্থাৎ প্রকাশ্য অনুমানের ওপরে ওঠা আসল লক্ষ্য।",
+   "একই কারণে কেন্দ্রীয় ব্যাংকের সভার আগে বিনিয়োগকারীরা সুদের সম্ভাব্য সিদ্ধান্ত নিয়ে অনুমান করেন, আর সভার পর বাজারে নড়াচড়া নির্ভর করে ঘোষণাটি সেই অনুমানের চেয়ে বেশি কঠোর না নরম ছিল তার ওপর। গভর্নরের বক্তব্যের সুরও তাই কখনও সিদ্ধান্তের চেয়ে বেশি গুরুত্ব পায়।",
+   "## BBA ছাত্রের জন্য ব্যবহারিক শিক্ষা",
+   "কেস স্টাডি বা ইন্টারভিউতে কোনো কোম্পানির খবর নিয়ে প্রশ্ন এলে শুধু বোলো না \"ফল ভালো, তাই দাম বাড়বে\"। জিজ্ঞেস করো: বাজার কী আশা করেছিল, আর বাস্তবে কী এল? ফারাকটা ধনাত্মক হলে দাম বাড়তে পারে, ঋণাত্মক হলে কমতে পারে, সমান হলে প্রায় নড়বে না।",
+   "নিজের ব্যক্তিগত বিনিয়োগেও এটা কাজে লাগে। কোনো শেয়ারের দাম আগেই অনেক বেড়ে গেলে ভালো খবরেও লাভের জায়গা কম থাকে। তাই খবর শুনে তাড়াহুড়ো করে কেনার আগে দেখো দামে কতটা আগেই ধরা আছে। একই যুক্তি ব্যবসার সিদ্ধান্তেও খাটে: বিনিয়োগকারী, গ্রাহক বা কর্মী, যার প্রত্যাশা তুমি পূরণ করছ, তার প্রত্যাশা কতটা উঁচু, সেটা জানলে প্রতিক্রিয়াও আগে থেকে আন্দাজ করা যায়।"
+  ],
+  "takeaways": [
+   "দাম নড়ে প্রত্যাশা ও বাস্তবের ফারাকে, শুধু ভালো বা খারাপ খবরে নয়।",
+   "Earnings guidance অনেক সময় বর্তমান ফলের চেয়ে বেশি গুরুত্বপূর্ণ।",
+   "ভালো কোম্পানি মানেই ভালো বিনিয়োগ নয়; কেনার দামে কতটা প্রত্যাশা ধরা আছে, তা দেখতে হবে।"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Wall Street-এ শুক্রবার S&P 500 কত শতাংশ বেড়েছে?",
+   "options": [
+    "0.46%",
+    "1.46%",
+    "2.46%",
+    "3.46%"
+   ],
+   "answer": 1,
+   "explain": "S&P 500 1.46% বেড়ে 7,301.33-এ বন্ধ হয়েছে।"
+  },
+  {
+   "q": "Bank of Japan সুদ বাড়িয়ে কত করেছে?",
+   "options": [
+    "1.0%",
+    "1.25%",
+    "1.5%",
+    "2.0%"
+   ],
+   "answer": 2,
+   "explain": "নীতিগত সুদ 0.25 শতাংশ-পয়েন্ট বেড়ে 1.5% হয়েছে।"
+  },
+  {
+   "q": "কোনো খবরের সম্ভাবনা বাজার আগেই দামে ধরে নিলে তাকে কী বলে?",
+   "options": [
+    "Priced in",
+    "Delisting",
+    "Dilution",
+    "Arbitrage"
+   ],
+   "answer": 0,
+   "explain": "আগেই দামে প্রতিফলিত হলে খবরটি priced in।"
+  },
+  {
+   "q": "Micron-এর শেয়ার কেন পড়ল বলে বিশ্লেষকরা মনে করছেন?",
+   "options": [
+    "ফল অনুমানের চেয়ে খারাপ ছিল",
+    "কোম্পানি লোকসানে গেছে",
+    "গাইডেন্স প্রত্যাশার তুলনায় হতাশাজনক ছিল",
+    "কোম্পানির buyback বাতিল হয়েছে"
+   ],
+   "answer": 2,
+   "explain": "ফল ভালো হলেও কিছু বিশ্লেষক গাইডেন্সকে underwhelming বলেছেন।"
+  },
+  {
+   "q": "শুক্রবার ভারতীয় টাকা প্রতি ডলারে কত বন্ধ হয়েছে (প্রাথমিক)?",
+   "options": [
+    "92.05",
+    "92.35",
+    "92.65",
+    "93.05"
+   ],
+   "answer": 1,
+   "explain": "টাকা 8 পয়সা কমে 92.35-এ বন্ধ হয়েছে।"
+  }
+ ],
+ "en": {
+  "dateLabel": "Saturday, 19 December 2026",
+  "news": [
+   {
+    "id": "n1",
+    "category": "Wall Street",
+    "title": "Wall Street gains for a third straight day: S&P 500 up 1.46%, about 3.3% on the week",
+    "summary": "US stocks rose for a third straight session on Friday. The S&P 500 gained 1.46% to 7,301.33, the Nasdaq Composite rose 1.92% to 24,888.18 and the Dow Jones added 1.23% to 49,574.63. For the week the S&P 500 gained about 3.33%. The day also had the S&P indexes' quarterly rebalance and the Nasdaq-100's annual reshuffle, and Citigroup estimated a record-size options expiration. Even so, the S&P 500 is still about 8% below its record close.",
+    "why": "Seeing why trading gets choppy on expiry days, and how index funds' buying and selling moves prices, is useful for investment and market microstructure.",
+    "source": {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
+    }
+   },
+   {
+    "id": "n2",
+    "category": "Tech & Chips",
+    "title": "Micron falls about 6.2% despite a record quarter, as guidance disappoints",
+    "summary": "Micron's results beat analyst estimates, yet the stock fell about 6.2% on Friday. The company guided next-quarter revenue to $66.5–69.5 billion with an 87% gross margin and approved a $36 billion increase to its buyback. Some analysts called the guidance \"underwhelming\". Chip stocks had rallied hard in the days before, so expectations were very high.",
+    "why": "This shows why stocks can fall after good results: expectations and earnings guidance matter. Share prices reflect future expectations, not only current profit.",
+    "source": {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-slumps-as-wall-street-says-some-guidance-was-underwhelming-171536827.html"
+    }
+   },
+   {
+    "id": "n3",
+    "category": "Central Banks",
+    "title": "Bank of Japan raises rates by 0.25 points to 1.5%, a 31-year high",
+    "summary": "The Bank of Japan raised its policy rate by 0.25 percentage points to 1.5%, the highest since 1995. The vote was 7-2, with two members wanting to hold. Japan's core inflation was 2.6% in November, above the 2% target. The hike was widely expected, so the yen first firmed but then gave back gains and hovered around 161 per dollar.",
+    "why": "A good example of monetary tightening and exchange rates: rates rise, but if the market already expected it, the currency does not strengthen much.",
+    "source": {
+     "name": "investingLive",
+     "url": "https://investinglive.com/technical-analysis/morning-kickstart-boj-hikes-rates-the-usd-is-mixed-and-stocks-mixed-too/"
+    }
+   },
+   {
+    "id": "n4",
+    "category": "Energy",
+    "title": "Oil set for about 5% weekly gain as Iran attacks tankers",
+    "summary": "Brent crude traded around $88–89 a barrel on Friday morning and was heading for a weekly gain of about 5%. Reports say Iran hit at least eight tankers in one day, the most in a single day since the war began in February. Brent is still down more than 7% in December from highs near $118 in late October.",
+    "why": "Shows how supply shocks move oil prices and, through inflation, importing countries such as India and Bangladesh. A core macroeconomics idea.",
+    "source": {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/business/energy/2026/12/18/oil-prices-on-pace-for-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/"
+    }
+   },
+   {
+    "id": "n5",
+    "category": "Commodities",
+    "title": "Gold falls about 1% to $3,657.35, heading for a second weekly loss",
+    "summary": "Spot gold fell 0.97% to $3,657.35 an ounce on Friday, down about 1.99% on the week. The dollar was heading for an eighth straight weekly gain, and traders were pricing a high chance of a Fed rate hike in January. Higher rates make non-yielding assets like gold less attractive.",
+    "why": "The idea of opportunity cost applies directly: when rates rise, holding an asset that pays no interest becomes more costly.",
+    "source": {
+     "name": "Kitco",
+     "url": "https://www.kitco.com/news/off-the-wire/2026-12-18/gold-heads-second-straight-weekly-fall-hawkish-fed-signals-dollar"
+    }
+   },
+   {
+    "id": "n6",
+    "category": "IPOs",
+    "title": "Atomberg lists strongly; OYO debuts at a small premium",
+    "summary": "Atomberg Technologies listed on the NSE at ₹166, a 30.71% premium to its ₹127 issue price. The IPO was subscribed about 132.6 times. OYO's parent Oravel Stays listed at ₹13.50 against an issue price of ₹13, a small premium. The two issues together raised nearly ₹4,680 crore.",
+    "why": "Comparing the two listings makes listing gains, oversubscription and IPO pricing easy to understand through demand and supply.",
+    "source": {
+     "name": "Business Today",
+     "url": "https://www.businesstoday.in/markets/trending-stocks/story/atomberg-technologies-shares-deliver-strong-listing-oyo-rooms-make-positive-debut-574170-2026-12-18"
+    }
+   },
+   {
+    "id": "n7",
+    "category": "India Markets",
+    "title": "Sensex rises 68 points to 83,654.40; Nifty ends at 25,728.55",
+    "summary": "On Friday the BSE Sensex gained 67.85 points, or 0.08%, to 83,654.40, and the NSE Nifty 50 rose 68.30 points, or 0.27%, to 25,728.55. The Nifty PSU Bank index was the top sectoral gainer.",
+    "why": "Even small index moves hide sector differences, which matter for portfolio diversification.",
+    "source": {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
+    }
+   },
+   {
+    "id": "n8",
+    "category": "Currency",
+    "title": "Rupee slips 8 paise to 92.35 per dollar, third straight loss",
+    "summary": "The Indian rupee closed 8 paise lower at 92.35 per dollar on Friday (provisional), its third straight losing session, weighed down by crude oil, a firmer dollar and high US Treasury yields. It lost 36 paise over three sessions but gained 16 paise over the week.",
+    "why": "Why import-dependent currencies come under pressure when oil and the dollar rise is key to understanding the balance of payments.",
+    "source": {
+     "name": "Deccan Herald",
+     "url": "https://www.deccanherald.com/business/markets/rupee-falls-8-paise-to-9235-against-us-dollar-for-third-straight-session-4259334"
+    }
+   }
+  ],
+  "market": {
+   "asOf": "Close of Friday, 18 December 2026",
+   "items": [
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": "7,301.33",
+     "change": "+1.46%",
+     "dir": "up"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": "49,574.63",
+     "change": "+1.23%",
+     "dir": "up"
+    },
+    {
+     "name": "Nasdaq",
+     "region": "US",
+     "value": "24,888.18",
+     "change": "+1.92%",
+     "dir": "up"
+    },
+    {
+     "name": "Sensex",
+     "region": "India",
+     "value": "83,654.40",
+     "change": "+0.08%",
+     "dir": "up"
+    },
+    {
+     "name": "Nifty 50",
+     "region": "India",
+     "value": "25,728.55",
+     "change": "+0.27%",
+     "dir": "up"
+    },
+    {
+     "name": "Gold",
+     "region": "$ per ounce",
+     "value": "3,657.35",
+     "change": "-0.97%",
+     "dir": "down"
+    },
+    {
+     "name": "USD/INR",
+     "region": "₹ per dollar",
+     "value": "92.35",
+     "change": "+8 paise",
+     "dir": "up"
+    }
+   ]
+  },
+  "term": {
+   "term": "Priced In",
+   "bangla": "Already reflected in the price",
+   "definition": "When the market already expects an event and has built it into the price of a share, currency or commodity, the news is said to be priced in. When it is confirmed, the price may barely move, or even move the other way.",
+   "example": "The Bank of Japan hike was widely expected, so the yen firmed at first and then gave back its gains. Micron beat estimates, but expectations were so high that the stock fell about 6.2%.",
+   "formula": "",
+   "tip": "In interviews say: prices move on the gap between expectations and reality, not on good or bad news alone. \"Buy the rumour, sell the news\" is the popular version of this idea."
+  },
+  "gd": {
+   "topic": "If a stock falls after good results, is the market being irrational?",
+   "context": "Micron beat estimates, yet the stock fell about 6.2% on disappointment over guidance. Is this an overreaction or a rational reset of expectations?",
+   "for": [
+    "If expectations were already priced in, good news adds nothing new, so the fall is rational.",
+    "Future earnings drive value, so guidance matters more than past results.",
+    "Profit-taking is a normal market process."
+   ],
+   "against": [
+    "A one-day fall can reflect sentiment or expiry-day trading rather than fundamentals.",
+    "Expectations are hard to measure, so \"priced in\" is an easy explanation after the fact.",
+    "Overreaction can hurt small investors."
+   ]
+  },
+  "blog": {
+   "title": "Good news, yet the stock falls: the idea of Priced In",
+   "topic": "Market Expectations and Priced In",
+   "readMin": 5,
+   "body": [
+    "## Good news, yet the stock fell: why?",
+    "On Friday Micron's results beat analyst estimates. Still the share price fell about 6.2%. At first this looks strange: if a company earns more, the price should rise. The answer lies in an idea called priced in.",
+    "## What \"priced in\" means",
+    "Stock prices are set not only by today's facts but by investors' expectations of the future. When everyone already expects an event, that expectation is built into the price in advance. This is called being priced in. When the event actually happens there is no new information, so the price does not move much.",
+    "Imagine everyone knows your friend will score 80 in an exam. If he scores 80, nobody is surprised. But if everyone expected 90, then 80 is a disappointment. Prices work the same way: the gap between the real result and expectations moves the price.",
+    "## Two examples from today",
+    "The first is Micron. Chip stocks had rallied hard in the previous days, so expectations were very high. The company guided next-quarter revenue to $66.5–69.5 billion with an 87% gross margin. Some analysts called this earnings guidance \"underwhelming\". The results were good, but less good than hoped, so the price fell.",
+    "The second is the Bank of Japan, which raised rates by 0.25 percentage points to 1.5%. Normally higher rates strengthen a currency, because investors buy it to earn more interest. The yen firmed at first but gave back its gains. The hike had been widely expected, so there was no surprise.",
+    "## The economics behind it",
+    "This links to the efficient market hypothesis, which says published information is quickly reflected in prices. Real markets are not perfect, but today's two events show expectations are a big driver of prices. That is why \"buy the rumour, sell the news\" is such a popular saying.",
+    "One more point: a falling price does not mean the company is bad. Micron's business is still strong, and management expects supply and demand to stay tight in 2027 and 2028. The price fell because the earlier price had assumed an even better future. A good company is not the same as a good investment, because a good investment means buying at a price where expectations are not yet fully built in.",
+    "## How the market builds expectations",
+    "Expectations come from analyst forecasts, a company's earlier guidance, news and recent price momentum. When a sector's shares jump over a few days, investors have clearly assumed big good news in advance. So good results alone are not enough: the company has to beat expectations. In market language this is called beating the \"whisper number\", meaning the real target is above the public forecast.",
+    "For the same reason, before a central bank meeting investors guess the likely rate decision, and after the meeting prices move depending on whether the announcement was tougher or softer than that guess. The governor's tone can therefore matter even more than the decision itself.",
+    "## A practical lesson for BBA students",
+    "In a case study or interview, when you are asked about a company's news, do not just say \"results are good, so the price will rise\". Ask: what did the market expect, and what actually came? If the gap is positive the price may rise, if negative it may fall, and if zero it will barely move.",
+    "The idea helps in personal investing too. If a share has already run up a lot, good news leaves little room for gain. Before rushing to buy on news, check how much is already in the price. The same logic works in business decisions: whether it is an investor, a customer or an employee, knowing how high their expectations are lets you predict their reaction."
+   ],
+   "takeaways": [
+    "Prices move on the gap between expectations and reality, not on good or bad news alone.",
+    "Earnings guidance can matter more than current results.",
+    "A good company is not always a good investment; check how much expectation is already in the price."
+   ]
+  },
+  "quiz": [
+   {
+    "q": "By what percentage did the S&P 500 rise on Friday?",
+    "options": [
+     "0.46%",
+     "1.46%",
+     "2.46%",
+     "3.46%"
+    ],
+    "answer": 1,
+    "explain": "The S&P 500 gained 1.46% to close at 7,301.33."
+   },
+   {
+    "q": "What is the Bank of Japan's new policy rate?",
+    "options": [
+     "1.0%",
+     "1.25%",
+     "1.5%",
+     "2.0%"
+    ],
+    "answer": 2,
+    "explain": "The policy rate rose by 0.25 percentage points to 1.5%."
+   },
+   {
+    "q": "What do we call it when the market has already built an expected event into the price?",
+    "options": [
+     "Priced in",
+     "Delisting",
+     "Dilution",
+     "Arbitrage"
+    ],
+    "answer": 0,
+    "explain": "It is called priced in."
+   },
+   {
+    "q": "Why did analysts say Micron's stock fell?",
+    "options": [
+     "Results missed estimates",
+     "The company made a loss",
+     "Guidance was disappointing relative to expectations",
+     "The buyback was cancelled"
+    ],
+    "answer": 2,
+    "explain": "Results were good, but some analysts called guidance underwhelming."
+   },
+   {
+    "q": "At what level did the rupee close against the dollar on Friday (provisional)?",
+    "options": [
+     "92.05",
+     "92.35",
+     "92.65",
+     "93.05"
+    ],
+    "answer": 1,
+    "explain": "The rupee fell 8 paise to close at 92.35."
+   }
+  ],
+  "caseStudy": {
+   "week": "2026-W51",
+   "weekLabel": "14 – 20 December 2026",
+   "company": "Toyota",
+   "title": "Toyota: the Toyota Production System of cutting waste to raise quality",
+   "concept": "Lean operations and just-in-time (JIT)",
+   "intro": "Toyota is a Japanese carmaker whose Toyota Production System (TPS) is treated as a model in factories around the world. Resources were scarce in post-war Japan, so the company's engineers built a system that finds waste step by step and removes it.",
+   "sections": [
+    {
+     "h": "What it did",
+     "p": "TPS rests on two pillars: just-in-time and jidoka. Just-in-time means making or bringing in only what is needed, when it is needed, so little stock sits in warehouses. Jidoka means stopping production the moment a problem is spotted and fixing it, so defective products do not move on. Workers regularly suggest kaizen, small continuous improvements. Kanban cards act as signals between supply and production."
+    },
+    {
+     "h": "The result",
+     "p": "The system helped Toyota cut inventory costs while holding quality, and become one of the world's largest carmakers. The idea of lean manufacturing has spread to many industries, even hospitals and software teams."
+    },
+    {
+     "h": "Why it worked",
+     "p": "TPS is not just a method with machines; it is also a culture. Bringing problems into the open is encouraged instead of hiding them, and long-term relationships with suppliers are kept. With low stock, problems show up fast because there is no buffer to hide them."
+    },
+    {
+     "h": "Risks and criticism",
+     "p": "The weakness of JIT is that if the supply chain breaks anywhere, a factory can stop. This risk has shown up during natural disasters and parts shortages, so many makers now think about extra stock of critical parts. There is also criticism that it raises pressure on workers, and the model is hard to copy exactly in other countries or industries."
+    }
+   ],
+   "lesson": "The real strategy is balancing efficiency with resilience: cut waste, but keep a buffer where a break would stop the whole business.",
+   "question": "In a business you like, where would just-in-time work and where would it be wise to keep a buffer? Why?"
+  }
+ }
+}

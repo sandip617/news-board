@@ -1,6 +1,23 @@
 {
  "terms": [
   {
+   "date": "2026-12-19",
+   "term": "Priced In",
+   "bangla": "আগেই দামে ধরা (Priced In)",
+   "definition": "কোনো খবর বা ঘটনার সম্ভাবনা বাজার আগে থেকেই ধরে নিয়ে শেয়ার, মুদ্রা বা পণ্যের দামে প্রতিফলিত করে ফেললে বলা হয় খবরটি priced in। তখন খবরটি সত্যি প্রকাশ পেলেও দাম তেমন নড়ে না, কখনও উল্টো দিকেও যায়।",
+   "example": "Bank of Japan সুদ বাড়ানোর খবর আগে থেকেই প্রত্যাশিত ছিল, তাই ইয়েন প্রথমে শক্ত হয়ে পরে লাভ ছেড়ে দেয়। Micron-এর ফল ভালো হলেও প্রত্যাশা উঁচু থাকায় শেয়ার প্রায় 6.2% পড়ে।",
+   "formula": "",
+   "tip": "ইন্টারভিউতে বলো: দাম নির্ধারিত হয় প্রত্যাশা ও বাস্তবের ফারাকে, শুধু ভালো বা খারাপ খবরে নয়। \"Buy the rumour, sell the news\" এই ধারণারই জনপ্রিয় রূপ।",
+   "en": {
+    "term": "Priced In",
+    "bangla": "Already reflected in the price",
+    "definition": "When the market already expects an event and has built it into the price of a share, currency or commodity, the news is said to be priced in. When it is confirmed, the price may barely move, or even move the other way.",
+    "example": "The Bank of Japan hike was widely expected, so the yen firmed at first and then gave back its gains. Micron beat estimates, but expectations were so high that the stock fell about 6.2%.",
+    "formula": "",
+    "tip": "In interviews say: prices move on the gap between expectations and reality, not on good or bad news alone. \"Buy the rumour, sell the news\" is the popular version of this idea."
+   }
+  },
+  {
    "date": "2026-12-18",
    "term": "Policy Divergence",
    "bangla": "নীতির ভিন্নতা (Policy Divergence)",
