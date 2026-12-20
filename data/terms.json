@@ -1,6 +1,23 @@
 {
  "terms": [
   {
+   "date": "2026-12-20",
+   "term": "Contingent Value Right (CVR)",
+   "bangla": "শর্তসাপেক্ষ মূল্য-অধিকার (CVR)",
+   "definition": "অধিগ্রহণে ক্রেতা শেয়ারধারীকে নগদ দামের পাশাপাশি যে অতিরিক্ত অর্থ পাওয়ার অধিকার দেয়, কিন্তু যা পাওয়া যাবে কেবল ভবিষ্যতের নির্দিষ্ট শর্ত (যেমন ওষুধের নিয়ন্ত্রক অনুমোদন) পূরণ হলে। শর্ত পূরণ না হলে কিছুই মেলে না।",
+   "example": "AstraZeneca Rhythm-এর শেয়ারপ্রতি $128 নগদ দেবে, সঙ্গে সর্বোচ্চ $14-এর CVR। শর্ত পূরণ হলে মোট premium 48% থেকে 64%-এ ওঠে।",
+   "formula": "মোট সম্ভাব্য দাম = নগদ দাম + CVR-এর সর্বোচ্চ মূল্য ($128 + $14 = $142)",
+   "tip": "ইন্টারভিউতে বলো: CVR ভবিষ্যৎ অনিশ্চয়তার ঝুঁকি ক্রেতা ও বিক্রেতার মধ্যে ভাগ করে, আর earn-out ও milestone payment-এর মতোই কাজ করে।",
+   "en": {
+    "term": "Contingent Value Right (CVR)",
+    "bangla": "A conditional extra payment in a takeover",
+    "definition": "An extra payment right a buyer gives target shareholders on top of the cash price, payable only if a future condition is met (for example, drug approval). If the condition fails, nothing is paid.",
+    "example": "AstraZeneca pays $128 cash per Rhythm share plus a CVR worth up to $14. If the condition is met, the total premium rises from 48% to 64%.",
+    "formula": "Maximum total price = cash price + maximum CVR value ($128 + $14 = $142)",
+    "tip": "In interviews say: a CVR shares future uncertainty between buyer and seller, much like an earn-out or milestone payment."
+   }
+  },
+  {
    "date": "2026-12-19",
    "term": "Priced In",
    "bangla": "আগেই দামে ধরা (Priced In)",

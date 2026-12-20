@@ -1,0 +1,811 @@
+{
+ "date": "2026-12-20",
+ "dateLabel": "২০ ডিসেম্বর ২০২৬, রবিবার",
+ "edition": 1,
+ "updatedAt": "2026-12-20T07:15:00+05:30",
+ "generatedBy": "claude",
+ "caseStudy": {
+  "week": "2026-W51",
+  "weekLabel": "১৪ – ২০ ডিসেম্বর ২০২৬",
+  "company": "Toyota",
+  "title": "Toyota: অপচয় কমিয়ে গুণমান বাড়ানোর Toyota Production System",
+  "concept": "Lean operations ও just-in-time (JIT)",
+  "intro": "Toyota জাপানের একটি গাড়ি-নির্মাতা, যার উৎপাদন-পদ্ধতি Toyota Production System (TPS) বিশ্বের বহু কারখানায় আদর্শ হিসেবে ধরা হয়। যুদ্ধ-পরবর্তী জাপানে সম্পদ কম ছিল, তাই কোম্পানির প্রকৌশলীরা এমন ব্যবস্থা গড়েছিলেন যেখানে অপচয় ধরে ধরে বাদ দেওয়া যায়।",
+  "sections": [
+   {
+    "h": "কী করেছিল",
+    "p": "TPS-এর দুটি স্তম্ভ হলো just-in-time ও jidoka। Just-in-time মানে যতটুকু দরকার, ততটুকুই, দরকারের সময়ে তৈরি করা বা আনা, যাতে গুদামে মজুত কম থাকে। Jidoka মানে কোনো সমস্যা ধরা পড়লে উৎপাদন থামিয়ে সঙ্গে সঙ্গে সমাধান করা, যাতে ত্রুটিপূর্ণ পণ্য এগিয়ে না যায়। কর্মীরা নিয়মিত kaizen বা ধারাবাহিক ছোট উন্নতির প্রস্তাব দেন। Kanban কার্ড সরবরাহ ও উৎপাদনের মধ্যে সংকেতের কাজ করে।"
+   },
+   {
+    "h": "ফলাফল",
+    "p": "এই পদ্ধতি Toyota-কে মজুতের খরচ কমিয়ে ও গুণমান ধরে রেখে বিশ্বের বৃহত্তম গাড়ি-নির্মাতাদের একটিতে পরিণত হতে সাহায্য করেছে। 'Lean manufacturing' ধারণাটি বহু শিল্পে, এমনকি হাসপাতাল ও সফটওয়্যার-দলেও ছড়িয়েছে।"
+   },
+   {
+    "h": "কেন কাজ করল",
+    "p": "TPS শুধু যন্ত্রের পদ্ধতি নয়, একটি সংস্কৃতিও। সমস্যা লুকানোর বদলে সামনে আনাকে উৎসাহ দেওয়া হয়, আর সরবরাহকারীদের সঙ্গে দীর্ঘমেয়াদি সম্পর্ক রাখা হয়। কম মজুত রাখলে সমস্যা দ্রুত ধরা পড়ে, কারণ বাফার দিয়ে ঢেকে রাখার সুযোগ থাকে না।"
+   },
+   {
+    "h": "ঝুঁকি আর সমালোচনা",
+    "p": "JIT-এর দুর্বলতা হলো সরবরাহ-শৃঙ্খলে কোথাও বাধা এলে কারখানা থেমে যেতে পারে। প্রাকৃতিক দুর্যোগ বা যন্ত্রাংশের ঘাটতির সময় এ ঝুঁকি দেখা গেছে, তাই অনেক নির্মাতা গুরুত্বপূর্ণ যন্ত্রাংশে বাড়তি মজুত রাখার কথা ভাবছে। কর্মীদের ওপর চাপ বাড়ানোর সমালোচনাও আছে, আর মডেলটি অন্য দেশ বা শিল্পে হুবহু নকল করা কঠিন।"
+   }
+  ],
+  "lesson": "Efficiency আর resilience-এর মধ্যে ভারসাম্য রাখাই আসল কৌশল: অপচয় কমাও, কিন্তু যেখানে বাধা এলে পুরো ব্যবসা থেমে যায়, সেখানে বাফার রাখো।",
+  "question": "তোমার পছন্দের একটি ব্যবসায় কোথায় just-in-time কাজ করবে আর কোথায় বাফার রাখা বুদ্ধিমানের কাজ হবে? কেন?"
+ },
+ "news": [
+  {
+   "id": "n1",
+   "category": "জ্বালানি",
+   "title": "ইরানের ট্যাংকার হামলায় Brent সপ্তাহে 6.2% বেড়ে $90.02-এ বন্ধ",
+   "summary": "শুক্রবার Brent crude 0.4% বেড়ে ব্যারেলপ্রতি $90.02-এ বন্ধ হয়, ফলে সপ্তাহে দাম বেড়েছে 6.2%। সপ্তাহের শুরুতে Brent চার মাসের সর্বনিম্ন $82.61-এ নেমেছিল। প্রতিবেদন অনুযায়ী ২৪ ঘণ্টায় অন্তত আটটি ট্যাংকারে হামলা হয়েছে, যার ছয়টি অপরিশোধিত তেলবাহী। অন্যদিকে US benchmark WTI 26 সেন্ট (0.32%) কমে $81.25 হয়েছে।",
+   "why": "সরবরাহে ধাক্কা লাগলে দাম কেন লাফায়, তা বোঝায় supply shock ও inelastic demand-এর ধারণা। তেল আমদানিকারক ভারতের ক্ষেত্রে এটি মূল্যবৃদ্ধি ও টাকার ওপর চাপের কারণও।",
+   "source": {
+    "name": "Nation Thailand",
+    "url": "https://www.nationthailand.com/news/world/40074805"
+   }
+  },
+  {
+   "id": "n2",
+   "category": "M&A",
+   "title": "Rhythm Pharmaceuticals-কে প্রায় $10.1 বিলিয়নে কিনছে AstraZeneca",
+   "summary": "AstraZeneca বোস্টনের rare-disease ওষুধ কোম্পানি Rhythm Pharmaceuticals-এর সব শেয়ার শেয়ারপ্রতি $128 নগদে কিনবে, যা 3 নভেম্বরের ক্লোজিং দামের ($86.44) চেয়ে 48% বেশি। প্রতিটি শেয়ারের সঙ্গে আরও সর্বোচ্চ $14-এর একটি contingent value right (CVR) থাকবে, ধরলে premium 64%। Rhythm-এর ওষুধ Imcivree MC4R pathway-তে কাজ করে। চুক্তিটি 2027-এর প্রথমার্ধে সম্পন্ন হওয়ার কথা, শেয়ারহোল্ডার ও নিয়ন্ত্রক অনুমোদন সাপেক্ষে।",
+   "why": "Acquisition premium কীভাবে নির্ধারিত হয় এবং CVR দিয়ে ক্রেতা-বিক্রেতার অনিশ্চয়তা কীভাবে ভাগ হয়, তা M&A অধ্যায়ের গুরুত্বপূর্ণ উদাহরণ।",
+   "source": {
+    "name": "STAT",
+    "url": "https://www.statnews.com/2026/12/15/astrazeneca-acquires-rhythm-pharmaceuticals-obesity-imcivree/"
+   }
+  },
+  {
+   "id": "n3",
+   "category": "ভারতের অর্থনীতি",
+   "title": "নভেম্বরে ভারতের খুচরা মূল্যবৃদ্ধি 6.17%, টানা দ্বিতীয় মাসে RBI-র 6% সীমার ওপরে",
+   "summary": "নভেম্বরে ভারতের খুচরা মূল্যবৃদ্ধি (CPI) অক্টোবরের 6.09% থেকে বেড়ে 6.17% হয়েছে। প্রধান কারণ খাদ্যের দাম, খাদ্য মূল্যবৃদ্ধি 9%-এর ওপরে। লক্ষ্যমাত্রা 4%, সহনসীমা 2%–6%, তাই টানা দ্বিতীয় মাসে সীমা ছাড়িয়েছে। RBI সম্প্রতি repo rate 50 basis point বাড়িয়ে 6% করেছে, যা চার বছরের বেশি সময়ে প্রথম 50 bps বৃদ্ধি। পরবর্তী MPC বৈঠক 3–5 ফেব্রুয়ারি 2027।",
+   "why": "Inflation targeting ও monetary policy কীভাবে কাজ করে, তার সরাসরি উদাহরণ। সুদের হার বাড়লে ঋণ, বিনিয়োগ ও শেয়ারবাজারে কী প্রভাব পড়ে, সেটা পরীক্ষায় প্রায়ই আসে।",
+   "source": {
+    "name": "Outlook Business",
+    "url": "https://www.outlookbusiness.com/economy-and-policy/indias-retail-inflation-climbs-to-617-in-november-on-higher-food-prices"
+   }
+  },
+  {
+   "id": "n4",
+   "category": "ভারতের শেয়ারবাজার",
+   "title": "বৈশ্বিক সুদ বৃদ্ধির চাপে Sensex সপ্তাহে 1.12% নিচে, শুক্রবার 83,654.40-এ বন্ধ",
+   "summary": "শুক্রবার Sensex 67.85 পয়েন্ট (0.08%) বেড়ে 83,654.40 এবং Nifty 50 68.30 পয়েন্ট (0.27%) বেড়ে 25,728.55-এ বন্ধ হয়। তবু সপ্তাহে Sensex 1.12% কমেছে, ফলে দুই সপ্তাহের জয়ের ধারা থেমেছে। কারণ হিসেবে বলা হচ্ছে উচ্চ মূল্যবৃদ্ধি, তেলের দাম বৃদ্ধি ও বৈশ্বিক monetary tightening। সপ্তাহে IT শেয়ারে চাপ ছিল, pharma তুলনামূলক ভালো করেছে।",
+   "why": "সুদের হার, তেলের দাম ও বিদেশি মূলধনের গতি একসঙ্গে শেয়ারবাজারে কীভাবে কাজ করে, তা বোঝায় macroeconomic factors-এর ভূমিকা।",
+   "source": {
+    "name": "IANS Live",
+    "url": "https://ianslive.in/sensex-nifty-post-weekly-losses-over-global-monetary-tightening--20261219174130"
+   }
+  },
+  {
+   "id": "n5",
+   "category": "টেলিকম M&A",
+   "title": "Fidium-কে প্রায় $6.5 বিলিয়নে কিনছে Verizon, সঙ্গে $1.5 বিলিয়নের spectrum চুক্তি",
+   "summary": "Verizon ফাইবার ব্রডব্যান্ড কোম্পানি Fidium কিনছে প্রায় $6.5 বিলিয়নে, যা আনুমানিক 2027 EBITDA-র প্রায় 9.5 গুণ (synergy ও কর সমন্বয়ের পর)। এতে প্রায় 20 লক্ষ নতুন fiber passings যোগ হবে। আলাদা চুক্তিতে Array Digital Infrastructure থেকে $1.5 বিলিয়নে 255টি mid-band spectrum licence কিনছে Verizon। দুটি চুক্তিই নিয়ন্ত্রক অনুমোদন সাপেক্ষে, সম্পন্ন হতে পারে 2028-এর শুরুতে।",
+   "why": "Valuation multiple (EV/EBITDA) ও vertical integration-এর ধারণা বোঝার ভালো কেস। ফাইবার ও spectrum একসঙ্গে কিনে Verizon তার network strategy শক্ত করছে।",
+   "source": {
+    "name": "Verizon",
+    "url": "https://www.verizon.com/about/news/verizon-acquires-fidium-array-digital-infrastructure-spectrum"
+   }
+  },
+  {
+   "id": "n6",
+   "category": "ক্রিপ্টো",
+   "title": "2026-এ ক্রিপ্টো চুরি দ্বিগুণ হয়ে প্রায় $10 বিলিয়ন, Binance-এর হ্যাকই সিংহভাগ",
+   "summary": "Chainalysis-এর হিসাবে 2026-এ ক্রিপ্টো চুরির পরিমাণ প্রায় $10 বিলিয়নে পৌঁছেছে, যা আগের বছরের দ্বিগুণেরও বেশি। অক্টোবরের শেষে Binance-এর hot wallet থেকে প্রায় $6.4 বিলিয়ন চুরি হয়, যা বছরের মোটের প্রায় 65%। উত্তর কোরিয়া-যুক্ত হ্যাকাররা জানা চুরির মূল্যের প্রায় 86%-এর পেছনে বলে অনুমান, যদিও উত্তর কোরিয়া তা অস্বীকার করে। Chainalysis বলছে প্রকৃত অঙ্ক আরও বেশি হতে পারে।",
+   "why": "Operational risk, cybersecurity ও custody risk বোঝায়। কেন্দ্রীভূত প্ল্যাটফর্মে সম্পদ রাখলে কী ঝুঁকি থাকে, এটি risk management পড়ার সময় কাজে লাগবে।",
+   "source": {
+    "name": "Cointelegraph",
+    "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis"
+   }
+  },
+  {
+   "id": "n7",
+   "category": "আবাসন",
+   "title": "Lennar-এর চতুর্থ প্রান্তিকে মুনাফা 97% কমে $14 মিলিয়ন, নতুন অর্ডার কমল 20%",
+   "summary": "Lennar-এর প্রান্তিক (30 নভেম্বর শেষ) নিট মুনাফা $14 মিলিয়ন, আগের বছর ছিল $490 মিলিয়ন। রাজস্ব 18% কমে $7.65 বিলিয়ন, নতুন অর্ডার 20% কমে 15,954। Gross margin নেমেছে 12.2%-এ, এক বছর আগে ছিল 17.0%। CEO Stuart Miller দায়ী করেছেন বাড়তি mortgage rate ও দুর্বল ক্রেতা-আস্থাকে। 2027-এর জন্য কোম্পানি \"very limited guidance\" দেবে।",
+   "why": "সুদের হার বাড়লে real estate ও construction সেক্টরে চাহিদা কীভাবে কমে এবং margin কীভাবে চাপে পড়ে, তা বোঝায়।",
+   "source": {
+    "name": "StockAnalysis",
+    "url": "https://stockanalysis.com/news/len-q4-fy2026-earnings-miss/"
+   }
+  }
+ ],
+ "market": {
+  "asOf": "১৮ ডিসেম্বর ২০২৬, শুক্রবারের ক্লোজিং",
+  "items": [
+   {
+    "name": "S&P 500",
+    "region": "US",
+    "value": "7,301.33",
+    "change": "+1.46%",
+    "dir": "up"
+   },
+   {
+    "name": "Dow Jones",
+    "region": "US",
+    "value": "49,574.63",
+    "change": "+1.23%",
+    "dir": "up"
+   },
+   {
+    "name": "Nasdaq",
+    "region": "US",
+    "value": "24,888.18",
+    "change": "+1.92%",
+    "dir": "up"
+   },
+   {
+    "name": "Sensex",
+    "region": "India",
+    "value": "83,654.40",
+    "change": "+0.08%",
+    "dir": "up"
+   },
+   {
+    "name": "Nifty 50",
+    "region": "India",
+    "value": "25,728.55",
+    "change": "+0.27%",
+    "dir": "up"
+   },
+   {
+    "name": "Brent Crude",
+    "region": "$ প্রতি ব্যারেল",
+    "value": "90.02",
+    "change": "+0.4%",
+    "dir": "up"
+   },
+   {
+    "name": "Gold",
+    "region": "$ প্রতি আউন্স",
+    "value": "3,657.35",
+    "change": "-0.97%",
+    "dir": "down"
+   },
+   {
+    "name": "USD/INR",
+    "region": "₹ প্রতি ডলার",
+    "value": "92.35",
+    "change": "+8 পয়সা",
+    "dir": "up"
+   }
+  ]
+ },
+ "term": {
+  "term": "Contingent Value Right (CVR)",
+  "bangla": "শর্তসাপেক্ষ মূল্য-অধিকার (CVR)",
+  "definition": "অধিগ্রহণে ক্রেতা শেয়ারধারীকে নগদ দামের পাশাপাশি যে অতিরিক্ত অর্থ পাওয়ার অধিকার দেয়, কিন্তু যা পাওয়া যাবে কেবল ভবিষ্যতের নির্দিষ্ট শর্ত (যেমন ওষুধের নিয়ন্ত্রক অনুমোদন) পূরণ হলে। শর্ত পূরণ না হলে কিছুই মেলে না।",
+  "example": "AstraZeneca Rhythm-এর শেয়ারপ্রতি $128 নগদ দেবে, সঙ্গে সর্বোচ্চ $14-এর CVR। শর্ত পূরণ হলে মোট premium 48% থেকে 64%-এ ওঠে।",
+  "formula": "মোট সম্ভাব্য দাম = নগদ দাম + CVR-এর সর্বোচ্চ মূল্য ($128 + $14 = $142)",
+  "tip": "ইন্টারভিউতে বলো: CVR ভবিষ্যৎ অনিশ্চয়তার ঝুঁকি ক্রেতা ও বিক্রেতার মধ্যে ভাগ করে, আর earn-out ও milestone payment-এর মতোই কাজ করে।"
+ },
+ "gd": {
+  "topic": "মূল্যবৃদ্ধি 6%-এর ওপরে থাকলে কি RBI-র আরও সুদ বাড়ানো উচিত?",
+  "context": "নভেম্বরে ভারতের CPI 6.17%, টানা দ্বিতীয় মাসে সহনসীমার ওপরে, আর RBI সম্প্রতি repo rate 6% করেছে। অন্যদিকে তেলের দাম বাড়ছে এবং শেয়ারবাজার চাপে।",
+  "for": [
+   "খাদ্যদামের চাপ টিকে থাকলে প্রত্যাশা (expectations) বেড়ে যায়, তাই দ্রুত পদক্ষেপ জরুরি।",
+   "সুদ না বাড়ালে টাকার ওপর চাপ বাড়বে, কারণ বিশ্বের অন্য কেন্দ্রীয় ব্যাংকও সুদ বাড়াচ্ছে।",
+   "মূল্যস্থিতি অর্থনীতিতে আস্থা ফেরায়, যা দীর্ঘমেয়াদে বিনিয়োগের জন্য ভালো।"
+  ],
+  "against": [
+   "খাদ্যদাম মূলত সরবরাহজনিত, সুদ বাড়ালে তা সহজে কমে না।",
+   "বেশি সুদে ঋণ ব্যয়বহুল হলে বিনিয়োগ ও প্রবৃদ্ধি কমতে পারে।",
+   "50 bps বৃদ্ধির প্রভাব এখনও পুরোপুরি দেখা যায়নি, তাই আগে অপেক্ষা করা যুক্তিসংগত।"
+  ]
+ },
+ "blog": {
+  "title": "CVR কী? অধিগ্রহণে 'পরে পাওয়া যাবে' টাকার হিসাব",
+  "topic": "Contingent Value Right (CVR) ও M&A valuation",
+  "readMin": 5,
+  "body": [
+   "## একটি চুক্তি, দুই রকম দাম",
+   "এই সপ্তাহে AstraZeneca ঘোষণা করেছে, তারা বোস্টনের ওষুধ কোম্পানি Rhythm Pharmaceuticals-কে কিনবে। শেয়ারপ্রতি নগদ দাম $128, মোট প্রায় $10.1 বিলিয়ন। কিন্তু খবরে আরেকটি শব্দ ছিল: contingent value right, সংক্ষেপে CVR। এই CVR-এর কারণেই একই চুক্তির premium কখনও 48%, কখনও 64% বলা হচ্ছে। চলো দেখি ব্যাপারটা কী।",
+   "## Acquisition premium আগে বুঝে নাও",
+   "কোনো কোম্পানি অন্য কোম্পানির শেয়ার কিনতে চাইলে সাধারণত বাজারদামের চেয়ে বেশি দাম দেয়। কারণ শেয়ারধারীদের রাজি করাতে হয়, আর ক্রেতা আশা করে কোম্পানিটি তার হাতে এসে বাড়তি মূল্য তৈরি করবে (synergy)। এই বাড়তি অংশকে বলে acquisition premium। Rhythm-এর শেয়ার 3 নভেম্বর বন্ধ হয়েছিল $86.44-এ। $128 নগদ মানে premium প্রায় 48%।",
+   "## তাহলে CVR কী?",
+   "মনে করো, Rhythm-এর একটি ওষুধ এখনও নিয়ন্ত্রক সংস্থার অনুমোদন পায়নি। অনুমোদন মিললে ওষুধটি অনেক টাকা আয় করবে, না মিললে প্রায় কিছুই না। এই অনিশ্চয়তায় বিক্রেতা বলে, \"ওষুধটির দাম আরও বেশি।\" ক্রেতা বলে, \"আগে অনুমোদন মিলুক, তারপর বেশি দেব।\" দুজনের মাঝামাঝি সমাধানই CVR।",
+   "CVR হলো এমন একটি অধিকার, যাতে শেয়ারধারী নগদ টাকার পাশাপাশি ভবিষ্যতে আরও কিছু পাবেন, তবে কেবল নির্দিষ্ট শর্ত পূরণ হলে। এখানে প্রতিটি Rhythm শেয়ারের সঙ্গে সর্বোচ্চ $14-এর CVR আছে, মোট প্রায় $1.1 বিলিয়ন। শর্ত মিললে ধরা যায় শেয়ারপ্রতি $128 + $14 = $142, যা $86.44-এর চেয়ে প্রায় 64% বেশি। শর্ত পূরণ না হলে শেয়ারধারী শুধু $128 পান।",
+   "## কেন ক্রেতা ও বিক্রেতা দুজনই CVR পছন্দ করে",
+   "ক্রেতার দিক থেকে CVR হলো ঝুঁকি কমানোর উপায়। যে অর্থ কেবল সাফল্যের পরে দিতে হবে, তা আগে থেকে বাজেটে ধরার দরকার নেই। ওষুধ ব্যর্থ হলে সেই টাকা বেঁচে যায়। বিক্রেতার দিক থেকে এটি আশার জায়গা। তাদের মতে ওষুধ সফল হবে, আর CVR সেই সাফল্যের ভাগ তাদের দেয়।",
+   "এভাবে দুই পক্ষের মধ্যকার valuation gap কমে। এটি আগের দিনের শেখা milestone payment ও earn-out-এর খুব কাছের ধারণা। পার্থক্য হলো, CVR সাধারণত শেয়ারধারীদের হাতে একটি আলাদা অধিকার হিসেবে থাকে, আর কখনও কখনও তা লেনদেনযোগ্যও হয়।",
+   "## অন্য উপায়ের সঙ্গে তুলনা",
+   "ঝুঁকি ভাগ করার আরও উপায় আছে। Earn-out-এ বিক্রেতা প্রতিষ্ঠানের মালিক বা ব্যবস্থাপক হিসেবে থাকলে ভবিষ্যৎ লাভের ভিত্তিতে বাড়তি টাকা পান। Milestone payment-এ নির্দিষ্ট লক্ষ্য পূরণে কিস্তি মেলে। CVR এদের চেয়ে আলাদা, কারণ এটি সাধারণ শেয়ারধারীদেরও দেওয়া যায়, যারা কোম্পানি চালান না। তাই বড় listed কোম্পানির অধিগ্রহণে CVR বেশি দেখা যায়, যেখানে হাজার হাজার শেয়ারধারী থাকেন।",
+   "## ঝুঁকি কোথায়?",
+   "CVR-এর একটি দুর্বলতা আছে: এর মূল্য পুরোপুরি নির্ভর করে শর্ত পূরণের ওপর। অনেক সময় শর্ত এত কঠিন থাকে যে বাস্তবে টাকা মেলে না। তাই বিনিয়োগকারীরা প্রশ্ন করেন: শর্তটি ঠিক কী? কত সময়ের মধ্যে? শর্ত পূরণ হলো কি না তা কে ঠিক করবে? আর ক্রেতা কি শর্ত পূরণে আন্তরিকভাবে চেষ্টা করবে? এই কারণে headline premium (64%) দেখে খুশি হলে চলে না; নিশ্চিত অংশ (48%) ও অনিশ্চিত অংশ আলাদা করে দেখা দরকার।",
+   "## হিসাবটা নিজে করে দেখো",
+   "ধরো, তোমার হাতে Rhythm-এর 100টি শেয়ার আছে। নিশ্চিত নগদ: 100 × $128 = $12,800। CVR-এর সর্বোচ্চ অংশ: 100 × $14 = $1,400। সর্বোচ্চ মোট: $14,200। এখন ধরো, শর্ত পূরণের সম্ভাবনা 50%। তাহলে CVR-এর প্রত্যাশিত মূল্য (expected value) 50% × $1,400 = $700, ফলে প্রত্যাশিত মোট প্রায় $13,500। অর্থাৎ CVR-এর মূল্য একটি সম্ভাবনা-ভিত্তিক হিসাব। এখানে 50% কেবল বোঝার জন্য ধরা সংখ্যা, বাস্তব তথ্য নয়।",
+   "## আজকের খবরের সঙ্গে সংযোগ",
+   "আজকের আরেকটি খবরে Verizon প্রায় $6.5 বিলিয়নে Fidium কিনছে, আনুমানিক 2027 EBITDA-র প্রায় 9.5 গুণ দামে। সেখানে দাম মাপা হয়েছে EBITDA multiple দিয়ে, কারণ ব্যবসাটির আয় চলমান। Rhythm-এর মতো ওষুধ কোম্পানির আসল মূল্য ভবিষ্যৎ ওষুধের সাফল্যে, তাই সেখানে CVR-এর মতো সরঞ্জাম বেশি দেখা যায়। অর্থাৎ ব্যবসার প্রকৃতি অনুযায়ী valuation-এর পদ্ধতিও বদলায়।",
+   "## BBA শিক্ষার্থীদের জন্য ব্যবহারিক শিক্ষা",
+   "পরের বার কোনো অধিগ্রহণের খবর পড়লে শুধু headline দামে থেমো না। তিনটি প্রশ্ন করো: নিশ্চিত নগদ কত? শর্তসাপেক্ষ অংশ কত এবং শর্তটি কী? ক্রেতা কেন ঝুঁকি ভাগ করতে চাইছে? এই তিনটি উত্তর দিতে পারলে ইন্টারভিউ বা কেস স্টাডিতে তুমি অন্যদের থেকে আলাদা হবে। আর মনে রেখো, ভবিষ্যতের টাকা নিশ্চিত টাকার সমান নয়, তাই তার মূল্য সম্ভাবনা ও সময় দিয়ে হিসাব করতে হয়।"
+  ],
+  "takeaways": [
+   "CVR হলো ভবিষ্যৎ শর্ত পূরণ সাপেক্ষে অতিরিক্ত অর্থ পাওয়ার অধিকার।",
+   "Headline premium-এ নিশ্চিত ও শর্তসাপেক্ষ অংশ আলাদা করে দেখতে হয়।",
+   "CVR ক্রেতা-বিক্রেতার valuation gap কমায় এবং ঝুঁকি ভাগ করে।"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "AstraZeneca Rhythm Pharmaceuticals-এর প্রতি শেয়ারের জন্য নগদ কত দিচ্ছে?",
+   "options": [
+    "$86.44",
+    "$128",
+    "$142",
+    "$14"
+   ],
+   "answer": 1,
+   "explain": "শেয়ারপ্রতি নগদ $128; CVR আলাদাভাবে সর্বোচ্চ $14 পর্যন্ত।"
+  },
+  {
+   "q": "CVR-এর সর্বোচ্চ মূল্য ধরলে Rhythm চুক্তির premium কত?",
+   "options": [
+    "24%",
+    "36%",
+    "48%",
+    "64%"
+   ],
+   "answer": 3,
+   "explain": "শুধু নগদে premium 48%, CVR-সহ 64%।"
+  },
+  {
+   "q": "Brent crude শুক্রবার কত দামে বন্ধ হয় এবং সপ্তাহে কত শতাংশ বেড়েছে?",
+   "options": [
+    "$82.61, 0.4%",
+    "$81.25, 6.2%",
+    "$90.02, 6.2%",
+    "$90.02, 0.4%"
+   ],
+   "answer": 2,
+   "explain": "Brent $90.02-এ বন্ধ হয়, সপ্তাহে 6.2% বৃদ্ধি; 0.4% ছিল শুক্রবারের বৃদ্ধি।"
+  },
+  {
+   "q": "নভেম্বরে ভারতের খুচরা মূল্যবৃদ্ধি কত ছিল?",
+   "options": [
+    "5.17%",
+    "6.09%",
+    "6.17%",
+    "9.04%"
+   ],
+   "answer": 2,
+   "explain": "নভেম্বরে CPI 6.17%, অক্টোবরে ছিল 6.09%।"
+  },
+  {
+   "q": "CVR-এর পেছনের মূল ধারণা কোনটি?",
+   "options": [
+    "শর্ত পূরণ হলে ভবিষ্যতে অতিরিক্ত অর্থ পাওয়া",
+    "সবসময় ডিভিডেন্ড দেওয়া",
+    "শেয়ার কিনে ফেরত নেওয়া",
+    "ঋণের সুদ মওকুফ"
+   ],
+   "answer": 0,
+   "explain": "CVR শর্তসাপেক্ষ ভবিষ্যৎ পেমেন্টের অধিকার।"
+  }
+ ],
+ "weekly": {
+  "title": "সপ্তাহের সারাংশ: সুদের হার, তেল আর M&A-এর সপ্তাহ",
+  "summary": [
+   "ECB সুদ বাড়িয়ে 2.75% করেছে, Bank of England সুদ ধরে রেখেছে, আর Bank of Japan 1.5%-এ পৌঁছেছে: কেন্দ্রীয় ব্যাংকের পথ আলাদা (policy divergence)।",
+   "Hormuz-এ ট্যাংকার হামলায় Brent সপ্তাহে 6.2% বেড়ে $90.02 হয়েছে: সরবরাহ-ধাক্কা (supply shock) দাম ও মূল্যবৃদ্ধিতে চাপ আনে।",
+   "ভারতে নভেম্বরে CPI 6.17% (সীমা 6%), বাণিজ্য ঘাটতি রেকর্ড $49.6 বিলিয়ন, আর টাকা 92-এর আশেপাশে: বাইরের ঘাটতি ও মুদ্রার সম্পর্ক।",
+   "Micron ভালো ফলের পরও শেয়ারে প্রায় 6.2% পড়েছে: প্রত্যাশা আগেই দামে ধরা (priced in) থাকলে ভালো খবরেও দাম পড়ে।",
+   "M&A-এ AstraZeneca–Rhythm ($10.1 বিলিয়ন, CVR সহ), Sun Pharma–Organon ও BMS–Halia: ঝুঁকি ভাগ করার নানা কৌশল (CVR, milestone payment)।"
+  ],
+  "quiz": [
+   {
+    "q": "ECB এই সপ্তাহে সুদের হার কত করেছে?",
+    "options": [
+     "2.25%",
+     "2.75%",
+     "2.50%",
+     "3.00%"
+    ],
+    "answer": 1,
+    "explain": "ECB সুদ বাড়িয়ে 2.75% করেছে।"
+   },
+   {
+    "q": "Bank of Japan সুদ বাড়িয়ে কত করেছে?",
+    "options": [
+     "1.0%",
+     "1.25%",
+     "1.5%",
+     "2.0%"
+    ],
+    "answer": 2,
+    "explain": "BoJ সুদ 0.25 শতাংশ-পয়েন্ট বাড়িয়ে 1.5% করেছে।"
+   },
+   {
+    "q": "Micron ভালো ফলের পরও শেয়ার পড়ল, এটি কোন ধারণা ব্যাখ্যা করে?",
+    "options": [
+     "Priced In",
+     "Trade Deficit",
+     "Patent Cliff",
+     "Dilution"
+    ],
+    "answer": 0,
+    "explain": "প্রত্যাশা আগেই দামে ধরা থাকলে ভালো খবরেও দাম পড়তে পারে।"
+   },
+   {
+    "q": "নভেম্বরে ভারতের বাণিজ্য ঘাটতি কত ছিল?",
+    "options": [
+     "$29.6 বিলিয়ন",
+     "$39.6 বিলিয়ন",
+     "$59.6 বিলিয়ন",
+     "$49.6 বিলিয়ন"
+    ],
+    "answer": 3,
+    "explain": "নভেম্বরে বাণিজ্য ঘাটতি রেকর্ড $49.6 বিলিয়ন।"
+   },
+   {
+    "q": "নভেম্বরে ভারতে WPI মূল্যবৃদ্ধি কত?",
+    "options": [
+     "9.92%",
+     "11.92%",
+     "10.29%",
+     "12.29%"
+    ],
+    "answer": 1,
+    "explain": "WPI মূল্যবৃদ্ধি 11.92%, অক্টোবরে ছিল 12.29%।"
+   },
+   {
+    "q": "Nvidia-র শেয়ার একদিনে চিপ শেয়ারের লাফে কত বেড়েছিল (18 ডিসেম্বরের সংস্করণ অনুযায়ী)?",
+    "options": [
+     "1.75%",
+     "5.75%",
+     "21.75%",
+     "11.75%"
+    ],
+    "answer": 3,
+    "explain": "চিপ শেয়ারের লাফে Nvidia +11.75%।"
+   },
+   {
+    "q": "Sun Pharma কত বিলিয়ন ডলারে Organon কিনে নেওয়া সম্পূর্ণ করেছে?",
+    "options": [
+     "$11.75",
+     "$1.8",
+     "$6.5",
+     "$10.1"
+    ],
+    "answer": 0,
+    "explain": "Sun Pharma $11.75 বিলিয়নে Organon কেনা সম্পূর্ণ করেছে।"
+   },
+   {
+    "q": "Bristol Myers Squibb Halia Therapeutics কিনছে কত দামে (নগদ)?",
+    "options": [
+     "$8.5 বিলিয়ন",
+     "$10 বিলিয়ন",
+     "$1.8 বিলিয়ন",
+     "$18 বিলিয়ন"
+    ],
+    "answer": 2,
+    "explain": "BMS-এর চুক্তি $1.8 বিলিয়ন নগদ, সঙ্গে ভবিষ্যৎ milestone payment।"
+   },
+   {
+    "q": "Brent crude এই সপ্তাহে (18 ডিসেম্বর পর্যন্ত) কত শতাংশ বেড়েছে?",
+    "options": [
+     "0.4%",
+     "6.2%",
+     "2.2%",
+     "12%"
+    ],
+    "answer": 1,
+    "explain": "Brent সপ্তাহে 6.2% বেড়ে $90.02-এ বন্ধ হয়।"
+   },
+   {
+    "q": "Milestone payment সাধারণত কখন দেওয়া হয়?",
+    "options": [
+     "নির্দিষ্ট লক্ষ্য পূরণ হলে",
+     "চুক্তির আগেই",
+     "সবসময় বছরের শেষে",
+     "ক্রেতার লোকসান হলে"
+    ],
+    "answer": 0,
+    "explain": "নির্দিষ্ট লক্ষ্য বা মাইলফলক পূরণ হলে অর্থ দেওয়া হয়।"
+   }
+  ]
+ },
+ "en": {
+  "dateLabel": "Sunday, 20 December 2026",
+  "news": [
+   {
+    "id": "n1",
+    "category": "Energy",
+    "title": "Brent up 6.2% on the week to $90.02 as Iran attacks tankers",
+    "summary": "Brent crude rose 0.4% on Friday to settle at $90.02 a barrel, a 6.2% gain on the week. Earlier in the week Brent had touched a four-month low of $82.61. Reports say at least eight tankers were hit in 24 hours, six of them carrying crude. US benchmark WTI fell 26 cents (0.32%) to $81.25.",
+    "why": "Shows how a supply shock moves prices when demand is inelastic. For oil-importing India it also means more inflation and pressure on the rupee.",
+    "source": {
+     "name": "Nation Thailand",
+     "url": "https://www.nationthailand.com/news/world/40074805"
+    }
+   },
+   {
+    "id": "n2",
+    "category": "M&A",
+    "title": "AstraZeneca to buy Rhythm Pharmaceuticals for about $10.1 billion",
+    "summary": "AstraZeneca will buy all shares of Boston-based rare-disease drugmaker Rhythm Pharmaceuticals for $128 per share in cash, a 48% premium to the $86.44 close on 3 November. Each share also carries a contingent value right (CVR) worth up to $14 more, lifting the premium to 64%. Rhythm's drug Imcivree targets the MC4R pathway. The deal is expected to close in the first half of 2027, subject to shareholder and regulatory approvals.",
+    "why": "A clear example of how an acquisition premium is set and how a CVR splits uncertainty between buyer and seller. Core M&A material.",
+    "source": {
+     "name": "STAT",
+     "url": "https://www.statnews.com/2026/12/15/astrazeneca-acquires-rhythm-pharmaceuticals-obesity-imcivree/"
+    }
+   },
+   {
+    "id": "n3",
+    "category": "India Economy",
+    "title": "India's November retail inflation hits 6.17%, above RBI's 6% limit for a second month",
+    "summary": "India's retail inflation (CPI) rose to 6.17% in November from 6.09% in October, driven by food prices, with food inflation above 9%. The target is 4% with a 2%–6% tolerance band, so inflation has now breached the band for a second straight month. The RBI recently raised the repo rate by 50 basis points to 6%, its first 50 bps hike in more than four years. The next MPC meeting is on 3–5 February 2027.",
+    "why": "A live example of inflation targeting and monetary policy. How higher rates affect credit, investment and shares is a favourite exam topic.",
+    "source": {
+     "name": "Outlook Business",
+     "url": "https://www.outlookbusiness.com/economy-and-policy/indias-retail-inflation-climbs-to-617-in-november-on-higher-food-prices"
+    }
+   },
+   {
+    "id": "n4",
+    "category": "India Markets",
+    "title": "Sensex falls 1.12% on the week on global rate-hike worries, closes Friday at 83,654.40",
+    "summary": "On Friday the Sensex rose 67.85 points (0.08%) to 83,654.40 and the Nifty 50 gained 68.30 points (0.27%) to 25,728.55. Even so, the Sensex lost 1.12% for the week, ending a two-week winning streak. Reasons cited were high inflation, rising crude prices and global monetary tightening. IT stocks were under pressure over the week while pharma did relatively better.",
+    "why": "Shows how interest rates, oil prices and foreign capital flows together drive equity markets, a good macroeconomic-factors example.",
+    "source": {
+     "name": "IANS Live",
+     "url": "https://ianslive.in/sensex-nifty-post-weekly-losses-over-global-monetary-tightening--20261219174130"
+    }
+   },
+   {
+    "id": "n5",
+    "category": "Telecom M&A",
+    "title": "Verizon to buy Fidium for about $6.5 billion, plus a $1.5 billion spectrum deal",
+    "summary": "Verizon will buy fibre broadband provider Fidium for about $6.5 billion, roughly 9.5 times estimated 2027 EBITDA on a synergy and tax adjusted basis. It adds around 2 million fibre passings. In a separate deal Verizon will pay Array Digital Infrastructure $1.5 billion for 255 mid-band spectrum licences. Both deals need regulatory approval and are expected to close in early 2028.",
+    "why": "A good case on valuation multiples (EV/EBITDA) and vertical integration. Buying fibre and spectrum together strengthens Verizon's network strategy.",
+    "source": {
+     "name": "Verizon",
+     "url": "https://www.verizon.com/about/news/verizon-acquires-fidium-array-digital-infrastructure-spectrum"
+    }
+   },
+   {
+    "id": "n6",
+    "category": "Crypto",
+    "title": "Crypto theft doubles to about $10 billion in 2026, mostly the Binance hack",
+    "summary": "Chainalysis estimates crypto theft in 2026 reached about $10 billion, more than double the previous year. About $6.4 billion was drained from Binance hot wallets in late October, roughly 65% of the year's total. Hackers linked to North Korea are thought to be behind about 86% of known thefts by value, though North Korea denies involvement. Chainalysis says the true figure is probably higher.",
+    "why": "Illustrates operational, cybersecurity and custody risk. Useful when studying risk management and why concentrating assets on one platform is dangerous.",
+    "source": {
+     "name": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis"
+    }
+   },
+   {
+    "id": "n7",
+    "category": "Real Estate",
+    "title": "Lennar's fourth-quarter profit falls 97% to $14 million, new orders down 20%",
+    "summary": "Lennar's quarter ended 30 November produced net earnings of $14 million versus $490 million a year earlier. Revenue fell 18% to $7.65 billion and new orders dropped 20% to 15,954. Gross margin slid to 12.2% from 17.0%. CEO Stuart Miller blamed higher mortgage rates and weaker buyer confidence. Lennar will give \"very limited guidance\" for 2027.",
+    "why": "Shows how higher interest rates reduce demand and squeeze margins in real estate and construction.",
+    "source": {
+     "name": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/len-q4-fy2026-earnings-miss/"
+    }
+   }
+  ],
+  "market": {
+   "asOf": "Close of Friday, 18 December 2026",
+   "items": [
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": "7,301.33",
+     "change": "+1.46%",
+     "dir": "up"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": "49,574.63",
+     "change": "+1.23%",
+     "dir": "up"
+    },
+    {
+     "name": "Nasdaq",
+     "region": "US",
+     "value": "24,888.18",
+     "change": "+1.92%",
+     "dir": "up"
+    },
+    {
+     "name": "Sensex",
+     "region": "India",
+     "value": "83,654.40",
+     "change": "+0.08%",
+     "dir": "up"
+    },
+    {
+     "name": "Nifty 50",
+     "region": "India",
+     "value": "25,728.55",
+     "change": "+0.27%",
+     "dir": "up"
+    },
+    {
+     "name": "Brent Crude",
+     "region": "$ per barrel",
+     "value": "90.02",
+     "change": "+0.4%",
+     "dir": "up"
+    },
+    {
+     "name": "Gold",
+     "region": "$ per ounce",
+     "value": "3,657.35",
+     "change": "-0.97%",
+     "dir": "down"
+    },
+    {
+     "name": "USD/INR",
+     "region": "₹ per dollar",
+     "value": "92.35",
+     "change": "+8 paise",
+     "dir": "up"
+    }
+   ]
+  },
+  "term": {
+   "term": "Contingent Value Right (CVR)",
+   "bangla": "A conditional extra payment in a takeover",
+   "definition": "An extra payment right a buyer gives target shareholders on top of the cash price, payable only if a future condition is met (for example, drug approval). If the condition fails, nothing is paid.",
+   "example": "AstraZeneca pays $128 cash per Rhythm share plus a CVR worth up to $14. If the condition is met, the total premium rises from 48% to 64%.",
+   "formula": "Maximum total price = cash price + maximum CVR value ($128 + $14 = $142)",
+   "tip": "In interviews say: a CVR shares future uncertainty between buyer and seller, much like an earn-out or milestone payment."
+  },
+  "gd": {
+   "topic": "With inflation above 6%, should the RBI raise rates further?",
+   "context": "India's November CPI was 6.17%, above the tolerance band for a second month, and the RBI recently lifted the repo rate to 6%. Meanwhile oil is rising and equities are under pressure.",
+   "for": [
+    "If food-price pressure persists, inflation expectations rise, so quick action is needed.",
+    "Not raising rates would weigh on the rupee while other central banks keep tightening.",
+    "Stable prices build confidence and help long-term investment."
+   ],
+   "against": [
+    "Food inflation is mostly supply-driven and does not respond easily to higher rates.",
+    "Costlier credit can hurt investment and growth.",
+    "The effect of the 50 bps hike has not fully played out, so waiting is reasonable."
+   ]
+  },
+  "blog": {
+   "title": "What is a CVR? The maths of 'maybe later' money in takeovers",
+   "topic": "Contingent Value Right (CVR) and M&A valuation",
+   "readMin": 5,
+   "body": [
+    "## One deal, two different prices",
+    "This week AstraZeneca announced it will buy Boston drugmaker Rhythm Pharmaceuticals for $128 a share in cash, about $10.1 billion in total. The news also mentioned a contingent value right, or CVR. That is why the same deal is described as a 48% premium by some and 64% by others. Let's see why.",
+    "## First, the acquisition premium",
+    "A buyer usually pays more than the market price so that shareholders agree to sell, and because it expects to create extra value (synergy). That extra is the acquisition premium. Rhythm closed at $86.44 on 3 November, so $128 in cash is a premium of about 48%.",
+    "## So what is a CVR?",
+    "Suppose one Rhythm drug is still waiting for regulatory approval. If approved it could earn a lot; if not, almost nothing. The seller says the drug is worth more. The buyer says: let's see the approval first. The meeting point is a CVR.",
+    "A CVR gives shareholders cash now plus a right to more later, but only if a set condition is met. Here each Rhythm share carries a CVR worth up to $14, about $1.1 billion in total. If the condition is met, a shareholder receives $128 + $14 = $142 per share, about 64% above $86.44. If it is not, they get only $128.",
+    "## Why both sides like it",
+    "For the buyer a CVR cuts risk: money that is payable only after success need not be committed up front, and if the drug fails the cash is saved. For the seller it is a share of the upside they believe in. The valuation gap between the two shrinks. It is close to the milestone payment and earn-out ideas from earlier lessons; a CVR is usually a separate right held by shareholders and is sometimes even tradable.",
+    "## How it compares with other tools",
+    "There are other ways to share risk. In an earn-out the seller usually stays on as owner or manager and receives extra money based on future performance. A milestone payment is paid in instalments when set targets are met. A CVR differs because it can be given to ordinary shareholders who do not run the company. That is why CVRs are common in takeovers of large listed companies, which have thousands of shareholders.",
+    "## Where is the risk?",
+    "A CVR is only as good as its condition. Sometimes the condition is so hard that payment never happens. Investors therefore ask: what exactly is the trigger? By when? Who decides whether it was met? Will the buyer genuinely try to meet it? So do not be impressed by the headline premium (64%); separate the certain part (48%) from the uncertain part.",
+    "## Try the numbers yourself",
+    "Say you own 100 Rhythm shares. Certain cash: 100 × $128 = $12,800. Maximum CVR: 100 × $14 = $1,400. Maximum total: $14,200. If you assume a 50% chance the condition is met, the expected value of the CVR is 50% × $1,400 = $700, so the expected total is about $13,500. The 50% is only an illustration, not a real fact.",
+    "## Link to today's news",
+    "Elsewhere, Verizon is buying Fidium for about $6.5 billion, roughly 9.5 times estimated 2027 EBITDA. A running business is priced with an EBITDA multiple. A drug company's value rests on future drug success, which is why tools like CVRs show up there. The nature of the business shapes the valuation method.",
+    "## The practical lesson for BBA students",
+    "Next time you read about a takeover, do not stop at the headline price. Ask three questions: how much is certain cash? How much is conditional, and what is the condition? Why does the buyer want to share the risk? Answer these and you will stand out in interviews and case studies. Remember that future money is not the same as certain money, so value it using probability and time."
+   ],
+   "takeaways": [
+    "A CVR is a right to extra money if a future condition is met.",
+    "Split a headline premium into its certain and conditional parts.",
+    "CVRs narrow the valuation gap and share risk between buyer and seller."
+   ]
+  },
+  "quiz": [
+   {
+    "q": "How much cash per share is AstraZeneca paying for Rhythm Pharmaceuticals?",
+    "options": [
+     "$86.44",
+     "$128",
+     "$142",
+     "$14"
+    ],
+    "answer": 1,
+    "explain": "The cash price is $128 per share; the CVR is separate, up to $14."
+   },
+   {
+    "q": "Including the maximum CVR, what is the premium on the Rhythm deal?",
+    "options": [
+     "24%",
+     "36%",
+     "48%",
+     "64%"
+    ],
+    "answer": 3,
+    "explain": "Cash alone is a 48% premium; with the CVR it is 64%."
+   },
+   {
+    "q": "Where did Brent crude close on Friday, and how much did it rise on the week?",
+    "options": [
+     "$82.61, 0.4%",
+     "$81.25, 6.2%",
+     "$90.02, 6.2%",
+     "$90.02, 0.4%"
+    ],
+    "answer": 2,
+    "explain": "Brent closed at $90.02, up 6.2% on the week; 0.4% was Friday's gain."
+   },
+   {
+    "q": "What was India's retail inflation in November?",
+    "options": [
+     "5.17%",
+     "6.09%",
+     "6.17%",
+     "9.04%"
+    ],
+    "answer": 2,
+    "explain": "CPI was 6.17% in November, up from 6.09% in October."
+   },
+   {
+    "q": "What is the core idea behind a CVR?",
+    "options": [
+     "Extra money later if a condition is met",
+     "Paying dividends forever",
+     "Buying shares back",
+     "Waiving loan interest"
+    ],
+    "answer": 0,
+    "explain": "A CVR is a conditional future payment right."
+   }
+  ],
+  "caseStudy": {
+   "week": "2026-W51",
+   "weekLabel": "14 – 20 December 2026",
+   "company": "Toyota",
+   "title": "Toyota: the Toyota Production System of cutting waste to raise quality",
+   "concept": "Lean operations and just-in-time (JIT)",
+   "intro": "Toyota is a Japanese carmaker whose Toyota Production System (TPS) is treated as a model in factories around the world. Resources were scarce in post-war Japan, so the company's engineers built a system that finds waste step by step and removes it.",
+   "sections": [
+    {
+     "h": "What it did",
+     "p": "TPS rests on two pillars: just-in-time and jidoka. Just-in-time means making or bringing in only what is needed, when it is needed, so little stock sits in warehouses. Jidoka means stopping production the moment a problem is spotted and fixing it, so defective products do not move on. Workers regularly suggest kaizen, small continuous improvements. Kanban cards act as signals between supply and production."
+    },
+    {
+     "h": "The result",
+     "p": "The system helped Toyota cut inventory costs while holding quality, and become one of the world's largest carmakers. The idea of lean manufacturing has spread to many industries, even hospitals and software teams."
+    },
+    {
+     "h": "Why it worked",
+     "p": "TPS is not just a method with machines; it is also a culture. Bringing problems into the open is encouraged instead of hiding them, and long-term relationships with suppliers are kept. With low stock, problems show up fast because there is no buffer to hide them."
+    },
+    {
+     "h": "Risks and criticism",
+     "p": "The weakness of JIT is that if the supply chain breaks anywhere, a factory can stop. This risk has shown up during natural disasters and parts shortages, so many makers now think about extra stock of critical parts. There is also criticism that it raises pressure on workers, and the model is hard to copy exactly in other countries or industries."
+    }
+   ],
+   "lesson": "The real strategy is balancing efficiency with resilience: cut waste, but keep a buffer where a break would stop the whole business.",
+   "question": "In a business you like, where would just-in-time work and where would it be wise to keep a buffer? Why?"
+  },
+  "weekly": {
+   "title": "Week in review: a week of interest rates, oil and M&A",
+   "summary": [
+    "The ECB raised rates to 2.75%, the Bank of England held, and the Bank of Japan reached 1.5%: central banks are diverging (policy divergence).",
+    "Tanker attacks near Hormuz lifted Brent 6.2% on the week to $90.02: a supply shock pushes up prices and inflation.",
+    "India's November CPI was 6.17% (limit 6%), the trade deficit hit a record $49.6 billion, and the rupee hovers near 92: external deficits and currencies are linked.",
+    "Micron fell about 6.2% despite good results: when expectations are already priced in, good news can still push a price down.",
+    "In M&A, AstraZeneca–Rhythm ($10.1 billion, with a CVR), Sun Pharma–Organon and BMS–Halia show different ways to share risk (CVR, milestone payment)."
+   ],
+   "quiz": [
+    {
+     "q": "What rate did the ECB set this week?",
+     "options": [
+      "2.25%",
+      "2.75%",
+      "2.50%",
+      "3.00%"
+     ],
+     "answer": 1,
+     "explain": "The ECB raised its rate to 2.75%."
+    },
+    {
+     "q": "To what level did the Bank of Japan raise its rate?",
+     "options": [
+      "1.0%",
+      "1.25%",
+      "1.5%",
+      "2.0%"
+     ],
+     "answer": 2,
+     "explain": "The BoJ raised its rate by 0.25 points to 1.5%."
+    },
+    {
+     "q": "Micron fell despite good results. Which concept explains this?",
+     "options": [
+      "Priced In",
+      "Trade Deficit",
+      "Patent Cliff",
+      "Dilution"
+     ],
+     "answer": 0,
+     "explain": "If expectations are already priced in, good news can still push a price down."
+    },
+    {
+     "q": "What was India's trade deficit in November?",
+     "options": [
+      "$29.6 billion",
+      "$39.6 billion",
+      "$59.6 billion",
+      "$49.6 billion"
+     ],
+     "answer": 3,
+     "explain": "The trade deficit was a record $49.6 billion in November."
+    },
+    {
+     "q": "What was India's WPI inflation in November?",
+     "options": [
+      "9.92%",
+      "11.92%",
+      "10.29%",
+      "12.29%"
+     ],
+     "answer": 1,
+     "explain": "WPI inflation was 11.92%, down from 12.29% in October."
+    },
+    {
+     "q": "By how much did Nvidia jump in the chip rally covered in the 18 December edition?",
+     "options": [
+      "1.75%",
+      "5.75%",
+      "21.75%",
+      "11.75%"
+     ],
+     "answer": 3,
+     "explain": "Nvidia rose 11.75% in the chip rally."
+    },
+    {
+     "q": "How much did Sun Pharma pay to complete the Organon purchase?",
+     "options": [
+      "$11.75 billion",
+      "$1.8 billion",
+      "$6.5 billion",
+      "$10.1 billion"
+     ],
+     "answer": 0,
+     "explain": "Sun Pharma completed the Organon purchase for $11.75 billion."
+    },
+    {
+     "q": "How much cash is Bristol Myers Squibb paying for Halia Therapeutics?",
+     "options": [
+      "$8.5 billion",
+      "$10 billion",
+      "$1.8 billion",
+      "$18 billion"
+     ],
+     "answer": 2,
+     "explain": "BMS's deal is $1.8 billion in cash plus future milestone payments."
+    },
+    {
+     "q": "How much did Brent crude rise this week (to 18 December)?",
+     "options": [
+      "0.4%",
+      "6.2%",
+      "2.2%",
+      "12%"
+     ],
+     "answer": 1,
+     "explain": "Brent rose 6.2% on the week to settle at $90.02."
+    },
+    {
+     "q": "When is a milestone payment normally made?",
+     "options": [
+      "When a set target is met",
+      "Before the deal is signed",
+      "Always at year-end",
+      "When the buyer makes a loss"
+     ],
+     "answer": 0,
+     "explain": "A milestone payment is made when a set target or milestone is met."
+    }
+   ]
+  }
+ }
+}
