@@ -1,6 +1,23 @@
 {
  "terms": [
   {
+   "date": "2026-12-21",
+   "term": "Quadruple Witching",
+   "bangla": "চার ধরনের derivatives-এর একসঙ্গে মেয়াদ শেষ",
+   "definition": "প্রতি বছর মার্চ, জুন, সেপ্টেম্বর ও ডিসেম্বরের তৃতীয় শুক্রবার stock index futures, index options, stock options ও single-stock futures একই দিনে মেয়াদ শেষ হয়। এই দিনে লেনদেন ও দামের ওঠানামা সাধারণত বেশি থাকে।",
+   "example": "18 ডিসেম্বর ছিল quadruple witching-এর দিন। ওই দিন Citigroup-এর অনুমানে রেকর্ড আকারের options expiration হয়েছে, আর S&P 500 1.5% বেড়ে বন্ধ হয়েছে।",
+   "formula": "",
+   "tip": "পরীক্ষায় বা ইন্টারভিউতে বলো: Expiry-র দিনে ট্রেডাররা অবস্থান বন্ধ বা রোল-ওভার করেন, তাই volume বাড়ে। এটি কোনো মৌলিক খবর নয়, বাজারের কাঠামোগত ঘটনা।",
+   "en": {
+    "term": "Quadruple Witching",
+    "bangla": "Four types of derivatives expiring together",
+    "definition": "On the third Friday of March, June, September and December, stock index futures, index options, stock options and single-stock futures all expire on the same day. Trading volume and price swings are usually higher that day.",
+    "example": "18 December was a quadruple-witching day. Citigroup estimated record options expiration that day, and the S&P 500 closed 1.5% higher.",
+    "formula": "",
+    "tip": "In an exam or interview say: traders close or roll over positions on expiry day, so volume rises. It reflects market structure, not new fundamental news."
+   }
+  },
+  {
    "date": "2026-12-20",
    "term": "Contingent Value Right (CVR)",
    "bangla": "শর্তসাপেক্ষ মূল্য-অধিকার (CVR)",

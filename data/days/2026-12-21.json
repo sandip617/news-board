@@ -1,0 +1,572 @@
+{
+ "date": "2026-12-21",
+ "dateLabel": "২১ ডিসেম্বর ২০২৬, সোমবার",
+ "edition": 1,
+ "updatedAt": "2026-12-21T07:10:00+05:30",
+ "generatedBy": "claude",
+ "caseStudy": {
+  "week": "2026-W52",
+  "weekLabel": "২১ – ২৭ ডিসেম্বর ২০২৬",
+  "company": "Tata Nano",
+  "title": "Tata Nano: \"বিশ্বের সবচেয়ে সস্তা গাড়ি\" কেন সফল হতে পারল না",
+  "concept": "Product positioning ও low-cost innovation",
+  "intro": "2008 সালের Auto Expo-তে Tata Motors ঘোষণা করেছিল Nano, যার লক্ষ্য ছিল প্রায় এক লক্ষ টাকায় একটি চার-চাকার গাড়ি, যাতে স্কুটারে চড়া পরিবারগুলো সুরক্ষিত গাড়িতে উঠতে পারে। ধারণাটি ছিল সাহসী, কিন্তু বাজারে ফল হলো মিশ্র। এটি positioning-এর একটি জনপ্রিয় কেস।",
+  "sections": [
+   {
+    "h": "কী করেছিল",
+    "p": "Tata Motors ইচ্ছাকৃতভাবে খরচ কমানোর নকশা করেছিল। গাড়ি ছোট রাখা হয়, উপকরণ ও যন্ত্রাংশ সরল করা হয় এবং বাড়তি সুবিধা বাদ দেওয়া হয়। লক্ষ্য ছিল দামকে প্রথম আকর্ষণ বানানো, যাতে প্রথমবার গাড়ি কেনা ক্রেতারা হাতের নাগালে পান। কোম্পানি Nano-কে সাধারণ মানুষের গাড়ি হিসেবে প্রচার করেছিল।"
+   },
+   {
+    "h": "ফলাফল",
+    "p": "Nano প্রচুর আলোচনা পেয়েছিল, কিন্তু বিক্রি Tata-র প্রত্যাশা অনুযায়ী বাড়েনি। কয়েক বছর পর বিক্রি কমতে থাকে, আর 2019 সালের কাছাকাছি সময়ে গাড়িটির উৎপাদন বন্ধ হয়ে যায়। উৎপাদন-কেন্দ্র পশ্চিমবঙ্গের সিঙ্গুর থেকে গুজরাটের সানন্দে সরাতে হওয়ায় শুরুতেই দেরি ও বাড়তি খরচও হয়েছিল।"
+   },
+   {
+    "h": "কেন কাজ করেনি",
+    "p": "সবচেয়ে বড় কারণ ছিল ধারণার ছাপ। \"সবচেয়ে সস্তা গাড়ি\" পরিচয় ক্রেতাদের কাছে অনেক সময় \"গরিবের গাড়ি\" হয়ে দাঁড়ায়, আর গাড়ি কেনা শুধু যাতায়াতের প্রয়োজন নয়, সামাজিক মর্যাদারও ব্যাপার। যাদের Nano কেনার সামর্থ্য ছিল, তাদের অনেকে একটু বেশি টাকা দিয়ে অন্য ছোট গাড়ি পছন্দ করেছেন।"
+   },
+   {
+    "h": "ঝুঁকি আর সমালোচনা",
+    "p": "সমালোচকদের মতে শুধু দামের ওপর জোর দিয়ে গাড়িটির মান, নিরাপত্তা ও ব্র্যান্ড-ইমেজ নিয়ে ভাবনা কম হয়েছিল। Low-cost পণ্যে খরচ কমাতে গিয়ে ক্রেতা যেন \"কম পাচ্ছে\" মনে না করেন, সে ভারসাম্য রাখা কঠিন। তবে সরল ও কম খরচের নকশা নিয়ে (frugal innovation) এই চেষ্টা আজও ব্যবসা-শিক্ষায় আলোচিত।"
+   }
+  ],
+  "lesson": "Low-cost পণ্য বানালে দাম নয়, ক্রেতার চোখে পণ্যটির ছবি (positioning) আগে ঠিক করতে হবে: \"সস্তা\" আর \"স্মার্ট মূল্যের\" মধ্যে পার্থক্য ক্রেতার মনে তৈরি হয়।",
+  "question": "তোমার পছন্দের কোনো low-cost পণ্যকে কীভাবে positioning করলে ক্রেতা সেটিকে \"সস্তা\" নয়, \"স্মার্ট পছন্দ\" ভাববে?"
+ },
+ "news": [
+  {
+   "id": "n1",
+   "category": "বাণিজ্য নীতি",
+   "title": "চীনা গাড়ির ওপর কমপক্ষে 15 বছরের নিষেধাজ্ঞার বিল পাস করল মার্কিন কংগ্রেস, এখন ট্রাম্পের সইয়ের অপেক্ষা",
+   "summary": "বৃহস্পতিবার (17 ডিসেম্বর) মার্কিন কংগ্রেস Connected Vehicle Security Act of 2026 চূড়ান্তভাবে পাস করেছে, যা এখন প্রেসিডেন্ট ট্রাম্পের কাছে যাবে। বিলে চীন, রাশিয়া, ইরান ও উত্তর কোরিয়ার সঙ্গে যুক্ত যানবাহন এবং connected-vehicle সফটওয়্যার ও হার্ডওয়্যার আমদানি, উৎপাদন ও বিক্রি নিষিদ্ধ করার কথা বলা হয়েছে। AP-র প্রতিবেদন অনুযায়ী নিষেধাজ্ঞা অন্তত 15 বছরের, যদিও CBS-এর মতে তা 2042 পর্যন্ত চলতে পারে। বিলের প্রণেতারা 1 জানুয়ারি 2027 থেকে কার্যকর করতে চান। বেইজিং এই ভোটকে বাণিজ্যের \"রাজনীতিকরণ ও অস্ত্র হিসেবে ব্যবহার\" বলে সমালোচনা করেছে।",
+   "why": "Tariff-এর বদলে সরাসরি ban কীভাবে বাজারে প্রতিযোগিতা ও ভোক্তার দামে প্রভাব ফেলে, তা protectionism-এর ভালো উদাহরণ। আজকের ব্লগে এই ধারণাটাই ব্যাখ্যা করা হয়েছে।",
+   "source": {
+    "name": "AP (Boston 25 News)",
+    "url": "https://www.boston25news.com/news/business/congress-votes-ban/Q534NT36TM4WJJPKOPQS3ZXTL4/"
+   }
+  },
+  {
+   "id": "n2",
+   "category": "কোম্পানির ফল",
+   "title": "Nike-এর প্রান্তিক রাজস্ব 11% কমে $11.02 বিলিয়ন, Greater China-য় 29% পতন",
+   "summary": "Nike-এর অর্থবছরের দ্বিতীয় প্রান্তিকে (17 ডিসেম্বর ঘোষিত) রাজস্ব প্রায় 11% কমে $11.02 বিলিয়ন হয়েছে, যা বিশ্লেষকদের অনুমানের চেয়ে কম। শেয়ারপ্রতি আয় (EPS) $0.37, অনুমান ছিল $0.39। Greater China-য় রাজস্ব 29% কমেছে, উত্তর আমেরিকায় 8%, ইউরোপ-মধ্যপ্রাচ্য-আফ্রিকায় 12% এবং এশিয়া প্যাসিফিক ও ল্যাটিন আমেরিকায় 3%। নিট মুনাফা 31% কমে $543 মিলিয়ন, Converse-এর বিক্রি 27% কমেছে। পরদিন premarket-এ শেয়ার প্রায় 3.1% নেমে $32.97-এ আসে।",
+   "why": "চারটি অঞ্চলেই বিক্রি কমলে কোম্পানির সমস্যা বাজার-নির্দিষ্ট নয়, বরং brand ও strategy-র, এটা বোঝা যায়। Segment analysis ও turnaround strategy পড়ার সময় এটি কাজে লাগবে।",
+   "source": {
+    "name": "StockAnalysis",
+    "url": "https://stockanalysis.com/news/nke-q2-fy2027-earnings-miss/"
+   }
+  },
+  {
+   "id": "n3",
+   "category": "অটোমোবাইল",
+   "title": "Capital increase-এর জল্পনা দৃঢ়ভাবে অস্বীকার করল Stellantis, শেয়ার প্রায় 3.5% বাড়ল",
+   "summary": "Reuters-এর প্রশ্নের জবাবে Stellantis জানিয়েছে, তারা capital increase বিবেচনা করছে না এবং এ নিয়ে জল্পনা দৃঢ়ভাবে অস্বীকার করছে। এর পর শেয়ার শেষ দিকের লেনদেনে প্রায় 3.5% বেড়েছে। এ বছর শেয়ারদর 70%-এর বেশি পড়েছে, আর এক শেয়ারহোল্ডারের মতে বাজার প্রায় €4 বিলিয়নের একটি raise ধরে নিচ্ছিল। প্রথম প্রান্তিকে উত্তর আমেরিকার নয়টি প্ল্যান্টে উৎপাদন কমানো এবং কিছু সরবরাহকারীর পেমেন্ট পরের বছরে পিছিয়ে দেওয়ার খবরে উদ্বেগ বেড়েছিল।",
+   "why": "কোম্পানির নগদ-সংকট দেখা দিলে debt না equity, কোন পথে টাকা তোলা হবে এবং তাতে শেয়ারধারীদের ওপর dilution-এর প্রভাব কী, তা capital structure অধ্যায়ের মূল প্রশ্ন।",
+   "source": {
+    "name": "StockAnalysis",
+    "url": "https://stockanalysis.com/news/stellantis-denies-capital-raise/"
+   }
+  },
+  {
+   "id": "n4",
+   "category": "M&A",
+   "title": "Birdsong Construction-কে $405 মিলিয়নে কিনছে Sterling Infrastructure",
+   "summary": "Sterling Infrastructure 18 ডিসেম্বর মিসিসিপি-ভিত্তিক site development কোম্পানি Birdsong Construction কেনার চুক্তি ঘোষণা করেছে। মোট দাম $405 মিলিয়ন, এর মধ্যে $325 মিলিয়ন নগদ এবং $80 মিলিয়ন Sterling-এর শেয়ারে, সমন্বয় সাপেক্ষে। মুনাফার লক্ষ্য পূরণ হলে অতিরিক্ত earn-out দেওয়া হতে পারে। দুই কোম্পানির বোর্ডই সর্বসম্মতভাবে অনুমোদন দিয়েছে, আর চুক্তি 2027-এর প্রথম প্রান্তিকে সম্পন্ন হওয়ার কথা।",
+   "why": "নগদ ও শেয়ার মিশিয়ে অধিগ্রহণের দাম মেটানো এবং earn-out দিয়ে ভবিষ্যৎ ঝুঁকি ভাগ করা M&A financing-এর বাস্তব উদাহরণ।",
+   "source": {
+    "name": "Sterling Infrastructure (SEC 8-K)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000874238/000087423826000128/a20261218ex991pressrelease.htm"
+   }
+  },
+  {
+   "id": "n5",
+   "category": "ভারতের শেয়ারবাজার",
+   "title": "বড়দিনের ছুটিতে ছোট সপ্তাহ: তেল, FII-র লেনদেন ও US GDP-মূল্যবৃদ্ধির তথ্যে নজর",
+   "summary": "Business Standard-এর বিশ্লেষকদের মতে এ সপ্তাহে ভারতের শেয়ারবাজারের গতি নির্ভর করবে অপরিশোধিত তেলের দাম, বিদেশি বিনিয়োগকারীদের লেনদেন এবং US GDP ও মূল্যবৃদ্ধির তথ্যের ওপর। শুক্রবার বড়দিনের জন্য ভারতের বাজার বন্ধ থাকবে। গত সপ্তাহে বিদেশি পোর্টফোলিও বিনিয়োগকারীরা (FPI) নিট ₹10,393 কোটি কিনেছেন, আর দেশীয় প্রতিষ্ঠানগুলো (DII) নিট ₹890 কোটি বিক্রি করেছে। US core PCE তথ্যকে Fed-এর নীতির গতিপথ বোঝার জন্য গুরুত্বপূর্ণ বলা হয়েছে।",
+   "why": "FPI ও DII-র প্রবাহ কীভাবে বাজারের গতি ঠিক করে এবং কেন US-এর মুদ্রানীতির তথ্য ভারতের বাজারেও প্রভাব ফেলে, তা international finance-এর প্রাথমিক পাঠ।",
+   "source": {
+    "name": "Business Standard",
+    "url": "https://www.business-standard.com/markets/stock-market-news/oil-fii-trading-us-gdp-inflation-data-likely-to-drive-market-this-week-126122000320_1.html"
+   }
+  },
+  {
+   "id": "n6",
+   "category": "মুদ্রানীতি",
+   "title": "Fed-এর Williams: AI-চালিত চাহিদায় মূল্যবৃদ্ধির চাপ, \"কিছুটা বেশি\" সুদের হার দরকার",
+   "summary": "নিউ ইয়র্ক Fed-এর প্রেসিডেন্ট John Williams 18 ডিসেম্বর CNBC-কে বলেছেন, AI-সংক্রান্ত বিনিয়োগে চাহিদা বাড়ছে এবং চাহিদা-যোগানের ভারসাম্য রাখতে \"somewhat higher interest rates\" লাগবে। তিনি কতটা বাড়বে তা বলেননি। প্রতিবেদন অনুযায়ী Fed 9 ডিসেম্বর সুদের হার 0.25 শতাংশ-পয়েন্ট বাড়িয়ে 4.00%–4.25% করেছে, আর বাজার 26–27 জানুয়ারির বৈঠকে আরেকটি 0.25 পয়েন্ট বৃদ্ধির সম্ভাবনা বেশি ধরছে।",
+   "why": "চাহিদা-টানা মূল্যবৃদ্ধি (demand-pull inflation) সামলাতে কেন্দ্রীয় ব্যাংক কীভাবে সুদ বাড়ায়, তার চলমান উদাহরণ। এর প্রভাব ভারতের মূলধন প্রবাহ ও টাকার ওপরও পড়ে।",
+   "source": {
+    "name": "StockAnalysis",
+    "url": "https://stockanalysis.com/news/fed-williams-ai-demand-higher-rates/"
+   }
+  },
+  {
+   "id": "n7",
+   "category": "ওয়াল স্ট্রিট",
+   "title": "Quadruple witching-এর শুক্রবারে S&P 500 1.5% বাড়ল, সপ্তাহে 3%-এর বেশি লাভ",
+   "summary": "শুক্রবার (18 ডিসেম্বর) S&P 500 1.5% বেড়ে 7,301.33, Dow 1.2% বেড়ে 49,574.63 এবং Nasdaq 1.9% বেড়ে 24,888.18-এ বন্ধ হয়েছে। সপ্তাহে Dow 1%-এর বেশি, S&P 500 3%-এর বেশি এবং Nasdaq প্রায় 5% বেড়েছে। Cboe VIX-এর ক্লোজিং 29 অক্টোবরের পর সবচেয়ে কম। Citigroup-এর অনুমানে ওই দিনের options expiration ছিল রেকর্ড আকারের, যার সঙ্গে quadruple witching ও index rebalance মিলেছিল।",
+   "why": "Derivatives-এর মেয়াদ একসঙ্গে শেষ হলে লেনদেনের পরিমাণ ও অস্থিরতা কেন বাড়ে, তা বুঝতে আজকের শব্দ (Term of the Day) দেখো।",
+   "source": {
+    "name": "AP (La Nación)",
+    "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/"
+   }
+  }
+ ],
+ "market": {
+  "asOf": "১৮ ডিসেম্বর ২০২৬, শুক্রবারের ক্লোজিং",
+  "items": [
+   {
+    "name": "S&P 500",
+    "region": "US",
+    "value": "7,301.33",
+    "change": "+1.46%",
+    "dir": "up"
+   },
+   {
+    "name": "Dow Jones",
+    "region": "US",
+    "value": "49,574.63",
+    "change": "+1.23%",
+    "dir": "up"
+   },
+   {
+    "name": "Nasdaq",
+    "region": "US",
+    "value": "24,888.18",
+    "change": "+1.92%",
+    "dir": "up"
+   },
+   {
+    "name": "Sensex",
+    "region": "India",
+    "value": "83,654.40",
+    "change": "+0.08%",
+    "dir": "up"
+   },
+   {
+    "name": "Nifty 50",
+    "region": "India",
+    "value": "25,728.55",
+    "change": "+0.27%",
+    "dir": "up"
+   },
+   {
+    "name": "Brent Crude",
+    "region": "$ প্রতি ব্যারেল",
+    "value": "90.02",
+    "change": "+0.4%",
+    "dir": "up"
+   },
+   {
+    "name": "Gold",
+    "region": "$ প্রতি আউন্স",
+    "value": "3,657.35",
+    "change": "-0.97%",
+    "dir": "down"
+   },
+   {
+    "name": "USD/INR",
+    "region": "₹ প্রতি ডলার",
+    "value": "92.35",
+    "change": "+8 পয়সা",
+    "dir": "up"
+   }
+  ]
+ },
+ "term": {
+  "term": "Quadruple Witching",
+  "bangla": "চার ধরনের derivatives-এর একসঙ্গে মেয়াদ শেষ",
+  "definition": "প্রতি বছর মার্চ, জুন, সেপ্টেম্বর ও ডিসেম্বরের তৃতীয় শুক্রবার stock index futures, index options, stock options ও single-stock futures একই দিনে মেয়াদ শেষ হয়। এই দিনে লেনদেন ও দামের ওঠানামা সাধারণত বেশি থাকে।",
+  "example": "18 ডিসেম্বর ছিল quadruple witching-এর দিন। ওই দিন Citigroup-এর অনুমানে রেকর্ড আকারের options expiration হয়েছে, আর S&P 500 1.5% বেড়ে বন্ধ হয়েছে।",
+  "formula": "",
+  "tip": "পরীক্ষায় বা ইন্টারভিউতে বলো: Expiry-র দিনে ট্রেডাররা অবস্থান বন্ধ বা রোল-ওভার করেন, তাই volume বাড়ে। এটি কোনো মৌলিক খবর নয়, বাজারের কাঠামোগত ঘটনা।"
+ },
+ "gd": {
+  "topic": "চীনা গাড়ির ওপর নিষেধাজ্ঞা কি শেষ পর্যন্ত মার্কিন ভোক্তার জন্য ক্ষতিকর?",
+  "context": "মার্কিন কংগ্রেস চীন-সংশ্লিষ্ট যানবাহন ও connected-vehicle প্রযুক্তি নিষিদ্ধ করার বিল পাস করেছে। সমর্থকরা বলছেন এটি জাতীয় নিরাপত্তা ও দেশীয় শিল্পের রক্ষা, সমালোচকরা বলছেন এতে সস্তা electric গাড়ি বাজারের বাইরে থাকবে।",
+  "for": [
+   "প্রতিযোগিতা কমলে দাম বাড়তে পারে, আর ভোক্তার পছন্দের সুযোগ কমে যায়।",
+   "সস্তা ও ভালো মানের electric গাড়ি না এলে EV গ্রহণের গতি ধীর হতে পারে।",
+   "পাল্টা পদক্ষেপে অন্য শিল্পেও বাণিজ্য-যুদ্ধ ছড়াতে পারে।"
+  ],
+  "against": [
+   "Connected গাড়ির ডেটা ও সফটওয়্যার নিরাপত্তা-ঝুঁকি তৈরি করতে পারে, তাই আগাম সুরক্ষা জরুরি।",
+   "দেশীয় নির্মাতারা সময় পেলে বিনিয়োগ ও কর্মসংস্থান ধরে রাখতে পারে।",
+   "দীর্ঘমেয়াদে সরবরাহ-শৃঙ্খলের একক দেশের ওপর নির্ভরতা কমে।"
+  ]
+ },
+ "blog": {
+  "title": "Tariff, quota, ban: বাণিজ্য সুরক্ষার তিন হাতিয়ার",
+  "topic": "Protectionism: tariff, quota ও import ban",
+  "readMin": 5,
+  "body": [
+   "## একটি বিল, একটি বড় প্রশ্ন",
+   "গত বৃহস্পতিবার মার্কিন কংগ্রেস এমন একটি বিল পাস করেছে, যাতে চীন-সংশ্লিষ্ট গাড়ি ও connected-vehicle প্রযুক্তি আমদানি, উৎপাদন ও বিক্রি নিষিদ্ধ করার কথা আছে। AP-র প্রতিবেদন অনুযায়ী নিষেধাজ্ঞা অন্তত 15 বছরের। এখন প্রেসিডেন্টের সই বাকি। প্রশ্ন হলো, একটি দেশ নিজের বাজার বাঁচাতে কী কী উপায় নিতে পারে, আর প্রতিটির দাম কে দেয়?",
+   "## Protectionism মানে কী",
+   "Protectionism হলো এমন নীতি, যাতে সরকার বিদেশি পণ্যের প্রতিযোগিতা থেকে দেশীয় শিল্পকে আড়াল করে। কারণ নানা রকম হতে পারে: নতুন শিল্পকে দাঁড়াতে সময় দেওয়া, কর্মসংস্থান বাঁচানো, জাতীয় নিরাপত্তা, অথবা অন্য দেশের অন্যায্য ভর্তুকির জবাব দেওয়া। এর জন্য প্রধানত তিনটি হাতিয়ার ব্যবহার হয়।",
+   "## হাতিয়ার ১: Tariff",
+   "Tariff হলো আমদানি করা পণ্যের ওপর কর। ধরো, একটি আমদানি করা গাড়ির দাম $20,000 আর সরকার 25% tariff বসাল। তখন গাড়িটির দাম দাঁড়ায় $25,000। আমদানি পুরোপুরি বন্ধ হয় না, তবে দেশীয় গাড়ি তুলনায় সস্তা হয়ে ওঠে। সরকারও কিছু রাজস্ব পায়। কিন্তু বাড়তি দামের একটি বড় অংশ শেষ পর্যন্ত ক্রেতা বা আমদানিকারকের ঘাড়ে পড়ে।",
+   "## হাতিয়ার ২: Quota",
+   "Quota হলো আমদানির পরিমাণের ওপর সীমা। যেমন বছরে সর্বোচ্চ এক লক্ষ গাড়ি আমদানি করা যাবে। সীমা ছুঁয়ে ফেললে আর আমদানি নয়। যোগান সীমিত হওয়ায় দাম বাড়ে, কিন্তু tariff-এর মতো সরকারের হাতে কর আসে না। সেই বাড়তি লাভ যায় আমদানির অনুমতি পাওয়া কোম্পানির পকেটে।",
+   "## হাতিয়ার ৩: Ban",
+   "Ban বা নিষেধাজ্ঞা সবচেয়ে কড়া উপায়: নির্দিষ্ট পণ্য বা উৎস সরাসরি বাজারের বাইরে। আজকের খবরের ঘটনাটি এখানেই পড়ে। দামের ওপর নির্ভর না করে নিষেধাজ্ঞা বলে দেয়, \"এই পণ্য আসবেই না।\" তাই এর যুক্তি সাধারণত শুধু অর্থনীতির নয়, নিরাপত্তারও। Connected গাড়ি সফটওয়্যার ও ডেটার মাধ্যমে চলে, তাই সমর্থকরা বলছেন এটি শুধু একটি যন্ত্র নয়, ডেটা-নিরাপত্তার প্রশ্নও।",
+   "## কে লাভবান, কে ক্ষতিগ্রস্ত",
+   "Protectionism-এর লাভ কেন্দ্রীভূত, ক্ষতি ছড়ানো। দেশীয় নির্মাতারা ও তাঁদের কর্মীরা সরাসরি উপকার পান, কিন্তু লাখ লাখ ক্রেতা অল্প অল্প করে বেশি দাম দেন। সমালোচকরা ঠিক এটাই বলছেন: সস্তা electric গাড়ি বাজারে না এলে ক্রেতার পছন্দের সুযোগ কমে, আর দেশীয় কোম্পানির ওপর দক্ষ হওয়ার চাপও কমে যায়। অন্যদিকে পাল্টা পদক্ষেপের (retaliation) ঝুঁকি থাকে, যাতে অন্য শিল্পের রপ্তানিকারকরা ক্ষতিগ্রস্ত হন।",
+   "## সমর্থনের যুক্তি: নতুন শিল্প ও নিরাপত্তা",
+   "অর্থনীতিতে একটি পরিচিত যুক্তি আছে infant industry argument: নতুন শিল্প শুরুতে বিদেশি বিশাল কোম্পানির সঙ্গে পারে না, তাই সাময়িক সুরক্ষা দিলে সে পায়ের নিচে মাটি পায়। দ্বিতীয় যুক্তি জাতীয় নিরাপত্তা, যেখানে অর্থনৈতিক লাভ-ক্ষতির হিসাবের চেয়ে ঝুঁকি এড়ানোকে বড় করে দেখা হয়। তৃতীয়ত, কখনও কখনও সরকার মনে করে বিদেশি প্রতিযোগী ভর্তুকি পেয়ে অন্যায্যভাবে কম দামে বিক্রি করছে (dumping), যার জবাবে সুরক্ষা দেওয়া হয়।",
+   "## বিপক্ষের যুক্তি: Deadweight loss ও opportunity cost",
+   "মুক্ত বাণিজ্যের সমর্থক অর্থনীতিবিদরা বলেন, সুরক্ষা দিলে অর্থনীতিতে deadweight loss তৈরি হয়: যে লেনদেন হলে ক্রেতা ও বিক্রেতা দুজনেই লাভবান হতেন, তা আর হয় না। তাছাড়া সুরক্ষিত শিল্পে থাকা সম্পদ অন্য কোনো দক্ষ খাতে ব্যবহার করা যেত, সেটাই opportunity cost। তাই কোনো নীতির পক্ষে বা বিপক্ষে বলার আগে দেখতে হয় সুরক্ষা কতদিনের, এবং সেই সময়ে শিল্পটি আসলে প্রতিযোগিতার জন্য তৈরি হচ্ছে কি না।",
+   "## বাজার ও শেয়ারধারীর দৃষ্টিকোণ",
+   "এ ধরনের নীতি ঘোষণা হলে বিনিয়োগকারীরা প্রথমেই দেখেন কোন কোম্পানির প্রতিযোগী কমল আর কোন কোম্পানির বাজার ছোট হলো। দেশীয় নির্মাতাদের শেয়ারে ইতিবাচক প্রতিক্রিয়া আসতে পারে, আবার যেসব কোম্পানি ওই দেশে যন্ত্রাংশ বা কাঁচামাল বেচে তাদের ওপর চাপ পড়তে পারে। তবে বাজারের তাৎক্ষণিক প্রতিক্রিয়া সবসময় দীর্ঘমেয়াদি ফল বলে না, কারণ নীতি পরে বদলাতেও পারে, বা আইন কার্যকর হওয়ার আগে ছাড় ও সময়সীমা বদলাতে পারে।",
+   "## ব্যবসার দৃষ্টিতে কী ভাববে",
+   "একজন ম্যানেজারের জন্য এসব নীতি শুধু রাজনীতি নয়, সরাসরি ঝুঁকি। সরবরাহ-শৃঙ্খল একটি দেশের ওপর নির্ভরশীল হলে নিয়ম বদলালেই খরচ ও পরিকল্পনা ওলটপালট হয়ে যায়। তাই বড় কোম্পানিগুলো উৎস ও উৎপাদনকেন্দ্র ছড়িয়ে রাখে। এই সপ্তাহের Stellantis-এর খবরও দেখায়, দুর্বল বাজার-অবস্থায় বাড়তি খরচ বা নিয়মের ধাক্কা কতটা চাপ বাড়াতে পারে।",
+   "## শিক্ষা",
+   "কোনো বাণিজ্য-নীতির খবর দেখলে তিনটি প্রশ্ন করো: কোন হাতিয়ার (tariff, quota না ban)? এর লাভ কাদের হাতে কেন্দ্রীভূত? আর খরচ কারা ছড়িয়ে বইছে? এই তিনটির উত্তর পেলে খবরের পেছনের অর্থনীতি পরিষ্কার হয়ে যায়, আর পরীক্ষা বা GD-তে যুক্তি সাজানোও সহজ হয়।"
+  ],
+  "takeaways": [
+   "Tariff দাম বাড়ায় আর সরকারকে রাজস্ব দেয়; quota পরিমাণ সীমিত করে; ban পণ্যটিকে বাজারের বাইরে রাখে।",
+   "Protectionism-এর লাভ কেন্দ্রীভূত, কিন্তু ক্ষতি ছড়িয়ে পড়ে ক্রেতাদের মধ্যে।",
+   "বাণিজ্য-নীতির পরিবর্তন সরবরাহ-শৃঙ্খলের ঝুঁকি, তাই কোম্পানির উৎস ছড়িয়ে রাখা বুদ্ধিমানের কাজ।"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "AP-র প্রতিবেদন অনুযায়ী মার্কিন Connected Vehicle Security Act-এ চীন-সংশ্লিষ্ট গাড়ির নিষেধাজ্ঞা অন্তত কত বছরের?",
+   "options": [
+    "5 বছর",
+    "15 বছর",
+    "25 বছর",
+    "30 বছর"
+   ],
+   "answer": 1,
+   "explain": "AP বলছে নিষেধাজ্ঞা অন্তত 15 বছরের, যদিও CBS-এর মতে তা 2042 পর্যন্ত চলতে পারে।"
+  },
+  {
+   "q": "Nike-এর দ্বিতীয় প্রান্তিকে কোন অঞ্চলে রাজস্ব সবচেয়ে বেশি কমেছে?",
+   "options": [
+    "Greater China (29%)",
+    "উত্তর আমেরিকা (8%)",
+    "ইউরোপ-মধ্যপ্রাচ্য-আফ্রিকা (12%)",
+    "এশিয়া প্যাসিফিক ও ল্যাটিন আমেরিকা (3%)"
+   ],
+   "answer": 0,
+   "explain": "Greater China-য় রাজস্ব 29% কমেছে, যা চার অঞ্চলের মধ্যে সবচেয়ে বেশি।"
+  },
+  {
+   "q": "Stellantis সম্পর্কে 17 ডিসেম্বরের খবরে কোম্পানি কী বলেছে?",
+   "options": [
+    "নতুন শেয়ার ছেড়ে প্রায় €4 বিলিয়ন তুলবে",
+    "উত্তর আমেরিকার সব প্ল্যান্ট বন্ধ করবে",
+    "সরবরাহকারীদের অগ্রিম পেমেন্ট দেবে",
+    "Capital increase-এর জল্পনা দৃঢ়ভাবে অস্বীকার করেছে"
+   ],
+   "answer": 3,
+   "explain": "Stellantis জানিয়েছে তারা capital increase বিবেচনা করছে না, এরপর শেয়ার প্রায় 3.5% বেড়েছে।"
+  },
+  {
+   "q": "Quadruple witching কখন হয়?",
+   "options": [
+    "প্রতি মাসের প্রথম সোমবার",
+    "বছরে দুইবার, জুন ও ডিসেম্বরে",
+    "বছরে চারবার, মার্চ-জুন-সেপ্টেম্বর-ডিসেম্বরের তৃতীয় শুক্রবার",
+    "শুধু আর্থিক বছরের শেষ দিনে"
+   ],
+   "answer": 2,
+   "explain": "এই চার মাসের তৃতীয় শুক্রবার চার ধরনের derivatives একসঙ্গে মেয়াদ শেষ হয়।"
+  },
+  {
+   "q": "আমদানির পরিমাণের ওপর সীমা বেঁধে দেওয়াকে কী বলে?",
+   "options": [
+    "Tariff",
+    "Quota",
+    "Subsidy",
+    "Devaluation"
+   ],
+   "answer": 1,
+   "explain": "Quota আমদানির পরিমাণ সীমিত করে; tariff হলো কর, আর ban পণ্যটিকে পুরোপুরি বাজারের বাইরে রাখে।"
+  }
+ ],
+ "en": {
+  "dateLabel": "Monday, 21 December 2026",
+  "news": [
+   {
+    "id": "n1",
+    "category": "Trade policy",
+    "title": "US Congress passes bill banning Chinese vehicles for at least 15 years; Trump's signature awaited",
+    "summary": "On Thursday (17 December) Congress gave final approval to the Connected Vehicle Security Act of 2026, which now goes to President Trump. The bill would bar vehicles and connected-vehicle software and hardware tied to China, Russia, Iran and North Korea from being imported, made or sold in the US. AP reports the ban lasts at least 15 years, though CBS says it could run until 2042. Sponsors want it to take effect on 1 January 2027. Beijing criticised the vote as \"politicizing and weaponizing\" trade.",
+    "why": "A direct ban, instead of a tariff, shows how protectionism changes competition and consumer prices. Today's blog explains this idea.",
+    "source": {
+     "name": "AP (Boston 25 News)",
+     "url": "https://www.boston25news.com/news/business/congress-votes-ban/Q534NT36TM4WJJPKOPQS3ZXTL4/"
+    }
+   },
+   {
+    "id": "n2",
+    "category": "Company results",
+    "title": "Nike quarterly revenue falls 11% to $11.02 billion, Greater China down 29%",
+    "summary": "In Nike's fiscal second quarter (reported 17 December), revenue fell about 11% to $11.02 billion, below analyst estimates. Earnings per share were $0.37 against $0.39 expected. Revenue in Greater China dropped 29%, North America 8%, Europe, Middle East and Africa 12%, and Asia Pacific and Latin America 3%. Net income fell 31% to $543 million and Converse sales dropped 27%. The next day the shares were down about 3.1% premarket at $32.97.",
+    "why": "Sales falling in all four regions suggests the problem is the brand and strategy, not one market. Useful for segment analysis and turnaround strategy.",
+    "source": {
+     "name": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/nke-q2-fy2027-earnings-miss/"
+    }
+   },
+   {
+    "id": "n3",
+    "category": "Automobiles",
+    "title": "Stellantis firmly denies capital-increase rumours; shares rise about 3.5%",
+    "summary": "Responding to a Reuters query, Stellantis said it is not considering a capital increase and firmly denies the speculation. Shares then rose about 3.5% in late trade. The stock is down more than 70% this year, and one shareholder said the market was pricing in a raise of about €4 billion. Worries had grown after the company said it will cut first-quarter output at nine North American plants and defer some supplier payments to next year.",
+    "why": "When a company runs short of cash, should it raise debt or equity, and how does that dilute shareholders? That is a core capital-structure question.",
+    "source": {
+     "name": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/stellantis-denies-capital-raise/"
+    }
+   },
+   {
+    "id": "n4",
+    "category": "M&A",
+    "title": "Sterling Infrastructure to buy Birdsong Construction for $405 million",
+    "summary": "On 18 December Sterling Infrastructure announced a deal to buy Mississippi-based site development company Birdsong Construction. The total price is $405 million: $325 million in cash and $80 million in Sterling stock, subject to adjustments. Extra earn-outs may be paid if profit targets are met. Both boards approved the deal unanimously, and closing is expected in the first quarter of 2027.",
+    "why": "Paying partly in cash and partly in shares, and using an earn-out to share future risk, is a real example of M&A financing.",
+    "source": {
+     "name": "Sterling Infrastructure (SEC 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000874238/000087423826000128/a20261218ex991pressrelease.htm"
+    }
+   },
+   {
+    "id": "n5",
+    "category": "India markets",
+    "title": "Short Christmas week: oil, FII flows and US GDP and inflation data in focus",
+    "summary": "Analysts quoted by Business Standard say India's stock markets this week will depend on crude oil prices, foreign investors' trading and US GDP and inflation data. Indian markets are shut on Friday for Christmas. Last week foreign portfolio investors (FPIs) were net buyers of ₹10,393 crore, while domestic institutions (DIIs) were net sellers of ₹890 crore. The US core PCE reading is seen as important for judging the Fed's policy path.",
+    "why": "Shows how FPI and DII flows set market direction and why US monetary-policy data matters for India. This is a basic lesson in international finance.",
+    "source": {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/markets/stock-market-news/oil-fii-trading-us-gdp-inflation-data-likely-to-drive-market-this-week-126122000320_1.html"
+    }
+   },
+   {
+    "id": "n6",
+    "category": "Monetary policy",
+    "title": "Fed's Williams: AI-driven demand is lifting prices, \"somewhat higher\" rates needed",
+    "summary": "New York Fed President John Williams told CNBC on 18 December that demand linked to AI spending is rising and \"somewhat higher interest rates\" will be needed to keep demand and supply in balance. He did not say by how much. Reports say the Fed raised rates by 0.25 percentage points to 4.00%–4.25% on 9 December, and markets see high odds of another quarter-point rise at the 26–27 January meeting.",
+    "why": "A live example of how a central bank raises rates to control demand-pull inflation. It also affects India's capital flows and the rupee.",
+    "source": {
+     "name": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/fed-williams-ai-demand-higher-rates/"
+    }
+   },
+   {
+    "id": "n7",
+    "category": "Wall Street",
+    "title": "S&P 500 rises 1.5% on a quadruple-witching Friday, up more than 3% on the week",
+    "summary": "On Friday (18 December) the S&P 500 rose 1.5% to 7,301.33, the Dow 1.2% to 49,574.63 and the Nasdaq 1.9% to 24,888.18. For the week the Dow gained more than 1%, the S&P 500 more than 3% and the Nasdaq about 5%. The Cboe VIX had its lowest close since 29 October. Citigroup estimated that day's options expiration was the largest on record, coinciding with quadruple witching and index rebalances.",
+    "why": "See today's Term of the Day to learn why trading volume and volatility rise when derivatives expire together.",
+    "source": {
+     "name": "AP (La Nación)",
+     "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/"
+    }
+   }
+  ],
+  "market": {
+   "asOf": "Close of Friday, 18 December 2026",
+   "items": [
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": "7,301.33",
+     "change": "+1.46%",
+     "dir": "up"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": "49,574.63",
+     "change": "+1.23%",
+     "dir": "up"
+    },
+    {
+     "name": "Nasdaq",
+     "region": "US",
+     "value": "24,888.18",
+     "change": "+1.92%",
+     "dir": "up"
+    },
+    {
+     "name": "Sensex",
+     "region": "India",
+     "value": "83,654.40",
+     "change": "+0.08%",
+     "dir": "up"
+    },
+    {
+     "name": "Nifty 50",
+     "region": "India",
+     "value": "25,728.55",
+     "change": "+0.27%",
+     "dir": "up"
+    },
+    {
+     "name": "Brent Crude",
+     "region": "$ per barrel",
+     "value": "90.02",
+     "change": "+0.4%",
+     "dir": "up"
+    },
+    {
+     "name": "Gold",
+     "region": "$ per ounce",
+     "value": "3,657.35",
+     "change": "-0.97%",
+     "dir": "down"
+    },
+    {
+     "name": "USD/INR",
+     "region": "₹ per dollar",
+     "value": "92.35",
+     "change": "+8 paise",
+     "dir": "up"
+    }
+   ]
+  },
+  "term": {
+   "term": "Quadruple Witching",
+   "bangla": "Four types of derivatives expiring together",
+   "definition": "On the third Friday of March, June, September and December, stock index futures, index options, stock options and single-stock futures all expire on the same day. Trading volume and price swings are usually higher that day.",
+   "example": "18 December was a quadruple-witching day. Citigroup estimated record options expiration that day, and the S&P 500 closed 1.5% higher.",
+   "formula": "",
+   "tip": "In an exam or interview say: traders close or roll over positions on expiry day, so volume rises. It reflects market structure, not new fundamental news."
+  },
+  "gd": {
+   "topic": "Will the ban on Chinese cars ultimately hurt US consumers?",
+   "context": "The US Congress has passed a bill banning vehicles and connected-vehicle technology tied to China. Supporters call it national-security and domestic-industry protection; critics say it keeps cheap electric cars out of the market.",
+   "for": [
+    "Less competition can push prices up and reduce consumer choice.",
+    "Without cheap, good-quality electric cars, EV adoption may slow.",
+    "Retaliation could spread the trade war to other industries."
+   ],
+   "against": [
+    "Data and software in connected cars can be a security risk, so early protection matters.",
+    "Domestic makers get time to keep investment and jobs.",
+    "In the long run it reduces dependence on a single country in the supply chain."
+   ]
+  },
+  "blog": {
+   "title": "Tariff, quota, ban: three tools of trade protection",
+   "topic": "Protectionism: tariffs, quotas and import bans",
+   "readMin": 5,
+   "body": [
+    "## One bill, one big question",
+    "Last Thursday the US Congress passed a bill that would ban the import, manufacture and sale of vehicles and connected-vehicle technology tied to China. AP reports the ban lasts at least 15 years, and the president's signature is still awaited. The question is: what tools can a country use to protect its market, and who pays for each?",
+    "## What is protectionism?",
+    "Protectionism is a policy in which the government shields domestic industry from foreign competition. The reasons vary: giving a young industry time to grow, saving jobs, national security, or answering another country's unfair subsidies. Three main tools are used.",
+    "## Tool 1: Tariff",
+    "A tariff is a tax on imported goods. Say an imported car costs $20,000 and the government adds a 25% tariff. The price becomes $25,000. Imports do not stop completely, but domestic cars become relatively cheaper, and the government earns some revenue. Still, a large part of the extra price ends up with the buyer or the importer.",
+    "## Tool 2: Quota",
+    "A quota limits the quantity of imports, for example at most 100,000 cars a year. Once the limit is reached, no more can come in. With supply limited, prices rise, but unlike a tariff the government gets no tax. The extra profit goes to the companies that hold import permits.",
+    "## Tool 3: Ban",
+    "A ban is the harshest tool: a product or source is kept out of the market altogether. Today's news falls here. A ban does not work through price; it simply says, \"this product will not come in.\" That is why the case for it is usually not only economic but also about security. Connected cars run on software and data, so supporters say this is not just a machine but a data-security question.",
+    "## Who gains, who loses",
+    "The gains from protectionism are concentrated; the losses are spread out. Domestic makers and their workers benefit directly, while millions of buyers each pay a little more. Critics say exactly this: if cheap electric cars stay out, buyers have fewer choices and domestic firms feel less pressure to become efficient. There is also the risk of retaliation, which can hurt exporters in other industries.",
+    "## The case for: young industries and security",
+    "There is a well-known idea called the infant industry argument: a new industry cannot compete with huge foreign firms at the start, so temporary protection lets it find its feet. A second argument is national security, where avoiding risk is valued above the economic gain and loss. Third, governments sometimes believe a foreign rival is selling unfairly cheap thanks to subsidies (dumping), and protection is the answer.",
+    "## The case against: deadweight loss and opportunity cost",
+    "Economists who favour free trade say protection creates deadweight loss: trades that would have made both buyer and seller better off no longer happen. The resources tied up in a protected industry could also have been used in a more efficient sector, which is the opportunity cost. So before taking sides, check how long the protection lasts and whether the industry is actually getting ready to compete in that time.",
+    "## The market and shareholder view",
+    "When such a policy is announced, investors first look at which companies lose a competitor and which lose a market. Domestic makers' shares may react positively, while firms that sell parts or raw materials to the banned country may come under pressure. But the first reaction does not always tell the long-term result, because policies can change, or exemptions and timelines can shift before a law takes effect.",
+    "## Think like a manager",
+    "For a manager these policies are not just politics; they are direct risk. If a supply chain depends on one country, a rule change can upend costs and plans. That is why large companies spread their sources and factories. This week's Stellantis news also shows how extra costs or rule shocks add pressure when a company is already weak.",
+    "## The lesson",
+    "When you see a trade-policy story, ask three questions: which tool is it (tariff, quota or ban)? Who holds the concentrated gains? Who carries the spread-out costs? With these answers the economics behind the news becomes clear, and building an argument in an exam or GD gets easier."
+   ],
+   "takeaways": [
+    "A tariff raises prices and earns the government revenue; a quota caps quantity; a ban keeps the product out entirely.",
+    "The gains from protectionism are concentrated, but the losses are spread across buyers.",
+    "Trade-policy changes are supply-chain risks, so spreading sources is a wise strategy."
+   ]
+  },
+  "quiz": [
+   {
+    "q": "According to AP, for at least how long would the US Connected Vehicle Security Act ban China-linked vehicles?",
+    "options": [
+     "5 years",
+     "15 years",
+     "25 years",
+     "30 years"
+    ],
+    "answer": 1,
+    "explain": "AP says the ban lasts at least 15 years, though CBS says it could run until 2042."
+   },
+   {
+    "q": "In which region did Nike's revenue fall the most in its second quarter?",
+    "options": [
+     "Greater China (29%)",
+     "North America (8%)",
+     "Europe, Middle East and Africa (12%)",
+     "Asia Pacific and Latin America (3%)"
+    ],
+    "answer": 0,
+    "explain": "Greater China revenue fell 29%, the steepest of the four regions."
+   },
+   {
+    "q": "What did Stellantis say in the 17 December news?",
+    "options": [
+     "It will raise about €4 billion by issuing new shares",
+     "It will close all North American plants",
+     "It will pay suppliers in advance",
+     "It firmly denied the capital-increase rumours"
+    ],
+    "answer": 3,
+    "explain": "Stellantis said it is not considering a capital increase, and the shares rose about 3.5%."
+   },
+   {
+    "q": "When does quadruple witching happen?",
+    "options": [
+     "First Monday of every month",
+     "Twice a year, in June and December",
+     "Four times a year, on the third Friday of March, June, September and December",
+     "Only on the last day of the financial year"
+    ],
+    "answer": 2,
+    "explain": "On the third Friday of those four months, four kinds of derivatives expire together."
+   },
+   {
+    "q": "What is a limit on the quantity of imports called?",
+    "options": [
+     "Tariff",
+     "Quota",
+     "Subsidy",
+     "Devaluation"
+    ],
+    "answer": 1,
+    "explain": "A quota caps import quantity; a tariff is a tax, and a ban keeps the product out entirely."
+   }
+  ],
+  "caseStudy": {
+   "week": "2026-W52",
+   "weekLabel": "21 – 27 December 2026",
+   "company": "Tata Nano",
+   "title": "Tata Nano: why the \"world's cheapest car\" could not succeed",
+   "concept": "Product positioning and low-cost innovation",
+   "intro": "At the 2008 Auto Expo, Tata Motors announced the Nano, aiming at a four-wheel car for around one lakh rupees so that families riding scooters could move up to a safer car. The idea was bold, but the market result was mixed. It is a popular positioning case.",
+   "sections": [
+    {
+     "h": "What it did",
+     "p": "Tata Motors designed deliberately for low cost. The car was kept small, materials and parts were simplified, and extra features were dropped. The aim was to make price the first attraction so that first-time buyers could afford a car. The company promoted the Nano as the common person's car."
+    },
+    {
+     "h": "The result",
+     "p": "The Nano got huge attention, but sales did not grow as Tata had hoped. Sales fell after a few years, and production stopped around 2019. Having to shift the plant from Singur in West Bengal to Sanand in Gujarat also caused early delays and extra cost."
+    },
+    {
+     "h": "Why it did not work",
+     "p": "The biggest reason was perception. The \"cheapest car\" label often turned into \"a poor man's car\", and buying a car is about social standing as well as transport. Many who could afford a Nano paid a little more for another small car."
+    },
+    {
+     "h": "Risks and criticism",
+     "p": "Critics say the focus on price left too little thought for quality, safety and brand image. In low-cost products it is hard to cut costs without buyers feeling they are getting less. Still, this effort at simple, low-cost design (frugal innovation) is still discussed in business education."
+    }
+   ],
+   "lesson": "When you build a low-cost product, fix the buyer's picture of it (positioning) before the price: the difference between \"cheap\" and \"smart value\" is made in the customer's mind.",
+   "question": "How would you position a low-cost product you like so that buyers see it as a smart choice, not a cheap one?"
+  }
+ }
+}

@@ -1,6 +1,13 @@
 {
- "latest": "2026-12-20",
+ "latest": "2026-12-21",
  "days": [
+  {
+   "date": "2026-12-21",
+   "label": "২১ ডিসেম্বর ২০২৬, সোমবার",
+   "headline": "চীনা গাড়ির ওপর কমপক্ষে 15 বছরের নিষেধাজ্ঞার বিল পাস করল মার্কিন কংগ্রেস",
+   "labelEn": "Monday, 21 December 2026",
+   "headlineEn": "US Congress passes bill banning Chinese vehicles for at least 15 years"
+  },
   {
    "date": "2026-12-20",
    "label": "২০ ডিসেম্বর ২০২৬, রবিবার",
