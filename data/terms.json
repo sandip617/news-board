@@ -1,6 +1,23 @@
 {
  "terms": [
   {
+   "date": "2026-12-22",
+   "term": "Tender Offer",
+   "bangla": "শেয়ারহোল্ডারদের কাছ থেকে সরাসরি শেয়ার কেনার প্রস্তাব",
+   "definition": "Tender offer হলো কোনো ক্রেতার (acquirer) পক্ষ থেকে লক্ষ্য কোম্পানির শেয়ারহোল্ডারদের কাছে সরাসরি, একটি নির্দিষ্ট দামে ও নির্দিষ্ট সময়ের মধ্যে শেয়ার বিক্রির প্রস্তাব। সাধারণত দামটি বাজারদরের চেয়ে বেশি (premium) হয়, আর ন্যূনতম কত শতাংশ শেয়ার জমা পড়লে প্রস্তাব কার্যকর হবে তা শর্তে থাকে।",
+   "example": "Capital One Cars.com-এর প্রতি শেয়ারের জন্য $17 নগদ tender offer দেবে, যা শুক্রবারের ক্লোজিংয়ের চেয়ে প্রায় 32.5% বেশি। অর্ধেকের বেশি শেয়ার tender হলে বাকিদের জন্য second-step merger হবে।",
+   "formula": "Premium (%) = (Offer price − আগের ক্লোজিং দাম) ÷ আগের ক্লোজিং দাম × 100",
+   "tip": "ইন্টারভিউতে বলো: Tender offer সরাসরি শেয়ারহোল্ডারদের কাছে যায়, তাই শেয়ারহোল্ডার ভোটের লম্বা প্রক্রিয়া এড়িয়ে দ্রুত নিয়ন্ত্রণ পাওয়া যায়; পরে বাকি শেয়ার merger-এ কিনে নেওয়া হয়।",
+   "en": {
+    "term": "Tender Offer",
+    "bangla": "A direct offer to buy shares from shareholders",
+    "definition": "A tender offer is a bidder's direct offer to a target company's shareholders to buy their shares at a set price within a set period. The price is usually above the market price (a premium), and the terms say what minimum percentage of shares must be tendered for the offer to go ahead.",
+    "example": "Capital One will make an all-cash tender offer of $17 a share for Cars.com, about 32.5% above Friday's close. If more than half the shares are tendered, a second-step merger will buy out the rest.",
+    "formula": "Premium (%) = (Offer price − Previous close) ÷ Previous close × 100",
+    "tip": "In an interview say: a tender offer goes straight to shareholders, so a buyer can gain control faster than through a long shareholder-vote merger, then buy the remainder in a second-step merger."
+   }
+  },
+  {
    "date": "2026-12-21",
    "term": "Quadruple Witching",
    "bangla": "চার ধরনের derivatives-এর একসঙ্গে মেয়াদ শেষ",

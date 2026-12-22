@@ -1,0 +1,558 @@
+{
+ "date": "2026-12-22",
+ "dateLabel": "২২ ডিসেম্বর ২০২৬, মঙ্গলবার",
+ "edition": 1,
+ "updatedAt": "2026-12-22T07:10:00+05:30",
+ "generatedBy": "claude",
+ "caseStudy": {
+  "week": "2026-W52",
+  "weekLabel": "২১ – ২৭ ডিসেম্বর ২০২৬",
+  "company": "Tata Nano",
+  "title": "Tata Nano: \"বিশ্বের সবচেয়ে সস্তা গাড়ি\" কেন সফল হতে পারল না",
+  "concept": "Product positioning ও low-cost innovation",
+  "intro": "2008 সালের Auto Expo-তে Tata Motors ঘোষণা করেছিল Nano, যার লক্ষ্য ছিল প্রায় এক লক্ষ টাকায় একটি চার-চাকার গাড়ি, যাতে স্কুটারে চড়া পরিবারগুলো সুরক্ষিত গাড়িতে উঠতে পারে। ধারণাটি ছিল সাহসী, কিন্তু বাজারে ফল হলো মিশ্র। এটি positioning-এর একটি জনপ্রিয় কেস।",
+  "sections": [
+   {
+    "h": "কী করেছিল",
+    "p": "Tata Motors ইচ্ছাকৃতভাবে খরচ কমানোর নকশা করেছিল। গাড়ি ছোট রাখা হয়, উপকরণ ও যন্ত্রাংশ সরল করা হয় এবং বাড়তি সুবিধা বাদ দেওয়া হয়। লক্ষ্য ছিল দামকে প্রথম আকর্ষণ বানানো, যাতে প্রথমবার গাড়ি কেনা ক্রেতারা হাতের নাগালে পান। কোম্পানি Nano-কে সাধারণ মানুষের গাড়ি হিসেবে প্রচার করেছিল।"
+   },
+   {
+    "h": "ফলাফল",
+    "p": "Nano প্রচুর আলোচনা পেয়েছিল, কিন্তু বিক্রি Tata-র প্রত্যাশা অনুযায়ী বাড়েনি। কয়েক বছর পর বিক্রি কমতে থাকে, আর 2019 সালের কাছাকাছি সময়ে গাড়িটির উৎপাদন বন্ধ হয়ে যায়। উৎপাদন-কেন্দ্র পশ্চিমবঙ্গের সিঙ্গুর থেকে গুজরাটের সানন্দে সরাতে হওয়ায় শুরুতেই দেরি ও বাড়তি খরচও হয়েছিল।"
+   },
+   {
+    "h": "কেন কাজ করেনি",
+    "p": "সবচেয়ে বড় কারণ ছিল ধারণার ছাপ। \"সবচেয়ে সস্তা গাড়ি\" পরিচয় ক্রেতাদের কাছে অনেক সময় \"গরিবের গাড়ি\" হয়ে দাঁড়ায়, আর গাড়ি কেনা শুধু যাতায়াতের প্রয়োজন নয়, সামাজিক মর্যাদারও ব্যাপার। যাদের Nano কেনার সামর্থ্য ছিল, তাদের অনেকে একটু বেশি টাকা দিয়ে অন্য ছোট গাড়ি পছন্দ করেছেন।"
+   },
+   {
+    "h": "ঝুঁকি আর সমালোচনা",
+    "p": "সমালোচকদের মতে শুধু দামের ওপর জোর দিয়ে গাড়িটির মান, নিরাপত্তা ও ব্র্যান্ড-ইমেজ নিয়ে ভাবনা কম হয়েছিল। Low-cost পণ্যে খরচ কমাতে গিয়ে ক্রেতা যেন \"কম পাচ্ছে\" মনে না করেন, সে ভারসাম্য রাখা কঠিন। তবে সরল ও কম খরচের নকশা নিয়ে (frugal innovation) এই চেষ্টা আজও ব্যবসা-শিক্ষায় আলোচিত।"
+   }
+  ],
+  "lesson": "Low-cost পণ্য বানালে দাম নয়, ক্রেতার চোখে পণ্যটির ছবি (positioning) আগে ঠিক করতে হবে: \"সস্তা\" আর \"স্মার্ট মূল্যের\" মধ্যে পার্থক্য ক্রেতার মনে তৈরি হয়।",
+  "question": "তোমার পছন্দের কোনো low-cost পণ্যকে কীভাবে positioning করলে ক্রেতা সেটিকে \"সস্তা\" নয়, \"স্মার্ট পছন্দ\" ভাববে?"
+ },
+ "news": [
+  {
+   "id": "n1",
+   "category": "M&A",
+   "title": "Capital One 993 মিলিয়ন ডলারে Cars.com কিনছে: শেয়ারপ্রতি $17 নগদ, premium 32.5%",
+   "summary": "21 ডিসেম্বর Capital One জানিয়েছে তারা Cars.com-এর প্রতিটি শেয়ার $17 নগদে কিনবে, ফলে ইক্যুইটি মূল্য প্রায় $993 মিলিয়ন। দামটি শুক্রবারের ক্লোজিংয়ের চেয়ে প্রায় 32.5% বেশি, আর ওই দিন Cars.com-এর শেয়ার প্রায় 32% বেড়েছে। Capital One-এর একটি সহযোগী সংস্থা আগে all-cash tender offer দেবে, তারপর যারা শেয়ার বেচেনি তাদের জন্য second-step merger হবে। অর্ধেকের বেশি শেয়ার tender হওয়া এবং মার্কিন ও কানাডার antitrust ছাড়পত্র লাগবে; লেনদেন 2027-এর প্রথম প্রান্তিকে শেষ হওয়ার কথা।",
+   "why": "Tender offer ও acquisition premium কীভাবে কাজ করে, তা এই deal থেকে পরিষ্কার বোঝা যায়, আর এটিই আজকের blog-এর বিষয়।",
+   "source": {
+    "name": "Capital One (SEC 8-K press release)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000927628/000119312526504393/d193636dex991.htm"
+   }
+  },
+  {
+   "id": "n2",
+   "category": "M&A",
+   "title": "Data center-এর cooling চাহিদায় Trane $6.75 বিলিয়নে Baltimore Aircoil কিনছে",
+   "summary": "21 ডিসেম্বর Trane Technologies জানায়, তারা Amsted Industries-এর কাছ থেকে Baltimore Aircoil Company (BAC) কিনবে $6.75 বিলিয়নে; কর-সুবিধা বাদ দিলে নিট দাম $6.23 বিলিয়ন, যা BAC-এর আনুমানিক FY2027 adjusted EBITDA-র 16.3 গুণ। BAC cooling tower-সহ heat rejection যন্ত্র বানায়; FY2026-এ রাজস্ব ছিল প্রায় $1.2 বিলিয়ন, আগের বছরের চেয়ে 29% বেশি। Trane-এর হিসাবে FY2027-এ BAC-এর আয়ের 61% আসবে data center থেকে। দাম মেটানো হবে হাতের নগদ ও ঋণ দিয়ে; 2027-এর দ্বিতীয় প্রান্তিকের শেষে deal শেষ হওয়ার কথা।",
+   "why": "Valuation multiple (এখানে EV/EBITDA) দিয়ে কেনা দাম যাচাই করা এবং strategic rationale বোঝা M&A-র মূল দক্ষতা।",
+   "source": {
+    "name": "Trane Technologies (SEC 8-K press release)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001466258/000162828026080525/tttoacquirebacpressrelease.htm"
+   }
+  },
+  {
+   "id": "n3",
+   "category": "শেয়ার বাজার",
+   "title": "টানা চতুর্থ দিন ওয়াল স্ট্রিটে উত্থান; 10-year Treasury yield বেড়ে 5.01%",
+   "summary": "সোমবার (21 ডিসেম্বর) S&P 500 0.66% বেড়ে 7,349.16-এ, Dow 225.20 পয়েন্ট বেড়ে 49,799.83-এ এবং Nasdaq 0.52% বেড়ে 25,017.28-এ বন্ধ হয়েছে। AP জানায়, S&P 500-এর টানা চার দিনের লাভ অক্টোবরের রেকর্ডের পর সবচেয়ে দীর্ঘ winning streak। একই সময়ে 10-year Treasury yield 4.98% থেকে বেড়ে 5.01% হয়েছে। AP-র মতে, মুদ্রাস্ফীতি কমাতে বহু Fed কর্মকর্তা আগামী বছর অন্তত দুবার সুদের হার বাড়ানোর আশা করছেন।",
+   "why": "Bond yield বাড়লে শেয়ারের valuation-এ চাপ পড়ে, আর Fed-এর সুদ-নীতি (monetary policy) কীভাবে বাজারে ছড়ায় তা এখান থেকে বোঝা যায়।",
+   "source": {
+    "name": "AP (CP24)",
+    "url": "https://www.cp24.com/news/money/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/"
+   }
+  },
+  {
+   "id": "n4",
+   "category": "জ্বালানি",
+   "title": "ইরানের ট্যাংকার হামলায় Brent বেড়ে $90.61",
+   "summary": "সোমবার Brent crude futures 59 সেন্ট (0.7%) বেড়ে $90.61 প্রতি ব্যারেলে বন্ধ হয়েছে। Bloomberg-এর প্রতিবেদন অনুযায়ী ইরান সপ্তাহান্তে ship-to-ship crude স্থানান্তরের ওপর হামলা বাড়িয়েছে, আর Houthi বিদ্রোহীরা সৌদি বন্দর জাজানের একটি pier-এ হামলা চালিয়েছে। US WTI-এর most active contract বন্ধ হয়েছে $81.67-এ। সেশনের মাঝে Brent-এ বেশ ওঠানামা ছিল।",
+   "why": "সরবরাহ-ঝুঁকি দাম বাড়ায়, আর তেল আমদানিকারক ভারত বা বাংলাদেশের মতো দেশে এর প্রভাব পড়ে imported inflation ও বাণিজ্য ঘাটতিতে (demand-supply ও elasticity)।",
+   "source": {
+    "name": "Rigzone (Bloomberg)",
+    "url": "https://www.rigzone.com/news/wire/oil_extends_gains_as_supply_risks_mount-21-dec-2026-185368-article/"
+   }
+  },
+  {
+   "id": "n5",
+   "category": "ভারতের বাজার",
+   "title": "PSU bank ও crude-এর চাপে Sensex 376 পয়েন্ট পড়ে 83,277.82, Nifty 25,562.55",
+   "summary": "সোমবার BSE Sensex 376.58 পয়েন্ট (0.45%) কমে 83,277.82-এ এবং NSE Nifty 50 প্রায় 166 পয়েন্ট (0.65%) কমে 25,562.55-এ বন্ধ হয়েছে। বেশিরভাগ প্রতিবেদনে PSU bank শেয়ারের দুর্বলতা আর ব্রেন্ট প্রায় $90-এ থাকা প্রধান কারণ। বিশ্লেষকরা imported inflation-এর শঙ্কা, শক্তিশালী ডলার আর মার্কিন bond yield-এর কথাও বলেছেন। একটি প্রতিবেদন অনুযায়ী টাকা প্রায় 92.39 প্রতি ডলারে নেমেছে, যদিও অন্য উৎসে তা 92.34-92.35।",
+   "why": "তেলের দাম, মুদ্রার মান ও FPI-র মনোভাব মিলিয়ে ভারতের শেয়ার বাজার কেন নড়ে, তা এই খবর ব্যাখ্যা করে।",
+   "source": {
+    "name": "ANI",
+    "url": "https://www.aninews.in/news/business/sensex-tumbles-376-points-nifty-slips-below-25570-amid-rising-crude-prices-psu-bank-weakness20261221160055/"
+   }
+  },
+  {
+   "id": "n6",
+   "category": "শেয়ার বাজার",
+   "title": "Nasdaq-100-এ যোগ দিয়ে প্রথম সেশনেই GM-এর শেয়ার লাফাল, 7.4% বেড়েছে বলে একটি সূত্র",
+   "summary": "General Motors সোমবারই প্রথম Nasdaq-100 সদস্য হিসেবে লেনদেন করেছে। গত নভেম্বরে কোম্পানি তালিকাভুক্তি NYSE থেকে Nasdaq-এ সরিয়েছিল। বাজারের সূত্রগুলো index inclusion ছাড়াও Goldman Sachs-এর অটো-মুনাফার পূর্বাভাস এবং HSBC ও Jefferies-এর upgrade-কে কারণ বলেছে। Swingfolio-র হিসাবে GM ছিল S&P 500-এর সেরা পারফর্মার, 7.44% লাভে; তবে অন্য কিছু সূত্রে ইন্ট্রাডে লাভ 3.7% থেকে 6.6%, তাই সঠিক শতাংশ নিয়ে মতভেদ আছে।",
+   "why": "Index inclusion-এ index fund-গুলোকে বাধ্য হয়ে শেয়ার কিনতে হয়, তাই চাহিদা বেড়ে দাম ওঠে।",
+   "source": {
+    "name": "Swingfolio",
+    "url": "https://swingfolio.com/daily/us/2026-12-21/afternoon"
+   }
+  },
+  {
+   "id": "n7",
+   "category": "ব্যাংকিং",
+   "title": "HSBC Hang Seng-এর investment arm নিজের asset management-এ মিলিয়ে নিচ্ছে",
+   "summary": "21 ডিসেম্বর HSBC প্রস্তাব করেছে, Hang Seng Investment Management-কে HSBC Asset Management-এর সঙ্গে মেলানো হবে, নাম হবে HSBC Global Asset Management (Hong Kong)। সম্মিলিত ইউনিট প্রায় $948 বিলিয়ন সম্পদ সামলাবে। Hang Seng Bank আলাদা licensed bank হিসেবেই থাকবে, নিজের governance ও brand নিয়ে। HSBC জানুয়ারিতে Hang Seng Bank-এর privatisation শেষ করেছিল, আর আশা করছে 2028 সালের শেষে দুই ব্র্যান্ড মিলিয়ে $0.5 বিলিয়ন pre-tax synergy আসবে।",
+   "why": "Acquisition-এর পর integration-এ synergy আসে কীভাবে, তার বাস্তব উদাহরণ।",
+   "source": {
+    "name": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/finance/hsbc-to-absorb-hang-seng-investment-arm-in-1st-key-post-buyout-integration"
+   }
+  },
+  {
+   "id": "n8",
+   "category": "কেন্দ্রীয় ব্যাংক",
+   "title": "Bank of Japan সুদ 1.5%-এ তুলল, 1995-এর পর সর্বোচ্চ",
+   "summary": "18 ডিসেম্বর Bank of Japan নীতি-সুদ 25 basis point বাড়িয়ে 1.5% করেছে, যা 1995-এর পর সর্বোচ্চ স্তর এবং 2026 সালের তৃতীয় বৃদ্ধি। ভোট ছিল 7-2, আর নতুন হার 21 ডিসেম্বর থেকে কার্যকর। নভেম্বরে core inflation ছিল 2.6%, লক্ষ্যমাত্রা 2%-এর ওপরে; ইয়েন মাঝ-ডিসেম্বরে এক সময় ডলারপ্রতি 162-এ পৌঁছেছিল। প্রতিবেদন অনুযায়ী ব্যাংক আরও হার বাড়ানোর ইঙ্গিত দিয়েছে।",
+   "why": "দুর্বল মুদ্রা আমদানি-মূল্য বাড়ায়, তাই কেন্দ্রীয় ব্যাংক মুদ্রাস্ফীতি ও মুদ্রার মান সামলাতে সুদের হার ব্যবহার করে (monetary tightening)।",
+   "source": {
+    "name": "UPI",
+    "url": "https://www.upi.com/Top_News/World-News/2026/12/18/japan-Bank-of-Japan-interest-rates/1411797623571/"
+   }
+  }
+ ],
+ "market": {
+  "asOf": "২১ ডিসেম্বর ২০২৬, সোমবারের ক্লোজিং",
+  "items": [
+   {
+    "name": "S&P 500",
+    "region": "US",
+    "value": "7,349.16",
+    "change": "+0.66%",
+    "dir": "up"
+   },
+   {
+    "name": "Dow Jones",
+    "region": "US",
+    "value": "49,799.83",
+    "change": "+0.45%",
+    "dir": "up"
+   },
+   {
+    "name": "Nasdaq",
+    "region": "US",
+    "value": "25,017.28",
+    "change": "+0.52%",
+    "dir": "up"
+   },
+   {
+    "name": "Sensex",
+    "region": "India",
+    "value": "83,277.82",
+    "change": "-0.45%",
+    "dir": "down"
+   },
+   {
+    "name": "Nifty 50",
+    "region": "India",
+    "value": "25,562.55",
+    "change": "-0.65%",
+    "dir": "down"
+   },
+   {
+    "name": "Brent Crude",
+    "region": "$ প্রতি ব্যারেল",
+    "value": "90.61",
+    "change": "+0.7%",
+    "dir": "up"
+   }
+  ]
+ },
+ "term": {
+  "term": "Tender Offer",
+  "bangla": "শেয়ারহোল্ডারদের কাছ থেকে সরাসরি শেয়ার কেনার প্রস্তাব",
+  "definition": "Tender offer হলো কোনো ক্রেতার (acquirer) পক্ষ থেকে লক্ষ্য কোম্পানির শেয়ারহোল্ডারদের কাছে সরাসরি, একটি নির্দিষ্ট দামে ও নির্দিষ্ট সময়ের মধ্যে শেয়ার বিক্রির প্রস্তাব। সাধারণত দামটি বাজারদরের চেয়ে বেশি (premium) হয়, আর ন্যূনতম কত শতাংশ শেয়ার জমা পড়লে প্রস্তাব কার্যকর হবে তা শর্তে থাকে।",
+  "example": "Capital One Cars.com-এর প্রতি শেয়ারের জন্য $17 নগদ tender offer দেবে, যা শুক্রবারের ক্লোজিংয়ের চেয়ে প্রায় 32.5% বেশি। অর্ধেকের বেশি শেয়ার tender হলে বাকিদের জন্য second-step merger হবে।",
+  "formula": "Premium (%) = (Offer price − আগের ক্লোজিং দাম) ÷ আগের ক্লোজিং দাম × 100",
+  "tip": "ইন্টারভিউতে বলো: Tender offer সরাসরি শেয়ারহোল্ডারদের কাছে যায়, তাই শেয়ারহোল্ডার ভোটের লম্বা প্রক্রিয়া এড়িয়ে দ্রুত নিয়ন্ত্রণ পাওয়া যায়; পরে বাকি শেয়ার merger-এ কিনে নেওয়া হয়।"
+ },
+ "gd": {
+  "topic": "কোম্পানি কেনার সময় 30%-এর বেশি premium দেওয়া কি সবসময় লাভজনক?",
+  "context": "Capital One Cars.com-এর শেয়ারের জন্য শুক্রবারের ক্লোজিংয়ের চেয়ে প্রায় 32.5% বেশি দাম দিচ্ছে। বিক্রেতার শেয়ারহোল্ডাররা লাভ পান, কিন্তু ক্রেতার শেয়ারহোল্ডাররা প্রশ্ন তোলেন এই বাড়তি দাম synergy দিয়ে উসুল হবে কি না।",
+  "for": [
+   "Premium না দিলে শেয়ারহোল্ডাররা বিক্রি করতেন না; নিয়ন্ত্রণ পেতে এটি স্বাভাবিক দাম।",
+   "Synergy ও নতুন ব্যবসার সুযোগ থেকে দীর্ঘমেয়াদে বাড়তি দাম উঠে আসতে পারে।",
+   "দ্রুত tender offer প্রতিদ্বন্দ্বী ক্রেতার সুযোগ কমায়।"
+  ],
+  "against": [
+   "বেশি দাম দিলে ক্রেতার ROI কমে, আর synergy না এলে শেয়ারহোল্ডারদের ক্ষতি হয়।",
+   "Integration-এর খরচ ও সংস্কৃতির পার্থক্য অনেক সময় অনুমানের চেয়ে বেশি হয়।",
+   "বেশি premium-এর অভ্যাস ক্রেতাকে ঋণের চাপে ফেলতে পারে।"
+  ]
+ },
+ "blog": {
+  "title": "Tender offer: Capital One কীভাবে প্রায় $1 বিলিয়নে একটি কোম্পানি কিনছে",
+  "topic": "Tender offer, acquisition premium ও merger-এর ধাপ",
+  "readMin": 5,
+  "body": [
+   "## একটি খবর, একটি নতুন শব্দ",
+   "21 ডিসেম্বর Capital One ঘোষণা করেছে, তারা Cars.com কিনবে শেয়ারপ্রতি $17 নগদে, মোট ইক্যুইটি মূল্য প্রায় $993 মিলিয়ন। এই খবরে একটি শব্দ বারবার আসছে: tender offer। বিজনেসের ছাত্র হিসেবে শব্দটি আজই ভালো করে শিখে রাখো, কারণ বড় takeover-এর খবরে এটি প্রায়ই আসে।",
+   "## Tender offer আসলে কী",
+   "কোনো কোম্পানি কিনতে চাইলে ক্রেতার সামনে সাধারণত দুটি পথ থাকে। প্রথম পথ হলো লক্ষ্য কোম্পানির পরিচালনা পর্ষদের সঙ্গে আলোচনা করে merger চুক্তি করা, তারপর শেয়ারহোল্ডারদের সভায় ভোট নেওয়া। এতে সময় লাগে। দ্বিতীয় পথ হলো tender offer: ক্রেতা সরাসরি শেয়ারহোল্ডারদের বলে, \"তোমাদের শেয়ার আমি এই দামে কিনব, এত দিনের মধ্যে জমা দাও।\" যাঁরা রাজি, তাঁরা শেয়ার tender করেন, অর্থাৎ বিক্রির জন্য জমা দেন।",
+   "Capital One-এর ক্ষেত্রে ব্যবস্থাটি দুই ধাপের। প্রথমে তাদের একটি সহযোগী সংস্থা $17 নগদে all-cash tender offer দেবে। শর্ত হলো অর্ধেকের বেশি শেয়ার tender হতে হবে, আর মার্কিন ও কানাডার antitrust ছাড়পত্র লাগবে। তারপর যাঁরা শেয়ার tender করেননি, তাঁদের জন্য একটি second-step merger হবে, যাতে বাকি শেয়ারও একই দামে কিনে নেওয়া যায়। কোম্পানির board এই দামে একমত হয়ে শেয়ারহোল্ডারদের tender করতে সুপারিশ করেছে। লেনদেন 2027-এর প্রথম প্রান্তিকে শেষ হওয়ার কথা।",
+   "## Acquisition premium: কেন বাজারদরের চেয়ে বেশি দাম",
+   "$17 দামটি শুক্রবারের ক্লোজিংয়ের চেয়ে প্রায় 32.5% বেশি। এই বাড়তি অংশকে বলে acquisition premium। হিসাবটা সহজ: premium = (offer price − আগের ক্লোজিং) ÷ আগের ক্লোজিং। ধরো আগের ক্লোজিং ছিল $12.83, তাহলে $17 দাম মানে প্রায় 32.5% premium। (এটি শুধু হিসাব বোঝানোর সংখ্যা।)",
+   "ক্রেতা বাড়তি টাকা দেয় কেন? কারণ শেয়ারহোল্ডারদের বিক্রি করতে রাজি করাতে হয়, আর কোম্পানির নিয়ন্ত্রণ পাওয়ার একটা মূল্য আছে। প্রস্তাব ঘোষণার দিন Cars.com-এর শেয়ার প্রায় 32% বেড়েছে, কারণ বাজার সোজা offer price-এর দিকে ছুটেছে। যে কোম্পানি কেনা হচ্ছে, সেখানে এটা প্রায় নিয়ম।",
+   "## ক্রেতার লাভ কোথায়",
+   "Capital One বলেছে তারা Cars.com-কে নিজেদের Auto Navigator ও Dealer Navigator টুলের সঙ্গে জুড়বে, যাতে গাড়ির ঋণ আরও আগে, অর্থাৎ ক্রেতা গাড়ি খোঁজার সময়েই দেওয়া যায়। এটাই synergy-র ধারণা: দুটি কোম্পানি আলাদা থাকলে যে মূল্য পাওয়া যেত, একসঙ্গে তার চেয়ে বেশি পাওয়া। Premium দেওয়া সার্থক হবে তখনই, যখন এই synergy-র বর্তমান মূল্য premium-এর চেয়ে বেশি হবে।",
+   "একই দিনের আরেকটি খবর মেলালে ছবিটা পরিষ্কার হয়। Trane Technologies Baltimore Aircoil কিনছে $6.75 বিলিয়নে, যা তাদের হিসাবে EBITDA-র 16.3 গুণ। এখানে দাম যাচাইয়ের হাতিয়ার valuation multiple। সংক্ষেপে: কেনার সময় premium দেখো, multiple দেখো, আর synergy কোথা থেকে আসবে তা দেখো।",
+   "## Tender offer আর merger-ভোট: তফাত কোথায়",
+   "Merger-ভোটে শেয়ারহোল্ডারদের সভা ডাকতে হয়, নথি জমা দিতে হয় এবং অনেক সময় কয়েক মাস চলে যায়। Tender offer-এ প্রস্তাবের মেয়াদ সাধারণত কম, আর শেয়ারহোল্ডার নিজে সিদ্ধান্ত নেন: বেচবেন, না রাখবেন। ক্রেতার জন্য এটি দ্রুত, কিন্তু ঝুঁকিও আছে, কারণ শেয়ারহোল্ডাররা কম দাম মনে করলে প্রস্তাবে সাড়া নাও দিতে পারেন। সেই কারণে ক্রেতা সাধারণত আগে থেকেই board-এর সমর্থন নিয়ে নেয়, যেমন এখানে Cars.com-এর board সর্বসম্মতিতে দামটি অনুমোদন করেছে।",
+   "আরেকটি পার্থক্য হলো দাম মেটানোর ধরন। এই ডিলে পুরোটাই নগদ (all-cash), তাই Cars.com-এর শেয়ারহোল্ডারদের জানা দামটি নিশ্চিত, ক্রেতার শেয়ারের দাম ওঠানামা করলেও তাতে প্রভাব পড়ে না। শেয়ার-বিনিময়ের ডিলে (stock deal) উল্টো, প্রাপ্য মূল্য ক্রেতার শেয়ারের দামের সঙ্গে নড়ে। Capital One-এর ডিলে financing-এর ওপর নির্ভরতা নেই বলে জানানো হয়েছে, ফলে টাকা জোগাড় না হওয়ার ঝুঁকি কম।",
+   "## ঝুঁকিগুলো",
+   "অনেক ডিল প্রত্যাশা পূরণ করে না। বেশি দাম দিলে ক্রেতার রিটার্ন কমে। দুই কোম্পানির প্রযুক্তি ও সংস্কৃতি মেলাতে খরচ লাগে। Antitrust নিয়ন্ত্রকেরা ডিল আটকে দিতে বা শর্ত দিতে পারেন। আর tender offer-এ যথেষ্ট শেয়ার জমা না পড়লে পুরো প্রস্তাবই বাতিল হতে পারে। তাই দেখবে ডিলের শর্ত (conditions) কী।",
+   "## BBA ছাত্রের জন্য ব্যবহারিক শিক্ষা",
+   "পরের বার কোনো takeover-এর খবর পড়লে পাঁচটি প্রশ্ন করো: (1) offer price কত, (2) premium কত শতাংশ, (3) নগদ না শেয়ার, অর্থাৎ কীভাবে দাম মেটানো হবে, (4) শর্ত কী, যেমন ন্যূনতম tender ও regulatory ছাড়পত্র, (5) synergy কোথা থেকে আসবে। এই পাঁচটি উত্তর দিতে পারলে তুমি খবরের শিরোনামের পেছনের অর্থনীতি বুঝে ফেলেছ, আর কেস-স্টাডি বা ইন্টারভিউতে সেটাই তোমাকে আলাদা করবে।"
+  ],
+  "takeaways": [
+   "Tender offer সরাসরি শেয়ারহোল্ডারদের কাছে যায় এবং সাধারণত দ্রুত নিয়ন্ত্রণ পেতে সাহায্য করে; বাকি শেয়ার পরে second-step merger-এ কেনা হয়।",
+   "Acquisition premium = (offer price − আগের ক্লোজিং) ÷ আগের ক্লোজিং; এটি synergy দিয়ে উসুল না হলে ক্রেতার ক্ষতি।",
+   "Takeover বুঝতে offer price, premium, payment method, conditions ও synergy, এই পাঁচটি দিক দেখো।"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Capital One-এর Cars.com কেনার প্রস্তাবে প্রতি শেয়ারের নগদ দাম কত?",
+   "options": [
+    "$12",
+    "$17",
+    "$25",
+    "$32.5"
+   ],
+   "answer": 1,
+   "explain": "Capital One শেয়ারপ্রতি $17 নগদ দিচ্ছে, যা শুক্রবারের ক্লোজিংয়ের চেয়ে প্রায় 32.5% বেশি।"
+  },
+  {
+   "q": "Trane Technologies Baltimore Aircoil-এর নিট দাম BAC-এর আনুমানিক FY2027 adjusted EBITDA-র কত গুণ বলেছে?",
+   "options": [
+    "8.5 গুণ",
+    "12 গুণ",
+    "14.2 গুণ",
+    "16.3 গুণ"
+   ],
+   "answer": 3,
+   "explain": "কর-সুবিধা বাদ দিলে নিট দাম $6.23 বিলিয়ন, যা EBITDA-র 16.3 গুণ।"
+  },
+  {
+   "q": "সোমবার (21 ডিসেম্বর) AP-র প্রতিবেদন অনুযায়ী 10-year Treasury yield কত হয়েছে?",
+   "options": [
+    "5.01%",
+    "4.86%",
+    "4.98%",
+    "5.20%"
+   ],
+   "answer": 0,
+   "explain": "AP জানায় yield 4.98% থেকে বেড়ে 5.01% হয়েছে; 4.86% ছিল 2-year yield।"
+  },
+  {
+   "q": "Bloomberg-এর প্রতিবেদন অনুযায়ী সোমবার Brent crude কত দামে বন্ধ হয়েছে?",
+   "options": [
+    "$81.67",
+    "$89.52",
+    "$90.61",
+    "$92.35"
+   ],
+   "answer": 2,
+   "explain": "Brent $90.61-এ বন্ধ হয়েছে; $81.67 ছিল WTI-এর দাম।"
+  },
+  {
+   "q": "Tender offer সম্পর্কে কোনটি সঠিক?",
+   "options": [
+    "এটি শুধু board-এর ভেতরে ভোটের মাধ্যমে হয়",
+    "ক্রেতা সরাসরি শেয়ারহোল্ডারদের কাছে নির্দিষ্ট দামে শেয়ার কেনার প্রস্তাব দেয়",
+    "এটি শুধু নতুন শেয়ার ছাড়ার (IPO) নাম",
+    "এতে সবসময় বাজারদরের চেয়ে কম দাম দেওয়া হয়"
+   ],
+   "answer": 1,
+   "explain": "Tender offer-এ ক্রেতা সরাসরি শেয়ারহোল্ডারদের কাছে, সাধারণত premium-সহ দামে, শেয়ার কেনার প্রস্তাব দেয়।"
+  }
+ ],
+ "en": {
+  "dateLabel": "Tuesday, 22 December 2026",
+  "news": [
+   {
+    "id": "n1",
+    "category": "M&A",
+    "title": "Capital One to buy Cars.com for $993 million: $17 a share in cash, a 32.5% premium",
+    "summary": "On 21 December Capital One said it will buy every Cars.com share for $17 in cash, valuing the equity at about $993 million. The price is roughly 32.5% above Friday's close, and Cars.com shares rose about 32% that day. A Capital One subsidiary will first launch an all-cash tender offer, followed by a second-step merger for shares not tendered. More than half the shares must be tendered and US and Canadian antitrust clearance is needed; closing is expected in the first quarter of 2027.",
+    "why": "This deal shows how a tender offer and an acquisition premium work, which is today's blog topic.",
+    "source": {
+     "name": "Capital One (SEC 8-K press release)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000927628/000119312526504393/d193636dex991.htm"
+    }
+   },
+   {
+    "id": "n2",
+    "category": "M&A",
+    "title": "Trane to buy Baltimore Aircoil for $6.75 billion on data-center cooling demand",
+    "summary": "On 21 December Trane Technologies said it will buy Baltimore Aircoil Company (BAC) from Amsted Industries for $6.75 billion; net of tax benefits the price is $6.23 billion, or 16.3 times BAC's estimated FY2027 adjusted EBITDA. BAC makes heat-rejection equipment such as cooling towers; its FY2026 revenue was about $1.2 billion, up 29% on the year. Trane projects 61% of BAC's FY2027 revenue will come from data centers. The price will be paid from cash on hand and debt, and closing is expected late in the second quarter of 2027.",
+    "why": "Checking a purchase price with a valuation multiple (here EV/EBITDA) and understanding the strategic rationale are core M&A skills.",
+    "source": {
+     "name": "Trane Technologies (SEC 8-K press release)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001466258/000162828026080525/tttoacquirebacpressrelease.htm"
+    }
+   },
+   {
+    "id": "n3",
+    "category": "Stock Markets",
+    "title": "Wall Street rises for a fourth day; 10-year Treasury yield up to 5.01%",
+    "summary": "On Monday (21 December) the S&P 500 rose 0.66% to 7,349.16, the Dow gained 225.20 points to 49,799.83 and the Nasdaq rose 0.52% to 25,017.28. AP said the S&P 500's four-day run is its longest winning streak since its record in early October. The 10-year Treasury yield rose to 5.01% from 4.98%. AP also reported that many Fed officials expect to raise rates at least twice next year to bring inflation under control.",
+    "why": "Higher bond yields press on share valuations, a clear example of how monetary policy passes through to markets.",
+    "source": {
+     "name": "AP (CP24)",
+     "url": "https://www.cp24.com/news/money/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/"
+    }
+   },
+   {
+    "id": "n4",
+    "category": "Energy",
+    "title": "Brent rises to $90.61 as Iran attacks tankers",
+    "summary": "On Monday Brent crude futures rose 59 cents (0.7%) to settle at $90.61 a barrel. According to Bloomberg, Iran stepped up attacks on ship-to-ship crude transfers over the weekend, and Houthi rebels attacked a pier at the Saudi port of Jazan. US WTI's most active contract settled at $81.67. Brent swung widely during the session.",
+    "why": "Supply risks lift prices, and oil-importing countries like India and Bangladesh feel it through imported inflation and wider trade deficits (demand, supply and elasticity).",
+    "source": {
+     "name": "Rigzone (Bloomberg)",
+     "url": "https://www.rigzone.com/news/wire/oil_extends_gains_as_supply_risks_mount-21-dec-2026-185368-article/"
+    }
+   },
+   {
+    "id": "n5",
+    "category": "Indian Markets",
+    "title": "Sensex falls 376 points to 83,277.82 and Nifty to 25,562.55 on PSU banks and crude",
+    "summary": "On Monday the BSE Sensex fell 376.58 points (0.45%) to 83,277.82 and the NSE Nifty 50 fell about 166 points (0.65%) to 25,562.55. Most reports blamed weak PSU bank stocks and Brent near $90. Analysts also cited fears of imported inflation, a firm US dollar and high US bond yields. One report put the rupee at about 92.39 per dollar, while another had it near 92.34-92.35.",
+    "why": "This shows how oil prices, currency strength and foreign investor mood combine to move India's stock market.",
+    "source": {
+     "name": "ANI",
+     "url": "https://www.aninews.in/news/business/sensex-tumbles-376-points-nifty-slips-below-25570-amid-rising-crude-prices-psu-bank-weakness20261221160055/"
+    }
+   },
+   {
+    "id": "n6",
+    "category": "Stock Markets",
+    "title": "GM jumps in first session as a Nasdaq-100 member, up 7.4% according to one source",
+    "summary": "General Motors traded as a Nasdaq-100 member for the first time on Monday, after moving its listing from the NYSE to Nasdaq last November. Market sources cited the index inclusion, Goldman Sachs' forecast for auto profits and upgrades from HSBC and Jefferies. Swingfolio listed GM as the S&P 500's top performer, up 7.44%, though other sources put intraday gains between 3.7% and 6.6%, so the exact percentage is disputed.",
+    "why": "Index inclusion forces index funds to buy the stock, which lifts demand and price.",
+    "source": {
+     "name": "Swingfolio",
+     "url": "https://swingfolio.com/daily/us/2026-12-21/afternoon"
+    }
+   },
+   {
+    "id": "n7",
+    "category": "Banking",
+    "title": "HSBC to fold Hang Seng's investment arm into its asset management unit",
+    "summary": "On 21 December HSBC proposed merging Hang Seng Investment Management into HSBC Asset Management, under the name HSBC Global Asset Management (Hong Kong). The combined unit would manage about $948 billion. Hang Seng Bank will stay a separately licensed bank with its own governance and brand. HSBC completed Hang Seng Bank's privatisation in January and expects $0.5 billion of pre-tax synergies across both brands by the end of 2028.",
+    "why": "A real example of how synergies are captured after an acquisition, during integration.",
+    "source": {
+     "name": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/finance/hsbc-to-absorb-hang-seng-investment-arm-in-1st-key-post-buyout-integration"
+    }
+   },
+   {
+    "id": "n8",
+    "category": "Central Banks",
+    "title": "Bank of Japan lifts rate to 1.5%, highest since 1995",
+    "summary": "On 18 December the Bank of Japan raised its policy rate by 25 basis points to 1.5%, the highest since 1995 and its third hike of 2026. The vote was 7-2 and the new rate took effect on 21 December. Core inflation was 2.6% in November, above the 2% target, and the yen briefly hit 162 per dollar in mid-December. Reports say the bank signalled more hikes.",
+    "why": "A weak currency raises import prices, so central banks use interest rates to manage inflation and the currency (monetary tightening).",
+    "source": {
+     "name": "UPI",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/18/japan-Bank-of-Japan-interest-rates/1411797623571/"
+    }
+   }
+  ],
+  "market": {
+   "asOf": "Close of Monday, 21 December 2026",
+   "items": [
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": "7,349.16",
+     "change": "+0.66%",
+     "dir": "up"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": "49,799.83",
+     "change": "+0.45%",
+     "dir": "up"
+    },
+    {
+     "name": "Nasdaq",
+     "region": "US",
+     "value": "25,017.28",
+     "change": "+0.52%",
+     "dir": "up"
+    },
+    {
+     "name": "Sensex",
+     "region": "India",
+     "value": "83,277.82",
+     "change": "-0.45%",
+     "dir": "down"
+    },
+    {
+     "name": "Nifty 50",
+     "region": "India",
+     "value": "25,562.55",
+     "change": "-0.65%",
+     "dir": "down"
+    },
+    {
+     "name": "Brent Crude",
+     "region": "$ per barrel",
+     "value": "90.61",
+     "change": "+0.7%",
+     "dir": "up"
+    }
+   ]
+  },
+  "term": {
+   "term": "Tender Offer",
+   "bangla": "A direct offer to buy shares from shareholders",
+   "definition": "A tender offer is a bidder's direct offer to a target company's shareholders to buy their shares at a set price within a set period. The price is usually above the market price (a premium), and the terms say what minimum percentage of shares must be tendered for the offer to go ahead.",
+   "example": "Capital One will make an all-cash tender offer of $17 a share for Cars.com, about 32.5% above Friday's close. If more than half the shares are tendered, a second-step merger will buy out the rest.",
+   "formula": "Premium (%) = (Offer price − Previous close) ÷ Previous close × 100",
+   "tip": "In an interview say: a tender offer goes straight to shareholders, so a buyer can gain control faster than through a long shareholder-vote merger, then buy the remainder in a second-step merger."
+  },
+  "gd": {
+   "topic": "Is paying a premium of more than 30% to buy a company always worthwhile?",
+   "context": "Capital One is paying about 32.5% above Friday's close for Cars.com shares. The seller's shareholders gain, but the buyer's shareholders ask whether the extra price will be earned back through synergies.",
+   "for": [
+    "Without a premium shareholders would not sell; it is the normal price of gaining control.",
+    "Synergies and new business opportunities can repay the extra price over the long run.",
+    "A quick tender offer reduces the chance of a rival bidder."
+   ],
+   "against": [
+    "A high price cuts the buyer's ROI, and without synergies the buyer's shareholders lose.",
+    "Integration costs and culture clashes are often bigger than expected.",
+    "A habit of paying high premiums can load the buyer with debt."
+   ]
+  },
+  "blog": {
+   "title": "Tender offer: how Capital One is buying a company for about $1 billion",
+   "topic": "Tender offer, acquisition premium and the steps of a merger",
+   "readMin": 5,
+   "body": [
+    "## One news item, one new term",
+    "On 21 December Capital One announced it will buy Cars.com for $17 a share in cash, valuing the equity at about $993 million. One term keeps appearing in the story: tender offer. As a business student, learn it today, because it comes up often in takeover news.",
+    "## What a tender offer is",
+    "A buyer who wants a company usually has two routes. The first is to negotiate a merger agreement with the target's board and then hold a shareholder vote, which takes time. The second is a tender offer: the buyer tells shareholders directly, \"I will buy your shares at this price; hand them in within this period.\" Those who agree tender their shares, meaning they submit them for sale.",
+    "Capital One's plan has two steps. First, a subsidiary will launch an all-cash tender offer at $17. More than half the shares must be tendered, and US and Canadian antitrust clearance is needed. Then a second-step merger will buy the shares of those who did not tender, at the same price. Cars.com's board backed the price and recommends that shareholders tender. Closing is expected in the first quarter of 2027.",
+    "## Acquisition premium: why pay above the market price",
+    "The $17 price is about 32.5% above Friday's close. That extra slice is the acquisition premium. The calculation is simple: premium = (offer price − previous close) ÷ previous close. If the previous close were $12.83, a $17 offer would be roughly a 32.5% premium. (This number only illustrates the arithmetic.)",
+    "Why pay extra? Shareholders must be persuaded to sell, and control of a company has a price. Cars.com shares rose about 32% on the announcement, because the market moved straight toward the offer price. For a company being bought, that is almost the rule.",
+    "## Where the buyer gains",
+    "Capital One says it will combine Cars.com with its Auto Navigator and Dealer Navigator tools, so that car loans can be offered earlier, while the customer is still searching for a car. That is the idea of synergy: two companies together create more value than they would apart. The premium pays off only if the present value of the synergy is bigger than the premium.",
+    "Another deal from the same day helps. Trane Technologies is buying Baltimore Aircoil for $6.75 billion, which it calls 16.3 times EBITDA. Here the valuation multiple is the tool for checking the price. In short: when a company is bought, look at the premium, the multiple, and where the synergy will come from.",
+    "## Tender offer vs a merger vote",
+    "A merger vote requires a shareholder meeting, filings and often several months. A tender offer usually runs for a shorter period, and each shareholder decides alone: sell or keep. This is quick for the buyer, but there is a risk, because shareholders who think the price is too low may simply not respond. That is why buyers usually secure the board's support first, as here, where Cars.com's board unanimously approved the price.",
+    "Another difference is how the price is paid. This deal is entirely cash (all-cash), so the price Cars.com holders receive is certain and does not move with the buyer's share price. In a stock deal the value received moves with the buyer's shares. Capital One's deal is reported not to depend on financing, so the risk that the money does not arrive is low.",
+    "## The risks",
+    "Many deals fall short of expectations. A high price lowers the buyer's return. Merging technology and culture costs money. Antitrust regulators can block a deal or add conditions. And if not enough shares are tendered, the whole offer can fail. So always read the conditions.",
+    "## A practical lesson for BBA students",
+    "Next time you read about a takeover, ask five questions: (1) What is the offer price? (2) What is the premium? (3) How is it paid, in cash or shares? (4) What are the conditions, such as minimum tender and regulatory approvals? (5) Where will the synergy come from? If you can answer these, you understand the economics behind the headline, and that will set you apart in case studies and interviews."
+   ],
+   "takeaways": [
+    "A tender offer goes straight to shareholders and usually gives control faster; the remaining shares are bought later in a second-step merger.",
+    "Acquisition premium = (offer price − previous close) ÷ previous close; if synergies do not recover it, the buyer loses.",
+    "To understand a takeover, check offer price, premium, payment method, conditions and synergy."
+   ]
+  },
+  "quiz": [
+   {
+    "q": "What cash price per share is Capital One offering for Cars.com?",
+    "options": [
+     "$12",
+     "$17",
+     "$25",
+     "$32.5"
+    ],
+    "answer": 1,
+    "explain": "Capital One is offering $17 a share in cash, about 32.5% above Friday's close."
+   },
+   {
+    "q": "How many times BAC's estimated FY2027 adjusted EBITDA is Trane's net price?",
+    "options": [
+     "8.5 times",
+     "12 times",
+     "14.2 times",
+     "16.3 times"
+    ],
+    "answer": 3,
+    "explain": "Net of tax benefits the price is $6.23 billion, which is 16.3 times EBITDA."
+   },
+   {
+    "q": "According to AP, what did the 10-year Treasury yield rise to on Monday, 21 December?",
+    "options": [
+     "5.01%",
+     "4.86%",
+     "4.98%",
+     "5.20%"
+    ],
+    "answer": 0,
+    "explain": "AP said it rose from 4.98% to 5.01%; 4.86% was the 2-year yield."
+   },
+   {
+    "q": "According to Bloomberg, where did Brent crude settle on Monday?",
+    "options": [
+     "$81.67",
+     "$89.52",
+     "$90.61",
+     "$92.35"
+    ],
+    "answer": 2,
+    "explain": "Brent settled at $90.61; $81.67 was WTI."
+   },
+   {
+    "q": "Which statement about a tender offer is correct?",
+    "options": [
+     "It happens only through a vote inside the board",
+     "The buyer offers shareholders directly to buy their shares at a set price",
+     "It is just another name for an IPO",
+     "It always pays below the market price"
+    ],
+    "answer": 1,
+    "explain": "In a tender offer the buyer offers shareholders directly, usually at a premium, to buy their shares."
+   }
+  ],
+  "caseStudy": {
+   "week": "2026-W52",
+   "weekLabel": "21 – 27 December 2026",
+   "company": "Tata Nano",
+   "title": "Tata Nano: why the \"world's cheapest car\" could not succeed",
+   "concept": "Product positioning and low-cost innovation",
+   "intro": "At the 2008 Auto Expo, Tata Motors announced the Nano, aiming at a four-wheel car for around one lakh rupees so that families riding scooters could move up to a safer car. The idea was bold, but the market result was mixed. It is a popular positioning case.",
+   "sections": [
+    {
+     "h": "What it did",
+     "p": "Tata Motors designed deliberately for low cost. The car was kept small, materials and parts were simplified, and extra features were dropped. The aim was to make price the first attraction so that first-time buyers could afford a car. The company promoted the Nano as the common person's car."
+    },
+    {
+     "h": "The result",
+     "p": "The Nano got huge attention, but sales did not grow as Tata had hoped. Sales fell after a few years, and production stopped around 2019. Having to shift the plant from Singur in West Bengal to Sanand in Gujarat also caused early delays and extra cost."
+    },
+    {
+     "h": "Why it did not work",
+     "p": "The biggest reason was perception. The \"cheapest car\" label often turned into \"a poor man's car\", and buying a car is about social standing as well as transport. Many who could afford a Nano paid a little more for another small car."
+    },
+    {
+     "h": "Risks and criticism",
+     "p": "Critics say the focus on price left too little thought for quality, safety and brand image. In low-cost products it is hard to cut costs without buyers feeling they are getting less. Still, this effort at simple, low-cost design (frugal innovation) is still discussed in business education."
+    }
+   ],
+   "lesson": "When you build a low-cost product, fix the buyer's picture of it (positioning) before the price: the difference between \"cheap\" and \"smart value\" is made in the customer's mind.",
+   "question": "How would you position a low-cost product you like so that buyers see it as a smart choice, not a cheap one?"
+  }
+ }
+}
