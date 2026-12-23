@@ -1,0 +1,562 @@
+{
+ "date": "2026-12-23",
+ "dateLabel": "২৩ ডিসেম্বর ২০২৬, বুধবার",
+ "edition": 1,
+ "updatedAt": "2026-12-23T07:15:00+05:30",
+ "generatedBy": "claude",
+ "caseStudy": {
+  "week": "2026-W52",
+  "weekLabel": "২১ – ২৭ ডিসেম্বর ২০২৬",
+  "company": "Tata Nano",
+  "title": "Tata Nano: \"বিশ্বের সবচেয়ে সস্তা গাড়ি\" কেন সফল হতে পারল না",
+  "concept": "Product positioning ও low-cost innovation",
+  "intro": "2008 সালের Auto Expo-তে Tata Motors ঘোষণা করেছিল Nano, যার লক্ষ্য ছিল প্রায় এক লক্ষ টাকায় একটি চার-চাকার গাড়ি, যাতে স্কুটারে চড়া পরিবারগুলো সুরক্ষিত গাড়িতে উঠতে পারে। ধারণাটি ছিল সাহসী, কিন্তু বাজারে ফল হলো মিশ্র। এটি positioning-এর একটি জনপ্রিয় কেস।",
+  "sections": [
+   {
+    "h": "কী করেছিল",
+    "p": "Tata Motors ইচ্ছাকৃতভাবে খরচ কমানোর নকশা করেছিল। গাড়ি ছোট রাখা হয়, উপকরণ ও যন্ত্রাংশ সরল করা হয় এবং বাড়তি সুবিধা বাদ দেওয়া হয়। লক্ষ্য ছিল দামকে প্রথম আকর্ষণ বানানো, যাতে প্রথমবার গাড়ি কেনা ক্রেতারা হাতের নাগালে পান। কোম্পানি Nano-কে সাধারণ মানুষের গাড়ি হিসেবে প্রচার করেছিল।"
+   },
+   {
+    "h": "ফলাফল",
+    "p": "Nano প্রচুর আলোচনা পেয়েছিল, কিন্তু বিক্রি Tata-র প্রত্যাশা অনুযায়ী বাড়েনি। কয়েক বছর পর বিক্রি কমতে থাকে, আর 2019 সালের কাছাকাছি সময়ে গাড়িটির উৎপাদন বন্ধ হয়ে যায়। উৎপাদন-কেন্দ্র পশ্চিমবঙ্গের সিঙ্গুর থেকে গুজরাটের সানন্দে সরাতে হওয়ায় শুরুতেই দেরি ও বাড়তি খরচও হয়েছিল।"
+   },
+   {
+    "h": "কেন কাজ করেনি",
+    "p": "সবচেয়ে বড় কারণ ছিল ধারণার ছাপ। \"সবচেয়ে সস্তা গাড়ি\" পরিচয় ক্রেতাদের কাছে অনেক সময় \"গরিবের গাড়ি\" হয়ে দাঁড়ায়, আর গাড়ি কেনা শুধু যাতায়াতের প্রয়োজন নয়, সামাজিক মর্যাদারও ব্যাপার। যাদের Nano কেনার সামর্থ্য ছিল, তাদের অনেকে একটু বেশি টাকা দিয়ে অন্য ছোট গাড়ি পছন্দ করেছেন।"
+   },
+   {
+    "h": "ঝুঁকি আর সমালোচনা",
+    "p": "সমালোচকদের মতে শুধু দামের ওপর জোর দিয়ে গাড়িটির মান, নিরাপত্তা ও ব্র্যান্ড-ইমেজ নিয়ে ভাবনা কম হয়েছিল। Low-cost পণ্যে খরচ কমাতে গিয়ে ক্রেতা যেন \"কম পাচ্ছে\" মনে না করেন, সে ভারসাম্য রাখা কঠিন। তবে সরল ও কম খরচের নকশা নিয়ে (frugal innovation) এই চেষ্টা আজও ব্যবসা-শিক্ষায় আলোচিত।"
+   }
+  ],
+  "lesson": "Low-cost পণ্য বানালে দাম নয়, ক্রেতার চোখে পণ্যটির ছবি (positioning) আগে ঠিক করতে হবে: \"সস্তা\" আর \"স্মার্ট মূল্যের\" মধ্যে পার্থক্য ক্রেতার মনে তৈরি হয়।",
+  "question": "তোমার পছন্দের কোনো low-cost পণ্যকে কীভাবে positioning করলে ক্রেতা সেটিকে \"সস্তা\" নয়, \"স্মার্ট পছন্দ\" ভাববে?"
+ },
+ "news": [
+  {
+   "id": "n1",
+   "category": "প্রযুক্তি নীতি",
+   "title": "মার্কিন কংগ্রেস সবচেয়ে শক্তিশালী AI chip চীনে রপ্তানি নিষিদ্ধের বিল পাস করে Trump-এর কাছে পাঠাল",
+   "summary": "সিনেট 20 ডিসেম্বর সর্বসম্মতিতে এবং হাউস সোমবার 331-0 ভোটে Export Controls Modernization Act পাস করেছে। বিলটি আইনে পরিণত হলে Commerce Department-কে সবচেয়ে শক্তিশালী data-centre chip চীনসহ উদ্বেগের দেশগুলোতে রপ্তানির সব licence নাকচ করতে হবে। বিলটিতে এখনও রাষ্ট্রপতি Trump-এর সই লাগবে। Nvidia ও AMD-র শেয়ার 4%-এর বেশি পড়েছে, আর বেইজিং অনির্দিষ্ট পাল্টা ব্যবস্থার হুমকি দিয়েছে।",
+   "why": "Export control হলো সরকারি নীতি কীভাবে একটি শিল্পের রাজস্ব ও শেয়ারদর বদলে দেয়, তার ভালো উদাহরণ; এটি international business ও regulatory risk-এর অংশ।",
+   "source": {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html"
+   }
+  },
+  {
+   "id": "n2",
+   "category": "শেয়ার বাজার",
+   "title": "Chip-এর ধাক্কায় ওয়াল স্ট্রিটে টানা চার দিনের উত্থান থামল: Nasdaq 1.08% কমল",
+   "summary": "মঙ্গলবার (22 ডিসেম্বর) S&P 500 0.42% কমে 7,318.07-এ, Nasdaq 1.08% কমে 24,745.98-এ এবং Dow 0.04% কমে 49,781.23-এ বন্ধ হয়েছে। চিপ-শেয়ারের বিক্রির চাপে চার দিনের উত্থান থামে; Nvidia পড়েছে 4.6% এবং S&P 500-এর technology sector 2.1%। ছুটির মরসুমের কম লেনদেনের দিনে বাজারে এই চাপ বেশি অনুভূত হয়।",
+   "why": "এক খাতের খবর পুরো index-কে কীভাবে টানে, তা concentration risk ও market breadth বোঝার জন্য জরুরি।",
+   "source": {
+    "name": "AP via WTOP",
+    "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-22-2026/"
+   }
+  },
+  {
+   "id": "n3",
+   "category": "কোম্পানি",
+   "title": "Chip export bill-এর ধাক্কায় Cadence 13.9% ও Synopsys 10.7% পড়ল",
+   "summary": "চিপ-ডিজাইন software তৈরি করা Cadence Design Systems মঙ্গলবার 13.9% কমে $277.71-এ বন্ধ হয়েছে, আর প্রতিদ্বন্দ্বী Synopsys 10.7% কমে $422.10-এ নেমেছে। এই পতনের মূল কারণ কোম্পানি-নির্দিষ্ট কোনো খবর নয়, বরং chip export bill ঘিরে পুরো খাতের বিক্রি। একটি সূত্র জানায়, বিলে Cadence-এর software-এর নাম নেই, তবু বাজার সরবরাহ-শৃঙ্খলের (supply chain) অন্য সংস্থাগুলোকেও ঝুঁকিতে দেখছে।",
+   "why": "Supply chain-এর ওপর-নিচের কোম্পানিগুলো একই নীতিগত ঝুঁকিতে জড়িয়ে থাকে, এটাই systematic ও sector risk-এর পাঠ।",
+   "source": {
+    "name": "AI Stock Wire",
+    "url": "https://aistockwire.com/blog/cadence-cdns-synopsys-snps-stock-worst-day-chip-export-bill-december-2026"
+   }
+  },
+  {
+   "id": "n4",
+   "category": "জ্বালানি",
+   "title": "Hormuz-এ ট্যাংকার হামলায় Brent 3.63% বেড়ে $93.90-এ বন্ধ",
+   "summary": "মঙ্গলবার Brent crude 3.63% বেড়ে ব্যারেলপ্রতি $93.90-এ এবং মার্কিন WTI crude 3.27% বেড়ে $84.34-এ settle করেছে। উপসাগর ও লোহিত সাগরে ট্যাংকার হামলা বাড়ায় সরবরাহ নিয়ে উদ্বেগ বেড়েছে। আগের দিন, সোমবার, Brent ছিল $90.61। Hormuz প্রণালী দিয়ে দিনে কয়েকটি মাত্র জাহাজ যাচ্ছে বলে একটি প্রতিবেদনে উল্লেখ আছে, যেখানে স্বাভাবিক সময়ে যায় প্রায় 85টি।",
+   "why": "জ্বালানির সরবরাহ ধাক্কা (supply shock) কীভাবে দাম ও মুদ্রাস্ফীতি বাড়ায়, তা আজকের শব্দ ও blog-এর বিষয়।",
+   "source": {
+    "name": "The Circuitry",
+    "url": "https://thecircuitry.to/article/brent-settles-at-9390-and-wti-at-8434-as-tanker-attacks-widen-mxz8115b"
+   }
+  },
+  {
+   "id": "n5",
+   "category": "ভারতের বাজার",
+   "title": "Crude $90-এর ওপরে থাকায় টানা দ্বিতীয় দিন পড়ল Sensex ও Nifty",
+   "summary": "মঙ্গলবার Sensex 446.26 পয়েন্ট (0.54%) কমে 82,831.56-এ এবং Nifty 50 97.35 পয়েন্ট (0.38%) কমে 25,465.20-এ বন্ধ হয়েছে; Nifty 25,500-এর নিচে নেমেছে। Brent $90-এর কাছাকাছি বা ওপরে থাকা, বিদেশি তহবিলের টানা বিক্রি এবং রুপির দুর্বলতা বাজারকে চাপে রেখেছে। বিশ্লেষকদের মতে Nifty 25,500-এর নিচে যাওয়ায় আরও সংশোধনের (correction) সম্ভাবনা খুলেছে।",
+   "why": "ভারত তেল আমদানিকারক, তাই crude-এর দাম বাড়লে বাজার, রুপি ও চলতি খাতের ঘাটতি (CAD) একসঙ্গে চাপে পড়ে।",
+   "source": {
+    "name": "ThePrint (PTI)",
+    "url": "https://theprint.in/economy/markets-fall-for-2nd-day-as-crude-oil-tops-usd-90-sensex-down-446-points-nifty-ends-below-25500/3133680/"
+   }
+  },
+  {
+   "id": "n6",
+   "category": "মুদ্রা",
+   "title": "টানা পঞ্চম দিনে দুর্বল হয়ে রুপি 92.79-এ, তিন সপ্তাহের মধ্যে সবচেয়ে বড় এক দিনের পতন",
+   "summary": "মঙ্গলবার রুপি 39 paise কমে ডলারপ্রতি 92.79-এ বন্ধ হয়েছে (প্রাথমিক হিসাব), ফলে টানা পাঁচ কার্যদিবস লোকসান হলো। বছরের শেষে ডলারের চাহিদা, বিদেশি তহবিলের বিক্রি, দুর্বল দেশীয় শেয়ার বাজার ও crude-এর দাম বৃদ্ধিকে কারণ হিসেবে বলা হয়েছে। সোমবার FII 9,429.67 কোটি টাকার শেয়ার বিক্রি করেছে বলে একটি প্রতিবেদনে আছে। একজন বিশ্লেষকের ধারণা রুপি আপাতত 92.50 থেকে 93-এর মধ্যে থাকবে।",
+   "why": "মুদ্রার দাম পড়লে আমদানি ব্যয় বাড়ে ও মুদ্রাস্ফীতির চাপ আসে; exchange rate ও capital flow-এর সম্পর্ক এখানে স্পষ্ট।",
+   "source": {
+    "name": "Free Press Journal",
+    "url": "https://www.freepressjournal.in/business/rupee-sinks-39-paise-to-9279-against-us-dollar-crude-oil-rally-fuels-fifth-straight-day-of-losses"
+   }
+  },
+  {
+   "id": "n7",
+   "category": "M&A",
+   "title": "Nvidia-র $12.9 বিলিয়নের Hugging Face কেনা: EU এককভাবে যাচাই করবে",
+   "summary": "Nvidia-র অনুরোধে ইউরোপীয় কমিশন প্রায় $12.9 বিলিয়নের Hugging Face অধিগ্রহণ যাচাই করবে, যদিও deal-টি EU-র নিজস্ব সীমার নিচে। জার্মানি, আয়ারল্যান্ড ও ইতালি নিজ নিজ আইনে যাচাই করতে পারত; কেউ আপত্তি না জানানোয় একটি একক EU review হচ্ছে। Nvidia-র SEC filing অনুযায়ী 2027-এর প্রথমার্ধে deal শেষ হওয়ার কথা, তবে নিয়ন্ত্রকদের অনুমোদন লাগবে। প্রতিবেদনে আরও বলা আছে, মার্কিন Justice Department-ও deal-টি দেখছে।",
+   "why": "বড় M&A-তে antitrust অনুমোদন কেন সময় নেয়, আর কোম্পানি কেন নিজেই একক review চায়, সেটা বোঝার মতো কেস।",
+   "source": {
+    "name": "StockAnalysis",
+    "url": "https://stockanalysis.com/news/eu-to-review-nvidia-hugging-face-deal/"
+   }
+  }
+ ],
+ "market": {
+  "asOf": "২২ ডিসেম্বর ২০২৬, মঙ্গলবারের ক্লোজিং",
+  "items": [
+   {
+    "name": "S&P 500",
+    "region": "US",
+    "value": "7,318.07",
+    "change": "-0.42%",
+    "dir": "down"
+   },
+   {
+    "name": "Dow Jones",
+    "region": "US",
+    "value": "49,781.23",
+    "change": "-0.04%",
+    "dir": "down"
+   },
+   {
+    "name": "Nasdaq",
+    "region": "US",
+    "value": "24,745.98",
+    "change": "-1.08%",
+    "dir": "down"
+   },
+   {
+    "name": "Sensex",
+    "region": "India",
+    "value": "82,831.56",
+    "change": "-0.54%",
+    "dir": "down"
+   },
+   {
+    "name": "Nifty 50",
+    "region": "India",
+    "value": "25,465.20",
+    "change": "-0.38%",
+    "dir": "down"
+   },
+   {
+    "name": "Brent Crude",
+    "region": "$ প্রতি ব্যারেল",
+    "value": "93.90",
+    "change": "+3.63%",
+    "dir": "up"
+   },
+   {
+    "name": "Gold (spot)",
+    "region": "$ প্রতি আউন্স",
+    "value": "3,606.28",
+    "change": "-0.50%",
+    "dir": "down"
+   },
+   {
+    "name": "USD/INR",
+    "region": "₹ প্রতি $",
+    "value": "92.79",
+    "change": "+0.4%",
+    "dir": "up"
+   }
+  ]
+ },
+ "term": {
+  "term": "Supply Shock",
+  "bangla": "হঠাৎ সরবরাহ কমে যাওয়ার ধাক্কা",
+  "definition": "Supply shock হলো কোনো পণ্যের সরবরাহে হঠাৎ বড় পরিবর্তন, যেমন যুদ্ধ, প্রাকৃতিক দুর্যোগ বা পরিবহনের পথ বন্ধ হওয়া। সরবরাহ কমলে supply curve বাঁ দিকে সরে যায়, ফলে দাম বাড়ে ও বিক্রির পরিমাণ কমে। জ্বালানির মতো মৌলিক পণ্যে এমন ধাক্কা পুরো অর্থনীতিতে খরচ ও মুদ্রাস্ফীতি বাড়ায়।",
+  "example": "আজকের খবরে Hormuz প্রণালীর কাছে ট্যাংকার হামলায় সরবরাহের উদ্বেগে Brent 3.63% বেড়ে $93.90-এ গেছে। ভারত তেল আমদানি করে বলে রুপি ও শেয়ার বাজারও চাপে।",
+  "formula": "",
+  "tip": "ইন্টারভিউতে বলো: Supply shock-এ দাম বাড়ে কিন্তু উৎপাদন কমে, তাই কেন্দ্রীয় ব্যাংক সুদ বাড়ালে প্রবৃদ্ধি আরও দুর্বল হয়; এই দ্বিধাকেই stagflation-ঝুঁকি বলে।"
+ },
+ "gd": {
+  "topic": "AI chip রপ্তানির ওপর কড়া নিষেধাজ্ঞা কি দীর্ঘমেয়াদে মার্কিন কোম্পানির জন্য ভালো?",
+  "context": "মার্কিন কংগ্রেস সবচেয়ে শক্তিশালী AI chip চীনে বিক্রি নিষিদ্ধের বিল পাস করেছে। এতে জাতীয় নিরাপত্তা সুরক্ষিত হবে বলে সমর্থকরা বলছেন, কিন্তু চিপ ও সংশ্লিষ্ট কোম্পানির শেয়ার একদিনে অনেক পড়েছে।",
+  "for": [
+   "প্রযুক্তি প্রতিদ্বন্দ্বী দেশের হাতে গেলে সামরিক ও অর্থনৈতিক ঝুঁকি বাড়ে।",
+   "আইন স্পষ্ট হলে কোম্পানি অনিশ্চয়তা ছাড়াই দীর্ঘমেয়াদি পরিকল্পনা করতে পারে।",
+   "অন্য বাজারে (মিত্র দেশ) বিক্রি বাড়িয়ে ক্ষতি পুষিয়ে নেওয়া সম্ভব।"
+  ],
+  "against": [
+   "চীনের মতো বড় বাজার হারালে কোম্পানির রাজস্ব ও গবেষণার বাজেট কমে।",
+   "চীন নিজস্ব chip বানিয়ে দীর্ঘমেয়াদে প্রতিদ্বন্দ্বী হয়ে উঠতে পারে।",
+   "সরবরাহ-শৃঙ্খলের ছোট কোম্পানিও (যেমন design software) অযথা ধাক্কা খায়।"
+  ]
+ },
+ "blog": {
+  "title": "Supply shock: Hormuz-এর ট্যাংকার হামলা কীভাবে তেলের দাম ও ভারতের রুপিকে নাড়া দেয়",
+  "topic": "Supply shock, তেলের দাম, মুদ্রাস্ফীতি ও সুদের দ্বিধা",
+  "readMin": 5,
+  "body": [
+   "## একটি খবর, একটি নতুন শব্দ",
+   "মঙ্গলবার Brent crude 3.63% বেড়ে ব্যারেলপ্রতি $93.90-এ settle করেছে। কারণ হিসেবে বলা হচ্ছে উপসাগর ও লোহিত সাগরে ট্যাংকার হামলা। এই খবরে অর্থনীতির একটি মৌলিক ধারণা লুকিয়ে আছে: supply shock। আজ আমরা সেটা গোড়া থেকে বুঝব।",
+   "## Supply shock কী",
+   "ধরো তোমার কলেজের সামনে একটিমাত্র চায়ের দোকান, আর সেটা হঠাৎ এক সপ্তাহ বন্ধ। চা কম, কিন্তু চায়ের চাহিদা আগের মতোই। ফলে বাকি দোকানে চায়ের দাম বাড়বে। এটাই supply shock-এর ছোট রূপ। অর্থনীতির ভাষায় সরবরাহ কমলে supply curve বাঁ দিকে সরে যায়; চাহিদা একই থাকলে নতুন equilibrium-এ দাম বেশি, বিক্রির পরিমাণ কম।",
+   "ধাক্কা সবসময় যুদ্ধ থেকেই আসে না। বন্যা, মহামারী, বন্দর বন্ধ হওয়া বা কোনো কাঁচামালের ওপর নিষেধাজ্ঞাও একই কাজ করে। তবে জ্বালানির ক্ষেত্রে প্রভাব সবচেয়ে ব্যাপক, কারণ তেল প্রায় সব পণ্যের পরিবহন ও উৎপাদন খরচে জড়িয়ে আছে।",
+   "## কেন Hormuz এত গুরুত্বপূর্ণ",
+   "Strait of Hormuz বিশ্বের তেল পরিবহনের একটি প্রধান পথ। আজকের একটি প্রতিবেদন বলছে, এখন সেখান দিয়ে দিনে কয়েকটি মাত্র জাহাজ যাচ্ছে, যেখানে স্বাভাবিক সময়ে যায় প্রায় 85টি। প্রকৃত তেল তখনও হয়তো মজুত আছে, কিন্তু বাজার ভবিষ্যৎ সরবরাহ নিয়ে ভয় পায়। তাই দাম লাফায়। ভয় বা প্রত্যাশাই এখানে দাম বাড়ায়, শুধু বাস্তব ঘাটতি নয়।",
+   "## ভারতের ওপর প্রভাব",
+   "ভারত নিজের চাহিদার বড় অংশ তেল আমদানি করে। তাই দাম বাড়লে তিনটি জায়গায় চাপ আসে। প্রথমত, আমদানি বিল বাড়ে, ফলে চলতি খাতের ঘাটতি (CAD) বাড়ার ঝুঁকি তৈরি হয়। দ্বিতীয়ত, ডলারের চাহিদা বাড়ে বলে রুপি দুর্বল হয়; মঙ্গলবার রুপি টানা পঞ্চম দিন কমে ডলারপ্রতি 92.79-এ বন্ধ হয়েছে। তৃতীয়ত, কোম্পানির জ্বালানি-খরচ বাড়ে, তাই মুনাফা কমার আশঙ্কায় শেয়ার বাজার পড়ে; একই দিনে Sensex 0.54% ও Nifty 0.38% কমেছে।",
+   "## মুদ্রাস্ফীতি ও সুদের দ্বিধা",
+   "Supply shock কেন্দ্রীয় ব্যাংকের জন্য কঠিন সমস্যা। চাহিদা-জনিত মুদ্রাস্ফীতিতে সুদ বাড়ালে চাহিদা কমে, দাম নামে। কিন্তু সরবরাহ-জনিত দামবৃদ্ধিতে সুদ বাড়ালে উৎপাদন ও কর্মসংস্থানও কমতে পারে, অথচ তেলের সরবরাহ বাড়ে না। দাম বাড়ছে আবার প্রবৃদ্ধি কমছে, এই অবস্থাকে বলা হয় stagflation। এ কারণেই কেন্দ্রীয় ব্যাংকগুলো এখন সাবধানে হাঁটছে: বিশ্লেষকরা মার্কিন 10-year yield 5%-এর ওপরে থাকার কথাও বলছেন।",
+   "Economist-রা সাধারণত headline inflation (জ্বালানিসহ) আর core inflation (জ্বালানি ও খাদ্য বাদে) আলাদা করে দেখেন, কারণ জ্বালানির ধাক্কা সাময়িক হতে পারে। তবে ধাক্কা লম্বা হলে মজুরি ও অন্যান্য দামেও ছড়ায়; একে বলে second-round effects।",
+   "## কোম্পানি কীভাবে সামলায়",
+   "কোম্পানিগুলো supply shock-এর ঝুঁকি কমাতে কয়েকটি উপায় নেয়: hedging (futures দিয়ে আগেই দাম বেঁধে ফেলা), একাধিক সরবরাহকারী রাখা, মজুত বাড়ানো ও খরচ ক্রেতার ওপর আংশিক চাপানো (pass-through)। কতটা pass-through করা যাবে, তা নির্ভর করে পণ্যের চাহিদা কতটা দামের প্রতি সংবেদনশীল (price elasticity) তার ওপর। প্রয়োজনীয় পণ্যে ক্রেতা দাম মেনে নেয়, বিলাসী পণ্যে নেয় না।",
+   "সরকারও বিভিন্ন উপায়ে ধাক্কা সামলাতে পারে: কৌশলগত মজুত (strategic reserve) থেকে তেল ছাড়া, কর কমিয়ে খুচরা দাম নিয়ন্ত্রণ, বা বিকল্প সরবরাহকারী খোঁজা। প্রতিটি উপায়ের খরচ আছে; কর কমালে রাজস্ব কমে, আর ভর্তুকি দিলে রাজকোষ ঘাটতি বাড়ে। তাই নীতিনির্ধারকদের সবসময় একটি trade-off বেছে নিতে হয়, আর সেটাই BBA-র opportunity cost ধারণার বাস্তব রূপ।",
+   "## BBA ছাত্রের জন্য ব্যবহারিক শিক্ষা",
+   "যেকোনো কেস বা interview-তে supply shock-এর প্রশ্ন এলে চারটি ধাপে উত্তর সাজাও: কী ঘটেছে (কারণ), curve কোন দিকে সরল (বিশ্লেষণ), দাম ও পরিমাণে কী প্রভাব (ফল), আর কে কীভাবে সামলাবে (সরকার, কেন্দ্রীয় ব্যাংক, কোম্পানি)। আজকের খবর দিয়ে উদাহরণ দিলে তোমার উত্তর বাস্তব ও মনে রাখার মতো হবে। আর মনে রাখো, বাজার সরবরাহ কমার আগেই ভয় থেকে দাম ধরে নেয়; তাই খবর পড়ার সময় শুধু ঘটনা নয়, প্রত্যাশাও দেখো।"
+  ],
+  "takeaways": [
+   "Supply shock-এ supply curve বাঁ দিকে সরে দাম বাড়ে ও পরিমাণ কমে; বাজার ভয় থেকেই আগাম দাম ধরে নেয়।",
+   "তেল-আমদানিকারক ভারতে crude বাড়লে আমদানি বিল, রুপি ও শেয়ার বাজার একসঙ্গে চাপে পড়ে।",
+   "Supply-জনিত মুদ্রাস্ফীতিতে সুদ বাড়ালে প্রবৃদ্ধিও কমে, তাই stagflation-এর ঝুঁকি তৈরি হয়; কোম্পানি hedging ও pass-through দিয়ে ঝুঁকি সামলায়।"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "মঙ্গলবার Brent crude কত ডলারে settle করেছে?",
+   "options": [
+    "$84.34",
+    "$90.61",
+    "$93.90",
+    "$96.00"
+   ],
+   "answer": 2,
+   "explain": "Brent 3.63% বেড়ে ব্যারেলপ্রতি $93.90-এ settle করেছে; $84.34 ছিল মার্কিন WTI।"
+  },
+  {
+   "q": "Supply shock-এ supply curve কোন দিকে সরে যায় (সরবরাহ কমলে)?",
+   "options": [
+    "ডান দিকে",
+    "বাঁ দিকে",
+    "স্থির থাকে",
+    "নিচে-ডানে ঘুরে যায় শুধু চাহিদা curve"
+   ],
+   "answer": 1,
+   "explain": "সরবরাহ কমলে supply curve বাঁ দিকে সরে; দাম বাড়ে ও পরিমাণ কমে।"
+  },
+  {
+   "q": "চিপ-শেয়ারের বিক্রিতে মঙ্গলবার Nasdaq কত শতাংশ কমে বন্ধ হয়েছে?",
+   "options": [
+    "1.08%",
+    "0.42%",
+    "0.04%",
+    "4.6%"
+   ],
+   "answer": 0,
+   "explain": "Nasdaq 1.08% কমে 24,745.98-এ বন্ধ হয়েছে; 0.42% ছিল S&P 500-এর পতন, 0.04% Dow-এর।"
+  },
+  {
+   "q": "দাম বাড়ছে অথচ প্রবৃদ্ধি কমছে, এই অবস্থাকে কী বলে?",
+   "options": [
+    "Deflation",
+    "Stagflation",
+    "Disinflation",
+    "Hyperinflation"
+   ],
+   "answer": 1,
+   "explain": "মুদ্রাস্ফীতির সঙ্গে দুর্বল প্রবৃদ্ধি একসঙ্গে থাকলে তাকে stagflation বলে।"
+  },
+  {
+   "q": "মঙ্গলবার রুপি ডলারপ্রতি কত টাকায় বন্ধ হয়েছে (প্রাথমিক হিসাব)?",
+   "options": [
+    "92.31",
+    "92.40",
+    "96.96",
+    "92.79"
+   ],
+   "answer": 3,
+   "explain": "রুপি 39 paise কমে 92.79-এ বন্ধ হয়েছে; 92.40 ছিল আগের ক্লোজিং।"
+  }
+ ],
+ "en": {
+  "dateLabel": "Wednesday, 23 December 2026",
+  "news": [
+   {
+    "id": "n1",
+    "category": "Tech policy",
+    "title": "US Congress passes bill to bar top AI chip sales to China and sends it to Trump",
+    "summary": "The Senate passed the Export Controls Modernization Act by unanimous consent on 20 December and the House passed it 331-0 on Monday. Once law, it would require the Commerce Department to deny every licence to export the most powerful data-centre chips to China and other countries of concern. It still needs President Trump's signature. Nvidia and AMD each fell more than 4%, and Beijing has threatened unspecified countermeasures.",
+    "why": "Export controls show how government policy can change an industry's revenue and share prices; it is part of international business and regulatory risk.",
+    "source": {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html"
+    }
+   },
+   {
+    "id": "n2",
+    "category": "Markets",
+    "title": "Chip selloff ends Wall Street's four-day rally: Nasdaq falls 1.08%",
+    "summary": "On Tuesday (22 December) the S&P 500 fell 0.42% to 7,318.07, the Nasdaq fell 1.08% to 24,745.98 and the Dow fell 0.04% to 49,781.23. A selloff in chip shares ended the four-day rally; Nvidia dropped 4.6% and the S&P 500's technology sector 2.1%. Thin holiday-season trading made the move felt more.",
+    "why": "It shows how news in one sector can drag a whole index, which is the lesson of concentration risk and market breadth.",
+    "source": {
+     "name": "AP via WTOP",
+     "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-22-2026/"
+    }
+   },
+   {
+    "id": "n3",
+    "category": "Companies",
+    "title": "Chip export bill hits Cadence (down 13.9%) and Synopsys (down 10.7%)",
+    "summary": "Chip-design software maker Cadence Design Systems closed down 13.9% at $277.71 on Tuesday, while rival Synopsys fell 10.7% to $422.10. The drop was not caused by company-specific news but by a sector-wide selloff around the chip export bill. One source notes the bill does not name Cadence's software, yet the market sees other firms in the supply chain as exposed.",
+    "why": "Companies up and down a supply chain share the same policy risk, which is the lesson of systematic and sector risk.",
+    "source": {
+     "name": "AI Stock Wire",
+     "url": "https://aistockwire.com/blog/cadence-cdns-synopsys-snps-stock-worst-day-chip-export-bill-december-2026"
+    }
+   },
+   {
+    "id": "n4",
+    "category": "Energy",
+    "title": "Brent rises 3.63% to settle at $93.90 on Hormuz tanker attacks",
+    "summary": "On Tuesday Brent crude settled 3.63% higher at $93.90 a barrel and US WTI settled 3.27% higher at $84.34. Tanker attacks in the Gulf and Red Sea raised supply worries. A day earlier, on Monday, Brent was $90.61. One report says only a few ships a day are crossing the Strait of Hormuz, against about 85 normally.",
+    "why": "A fuel supply shock raises prices and inflation; it is today's term and blog topic.",
+    "source": {
+     "name": "The Circuitry",
+     "url": "https://thecircuitry.to/article/brent-settles-at-9390-and-wti-at-8434-as-tanker-attacks-widen-mxz8115b"
+    }
+   },
+   {
+    "id": "n5",
+    "category": "India markets",
+    "title": "Sensex and Nifty fall for a second day as crude stays above $90",
+    "summary": "On Tuesday the Sensex fell 446.26 points (0.54%) to 82,831.56 and the Nifty 50 fell 97.35 points (0.38%) to 25,465.20, slipping below 25,500. Brent near or above $90, continued foreign fund selling and a weak rupee weighed on the market. Analysts say the Nifty's slip below 25,500 opens the door to a deeper correction.",
+    "why": "India imports oil, so higher crude puts pressure on the market, the rupee and the current account deficit (CAD) together.",
+    "source": {
+     "name": "ThePrint (PTI)",
+     "url": "https://theprint.in/economy/markets-fall-for-2nd-day-as-crude-oil-tops-usd-90-sensex-down-446-points-nifty-ends-below-25500/3133680/"
+    }
+   },
+   {
+    "id": "n6",
+    "category": "Currency",
+    "title": "Rupee falls for a fifth straight day to 92.79, its biggest one-day drop in three weeks",
+    "summary": "On Tuesday the rupee fell 39 paise to close at 92.79 a dollar (provisional), its fifth straight losing session. Year-end dollar demand, foreign fund selling, weak domestic equities and higher crude were cited. One report says foreign institutional investors (FIIs) sold shares worth ₹9,429.67 crore on Monday. One analyst expects the rupee to stay between 92.50 and 93 for now.",
+    "why": "A weaker currency raises import costs and inflation pressure; the link between exchange rates and capital flows is clear here.",
+    "source": {
+     "name": "Free Press Journal",
+     "url": "https://www.freepressjournal.in/business/rupee-sinks-39-paise-to-9279-against-us-dollar-crude-oil-rally-fuels-fifth-straight-day-of-losses"
+    }
+   },
+   {
+    "id": "n7",
+    "category": "M&A",
+    "title": "EU to review Nvidia's $12.9 billion Hugging Face purchase as one case",
+    "summary": "At Nvidia's request the European Commission will review its roughly $12.9 billion acquisition of Hugging Face, even though the deal is below the EU's own thresholds. Germany, Ireland and Italy could each have reviewed it under national law; none objected, so there will be one EU review. Nvidia's SEC filing expects closing in the first half of 2027, subject to regulatory approvals. Reports add that the US Justice Department is also looking at the deal.",
+    "why": "A useful case of why antitrust approval takes time in big M&A and why a company may itself ask for a single review.",
+    "source": {
+     "name": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/eu-to-review-nvidia-hugging-face-deal/"
+    }
+   }
+  ],
+  "market": {
+   "asOf": "Close of Tuesday, 22 December 2026",
+   "items": [
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": "7,318.07",
+     "change": "-0.42%",
+     "dir": "down"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": "49,781.23",
+     "change": "-0.04%",
+     "dir": "down"
+    },
+    {
+     "name": "Nasdaq",
+     "region": "US",
+     "value": "24,745.98",
+     "change": "-1.08%",
+     "dir": "down"
+    },
+    {
+     "name": "Sensex",
+     "region": "India",
+     "value": "82,831.56",
+     "change": "-0.54%",
+     "dir": "down"
+    },
+    {
+     "name": "Nifty 50",
+     "region": "India",
+     "value": "25,465.20",
+     "change": "-0.38%",
+     "dir": "down"
+    },
+    {
+     "name": "Brent Crude",
+     "region": "$ per barrel",
+     "value": "93.90",
+     "change": "+3.63%",
+     "dir": "up"
+    },
+    {
+     "name": "Gold (spot)",
+     "region": "$ per ounce",
+     "value": "3,606.28",
+     "change": "-0.50%",
+     "dir": "down"
+    },
+    {
+     "name": "USD/INR",
+     "region": "₹ per $",
+     "value": "92.79",
+     "change": "+0.4%",
+     "dir": "up"
+    }
+   ]
+  },
+  "term": {
+   "term": "Supply Shock",
+   "bangla": "A sudden hit to supply",
+   "definition": "A supply shock is a sudden large change in the supply of a good, such as from war, a natural disaster or a blocked transport route. When supply falls, the supply curve shifts left, so prices rise and quantity sold falls. For basics like fuel, such a shock raises costs and inflation across the economy.",
+   "example": "In today's news, tanker attacks near the Strait of Hormuz raised supply fears and pushed Brent up 3.63% to $93.90. India imports oil, so the rupee and the stock market are under pressure too.",
+   "formula": "",
+   "tip": "In an interview say: in a supply shock prices rise while output falls, so if a central bank raises rates growth weakens further; that dilemma is the stagflation risk."
+  },
+  "gd": {
+   "topic": "Will strict export limits on AI chips be good for US companies in the long run?",
+   "context": "The US Congress has passed a bill banning sales of the most powerful AI chips to China. Supporters say it protects national security, but chip and related shares fell sharply in a day.",
+   "for": [
+    "If technology reaches a rival country, military and economic risks rise.",
+    "Clear law lets firms plan for the long term without uncertainty.",
+    "Sales to other markets (allied countries) can make up some of the loss."
+   ],
+   "against": [
+    "Losing a large market like China cuts revenue and research budgets.",
+    "China may build its own chips and become a long-term competitor.",
+    "Smaller suppliers in the chain (like design software) get hit needlessly."
+   ]
+  },
+  "blog": {
+   "title": "Supply shock: how Hormuz tanker attacks move oil prices and India's rupee",
+   "topic": "Supply shock, oil prices, inflation and the interest-rate dilemma",
+   "readMin": 5,
+   "body": [
+    "## One news item, one new term",
+    "On Tuesday Brent crude settled 3.63% higher at $93.90 a barrel. The reason given was tanker attacks in the Gulf and Red Sea. Behind that news sits a basic economics idea: the supply shock. Let's build it from scratch.",
+    "## What a supply shock is",
+    "Imagine the only tea stall in front of your college is suddenly shut for a week. Tea is scarce but demand is the same, so the remaining shops raise their price. That is a supply shock in miniature. In economics, when supply falls the supply curve shifts left; with demand unchanged, the new equilibrium has a higher price and a lower quantity.",
+    "Shocks do not come only from war. Floods, pandemics, closed ports or a ban on a raw material do the same. But fuel is the widest case, because oil is part of the transport and production cost of almost everything.",
+    "## Why Hormuz matters",
+    "The Strait of Hormuz is one of the main routes for the world's oil. A report today says only a few ships a day are crossing it, against about 85 normally. The oil may still be in storage, but the market fears future supply, so prices jump. Fear and expectations push prices up, not just an actual shortage.",
+    "## The effect on India",
+    "India imports a large share of the oil it uses, so higher prices hurt in three places. First, the import bill rises, which raises the risk of a wider current account deficit (CAD). Second, demand for dollars grows and the rupee weakens; on Tuesday it fell for a fifth straight day to close at 92.79 a dollar. Third, firms' fuel costs rise, so shares fall on profit worries; the same day the Sensex fell 0.54% and the Nifty 0.38%.",
+    "## The inflation and interest-rate dilemma",
+    "A supply shock is a hard problem for a central bank. With demand-driven inflation, raising rates cuts demand and pulls prices down. With supply-driven price rises, raising rates can also cut output and jobs while adding no oil to the market. Prices rising while growth falls is called stagflation. That is why central banks tread carefully; analysts also point to the US 10-year yield staying above 5%.",
+    "Economists usually separate headline inflation (including fuel) from core inflation (excluding fuel and food), because a fuel shock can be temporary. But if it lasts, it spreads into wages and other prices, which are called second-round effects.",
+    "## How companies cope",
+    "Companies reduce supply-shock risk by hedging (fixing the price early with futures), keeping several suppliers, holding more stock and passing part of the cost to customers (pass-through). How much they can pass on depends on how sensitive demand is to price (price elasticity). Buyers accept higher prices for essentials but not for luxuries.",
+    "Governments can also respond: release oil from strategic reserves, cut taxes to hold down retail prices, or look for alternative suppliers. Each option has a cost; tax cuts reduce revenue and subsidies widen the fiscal deficit. Policymakers always choose a trade-off, which is the BBA idea of opportunity cost in real life.",
+    "## A practical lesson for BBA students",
+    "If a case or interview asks about a supply shock, answer in four steps: what happened (cause), which way the curve moved (analysis), the effect on price and quantity (result), and who handles it and how (government, central bank, firms). Using today's news as the example makes your answer real and memorable. And remember that markets price in fear before supply actually falls, so when you read news look at expectations, not only events."
+   ],
+   "takeaways": [
+    "In a supply shock the supply curve shifts left, so prices rise and quantity falls; markets price in fear ahead of actual shortage.",
+    "For oil-importing India, higher crude puts the import bill, the rupee and the stock market under pressure together.",
+    "Raising rates against supply-driven inflation also cuts growth, hence the stagflation risk; firms cope with hedging and pass-through."
+   ]
+  },
+  "quiz": [
+   {
+    "q": "At what price did Brent crude settle on Tuesday?",
+    "options": [
+     "$84.34",
+     "$90.61",
+     "$93.90",
+     "$96.00"
+    ],
+    "answer": 2,
+    "explain": "Brent rose 3.63% to settle at $93.90 a barrel; $84.34 was US WTI."
+   },
+   {
+    "q": "In a supply shock (supply falls), which way does the supply curve shift?",
+    "options": [
+     "To the right",
+     "To the left",
+     "It stays put",
+     "Only the demand curve rotates down and right"
+    ],
+    "answer": 1,
+    "explain": "When supply falls the supply curve shifts left, so prices rise and quantity falls."
+   },
+   {
+    "q": "By what percentage did the Nasdaq fall on Tuesday in the chip selloff?",
+    "options": [
+     "1.08%",
+     "0.42%",
+     "0.04%",
+     "4.6%"
+    ],
+    "answer": 0,
+    "explain": "The Nasdaq fell 1.08% to 24,745.98; 0.42% was the S&P 500's fall and 0.04% the Dow's."
+   },
+   {
+    "q": "What is the combination of rising prices and falling growth called?",
+    "options": [
+     "Deflation",
+     "Stagflation",
+     "Disinflation",
+     "Hyperinflation"
+    ],
+    "answer": 1,
+    "explain": "Inflation together with weak growth is called stagflation."
+   },
+   {
+    "q": "At what rate per dollar did the rupee close on Tuesday (provisional)?",
+    "options": [
+     "92.31",
+     "92.40",
+     "96.96",
+     "92.79"
+    ],
+    "answer": 3,
+    "explain": "The rupee fell 39 paise to close at 92.79; 92.40 was the previous close."
+   }
+  ],
+  "caseStudy": {
+   "week": "2026-W52",
+   "weekLabel": "21 – 27 December 2026",
+   "company": "Tata Nano",
+   "title": "Tata Nano: why the \"world's cheapest car\" could not succeed",
+   "concept": "Product positioning and low-cost innovation",
+   "intro": "At the 2008 Auto Expo, Tata Motors announced the Nano, aiming at a four-wheel car for around one lakh rupees so that families riding scooters could move up to a safer car. The idea was bold, but the market result was mixed. It is a popular positioning case.",
+   "sections": [
+    {
+     "h": "What it did",
+     "p": "Tata Motors designed deliberately for low cost. The car was kept small, materials and parts were simplified, and extra features were dropped. The aim was to make price the first attraction so that first-time buyers could afford a car. The company promoted the Nano as the common person's car."
+    },
+    {
+     "h": "The result",
+     "p": "The Nano got huge attention, but sales did not grow as Tata had hoped. Sales fell after a few years, and production stopped around 2019. Having to shift the plant from Singur in West Bengal to Sanand in Gujarat also caused early delays and extra cost."
+    },
+    {
+     "h": "Why it did not work",
+     "p": "The biggest reason was perception. The \"cheapest car\" label often turned into \"a poor man's car\", and buying a car is about social standing as well as transport. Many who could afford a Nano paid a little more for another small car."
+    },
+    {
+     "h": "Risks and criticism",
+     "p": "Critics say the focus on price left too little thought for quality, safety and brand image. In low-cost products it is hard to cut costs without buyers feeling they are getting less. Still, this effort at simple, low-cost design (frugal innovation) is still discussed in business education."
+    }
+   ],
+   "lesson": "When you build a low-cost product, fix the buyer's picture of it (positioning) before the price: the difference between \"cheap\" and \"smart value\" is made in the customer's mind.",
+   "question": "How would you position a low-cost product you like so that buyers see it as a smart choice, not a cheap one?"
+  }
+ }
+}

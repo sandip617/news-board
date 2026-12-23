@@ -1,6 +1,23 @@
 {
  "terms": [
   {
+   "date": "2026-12-23",
+   "term": "Supply Shock",
+   "bangla": "হঠাৎ সরবরাহ কমে যাওয়ার ধাক্কা",
+   "definition": "Supply shock হলো কোনো পণ্যের সরবরাহে হঠাৎ বড় পরিবর্তন, যেমন যুদ্ধ, প্রাকৃতিক দুর্যোগ বা পরিবহনের পথ বন্ধ হওয়া। সরবরাহ কমলে supply curve বাঁ দিকে সরে যায়, ফলে দাম বাড়ে ও বিক্রির পরিমাণ কমে। জ্বালানির মতো মৌলিক পণ্যে এমন ধাক্কা পুরো অর্থনীতিতে খরচ ও মুদ্রাস্ফীতি বাড়ায়।",
+   "example": "আজকের খবরে Hormuz প্রণালীর কাছে ট্যাংকার হামলায় সরবরাহের উদ্বেগে Brent 3.63% বেড়ে $93.90-এ গেছে। ভারত তেল আমদানি করে বলে রুপি ও শেয়ার বাজারও চাপে।",
+   "formula": "",
+   "tip": "ইন্টারভিউতে বলো: Supply shock-এ দাম বাড়ে কিন্তু উৎপাদন কমে, তাই কেন্দ্রীয় ব্যাংক সুদ বাড়ালে প্রবৃদ্ধি আরও দুর্বল হয়; এই দ্বিধাকেই stagflation-ঝুঁকি বলে।",
+   "en": {
+    "term": "Supply Shock",
+    "bangla": "A sudden hit to supply",
+    "definition": "A supply shock is a sudden large change in the supply of a good, such as from war, a natural disaster or a blocked transport route. When supply falls, the supply curve shifts left, so prices rise and quantity sold falls. For basics like fuel, such a shock raises costs and inflation across the economy.",
+    "example": "In today's news, tanker attacks near the Strait of Hormuz raised supply fears and pushed Brent up 3.63% to $93.90. India imports oil, so the rupee and the stock market are under pressure too.",
+    "formula": "",
+    "tip": "In an interview say: in a supply shock prices rise while output falls, so if a central bank raises rates growth weakens further; that dilemma is the stagflation risk."
+   }
+  },
+  {
    "date": "2026-12-22",
    "term": "Tender Offer",
    "bangla": "শেয়ারহোল্ডারদের কাছ থেকে সরাসরি শেয়ার কেনার প্রস্তাব",
