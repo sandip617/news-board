@@ -1,6 +1,13 @@
 {
- "latest": "2026-12-23",
+ "latest": "2026-12-24",
  "days": [
+  {
+   "date": "2026-12-24",
+   "label": "২৪ ডিসেম্বর ২০২৬, বৃহস্পতিবার",
+   "labelEn": "Thursday, 24 December 2026",
+   "headline": "November-এ US core PCE inflation 3.4%, January-এ Fed rate hike-এর সম্ভাবনা প্রায় 85%",
+   "headlineEn": "US core PCE inflation hits 3.4% in November; odds of a January Fed hike rise to about 85%"
+  },
   {
    "date": "2026-12-23",
    "label": "২৩ ডিসেম্বর ২০২৬, বুধবার",

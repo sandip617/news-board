@@ -1,0 +1,568 @@
+{
+ "date": "2026-12-24",
+ "dateLabel": "২৪ ডিসেম্বর ২০২৬, বৃহস্পতিবার",
+ "edition": 1,
+ "updatedAt": "2026-12-24T07:10:00+05:30",
+ "generatedBy": "claude",
+ "caseStudy": {
+  "week": "2026-W52",
+  "weekLabel": "২১ – ২৭ ডিসেম্বর ২০২৬",
+  "company": "Tata Nano",
+  "title": "Tata Nano: \"বিশ্বের সবচেয়ে সস্তা গাড়ি\" কেন সফল হতে পারল না",
+  "concept": "Product positioning ও low-cost innovation",
+  "intro": "2008 সালের Auto Expo-তে Tata Motors ঘোষণা করেছিল Nano, যার লক্ষ্য ছিল প্রায় এক লক্ষ টাকায় একটি চার-চাকার গাড়ি, যাতে স্কুটারে চড়া পরিবারগুলো সুরক্ষিত গাড়িতে উঠতে পারে। ধারণাটি ছিল সাহসী, কিন্তু বাজারে ফল হলো মিশ্র। এটি positioning-এর একটি জনপ্রিয় কেস।",
+  "sections": [
+   {
+    "h": "কী করেছিল",
+    "p": "Tata Motors ইচ্ছাকৃতভাবে খরচ কমানোর নকশা করেছিল। গাড়ি ছোট রাখা হয়, উপকরণ ও যন্ত্রাংশ সরল করা হয় এবং বাড়তি সুবিধা বাদ দেওয়া হয়। লক্ষ্য ছিল দামকে প্রথম আকর্ষণ বানানো, যাতে প্রথমবার গাড়ি কেনা ক্রেতারা হাতের নাগালে পান। কোম্পানি Nano-কে সাধারণ মানুষের গাড়ি হিসেবে প্রচার করেছিল।"
+   },
+   {
+    "h": "ফলাফল",
+    "p": "Nano প্রচুর আলোচনা পেয়েছিল, কিন্তু বিক্রি Tata-র প্রত্যাশা অনুযায়ী বাড়েনি। কয়েক বছর পর বিক্রি কমতে থাকে, আর 2019 সালের কাছাকাছি সময়ে গাড়িটির উৎপাদন বন্ধ হয়ে যায়। উৎপাদন-কেন্দ্র পশ্চিমবঙ্গের সিঙ্গুর থেকে গুজরাটের সানন্দে সরাতে হওয়ায় শুরুতেই দেরি ও বাড়তি খরচও হয়েছিল।"
+   },
+   {
+    "h": "কেন কাজ করেনি",
+    "p": "সবচেয়ে বড় কারণ ছিল ধারণার ছাপ। \"সবচেয়ে সস্তা গাড়ি\" পরিচয় ক্রেতাদের কাছে অনেক সময় \"গরিবের গাড়ি\" হয়ে দাঁড়ায়, আর গাড়ি কেনা শুধু যাতায়াতের প্রয়োজন নয়, সামাজিক মর্যাদারও ব্যাপার। যাদের Nano কেনার সামর্থ্য ছিল, তাদের অনেকে একটু বেশি টাকা দিয়ে অন্য ছোট গাড়ি পছন্দ করেছেন।"
+   },
+   {
+    "h": "ঝুঁকি আর সমালোচনা",
+    "p": "সমালোচকদের মতে শুধু দামের ওপর জোর দিয়ে গাড়িটির মান, নিরাপত্তা ও ব্র্যান্ড-ইমেজ নিয়ে ভাবনা কম হয়েছিল। Low-cost পণ্যে খরচ কমাতে গিয়ে ক্রেতা যেন \"কম পাচ্ছে\" মনে না করেন, সে ভারসাম্য রাখা কঠিন। তবে সরল ও কম খরচের নকশা নিয়ে (frugal innovation) এই চেষ্টা আজও ব্যবসা-শিক্ষায় আলোচিত।"
+   }
+  ],
+  "lesson": "Low-cost পণ্য বানালে দাম নয়, ক্রেতার চোখে পণ্যটির ছবি (positioning) আগে ঠিক করতে হবে: \"সস্তা\" আর \"স্মার্ট মূল্যের\" মধ্যে পার্থক্য ক্রেতার মনে তৈরি হয়।",
+  "question": "তোমার পছন্দের কোনো low-cost পণ্যকে কীভাবে positioning করলে ক্রেতা সেটিকে \"সস্তা\" নয়, \"স্মার্ট পছন্দ\" ভাববে?"
+ },
+ "news": [
+  {
+   "id": "n1",
+   "category": "মুদ্রাস্ফীতি ও Fed",
+   "title": "November-এ US PCE inflation 3.8%, core PCE 3.4%: January-এ Fed rate hike-এর সম্ভাবনা বেড়ে প্রায় 85%",
+   "summary": "Fed-এর পছন্দের inflation মাপকাঠি PCE price index November-এ বছরওয়ারি 3.8% বেড়েছে, যা বাজারের 3.7% অনুমানের চেয়ে বেশি। খাদ্য ও জ্বালানি বাদ দেওয়া core PCE বেড়েছে 3.4%, যা October-এর 3.3% থেকে বেশি এবং October 2023-এর পর সর্বোচ্চ। রিপোর্ট অনুযায়ী CME FedWatch-এ January-এ 25 basis point rate hike-এর সম্ভাবনা এখন প্রায় 85%। অর্থনীতিবিদ Pantheon Macroeconomics-এর মতে এই সংখ্যা এখনও FOMC-কে January-এ থামার সুযোগ দেবে না, তবে তাদের ধারণা core PCE-র শীর্ষ হয়তো November-ই।",
+   "why": "Monetary policy-র মূল সূত্র: inflation লক্ষ্যের ওপরে থাকলে central bank সুদের হার বাড়ায়। Core ও headline inflation-এর পার্থক্য বোঝা interview-তে প্রায়ই আসে।",
+   "source": {
+    "name": "The Motley Fool",
+    "url": "https://www.fool.com/investing/2026/12/23/the-fed-s-preferred-core-inflation-metric-just-hit-a-three-year-high-increasing-the-odds-of-a-rate-hike-in-january/"
+   }
+  },
+  {
+   "id": "n2",
+   "category": "শেয়ারবাজার",
+   "title": "Dow 50,000-এর ওপরে বন্ধ হলো; Nvidia প্রায় 4.4% বেড়ে Nasdaq-কে টানল",
+   "summary": "বুধবার S&P 500 0.82% বেড়ে 7,378.44, Dow Jones 0.65% বেড়ে 50,106.46 এবং Nasdaq 1.14% বেড়ে 25,028.96-এ বন্ধ হয়েছে। চিপ শেয়ার আগের দিনের পতন থেকে ফিরেছে: Nvidia প্রায় 4.4% বেড়ে $140.81-এ বন্ধ হয়েছে। বিশ্লেষকদের মতে এর পেছনে ছিল Trump-এর চিপ রপ্তানি বিল নিয়ে দ্বিধা এবং SpaceX-এর বড় চিপ অর্ডারের খবর, যে অর্ডার এখনও রিপোর্ট মাত্র, নিশ্চিত চুক্তি নয়। হট PCE-র পরও বাজার ওঠায় বোঝা যায় বিনিয়োগকারীরা বছরের শেষে ঝুঁকি নিতে রাজি।",
+   "why": "Market index, sector rotation এবং খবরে share price-এর প্রতিক্রিয়া (market efficiency) বোঝার জন্য এটি ভালো উদাহরণ।",
+   "source": {
+    "name": "The Company Chronicle",
+    "url": "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026"
+   }
+  },
+  {
+   "id": "n3",
+   "category": "তেল ও পণ্য",
+   "title": "Trump 'তাৎক্ষণিক' Iran পদক্ষেপের পরিকল্পনা নেই বলায় Brent প্রায় 3.5% কমে $90.65",
+   "summary": "Trump বলেছেন Iran নিয়ে এখনই কোনো পরিকল্পনা নেই। এরপর Brent crude 3.5% কমে ব্যারেলপ্রতি $90.65-এ settle করেছে, আর WTI 3.6% কমে প্রায় $81-এ। এতে পাঁচ দিনে প্রায় 13% দাম বাড়ার ধারা থেমেছে। তবে বিশ্লেষকরা সতর্ক করেছেন, অঞ্চলটিতে জাহাজ চলাচলের ঝুঁকি এখনও তীব্র, তাই পতন স্থায়ী নাও হতে পারে।",
+   "why": "Geopolitical risk premium কীভাবে commodity price-এ ঢোকে এবং বেরিয়ে যায়, তা supply-demand ও expectations-এর ভালো উদাহরণ।",
+   "source": {
+    "name": "Rigzone",
+    "url": "https://www.rigzone.com/news/oil_falls_as_trump_eases_iran_strike_fears-23-dec-2026-185394-article"
+   }
+  },
+  {
+   "id": "n4",
+   "category": "M&A ও অবকাঠামো",
+   "title": "ArcLight ও NCIA Brookfield-এর Pennsylvania hydro portfolio-র 65% কিনছে, মোট মূল্য প্রায় $3.4 বিলিয়ন",
+   "summary": "ArcLight-এর একটি vehicle ও North Carolina Investment Authority (NCIA) Brookfield-এর 714 MW Pennsylvania hydroelectric portfolio-র 65% অংশ কিনছে; পুরো portfolio-র implied enterprise value প্রায় $3.4 বিলিয়ন। Brookfield 10% রাখবে এবং কেন্দ্রগুলো চালাবে, আর অন্য এক প্রাতিষ্ঠানিক বিনিয়োগকারী বাকি 25% কিনবে। Safe Harbor ও Holtwood-এর 670 MW-এর জন্য একটি hyperscaler-এর সঙ্গে 20 বছরের power purchase agreement আছে।",
+   "why": "Asset sale ও partial stake sale কীভাবে মূলধন ফিরিয়ে আনে, আর long-term contract কীভাবে নগদ প্রবাহ নিশ্চিত করে, তা corporate finance-এর অংশ।",
+   "source": {
+    "name": "Trend and Ticker",
+    "url": "https://trendandticker.com/news/markets/capital-markets/2026-12-22/brookfield-bam-sells-65-percent-pennsylvania-hydro-3-4-billion"
+   }
+  },
+  {
+   "id": "n5",
+   "category": "M&A",
+   "title": "Arcline প্রায় $230 মিলিয়নে SIFCO Industries-কে private করছে: শেয়ারপ্রতি $32.34 নগদ, premium প্রায় 90%",
+   "summary": "Arcline Investment Management SIFCO Industries (NYSE: SIF) কিনতে রাজি হয়েছে। শেয়ারহোল্ডাররা শেয়ারপ্রতি $32.34 নগদ পাবেন, যা 18 December পর্যন্ত 30 দিনের volume-weighted গড় দাম $17.02-এর চেয়ে প্রায় 90% বেশি। প্রায় $230 মিলিয়ন হলো enterprise value, equity price নয়। চুক্তি March 2027-এর শেষ নাগাদ শেষ হওয়ার কথা, তবে নিয়ন্ত্রক ছাড়পত্র ও শেয়ারহোল্ডারদের অনুমোদন লাগবে।",
+   "why": "Take-private, acquisition premium ও enterprise value ও equity value-র পার্থক্য M&A valuation-এর মূল ধারণা।",
+   "source": {
+    "name": "SEC (SIFCO ও Arcline-এর যৌথ press release)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000090168/000162828026080771/ex991jointpressrelease.htm"
+   }
+  },
+  {
+   "id": "n6",
+   "category": "ভারতের বাজার",
+   "title": "Sensex 134 পয়েন্ট বেড়ে 82,965.33, Nifty 25,526-এ: দুই দিনের পতন থামল",
+   "summary": "বুধবার Sensex 133.77 পয়েন্ট (0.16%) বেড়ে 82,965.33 এবং Nifty 50 60.80 পয়েন্ট (0.24%) বেড়ে 25,526-এ বন্ধ হয়েছে। Trump-এর মন্তব্যের পর অশোধিত তেলের দাম কমায় Nifty আবার 25,500-এর ওপরে উঠেছে। ব্যাংক ও অটো শেয়ার বাজারকে টেনেছে, আর IT শেয়ার পিছিয়ে ছিল। Sensex ও Nifty December মাসে এখনও প্রায় 2.8% নিচে।",
+   "why": "ভারত তেল আমদানিকারক, তাই crude-এর দাম কমলে বাজারে স্বস্তি আসে। Sectoral index বোঝাও BBA interview-র জন্য জরুরি।",
+   "source": {
+    "name": "Business Standard",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-23-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-ipo-today-126122300081_1.html"
+   }
+  },
+  {
+   "id": "n7",
+   "category": "মুদ্রা",
+   "title": "বছর শেষের ডলার চাহিদা ও তেলের চাপে রুপি 92.845-এ বন্ধ, তিন সপ্তাহের সর্বনিম্নের কাছে",
+   "summary": "রুপি বুধবার ডলারপ্রতি 92.8450-এ বন্ধ হয়েছে, আগের ক্লোজ 92.79। দিনের মাঝে এটি 93-এর কাছে তিন সপ্তাহের সর্বনিম্নে পৌঁছেছিল। কারণ হিসেবে বলা হয়েছে বছর শেষের কর্পোরেট ডলার চাহিদা ও তেলের দাম নিয়ে উদ্বেগ। গত ছয় সেশনে রুপি প্রায় 1% দুর্বল হয়েছে, আর রাষ্ট্রীয় ও বিদেশি ব্যাংকের ডলার সরবরাহ পতন কিছুটা সামলেছে।",
+   "why": "Exchange rate-এর ওপর import bill, capital flow ও demand-supply কীভাবে প্রভাব ফেলে, তা international finance-এর মৌলিক বিষয়।",
+   "source": {
+    "name": "Business Recorder (Reuters)",
+    "url": "https://www.brecorder.com/news/40454991/indian-rupee-dips-as-year-end-flows-oil-worries-pinch"
+   }
+  },
+  {
+   "id": "n8",
+   "category": "মার্কিন অর্থনীতি",
+   "title": "US-এর Q3 GDP বৃদ্ধি 4.3%-এ অপরিবর্তিত, কিন্তু November-এ durable goods orders 1.6% কমল",
+   "summary": "Q3 GDP-র তৃতীয় আনুমানিক হিসাবে বার্ষিক বৃদ্ধি 4.3%, আগের হিসাবের সমান এবং অনুমান অনুযায়ী। November-এ durable goods orders কমেছে 1.6%, যেখানে অনুমান ছিল 0.7% পতন। পরিবহন বাদে orders কমেছে 0.2%, আর core capital goods orders 1.5% কমেছে। সাপ্তাহিক বেকার ভাতার প্রথম আবেদন 181,000, অনুমানের চেয়ে কম।",
+   "why": "GDP, business investment ও labour market data একসঙ্গে পড়লে অর্থনীতি কোন দিকে যাচ্ছে বোঝা যায়, যা macroeconomics-এর ভিত্তি।",
+   "source": {
+    "name": "UCapital",
+    "url": "https://ucapital.com/en/news/macro/us-durable-goods-orders-fall-november-gdp-6b2bdd8f422ffeeb5cdc1018"
+   }
+  }
+ ],
+ "market": {
+  "asOf": "২৩ ডিসেম্বর ২০২৬, বুধবারের ক্লোজিং",
+  "items": [
+   {
+    "name": "S&P 500",
+    "region": "US",
+    "value": "7,378.44",
+    "change": "+0.82%",
+    "dir": "up"
+   },
+   {
+    "name": "Dow Jones",
+    "region": "US",
+    "value": "50,106.46",
+    "change": "+0.65%",
+    "dir": "up"
+   },
+   {
+    "name": "Nasdaq",
+    "region": "US",
+    "value": "25,028.96",
+    "change": "+1.14%",
+    "dir": "up"
+   },
+   {
+    "name": "Sensex",
+    "region": "India",
+    "value": "82,965.33",
+    "change": "+0.16%",
+    "dir": "up"
+   },
+   {
+    "name": "Nifty 50",
+    "region": "India",
+    "value": "25,526.00",
+    "change": "+0.24%",
+    "dir": "up"
+   },
+   {
+    "name": "Brent Crude",
+    "region": "$ প্রতি ব্যারেল",
+    "value": "90.65",
+    "change": "-3.46%",
+    "dir": "down"
+   },
+   {
+    "name": "USD/INR",
+    "region": "₹ প্রতি ডলার",
+    "value": "92.8450",
+    "change": "+0.06%",
+    "dir": "up"
+   }
+  ]
+ },
+ "term": {
+  "term": "Enterprise Value (EV)",
+  "bangla": "একটি কোম্পানির মোট মূল্য (ঋণসহ)",
+  "definition": "Enterprise value হলো কোম্পানির মোট মূল্য: শেয়ারের বাজারমূল্য (market capitalisation) এর সঙ্গে ঋণ যোগ করে হাতে থাকা নগদ বাদ দিলে যা থাকে। যে ক্রেতা পুরো কোম্পানি কেনে, সে শেয়ারের দাম দেয় এবং কোম্পানির ঋণও নিজের ঘাড়ে নেয়, তাই M&A-তে EV-ই আসল দাম।",
+  "example": "আজকের খবরে Arcline SIFCO-কে কিনছে শেয়ারপ্রতি $32.34 নগদে, আর প্রায় $230 মিলিয়ন হলো enterprise value, শুধু শেয়ারের দাম নয়। Brookfield-এর hydro portfolio-র $3.4 বিলিয়নও implied enterprise value।",
+  "formula": "Enterprise Value = Market Capitalisation + Total Debt − Cash",
+  "tip": "Interview-তে বলো: equity value শুধু শেয়ারহোল্ডারদের অংশ, আর EV ঋণদাতাদের অংশও ধরে; তাই দুই কোম্পানির তুলনায় EV/EBITDA বেশি নিরপেক্ষ।"
+ },
+ "gd": {
+  "topic": "Inflation 3.4%-এ থাকলে Fed-এর কি সুদ বাড়ানো চালিয়ে যাওয়া উচিত?",
+  "context": "November-এ US core PCE 3.4%-এ উঠেছে, যা তিন বছরের উচ্চতা, আর January-এ rate hike-এর সম্ভাবনা প্রায় 85% ধরা হচ্ছে। অথচ durable goods orders কমেছে এবং core capital goods orders 1.5% কমেছে।",
+  "for": [
+   "Inflation লক্ষ্যের অনেক ওপরে থাকলে হার না বাড়ালে মানুষের inflation expectation বেড়ে যেতে পারে।",
+   "Core PCE বাড়ছে মানে দাম বাড়ার চাপ শুধু তেল-খাবারে সীমিত নয়, তাই কঠোর নীতি দরকার।",
+   "GDP বৃদ্ধি 4.3% মজবুত, তাই অর্থনীতি সুদ বৃদ্ধি সামলাতে পারবে।"
+  ],
+  "against": [
+   "Durable goods ও business investment-এর পতন দেখাচ্ছে চাহিদা দুর্বল হচ্ছে, তাই বেশি কড়া হলে মন্দা আসতে পারে।",
+   "Monetary policy-র প্রভাব দেরিতে আসে; আগের হার বৃদ্ধির ফল এখনও পুরো দেখা যায়নি।",
+   "কিছু অর্থনীতিবিদ মনে করেন core PCE-র শীর্ষ হয়তো November-ই, তাই আরও অপেক্ষা করা যায়।"
+  ]
+ },
+ "blog": {
+  "title": "Core PCE কী, আর Fed কেন সুদ বাড়ানোর কথা ভাবছে",
+  "topic": "Inflation মাপকাঠি, core inflation ও monetary policy",
+  "readMin": 5,
+  "body": [
+   "## আজকের খবর থেকে শুরু",
+   "বুধবার প্রকাশিত তথ্যে দেখা গেছে, যুক্তরাষ্ট্রে November-এ PCE inflation বছরওয়ারি 3.8% এবং core PCE 3.4%। Core PCE-র এই হার October 2023-এর পর সর্বোচ্চ। খবর শুনে বাজার ভেঙে পড়েনি: Dow প্রথমবারের মতো নয়, তবে আবার 50,000-এর ওপরে বন্ধ হয়েছে। কিন্তু Fed-এর পরের সিদ্ধান্ত নিয়ে প্রশ্ন বেড়েছে, কারণ January-এ rate hike-এর সম্ভাবনা এখন প্রায় 85% ধরা হচ্ছে। চলো গোড়া থেকে বুঝি এসবের মানে কী।",
+   "## Inflation আর PCE কী",
+   "Inflation মানে জিনিসপত্রের দাম সময়ের সঙ্গে গড়ে কতটা বাড়ছে। এটি মাপতে নানা সূচক আছে। ভারতে আমরা CPI বেশি শুনি। যুক্তরাষ্ট্রে Fed যে সূচকটি সবচেয়ে বেশি গুরুত্ব দেয়, তার নাম PCE, অর্থাৎ Personal Consumption Expenditures price index। এটি মানুষ আসলে কী কিনছে তার ভিত্তিতে দামের পরিবর্তন মাপে।",
+   "## PCE আর CPI-র পার্থক্য কোথায়",
+   "দুটোই দামের পরিবর্তন মাপে, কিন্তু ঝুড়ি আলাদা। CPI ধরে নেয় একটি পরিবার নির্দিষ্ট জিনিস কেনে; দাম বাড়লেও সেই ঝুড়ি প্রায় একই থাকে। PCE-তে মানুষ দাম বাড়লে সস্তা বিকল্পে সরে গেলে সেটিও ধরা পড়ে, যেমন গরুর মাংস দামি হলে মুরগি কেনা। এছাড়া PCE-তে স্বাস্থ্যসেবার মতো এমন খরচও আছে যা অন্য কেউ (যেমন বিমা কোম্পানি) মেটায়। তাই Fed একে বেশি বিস্তৃত মনে করে। উদাহরণ দিয়ে ভাবো: তোমার মাসিক খরচে চায়ের দাম বাড়লে তুমি কফি বা জুসে সরে যেতে পারো; ঝুড়ি স্থির ধরলে সেই সরে যাওয়া ধরা পড়ে না।",
+   "## Core মানে কী",
+   "খাবার ও জ্বালানির দাম খুব দ্রুত ওঠানামা করে। এক মাসে তেলের দাম লাফিয়ে উঠলে headline inflation বেড়ে যায়, আবার পরের মাসে নেমেও যায়। তাই নীতিনির্ধারকরা খাবার ও জ্বালানি বাদ দিয়ে core inflation দেখেন, যাতে স্থায়ী প্রবণতাটা বোঝা যায়। আজকের হিসাবে headline 3.8% আর core 3.4%: দুটোই Fed-এর লক্ষ্যের অনেক ওপরে। Core বাড়ছে মানে চাপ শুধু তেলের ধাক্কায় সীমিত নয়, বরং ভাড়া, সেবা ও মজুরির মতো খাতেও ছড়িয়েছে।",
+   "## Inflation বাড়লে central bank কী করে",
+   "ধরো দাম বাড়ছে। Central bank তখন policy rate বাড়ায়। ফলে ব্যাংকঋণ ব্যয়বহুল হয়, মানুষ ও কোম্পানি কম ধার নেয়, খরচ কমে, চাহিদা কমে আর দামের চাপ কমে। একে বলে monetary tightening। কিন্তু এর খরচও আছে: ঋণ ব্যয়বহুল হলে কোম্পানি বিনিয়োগ কমায়, চাকরি তৈরি ধীর হয়। আজকের খবরেই সেই টানাপোড়েন দেখা যাচ্ছে। একদিকে inflation বেশি, অন্যদিকে November-এ durable goods orders 1.6% কমেছে এবং core capital goods orders, অর্থাৎ ব্যবসার বিনিয়োগের নির্দেশক, কমেছে 1.5%।",
+   "## Policy lag: কেন সিদ্ধান্ত কঠিন",
+   "Monetary policy-র ফল পেতে সময় লাগে, প্রায়ই কয়েক মাস থেকে এক বছরের বেশি। এই কারণে Fed এমন তথ্য দেখে সিদ্ধান্ত নেয় যা পুরনো হয়ে গেছে। যদি হার বেশি বাড়ায়, মন্দার ঝুঁকি। যদি যথেষ্ট না বাড়ায়, inflation expectation চড়ে যাওয়ার ঝুঁকি: মানুষ ভাবতে শুরু করে দাম আরও বাড়বে, তাই বেশি মজুরি চায়, কোম্পানি বেশি দাম রাখে, আর inflation নিজেই নিজেকে টেনে আনে। এই সূক্ষ্ম ভারসাম্যই central banking-এর আসল কঠিন কাজ। কিছু অর্থনীতিবিদ মনে করছেন core PCE-র শীর্ষ হয়তো November-ই; অন্যরা মনে করেন এখনই থামা ঠিক হবে না।",
+   "## বাজার ও ভারতের ওপর প্রভাব",
+   "Fed হার বাড়ালে ডলারে বিনিয়োগের আয় বাড়ে, তাই উদীয়মান বাজার থেকে টাকা বেরিয়ে যেতে পারে এবং রুপির মতো মুদ্রা চাপে পড়ে। আজই রুপি ডলারপ্রতি 92.845-এ বন্ধ হয়েছে, 93-এর কাছাকাছি গিয়ে। অবশ্য এখানে প্রধান কারণ হিসেবে বছর শেষের ডলার চাহিদা ও তেলের দাম বলা হয়েছে, তাই সরাসরি Fed-কে দায়ী করা ঠিক হবে না। তবু মনে রাখার বিষয়: বিদেশের সুদের হার আমাদের মুদ্রা ও শেয়ারবাজারে পৌঁছে যায়।",
+   "## BBA ছাত্রদের জন্য ব্যবহারিক শিক্ষা",
+   "প্রথমত, কোনো inflation সংখ্যা দেখলে জিজ্ঞেস করো: এটি headline, না core? দ্বিতীয়ত, central bank-এর সিদ্ধান্তকে সবসময় দুই দিক থেকে দেখো: inflation কমানো বনাম প্রবৃদ্ধি রক্ষা। তৃতীয়ত, বাজারের প্রতিক্রিয়া মাপার সময় শুধু একটি খবর নয়, expectation দেখো: বাজার আগে থেকেই hike ধরে নিলে খবরে বড় নড়াচড়া নাও হতে পারে। Interview-তে এই তিনটি পয়েন্ট নিজের ভাষায় বলতে পারলেই তুমি অনেকের চেয়ে এগিয়ে থাকবে।"
+  ],
+  "takeaways": [
+   "Core inflation খাবার ও জ্বালানি বাদ দিয়ে স্থায়ী প্রবণতা দেখায়; আজ US core PCE 3.4%।",
+   "Inflation বেশি থাকলে central bank সুদ বাড়ায়, কিন্তু এতে প্রবৃদ্ধি ও বিনিয়োগ কমার ঝুঁকি থাকে।",
+   "Policy lag ও expectation বোঝা ছাড়া central bank-এর সিদ্ধান্ত বোঝা যায় না।"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "November-এ US core PCE inflation বছরওয়ারি কত বেড়েছে?",
+   "options": [
+    "3.8%",
+    "3.4%",
+    "3.3%",
+    "4.3%"
+   ],
+   "answer": 1,
+   "explain": "Core PCE 3.4%, আর 3.8% হলো headline PCE। 3.3% ছিল October-এর হার।"
+  },
+  {
+   "q": "Core inflation-এ সাধারণত কী বাদ দেওয়া হয়?",
+   "options": [
+    "ভাড়া ও সেবা",
+    "মজুরি",
+    "শিল্পপণ্য",
+    "খাবার ও জ্বালানি"
+   ],
+   "answer": 3,
+   "explain": "খাবার ও জ্বালানির দাম দ্রুত ওঠানামা করে, তাই বাদ দিলে স্থায়ী প্রবণতা বোঝা যায়।"
+  },
+  {
+   "q": "Enterprise Value কীভাবে হিসাব করা হয়?",
+   "options": [
+    "Market cap + ঋণ − নগদ",
+    "Market cap − ঋণ + নগদ",
+    "Market cap + নগদ",
+    "শুধু ঋণ − নগদ"
+   ],
+   "answer": 0,
+   "explain": "EV = Market Capitalisation + Total Debt − Cash।"
+  },
+  {
+   "q": "Arcline SIFCO-র শেয়ারহোল্ডারদের শেয়ারপ্রতি কত নগদ দিচ্ছে?",
+   "options": [
+    "$17.02",
+    "$230",
+    "$32.34",
+    "$90"
+   ],
+   "answer": 2,
+   "explain": "শেয়ারপ্রতি $32.34 নগদ; $17.02 হলো 30 দিনের VWAP, আর $230 মিলিয়ন enterprise value।"
+  },
+  {
+   "q": "Trump-এর মন্তব্যের পর Brent crude প্রায় কত শতাংশ কমে settle করেছে?",
+   "options": [
+    "3.5%",
+    "1%",
+    "10%",
+    "13%"
+   ],
+   "answer": 0,
+   "explain": "Brent প্রায় 3.5% কমে $90.65-এ settle করেছে; 13% ছিল আগের পাঁচ দিনের বৃদ্ধি।"
+  }
+ ],
+ "en": {
+  "dateLabel": "Thursday, 24 December 2026",
+  "news": [
+   {
+    "id": "n1",
+    "category": "Inflation & Fed",
+    "title": "US PCE inflation hits 3.8% and core PCE 3.4% in November: odds of a January Fed rate hike rise to about 85%",
+    "summary": "The PCE price index, the Fed's preferred inflation gauge, rose 3.8% year on year in November, above the 3.7% expected. Core PCE, which strips out food and energy, rose 3.4%, up from 3.3% in October and the highest since October 2023. Reports say CME FedWatch now shows about an 85% chance of a 25 basis point rate hike in January. Pantheon Macroeconomics says the reading is still too high for the FOMC to pause in January, though it thinks November may be the peak for core PCE.",
+    "why": "The core rule of monetary policy: when inflation stays above target, a central bank raises interest rates. Knowing the difference between core and headline inflation is a common interview question.",
+    "source": {
+     "name": "The Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/23/the-fed-s-preferred-core-inflation-metric-just-hit-a-three-year-high-increasing-the-odds-of-a-rate-hike-in-january/"
+    }
+   },
+   {
+    "id": "n2",
+    "category": "Stock markets",
+    "title": "Dow closes above 50,000 as Nvidia jumps about 4.4% and lifts the Nasdaq",
+    "summary": "On Wednesday the S&P 500 rose 0.82% to 7,378.44, the Dow Jones rose 0.65% to 50,106.46 and the Nasdaq rose 1.14% to 25,028.96. Chip stocks recovered from the previous day's fall: Nvidia gained about 4.4% to close at $140.81. Analysts linked this to Trump's doubts about the chip export bill and a report of a big SpaceX chip order, which is still a report and not a confirmed contract. That the market rose despite a hot PCE reading shows investors were willing to take risk at year end.",
+    "why": "A good example of market indices, sector rotation and how share prices react to news (market efficiency).",
+    "source": {
+     "name": "The Company Chronicle",
+     "url": "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026"
+    }
+   },
+   {
+    "id": "n3",
+    "category": "Oil & commodities",
+    "title": "Brent falls about 3.5% to $90.65 after Trump says there is no immediate plan on Iran",
+    "summary": "Trump said there is no immediate plan on Iran. Brent crude then fell 3.5% to settle at $90.65 a barrel, while WTI fell 3.6% to about $81. That ended a five-day run in which Brent rose about 13%. Analysts warn, however, that shipping risks in the region remain acute, so the drop may not last.",
+    "why": "Shows how a geopolitical risk premium enters and leaves commodity prices through supply, demand and expectations.",
+    "source": {
+     "name": "Rigzone",
+     "url": "https://www.rigzone.com/news/oil_falls_as_trump_eases_iran_strike_fears-23-dec-2026-185394-article"
+    }
+   },
+   {
+    "id": "n4",
+    "category": "M&A & infrastructure",
+    "title": "ArcLight and NCIA buy 65% of Brookfield's Pennsylvania hydro portfolio, valued at about $3.4 billion",
+    "summary": "A vehicle managed by ArcLight and the North Carolina Investment Authority (NCIA) are buying 65% of Brookfield's 714 MW Pennsylvania hydroelectric portfolio, which has an implied enterprise value of about $3.4 billion. Brookfield keeps 10% and will keep operating the plants, while another institutional investor buys the remaining 25%. A hyperscaler has 20-year power purchase agreements covering 670 MW at Safe Harbor and Holtwood.",
+    "why": "Part of corporate finance: how partial stake sales recycle capital and how long-term contracts secure cash flows.",
+    "source": {
+     "name": "Trend and Ticker",
+     "url": "https://trendandticker.com/news/markets/capital-markets/2026-12-22/brookfield-bam-sells-65-percent-pennsylvania-hydro-3-4-billion"
+    }
+   },
+   {
+    "id": "n5",
+    "category": "M&A",
+    "title": "Arcline to take SIFCO Industries private for about $230 million: $32.34 a share in cash, a premium of about 90%",
+    "summary": "Arcline Investment Management has agreed to acquire SIFCO Industries (NYSE: SIF). Shareholders get $32.34 a share in cash, about 90% above the 30-day volume-weighted average price of $17.02 as of 18 December. The $230 million figure is the enterprise value, not the equity price. The deal is expected to close by the end of March 2027, subject to regulatory clearances and shareholder approval.",
+    "why": "Take-privates, acquisition premiums and the difference between enterprise value and equity value are core ideas in M&A valuation.",
+    "source": {
+     "name": "SEC (joint press release by SIFCO and Arcline)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000090168/000162828026080771/ex991jointpressrelease.htm"
+    }
+   },
+   {
+    "id": "n6",
+    "category": "India markets",
+    "title": "Sensex gains 134 points to 82,965.33 and Nifty ends at 25,526, snapping a two-day fall",
+    "summary": "On Wednesday the Sensex rose 133.77 points (0.16%) to close at 82,965.33 and the Nifty 50 rose 60.80 points (0.24%) to 25,526. The Nifty reclaimed 25,500 as crude oil fell after Trump's remarks. Banks and autos led the gains while IT stocks lagged. The Sensex and Nifty are still down about 2.8% in December.",
+    "why": "India imports oil, so lower crude brings relief to the market. Understanding sectoral indices also helps in BBA interviews.",
+    "source": {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-23-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-ipo-today-126122300081_1.html"
+    }
+   },
+   {
+    "id": "n7",
+    "category": "Currency",
+    "title": "Rupee closes at 92.845 per dollar on year-end dollar demand and oil worries, near a three-week low",
+    "summary": "The rupee closed at 92.8450 per dollar on Wednesday, against 92.79 at the previous close. During the day it touched a three-week low near 93. Reports cite year-end corporate dollar demand and worries over oil prices. The rupee is about 1% weaker over the last six sessions, and dollar offers from state and foreign banks softened the fall.",
+    "why": "A basic international finance lesson on how the import bill, capital flows and demand and supply move an exchange rate.",
+    "source": {
+     "name": "Business Recorder (Reuters)",
+     "url": "https://www.brecorder.com/news/40454991/indian-rupee-dips-as-year-end-flows-oil-worries-pinch"
+    }
+   },
+   {
+    "id": "n8",
+    "category": "US economy",
+    "title": "US Q3 GDP growth stays at 4.3%, but November durable goods orders fall 1.6%",
+    "summary": "The third estimate of Q3 GDP shows annualized growth of 4.3%, unchanged from the previous estimate and in line with forecasts. Durable goods orders fell 1.6% in November, against an expected 0.7% fall. Orders excluding transportation fell 0.2%, and core capital goods orders fell 1.5%. Initial jobless claims were 181,000, below forecasts.",
+    "why": "Reading GDP, business investment and labour data together shows where the economy is heading, which is the base of macroeconomics.",
+    "source": {
+     "name": "UCapital",
+     "url": "https://ucapital.com/en/news/macro/us-durable-goods-orders-fall-november-gdp-6b2bdd8f422ffeeb5cdc1018"
+    }
+   }
+  ],
+  "market": {
+   "asOf": "Close of Wednesday, 23 December 2026",
+   "items": [
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": "7,378.44",
+     "change": "+0.82%",
+     "dir": "up"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": "50,106.46",
+     "change": "+0.65%",
+     "dir": "up"
+    },
+    {
+     "name": "Nasdaq",
+     "region": "US",
+     "value": "25,028.96",
+     "change": "+1.14%",
+     "dir": "up"
+    },
+    {
+     "name": "Sensex",
+     "region": "India",
+     "value": "82,965.33",
+     "change": "+0.16%",
+     "dir": "up"
+    },
+    {
+     "name": "Nifty 50",
+     "region": "India",
+     "value": "25,526.00",
+     "change": "+0.24%",
+     "dir": "up"
+    },
+    {
+     "name": "Brent Crude",
+     "region": "$ per barrel",
+     "value": "90.65",
+     "change": "-3.46%",
+     "dir": "down"
+    },
+    {
+     "name": "USD/INR",
+     "region": "₹ per dollar",
+     "value": "92.8450",
+     "change": "+0.06%",
+     "dir": "up"
+    }
+   ]
+  },
+  "term": {
+   "term": "Enterprise Value (EV)",
+   "bangla": "Total value of a firm, including debt",
+   "definition": "Enterprise value is the total value of a company: market capitalisation plus debt, minus the cash it holds. A buyer of the whole company pays for the shares and also takes on its debt, so EV is the real price in M&A.",
+   "example": "In today's news Arcline is buying SIFCO at $32.34 a share in cash, and the roughly $230 million figure is the enterprise value, not just the share price. The $3.4 billion for Brookfield's hydro portfolio is also an implied enterprise value.",
+   "formula": "Enterprise Value = Market Capitalisation + Total Debt − Cash",
+   "tip": "In an interview say: equity value covers only shareholders, while EV also covers lenders, so EV/EBITDA is a fairer way to compare two companies."
+  },
+  "gd": {
+   "topic": "With core inflation at 3.4%, should the Fed keep raising rates?",
+   "context": "US core PCE rose to 3.4% in November, a three-year high, and the odds of a January rate hike are put at about 85%. Yet durable goods orders fell and core capital goods orders dropped 1.5%.",
+   "for": [
+    "If inflation stays far above target and rates are not raised, people's inflation expectations can rise.",
+    "Rising core PCE means price pressure is not limited to food and fuel, so tighter policy is needed.",
+    "GDP growth of 4.3% is strong, so the economy can absorb higher rates."
+   ],
+   "against": [
+    "Falling durable goods and business investment suggest demand is weakening, and being too tough could cause a recession.",
+    "Monetary policy works with a lag; the effect of earlier hikes is not fully visible yet.",
+    "Some economists think core PCE may have peaked in November, so the Fed can afford to wait."
+   ]
+  },
+  "blog": {
+   "title": "What core PCE is, and why the Fed is thinking of raising rates",
+   "topic": "Inflation measures, core inflation and monetary policy",
+   "readMin": 5,
+   "body": [
+    "## Starting from today's news",
+    "Data released on Wednesday showed US PCE inflation at 3.8% a year in November and core PCE at 3.4%, the highest core reading since October 2023. Markets did not fall on the news: the Dow closed back above 50,000, though not for the first time. But questions about the Fed's next move have grown, because the odds of a January rate hike are now put at about 85%. Let us build the idea from scratch.",
+    "## What inflation and PCE are",
+    "Inflation is how much prices rise on average over time. There are several ways to measure it. In India we hear about CPI most often. In the US the gauge the Fed watches most is PCE, the Personal Consumption Expenditures price index. It tracks price changes based on what people actually buy.",
+    "## How PCE differs from CPI",
+    "Both measure price changes, but the basket differs. CPI assumes a household buys a fixed set of goods, so the basket stays almost the same even when prices rise. PCE also captures people switching to cheaper substitutes when prices rise, such as buying chicken when beef gets expensive. PCE also includes spending paid by others, such as healthcare paid by insurers. That is why the Fed considers it broader. Think of your own monthly budget: if tea gets costlier you might move to coffee or juice, and a fixed basket would not capture that switch.",
+    "## What 'core' means",
+    "Food and fuel prices swing wildly. If oil jumps in one month, headline inflation rises, and it can drop again the next month. So policymakers look at core inflation, which leaves out food and energy, to see the lasting trend. Today headline is 3.8% and core is 3.4%: both far above the Fed's target. A rising core means pressure is not just an oil shock; it has spread to rents, services and wages.",
+    "## What a central bank does when inflation rises",
+    "Suppose prices are rising. The central bank raises its policy rate. Bank loans become costlier, people and firms borrow less, spending and demand fall, and price pressure eases. This is called monetary tightening. But it has a cost: when loans are expensive, firms invest less and hiring slows. Today's news shows this tension. Inflation is high, yet November durable goods orders fell 1.6% and core capital goods orders, a sign of business investment, fell 1.5%.",
+    "## Policy lag: why the decision is hard",
+    "Monetary policy takes months, sometimes more than a year, to work. So the Fed decides using data that is already old. Raise rates too much and it risks a recession. Raise too little and inflation expectations can run away: people expect higher prices, ask for higher wages, firms keep prices high, and inflation feeds itself. This delicate balance is the hardest part of central banking. Some economists think core PCE may have peaked in November; others say it is too early to stop.",
+    "## Impact on markets and India",
+    "When the Fed raises rates, returns on dollar assets rise, so money can leave emerging markets and currencies like the rupee come under pressure. The rupee closed at 92.845 per dollar today, touching near 93. Reports blame mainly year-end dollar demand and oil prices, though, so we should not blame the Fed directly. Still, remember that foreign interest rates reach our currency and stock market.",
+    "## A practical lesson for BBA students",
+    "First, when you see an inflation number, ask: is this headline or core? Second, always look at a central bank decision from both sides: bringing inflation down versus protecting growth. Third, when judging market reaction, look at expectations and not just the news: if the market already expected a hike, the news may not move prices much. If you can say these three points in your own words in an interview, you will be ahead of many candidates."
+   ],
+   "takeaways": [
+    "Core inflation leaves out food and fuel to show the lasting trend; US core PCE is 3.4% today.",
+    "When inflation stays high a central bank raises rates, but this risks slowing growth and investment.",
+    "You cannot understand a central bank decision without understanding policy lag and expectations."
+   ]
+  },
+  "quiz": [
+   {
+    "q": "By how much did US core PCE inflation rise year on year in November?",
+    "options": [
+     "3.8%",
+     "3.4%",
+     "3.3%",
+     "4.3%"
+    ],
+    "answer": 1,
+    "explain": "Core PCE rose 3.4%, while 3.8% is headline PCE. 3.3% was October's rate."
+   },
+   {
+    "q": "What does core inflation usually leave out?",
+    "options": [
+     "Rent and services",
+     "Wages",
+     "Industrial goods",
+     "Food and energy"
+    ],
+    "answer": 3,
+    "explain": "Food and energy prices swing quickly, so leaving them out shows the lasting trend."
+   },
+   {
+    "q": "How is Enterprise Value calculated?",
+    "options": [
+     "Market cap + debt − cash",
+     "Market cap − debt + cash",
+     "Market cap + cash",
+     "Only debt − cash"
+    ],
+    "answer": 0,
+    "explain": "EV = Market Capitalisation + Total Debt − Cash."
+   },
+   {
+    "q": "How much cash per share is Arcline paying SIFCO shareholders?",
+    "options": [
+     "$17.02",
+     "$230",
+     "$32.34",
+     "$90"
+    ],
+    "answer": 2,
+    "explain": "$32.34 a share in cash; $17.02 is the 30-day VWAP and $230 million is the enterprise value."
+   },
+   {
+    "q": "By roughly what percent did Brent crude fall to settle after Trump's remarks?",
+    "options": [
+     "3.5%",
+     "1%",
+     "10%",
+     "13%"
+    ],
+    "answer": 0,
+    "explain": "Brent fell about 3.5% to $90.65; 13% was the gain over the previous five days."
+   }
+  ],
+  "caseStudy": {
+   "week": "2026-W52",
+   "weekLabel": "21 – 27 December 2026",
+   "company": "Tata Nano",
+   "title": "Tata Nano: why the \"world's cheapest car\" could not succeed",
+   "concept": "Product positioning and low-cost innovation",
+   "intro": "At the 2008 Auto Expo, Tata Motors announced the Nano, aiming at a four-wheel car for around one lakh rupees so that families riding scooters could move up to a safer car. The idea was bold, but the market result was mixed. It is a popular positioning case.",
+   "sections": [
+    {
+     "h": "What it did",
+     "p": "Tata Motors designed deliberately for low cost. The car was kept small, materials and parts were simplified, and extra features were dropped. The aim was to make price the first attraction so that first-time buyers could afford a car. The company promoted the Nano as the common person's car."
+    },
+    {
+     "h": "The result",
+     "p": "The Nano got huge attention, but sales did not grow as Tata had hoped. Sales fell after a few years, and production stopped around 2019. Having to shift the plant from Singur in West Bengal to Sanand in Gujarat also caused early delays and extra cost."
+    },
+    {
+     "h": "Why it did not work",
+     "p": "The biggest reason was perception. The \"cheapest car\" label often turned into \"a poor man's car\", and buying a car is about social standing as well as transport. Many who could afford a Nano paid a little more for another small car."
+    },
+    {
+     "h": "Risks and criticism",
+     "p": "Critics say the focus on price left too little thought for quality, safety and brand image. In low-cost products it is hard to cut costs without buyers feeling they are getting less. Still, this effort at simple, low-cost design (frugal innovation) is still discussed in business education."
+    }
+   ],
+   "lesson": "When you build a low-cost product, fix the buyer's picture of it (positioning) before the price: the difference between \"cheap\" and \"smart value\" is made in the customer's mind.",
+   "question": "How would you position a low-cost product you like so that buyers see it as a smart choice, not a cheap one?"
+  }
+ }
+}

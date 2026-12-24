@@ -1,6 +1,23 @@
 {
  "terms": [
   {
+   "date": "2026-12-24",
+   "term": "Enterprise Value (EV)",
+   "bangla": "একটি কোম্পানির মোট মূল্য (ঋণসহ)",
+   "definition": "Enterprise value হলো কোম্পানির মোট মূল্য: শেয়ারের বাজারমূল্য (market capitalisation) এর সঙ্গে ঋণ যোগ করে হাতে থাকা নগদ বাদ দিলে যা থাকে। যে ক্রেতা পুরো কোম্পানি কেনে, সে শেয়ারের দাম দেয় এবং কোম্পানির ঋণও নিজের ঘাড়ে নেয়, তাই M&A-তে EV-ই আসল দাম।",
+   "example": "আজকের খবরে Arcline SIFCO-কে কিনছে শেয়ারপ্রতি $32.34 নগদে, আর প্রায় $230 মিলিয়ন হলো enterprise value, শুধু শেয়ারের দাম নয়। Brookfield-এর hydro portfolio-র $3.4 বিলিয়নও implied enterprise value।",
+   "formula": "Enterprise Value = Market Capitalisation + Total Debt − Cash",
+   "tip": "Interview-তে বলো: equity value শুধু শেয়ারহোল্ডারদের অংশ, আর EV ঋণদাতাদের অংশও ধরে; তাই দুই কোম্পানির তুলনায় EV/EBITDA বেশি নিরপেক্ষ।",
+   "en": {
+    "term": "Enterprise Value (EV)",
+    "bangla": "Total value of a firm, including debt",
+    "definition": "Enterprise value is the total value of a company: market capitalisation plus debt, minus the cash it holds. A buyer of the whole company pays for the shares and also takes on its debt, so EV is the real price in M&A.",
+    "example": "In today's news Arcline is buying SIFCO at $32.34 a share in cash, and the roughly $230 million figure is the enterprise value, not just the share price. The $3.4 billion for Brookfield's hydro portfolio is also an implied enterprise value.",
+    "formula": "Enterprise Value = Market Capitalisation + Total Debt − Cash",
+    "tip": "In an interview say: equity value covers only shareholders, while EV also covers lenders, so EV/EBITDA is a fairer way to compare two companies."
+   }
+  },
+  {
    "date": "2026-12-23",
    "term": "Supply Shock",
    "bangla": "হঠাৎ সরবরাহ কমে যাওয়ার ধাক্কা",
