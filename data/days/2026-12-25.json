@@ -1,0 +1,554 @@
+{
+ "date": "2026-12-25",
+ "dateLabel": "২৫ ডিসেম্বর ২০২৬, শুক্রবার",
+ "edition": 1,
+ "updatedAt": "2026-12-25T07:10:00+05:30",
+ "generatedBy": "claude",
+ "caseStudy": {
+  "week": "2026-W52",
+  "weekLabel": "২১ – ২৭ ডিসেম্বর ২০২৬",
+  "company": "Tata Nano",
+  "title": "Tata Nano: \"বিশ্বের সবচেয়ে সস্তা গাড়ি\" কেন সফল হতে পারল না",
+  "concept": "Product positioning ও low-cost innovation",
+  "intro": "2008 সালের Auto Expo-তে Tata Motors ঘোষণা করেছিল Nano, যার লক্ষ্য ছিল প্রায় এক লক্ষ টাকায় একটি চার-চাকার গাড়ি, যাতে স্কুটারে চড়া পরিবারগুলো সুরক্ষিত গাড়িতে উঠতে পারে। ধারণাটি ছিল সাহসী, কিন্তু বাজারে ফল হলো মিশ্র। এটি positioning-এর একটি জনপ্রিয় কেস।",
+  "sections": [
+   {
+    "h": "কী করেছিল",
+    "p": "Tata Motors ইচ্ছাকৃতভাবে খরচ কমানোর নকশা করেছিল। গাড়ি ছোট রাখা হয়, উপকরণ ও যন্ত্রাংশ সরল করা হয় এবং বাড়তি সুবিধা বাদ দেওয়া হয়। লক্ষ্য ছিল দামকে প্রথম আকর্ষণ বানানো, যাতে প্রথমবার গাড়ি কেনা ক্রেতারা হাতের নাগালে পান। কোম্পানি Nano-কে সাধারণ মানুষের গাড়ি হিসেবে প্রচার করেছিল।"
+   },
+   {
+    "h": "ফলাফল",
+    "p": "Nano প্রচুর আলোচনা পেয়েছিল, কিন্তু বিক্রি Tata-র প্রত্যাশা অনুযায়ী বাড়েনি। কয়েক বছর পর বিক্রি কমতে থাকে, আর 2019 সালের কাছাকাছি সময়ে গাড়িটির উৎপাদন বন্ধ হয়ে যায়। উৎপাদন-কেন্দ্র পশ্চিমবঙ্গের সিঙ্গুর থেকে গুজরাটের সানন্দে সরাতে হওয়ায় শুরুতেই দেরি ও বাড়তি খরচও হয়েছিল।"
+   },
+   {
+    "h": "কেন কাজ করেনি",
+    "p": "সবচেয়ে বড় কারণ ছিল ধারণার ছাপ। \"সবচেয়ে সস্তা গাড়ি\" পরিচয় ক্রেতাদের কাছে অনেক সময় \"গরিবের গাড়ি\" হয়ে দাঁড়ায়, আর গাড়ি কেনা শুধু যাতায়াতের প্রয়োজন নয়, সামাজিক মর্যাদারও ব্যাপার। যাদের Nano কেনার সামর্থ্য ছিল, তাদের অনেকে একটু বেশি টাকা দিয়ে অন্য ছোট গাড়ি পছন্দ করেছেন।"
+   },
+   {
+    "h": "ঝুঁকি আর সমালোচনা",
+    "p": "সমালোচকদের মতে শুধু দামের ওপর জোর দিয়ে গাড়িটির মান, নিরাপত্তা ও ব্র্যান্ড-ইমেজ নিয়ে ভাবনা কম হয়েছিল। Low-cost পণ্যে খরচ কমাতে গিয়ে ক্রেতা যেন \"কম পাচ্ছে\" মনে না করেন, সে ভারসাম্য রাখা কঠিন। তবে সরল ও কম খরচের নকশা নিয়ে (frugal innovation) এই চেষ্টা আজও ব্যবসা-শিক্ষায় আলোচিত।"
+   }
+  ],
+  "lesson": "Low-cost পণ্য বানালে দাম নয়, ক্রেতার চোখে পণ্যটির ছবি (positioning) আগে ঠিক করতে হবে: \"সস্তা\" আর \"স্মার্ট মূল্যের\" মধ্যে পার্থক্য ক্রেতার মনে তৈরি হয়।",
+  "question": "তোমার পছন্দের কোনো low-cost পণ্যকে কীভাবে positioning করলে ক্রেতা সেটিকে \"সস্তা\" নয়, \"স্মার্ট পছন্দ\" ভাববে?"
+ },
+ "news": [
+  {
+   "id": "n1",
+   "category": "Takeover",
+   "title": "Imperial Brands-এর board Altria ও Japan Tobacco-র শেয়ারপ্রতি £40 নগদের প্রস্তাবে সমর্থন দিতে ঝুঁকছে",
+   "summary": "তামাক কোম্পানি Imperial Brands-এর board জানিয়েছে, Altria ও Japan Tobacco-র শেয়ারপ্রতি £40 নগদের 'best and final' প্রস্তাবের অর্থনৈতিক শর্ত তারা সর্বসম্মতভাবে সুপারিশ করতে ঝুঁকছে, যদি নিয়ন্ত্রক ছাড়পত্র, কর্মী-সুরক্ষা ও regulatory risk-এর বণ্টনের মতো বাকি শর্তে সমঝোতা হয়। প্রস্তাবে পুরো কোম্পানির মূল্য প্রায় £30.2 বিলিয়ন, এবং এটি আগের চারটি প্রত্যাখ্যাত প্রস্তাবের পর এসেছে। তবে Altria স্পষ্ট করেছে এটি এখনও firm offer নয়। Takeover Panel firm offer ঘোষণার সময়সীমা (PUSU deadline) 15 January পর্যন্ত বাড়িয়েছে।",
+   "why": "Takeover-এ board-এর সুপারিশ, premium ও deadline কীভাবে কাজ করে তা এই খবরে পরিষ্কার দেখা যায়; M&A আর corporate governance-এর মূল উদাহরণ।",
+   "source": {
+    "name": "Imperial Brands",
+    "url": "https://www.imperialbrandsplc.com/news/key-announcements/2026/imperial-brands-response-to-statement-from-altria--acting-togeth1"
+   }
+  },
+  {
+   "id": "n2",
+   "category": "M&A",
+   "title": "Ares প্রতি unit $11 নগদে XPLR Infrastructure কিনছে, আগের বন্ধ দামের প্রায় দ্বিগুণ",
+   "summary": "Ares প্রতি unit $11 নগদে XPLR Infrastructure-এর public unit কিনতে রাজি হয়েছে, যা আগের বন্ধ দাম $5.51-এর চেয়ে 100% বেশি। খবরে শেয়ারের দাম প্রায় 97% লাফিয়েছে। চুক্তির আকার প্রায় $1.04 বিলিয়ন। Ares-এর একটি infrastructure fund operating partnership-এর প্রায় 70% পাবে, আর NextEra Energy-র একটি subsidiary বাকি 30% রাখবে। চুক্তিতে 45 দিনের go-shop period আছে এবং 2027-এর দ্বিতীয় প্রান্তিকে (Q2) deal শেষ হওয়ার কথা।",
+   "why": "Take-private deal-এ premium, go-shop ও leveraged financing কীভাবে সাজানো হয়, M&A অধ্যায়ের সেই বাস্তব উদাহরণ।",
+   "source": {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/xplr-infrastructure-shares-surge-97-142000487.html"
+   }
+  },
+  {
+   "id": "n3",
+   "category": "বাণিজ্য",
+   "title": "US-China trade truce আরও ছয় মাস বাড়ল, July 10, 2027 পর্যন্ত",
+   "summary": "Treasury Secretary Scott Bessent ও USTR Jamieson Greer জানিয়েছেন, Busan Agreement-এর মেয়াদ ছয় মাস বাড়ানো হয়েছে, যা এতদিন 10 January 2027-এ শেষ হওয়ার কথা ছিল। চীন rare earth, gallium, germanium, antimony ও graphite রপ্তানির জন্য মার্কিন ব্যবহারকারীদের general licence দেবে। চুক্তিতে চড়া tariff ফেরার ঝুঁকি পিছিয়ে গেল, কিন্তু AI chip-এর export control এর আওতায় পড়ে না। চীনের বাণিজ্য মন্ত্রণালয় বৃহস্পতিবার এটি নিশ্চিত করেছে।",
+   "why": "Tariff আর export control কীভাবে supply chain ও কোম্পানির খরচ বদলে দেয়, আন্তর্জাতিক ব্যবসার পাঠে এটি কাজে লাগবে।",
+   "source": {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+   }
+  },
+  {
+   "id": "n4",
+   "category": "বিশ্ব বাজার",
+   "title": "Christmas Eve-র ছোট session-এ Wall Street-এ S&P 500 0.71% বেড়ে 7,430.93-এ বন্ধ",
+   "summary": "বৃহস্পতিবার দুপুর 1টায় শেষ হওয়া ছোট session-এ S&P 500 0.71% বেড়ে 7,430.93, Dow Jones 0.86% বেড়ে 50,539.15 এবং Nasdaq 0.63% বেড়ে 25,187.15-এ বন্ধ হয়েছে। US-China trade truce বাড়ানোর খবর ও AI নিয়ে আশাবাদ বাজারকে ঠেলেছে। US বাজার 25 December বন্ধ, আবার খুলবে 28 December-এ। সাম্প্রতিক এক বিশ্লেষণে বলা হয়েছে, গত তিন বছর Santa Claus rally দেখা যায়নি।",
+   "why": "Index-এর ওঠানামার পেছনের কারণ (trade news, sentiment) বোঝা equity market অধ্যায়ের মূল দক্ষতা।",
+   "source": {
+    "name": "The Motley Fool",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/"
+   }
+  },
+  {
+   "id": "n5",
+   "category": "ভারতের বাজার",
+   "title": "Sensex 786 পয়েন্ট পড়ে 82,179.20-এ, Nifty 25,280.40-এ বন্ধ",
+   "summary": "Christmas Eve-তে Sensex 786.13 পয়েন্ট (প্রায় 0.95%) পড়ে 82,179.20-এ এবং Nifty 50 245.60 পয়েন্ট (0.96%) পড়ে 25,280.40-এ বন্ধ হয়েছে। IT, FMCG, auto ও realty সবচেয়ে বেশি পড়েছে, Nifty Bank তুলনায় কম। বিশ্লেষকদের মতে US-এ rate hike-এর আশঙ্কা, উঁচু bond yield এবং ছুটির মেজাজে FII-দের কেনা কম হওয়া এর কারণ। 25 December ভারতের বাজার বন্ধ।",
+   "why": "দেশের বাজার কীভাবে Fed-এর নীতি ও FII flow-র সঙ্গে জুড়ে আছে তা বোঝা global linkage-এর ভালো উদাহরণ।",
+   "source": {
+    "name": "Business Standard",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-24-nse-bse-sensex-today-nifty50-gift-nifty-carlsberg-india-ipo-listing-today-126122400079_1.html"
+   }
+  },
+  {
+   "id": "n6",
+   "category": "অর্থনীতি",
+   "title": "US-তে বেকার-ভাতার আবেদন 181,000, চার সপ্তাহের গড় 184,500: June 1969-এর পর সর্বনিম্ন",
+   "summary": "Labor Department জানিয়েছে, 19 December-এ শেষ সপ্তাহে প্রথমবার বেকার-ভাতার আবেদন 181,000, আগের সপ্তাহের মতোই এবং Reuters জরিপের 190,000 অনুমানের চেয়ে কম। চার সপ্তাহের গড় 184,500-এ নেমে June 1969-এর পর সর্বনিম্ন হয়েছে। তবে অন্তত 17টি রাজ্যে cyberattack-এ benefit portal বন্ধ থাকায় তথ্য কিছুটা অস্পষ্ট, আর অর্থনীতিবিদরা portal ঠিক হলে সংখ্যা বাড়বে বলে আশা করছেন।",
+   "why": "Labour market-এর শক্ত অবস্থা Fed-এর সুদের সিদ্ধান্তকে প্রভাবিত করে; unemployment ও monetary policy-র সম্পর্ক এখান থেকে বোঝা যায়।",
+   "source": {
+    "name": "StockAnalysis (Reuters-based)",
+    "url": "https://stockanalysis.com/news/jobless-claims-december-23-2026/"
+   }
+  },
+  {
+   "id": "n7",
+   "category": "জ্বালানি",
+   "title": "Trump Iran-এ তাৎক্ষণিক পদক্ষেপ না নেওয়ার ইঙ্গিত দেওয়ায় Brent প্রায় $90-এ",
+   "summary": "Trump জানিয়েছেন Iran-এর বিরুদ্ধে এখনই নতুন পদক্ষেপের পরিকল্পনা নেই, যদিও ভবিষ্যতের সম্ভাবনা বাদ দেননি। Christmas Eve-র সকালে Brent প্রায় 0.5% কমে $90.21 এবং WTI প্রায় $81-এ নেমেছে। আগের দিন Brent $90.65-এ settle করেছিল, 3%-এর বেশি পতনে। Basra-র দক্ষিণে তিনটি tanker আক্রান্ত হওয়ার খবরে supply-ঝুঁকি এখনও বাজারের নজরে।",
+   "why": "Geopolitical risk কীভাবে তেলের দাম ও আমদানিকারক দেশের খরচ বদলায়, supply shock-এর ধারণা বোঝার জন্য জরুরি।",
+   "source": {
+    "name": "HDFC Sky",
+    "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-24-2026-brent-crude-falls-0-5percent-to-90-2-as-concerns-over-iran-conflict-ease"
+   }
+  },
+  {
+   "id": "n8",
+   "category": "মুদ্রা",
+   "title": "ডলারের বিপরীতে রুপি 21 paise কমে 93.00-এ বন্ধ (provisional)",
+   "summary": "রুপি বৃহস্পতিবার 21 paise কমে প্রতি ডলার 93.00-এ (provisional) বন্ধ হয়েছে। আগের দিন পাঁচ সেশনের পতনধারা থামিয়ে 3 paise বেড়ে 92.79-এ বন্ধ হয়েছিল। কারণ হিসেবে শক্তিশালী ডলার, দুর্বল দেশীয় শেয়ারবাজার এবং US Treasury yield-এর উচ্চ স্তর ও আরও সুদ বাড়ার প্রত্যাশা উল্লেখ করা হয়েছে। বিশ্লেষকরা ছুটির সপ্তাহে 92.80–93.25 পরিসর আশা করছেন।",
+   "why": "Exchange rate আমদানি-রপ্তানি ও বিদেশি ঋণের খরচে কী প্রভাব ফেলে, তা বোঝার জন্য রুপির এই নড়াচড়া ভালো উদাহরণ।",
+   "source": {
+    "name": "Daily Excelsior (PTI)",
+    "url": "https://www.dailyexcelsior.com/rupee-falls-21-paise-to-close-at-93-00-against-us-dollar/"
+   }
+  }
+ ],
+ "market": {
+  "asOf": "২৪ ডিসেম্বর ২০২৬, বৃহস্পতিবারের ক্লোজিং",
+  "items": [
+   {
+    "name": "S&P 500",
+    "region": "US",
+    "value": "7,430.93",
+    "change": "+0.71%",
+    "dir": "up"
+   },
+   {
+    "name": "Dow Jones",
+    "region": "US",
+    "value": "50,539.15",
+    "change": "+0.86%",
+    "dir": "up"
+   },
+   {
+    "name": "Nasdaq",
+    "region": "US",
+    "value": "25,187.15",
+    "change": "+0.63%",
+    "dir": "up"
+   },
+   {
+    "name": "Sensex",
+    "region": "India",
+    "value": "82,179.20",
+    "change": "-0.95%",
+    "dir": "down"
+   },
+   {
+    "name": "Nifty 50",
+    "region": "India",
+    "value": "25,280.40",
+    "change": "-0.96%",
+    "dir": "down"
+   },
+   {
+    "name": "USD/INR",
+    "region": "₹ প্রতি ডলার",
+    "value": "93.00",
+    "change": "+21 paise",
+    "dir": "up"
+   }
+  ]
+ },
+ "term": {
+  "term": "Put Up or Shut Up (PUSU) Deadline",
+  "bangla": "হয় firm offer দাও, নয়তো সরে যাও: takeover-এর সময়সীমা",
+  "definition": "UK Takeover Code-এর নিয়ম: কোনো সম্ভাব্য ক্রেতার নাম প্রকাশ্যে এলে তাকে নির্দিষ্ট সময়ের (সাধারণত 28 দিন) মধ্যে firm offer ঘোষণা করতে হয়, নয়তো সরে দাঁড়াতে হয়। Takeover Panel-এর অনুমতিতে এই সময়সীমা বাড়ানো যায়। এতে লক্ষ্য কোম্পানি দীর্ঘদিন অনিশ্চয়তায় থাকে না।",
+  "example": "Imperial Brands-এর ক্ষেত্রে Altria ও Japan Tobacco-কে এখন 15 January পর্যন্ত সময় দেওয়া হয়েছে: তার মধ্যে firm offer দিতে হবে, নয়তো সরে যেতে হবে।",
+  "formula": "",
+  "tip": "Interview-তে বলো: PUSU ক্রেতার ওপর চাপ রাখে ও target-এর কর্মী-বিনিয়োগকারীদের অনিশ্চয়তা কমায়; 'minded to recommend' মানে firm offer নয়।"
+ },
+ "gd": {
+  "topic": "কোনো কোম্পানির board কি বারবার takeover প্রস্তাব ফিরিয়ে দিয়ে দাম বাড়ানোর চেষ্টা করা উচিত?",
+  "context": "Imperial Brands-এর board চারটি প্রস্তাব ফিরিয়ে দেওয়ার পর শেয়ারপ্রতি £40-এর পঞ্চম প্রস্তাবে সমর্থন দিতে ঝুঁকছে। অন্যদিকে XPLR-এর unitholder $11 নগদে 100% premium পাচ্ছেন।",
+  "for": [
+   "বারবার না বললে ক্রেতা দাম বাড়াতে বাধ্য হয়, ফলে শেয়ারহোল্ডাররা বেশি দাম পান।",
+   "Board-এর দায়িত্ব কোম্পানির দীর্ঘমেয়াদি মূল্য রক্ষা করা, প্রথম প্রস্তাবে রাজি হওয়া নয়।",
+   "শর্ত (regulatory risk, কর্মী-সুরক্ষা) নিয়ে দর-কষাকষির সুযোগ বাড়ে।"
+  ],
+  "against": [
+   "বেশি টানাটানিতে ক্রেতা সরে গেলে শেয়ারহোল্ডাররা ভালো প্রস্তাব হারাতে পারেন।",
+   "দীর্ঘ অনিশ্চয়তায় কর্মী, গ্রাহক ও ব্যবস্থাপনার মনোযোগ নষ্ট হয়।",
+   "নিজেদের পদ বাঁচাতে board প্রস্তাব ফেরাচ্ছে কি না, এ নিয়ে স্বার্থের সংঘাতের প্রশ্ন ওঠে।"
+  ]
+ },
+ "blog": {
+  "title": "Takeover bid কীভাবে কাজ করে: Imperial Brands থেকে XPLR",
+  "topic": "Takeover, premium, PUSU deadline ও go-shop",
+  "readMin": 5,
+  "body": [
+   "## আজকের খবর থেকে শুরু",
+   "তামাক কোম্পানি Imperial Brands-এর board জানিয়েছে, Altria ও Japan Tobacco শেয়ারপ্রতি £40 নগদের যে প্রস্তাব দিয়েছে, বাকি শর্তে সমঝোতা হলে তার অর্থনৈতিক শর্ত তারা সুপারিশ করতে ঝুঁকছে। পুরো কোম্পানির মূল্য প্রায় £30.2 বিলিয়ন, আর এটি চারটি প্রত্যাখ্যাত প্রস্তাবের পর এসেছে। একই দিনে আরেকটি খবর: Ares প্রতি unit $11 নগদে XPLR Infrastructure কিনতে চায়, যা আগের বন্ধ দাম $5.51-এর চেয়ে 100% বেশি। দুটোই takeover, কিন্তু গল্প আলাদা। আজ আমরা বুঝব takeover bid আসলে কীভাবে কাজ করে।",
+   "## Takeover কী এবং premium কেন দিতে হয়",
+   "Takeover মানে একটি কোম্পানি বা বিনিয়োগকারী গোষ্ঠী অন্য কোম্পানির নিয়ন্ত্রণ কিনে নেওয়া। পাবলিক কোম্পানির শেয়ার বাজারে প্রতিদিন কেনাবেচা হয়, তাই ক্রেতাকে সাধারণত বাজারদামের চেয়ে বেশি দাম দিতে হয়। এই বাড়তি অংশের নাম premium। XPLR-এর ক্ষেত্রে premium 100%: শেয়ারহোল্ডার $5.51-এর জায়গায় $11 পাচ্ছেন। ক্রেতা কেন এত বেশি দেয়? কারণ সে মনে করে কোম্পানির নিয়ন্ত্রণ পেলে ভবিষ্যতের আয়, খরচ কমানো বা synergy থেকে সেই বাড়তি টাকা উঠে আসবে। আবার শেয়ারহোল্ডারকেও রাজি করাতে হলে বাজারদামের চেয়ে লোভনীয় কিছু দিতে হয়।",
+   "## Board কেন 'না' বলে",
+   "ক্রেতা প্রথমে সাধারণত board-এর কাছে প্রস্তাব পাঠায়। Board-এর দায়িত্ব শেয়ারহোল্ডারদের স্বার্থ দেখা, তাই দাম কম মনে হলে তারা প্রস্তাব ফিরিয়ে দেয়। এতে ক্রেতা দাম বাড়াতে পারে। Imperial Brands চারবার না বলেছে, পঞ্চম প্রস্তাব 'best and final' বলে ঘোষিত হওয়ার পর board বলেছে তারা 'minded to recommend' করতে ঝুঁকছে। এর মানে চূড়ান্ত অনুমোদন নয়। অর্থনৈতিক শর্ত পছন্দ হয়েছে, কিন্তু নিয়ন্ত্রক ছাড়পত্র, কর্মী-সুরক্ষা ও regulatory risk কার ঘাড়ে যাবে, সেসব এখনও ঠিক হয়নি। Altria নিজেও বলেছে এটি এখনও firm offer নয়।",
+   "## ঘড়ির কাঁটা: PUSU deadline",
+   "যুক্তরাজ্যে নিয়ম হলো, সম্ভাব্য ক্রেতার নাম প্রকাশ্যে এলে তাকে নির্দিষ্ট সময়ের মধ্যে হয় firm offer ঘোষণা করতে হবে, নয়তো সরে দাঁড়াতে হবে। একে বলে 'Put Up or Shut Up' (PUSU)। এতে target কোম্পানি অনির্দিষ্টকাল অনিশ্চয়তায় থাকে না। Takeover Panel Imperial-এর ক্ষেত্রে এই সময়সীমা 15 January পর্যন্ত বাড়িয়েছে। অর্থাৎ ক্রেতার হাতে সময় আছে, কিন্তু চিরকাল নয়।",
+   "## Go-shop: আরও ভালো দাম আছে কি?",
+   "XPLR-এর চুক্তিতে 45 দিনের go-shop period আছে। এই সময় target কোম্পানি অন্য ক্রেতার কাছ থেকে আরও ভালো প্রস্তাব খুঁজতে পারে। যুক্তি হলো, শেয়ারহোল্ডাররা যেন নিশ্চিত হন যে তাঁরা সেরা দামই পাচ্ছেন। এছাড়া এই deal-এ Ares-এর fund প্রায় $1.5 বিলিয়ন equity দেবে এবং partnership প্রায় $1.9 বিলিয়নের Term Loan B তুলবে। অর্থাৎ ঋণ আর equity মিলিয়ে কেনা হচ্ছে, যা private equity-র নামী কৌশল। খেয়াল রাখো, ঋণ বাড়লে সুদের চাপও বাড়ে।",
+   "## দুই deal-এর তুলনা",
+   "Imperial-এর ক্ষেত্রে ক্রেতারা অনেক বড় কোম্পানি, প্রস্তাব বারবার প্রত্যাখ্যাত হয়েছে এবং ছাড়পত্রই বড় প্রশ্ন, কারণ বিশ্বজুড়ে নিয়ন্ত্রকের অনুমতি লাগবে। XPLR-এর ক্ষেত্রে ক্রেতা একটি private fund, আর কোম্পানিকে stock market থেকে সরিয়ে বেসরকারি করা হচ্ছে (take-private)। একটিতে দর-কষাকষির লড়াই, অন্যটিতে প্রায় সরাসরি চুক্তি। দুটি থেকেই বোঝা যায় deal-এর ধরন বদলালে ঝুঁকিও বদলায়।",
+   "## Deal কেন ভেস্তে যায়",
+   "Firm offer ঘোষণা হলেও deal শেষ হতে সময় লাগে। প্রথম বাধা নিয়ন্ত্রক ছাড়পত্র: বড় তামাক কোম্পানির কেনাবেচায় একাধিক দেশের প্রতিযোগিতা-নিয়ন্ত্রক দেখবে বাজারে প্রতিযোগিতা কমছে কি না। দ্বিতীয় বাধা শেয়ারহোল্ডারদের ভোট: প্রস্তাব যত লোভনীয়ই হোক, যথেষ্ট সংখ্যক শেয়ারহোল্ডার রাজি না হলে deal এগোয় না। তৃতীয় বাধা অর্থায়ন: ক্রেতা ঋণ তুলতে না পারলে বা সুদের হার বেড়ে গেলে হিসাব বদলে যায়। তাই নগদ প্রস্তাব দেখে আনন্দ করার আগে এই তিনটি শর্ত মিলিয়ে দেখা ভালো। মনে রেখো, ঘোষণা আর সম্পন্ন হওয়ার মাঝখানে ঝুঁকিটাই বিনিয়োগকারীর আসল হিসাব, আর সেই ঝুঁকির দাম শেয়ারের দামে আগেই ঢুকে যায়, যাকে বলে merger arbitrage spread।",
+   "## BBA ছাত্রের জন্য ব্যবহারিক শিক্ষা",
+   "প্রথমত, কোনো takeover খবর পড়লে তিনটি জিনিস খুঁজবে: দাম কত, premium কত, আর সেটা firm offer কি না। 'Minded to recommend' আর 'agreed deal' এক নয়। দ্বিতীয়ত, শর্তগুলো দেখো: regulatory clearance, financing আর সময়সীমা। তৃতীয়ত, শেয়ারহোল্ডার হিসেবে ভাবো, বাজার যদি 100% premium দেয়, তাহলে কোম্পানির আগের দাম কি অতিরিক্ত কম ছিল? Case interview-তে এই প্রশ্নই বারবার আসে: ক্রেতা কেন এত দিচ্ছে, আর টাকা কীভাবে তুলবে?"
+  ],
+  "takeaways": [
+   "Takeover-এ ক্রেতা বাজারদামের ওপর premium দেয়; 'minded to recommend' মানে firm offer নয়।",
+   "PUSU deadline ক্রেতাকে হয় firm offer দিতে, নয়তো সরে যেতে বাধ্য করে।",
+   "Go-shop period ও financing কাঠামো দেখে deal-এর ঝুঁকি বোঝা যায়।"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Imperial Brands-এর জন্য Altria ও Japan Tobacco-র প্রস্তাব শেয়ারপ্রতি কত?",
+   "options": [
+    "£30.2",
+    "£40",
+    "$11",
+    "$38.6"
+   ],
+   "answer": 1,
+   "explain": "শেয়ারপ্রতি £40 নগদ; £30.2 বিলিয়ন হলো পুরো কোম্পানির মূল্য।"
+  },
+  {
+   "q": "Imperial Brands-এর firm offer ঘোষণার সময়সীমা (PUSU deadline) কবে পর্যন্ত বাড়ল?",
+   "options": [
+    "28 December",
+    "10 January",
+    "31 March",
+    "15 January"
+   ],
+   "answer": 3,
+   "explain": "Takeover Panel সময়সীমা 15 January পর্যন্ত বাড়িয়েছে।"
+  },
+  {
+   "q": "Ares-এর XPLR Infrastructure কেনার প্রস্তাবে আগের বন্ধ দামের ওপর premium প্রায় কত?",
+   "options": [
+    "10%",
+    "32.5%",
+    "100%",
+    "50%"
+   ],
+   "answer": 2,
+   "explain": "$11 বনাম $5.51, অর্থাৎ প্রায় 100% premium।"
+  },
+  {
+   "q": "XPLR চুক্তির go-shop period কত দিনের?",
+   "options": [
+    "45 দিন",
+    "30 দিন",
+    "60 দিন",
+    "90 দিন"
+   ],
+   "answer": 0,
+   "explain": "চুক্তিতে 45 দিনের go-shop period আছে।"
+  },
+  {
+   "q": "US-China trade truce এখন কত তারিখ পর্যন্ত বাড়ানো হয়েছে?",
+   "options": [
+    "10 January 2027",
+    "10 July 2027",
+    "10 July 2026",
+    "31 December 2027"
+   ],
+   "answer": 1,
+   "explain": "ছয় মাস বাড়িয়ে 10 July 2027 পর্যন্ত।"
+  }
+ ],
+ "en": {
+  "dateLabel": "Friday, 25 December 2026",
+  "news": [
+   {
+    "id": "n1",
+    "category": "Takeover",
+    "title": "Imperial Brands board is inclined to back Altria and Japan Tobacco's £40-a-share cash offer",
+    "summary": "The board of tobacco maker Imperial Brands said it is minded to unanimously recommend the economic terms of Altria and Japan Tobacco's 'best and final' £40-a-share cash proposal, provided the other terms are agreed, such as regulatory clearance, treatment of employees and the allocation of regulatory risk. The offer values the whole company at about £30.2 billion and follows four rejected approaches. Altria stressed it is not yet a firm offer. The Takeover Panel extended the deadline for a firm offer (the PUSU deadline) to 15 January.",
+    "why": "This story shows how a board recommendation, a premium and a deadline work in a takeover: a core M&A and corporate governance example.",
+    "source": {
+     "name": "Imperial Brands",
+     "url": "https://www.imperialbrandsplc.com/news/key-announcements/2026/imperial-brands-response-to-statement-from-altria--acting-togeth1"
+    }
+   },
+   {
+    "id": "n2",
+    "category": "M&A",
+    "title": "Ares to buy XPLR Infrastructure at $11 a unit in cash, almost double the last close",
+    "summary": "Ares agreed to buy XPLR Infrastructure's public units for $11 each in cash, 100% above the previous close of $5.51. The units jumped about 97% on the news. The deal is worth about $1.04 billion. An Ares infrastructure fund is expected to hold about 70% of the operating partnership, while a NextEra Energy subsidiary keeps the other 30%. The agreement has a 45-day go-shop period and is expected to close in the second quarter of 2027.",
+    "why": "A real take-private deal showing premium, go-shop and leveraged financing, straight from the M&A chapter.",
+    "source": {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/xplr-infrastructure-shares-surge-97-142000487.html"
+    }
+   },
+   {
+    "id": "n3",
+    "category": "Trade",
+    "title": "US-China trade truce extended by six months, to July 10, 2027",
+    "summary": "Treasury Secretary Scott Bessent and USTR Jamieson Greer said the Busan Agreement has been extended by six months; it was due to end on 10 January 2027. China will issue general licences for exports of rare earths, gallium, germanium, antimony and graphite to US end users. The extension delays the return of steep tariffs, but AI chip export controls are not covered. China's commerce ministry confirmed it on Thursday.",
+    "why": "Tariffs and export controls change supply chains and company costs: useful for the international business chapter.",
+    "source": {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+    }
+   },
+   {
+    "id": "n4",
+    "category": "Global markets",
+    "title": "S&P 500 rises 0.71% to 7,430.93 in shortened Christmas Eve session on Wall Street",
+    "summary": "In the shortened session that ended at 1 p.m., the S&P 500 rose 0.71% to 7,430.93, the Dow Jones gained 0.86% to 50,539.15 and the Nasdaq climbed 0.63% to 25,187.15. The extension of the US-China trade truce and optimism about AI lifted stocks. US markets are closed on 25 December and reopen on 28 December. One analysis notes that the Santa Claus rally has failed to appear in each of the past three years.",
+    "why": "Understanding why indices move (trade news, sentiment) is a core equity-market skill.",
+    "source": {
+     "name": "The Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/"
+    }
+   },
+   {
+    "id": "n5",
+    "category": "India markets",
+    "title": "Sensex falls 786 points to 82,179.20; Nifty ends at 25,280.40",
+    "summary": "On Christmas Eve the Sensex fell 786.13 points (about 0.95%) to 82,179.20 and the Nifty 50 fell 245.60 points (0.96%) to 25,280.40. IT, FMCG, auto and realty fell the most, while Nifty Bank fell the least. Analysts cited fears of a US rate hike, elevated bond yields and thin buying by foreign institutional investors in the holiday mood. Indian markets are closed on 25 December.",
+    "why": "A good example of how the Indian market is linked to Fed policy and FII flows.",
+    "source": {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-24-nse-bse-sensex-today-nifty50-gift-nifty-carlsberg-india-ipo-listing-today-126122400079_1.html"
+    }
+   },
+   {
+    "id": "n6",
+    "category": "Economy",
+    "title": "US jobless claims 181,000; four-week average 184,500, lowest since June 1969",
+    "summary": "The Labor Department said initial jobless claims were 181,000 in the week ended 19 December, unchanged from the prior week and below the 190,000 expected in a Reuters poll. The four-week average fell to 184,500, the lowest since June 1969. Cyberattacks that shut benefit portals in at least 17 states cloud the data, and economists expect claims to rise once the systems are fully working again.",
+    "why": "A tight labour market influences the Fed's rate decisions; this links unemployment and monetary policy.",
+    "source": {
+     "name": "StockAnalysis (Reuters-based)",
+     "url": "https://stockanalysis.com/news/jobless-claims-december-23-2026/"
+    }
+   },
+   {
+    "id": "n7",
+    "category": "Energy",
+    "title": "Brent near $90 as Trump signals no immediate action on Iran",
+    "summary": "Trump said the US has no immediate plan for new action against Iran, though he did not rule out future action. On Christmas Eve morning Brent was down about 0.5% at $90.21 and WTI near $81. A day earlier Brent had settled at $90.65 after a fall of more than 3%. Attacks on three tankers south of Basra keep supply risk in focus.",
+    "why": "Shows how geopolitical risk moves oil prices and import costs: a key supply-shock idea.",
+    "source": {
+     "name": "HDFC Sky",
+     "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-24-2026-brent-crude-falls-0-5percent-to-90-2-as-concerns-over-iran-conflict-ease"
+    }
+   },
+   {
+    "id": "n8",
+    "category": "Currency",
+    "title": "Rupee falls 21 paise to close at 93.00 per dollar (provisional)",
+    "summary": "The rupee fell 21 paise to close at 93.00 against the US dollar (provisional) on Thursday. A day earlier it had snapped a five-session losing streak, rising 3 paise to 92.79. Reasons cited were a stronger dollar, weak domestic equities, elevated US Treasury yields and expectations of further rate increases. Analysts expect a range of 92.80 to 93.25 over the holiday period.",
+    "why": "Exchange rates affect import and export costs and foreign debt; the rupee's move is a clear example.",
+    "source": {
+     "name": "Daily Excelsior (PTI)",
+     "url": "https://www.dailyexcelsior.com/rupee-falls-21-paise-to-close-at-93-00-against-us-dollar/"
+    }
+   }
+  ],
+  "market": {
+   "asOf": "Close of Thursday, 24 December 2026",
+   "items": [
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": "7,430.93",
+     "change": "+0.71%",
+     "dir": "up"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": "50,539.15",
+     "change": "+0.86%",
+     "dir": "up"
+    },
+    {
+     "name": "Nasdaq",
+     "region": "US",
+     "value": "25,187.15",
+     "change": "+0.63%",
+     "dir": "up"
+    },
+    {
+     "name": "Sensex",
+     "region": "India",
+     "value": "82,179.20",
+     "change": "-0.95%",
+     "dir": "down"
+    },
+    {
+     "name": "Nifty 50",
+     "region": "India",
+     "value": "25,280.40",
+     "change": "-0.96%",
+     "dir": "down"
+    },
+    {
+     "name": "USD/INR",
+     "region": "₹ per dollar",
+     "value": "93.00",
+     "change": "+21 paise",
+     "dir": "up"
+    }
+   ]
+  },
+  "term": {
+   "term": "Put Up or Shut Up (PUSU) Deadline",
+   "bangla": "Make a firm offer or walk away: the takeover clock",
+   "definition": "A rule under the UK Takeover Code: once a potential bidder is publicly named, it must announce a firm offer within a set time (usually 28 days) or walk away. The Takeover Panel can extend the deadline with consent. It stops the target company from living in uncertainty for long.",
+   "example": "For Imperial Brands, Altria and Japan Tobacco now have until 15 January to announce a firm offer or walk away.",
+   "formula": "",
+   "tip": "In an interview say: the PUSU rule puts pressure on the bidder and limits uncertainty for the target's staff and investors; 'minded to recommend' is not a firm offer."
+  },
+  "gd": {
+   "topic": "Should a company's board keep rejecting takeover bids to push the price up?",
+   "context": "Imperial Brands' board is now inclined to back a £40-a-share fifth proposal after rejecting four. Meanwhile XPLR's unitholders are getting $11 in cash, a 100% premium.",
+   "for": [
+    "Saying no repeatedly forces the bidder to raise the price, so shareholders get more.",
+    "The board's duty is to protect long-term value, not accept the first offer.",
+    "It creates room to negotiate terms such as regulatory risk and employee protection."
+   ],
+   "against": [
+    "If the bidder walks away, shareholders may lose a good offer.",
+    "Long uncertainty distracts staff, customers and management.",
+    "It raises questions of conflict of interest if the board is protecting its own positions."
+   ]
+  },
+  "blog": {
+   "title": "How a takeover bid works: from Imperial Brands to XPLR",
+   "topic": "Takeover, premium, PUSU deadline and go-shop",
+   "readMin": 5,
+   "body": [
+    "## Starting with today's news",
+    "Imperial Brands' board said it is inclined to recommend the economic terms of Altria and Japan Tobacco's £40-a-share cash proposal if the remaining terms are agreed. The whole company is valued at about £30.2 billion, and the proposal follows four rejected ones. On the same day Ares agreed to buy XPLR Infrastructure at $11 a unit in cash, 100% above its previous close of $5.51. Both are takeovers, but the stories differ. Let's see how a takeover bid actually works.",
+    "## What a takeover is, and why a premium",
+    "A takeover means a company or investor group buys control of another company. Shares of a public company trade every day, so the buyer usually has to pay more than the market price. The extra amount is the premium. For XPLR it is 100%: holders get $11 instead of $5.51. Why pay so much? The buyer believes control will bring future earnings, cost savings or synergy that cover the extra. And shareholders must be offered something better than the market price to agree.",
+    "## Why a board says no",
+    "The bidder normally approaches the board first. The board's duty is to protect shareholders, so if the price looks low it rejects the offer, which can push the bidder to pay more. Imperial said no four times. After the fifth proposal was called 'best and final', the board said it is 'minded to recommend' it. That is not final approval. The economic terms are acceptable, but regulatory clearance, employee protection and who carries regulatory risk are not settled. Altria itself says it is not yet a firm offer.",
+    "## The clock: PUSU deadline",
+    "In the UK, once a potential bidder is named publicly it must either announce a firm offer within a set time or walk away. This is 'Put Up or Shut Up' (PUSU). It stops the target from living in uncertainty indefinitely. The Takeover Panel extended Imperial's deadline to 15 January. So the bidder has time, but not forever.",
+    "## Go-shop: is there a better price?",
+    "The XPLR deal has a 45-day go-shop period, during which the target can look for a better offer from someone else. The idea is to assure shareholders they are getting the best price. The Ares fund is also expected to put in about $1.5 billion of equity while the partnership raises a Term Loan B of about $1.9 billion. So the purchase mixes debt and equity, a classic private equity approach. Remember that more debt means more interest pressure.",
+    "## Comparing the two deals",
+    "In Imperial's case the bidders are large companies, the offer was rejected repeatedly and regulatory approval is the big question because many regulators must agree. In XPLR's case the buyer is a private fund and the company is being taken private (a take-private). One is a bargaining contest, the other a near-direct agreement. The deal type changes the risk.",
+    "## Why deals fall apart",
+    "Even after a firm offer, closing takes time. The first hurdle is regulatory clearance: for a large tobacco deal, competition regulators in several countries will check whether competition falls. The second is the shareholder vote: however attractive the offer, the deal does not proceed without enough holders agreeing. The third is financing: if the buyer cannot raise debt or rates rise, the numbers change. So before celebrating a cash offer, check all three conditions.",
+    "## A practical lesson for BBA students",
+    "First, when you read a takeover story look for three things: the price, the premium and whether it is a firm offer. 'Minded to recommend' is not an agreed deal. Second, check the conditions: regulatory clearance, financing and timing. Third, think like a shareholder: if the market pays a 100% premium, was the old price too low? Case interviews keep asking: why is the buyer paying this much, and how will it earn it back?"
+   ],
+   "takeaways": [
+    "In a takeover the buyer pays a premium over market price; 'minded to recommend' is not a firm offer.",
+    "The PUSU deadline forces a bidder to make a firm offer or walk away.",
+    "The go-shop period and financing structure show a deal's risks."
+   ]
+  },
+  "quiz": [
+   {
+    "q": "What is the Altria and Japan Tobacco offer per Imperial Brands share?",
+    "options": [
+     "£30.2",
+     "£40",
+     "$11",
+     "$38.6"
+    ],
+    "answer": 1,
+    "explain": "£40 in cash a share; £30.2 billion is the value of the whole company."
+   },
+   {
+    "q": "Until when was Imperial Brands' firm-offer (PUSU) deadline extended?",
+    "options": [
+     "28 December",
+     "10 January",
+     "31 March",
+     "15 January"
+    ],
+    "answer": 3,
+    "explain": "The Takeover Panel extended it to 15 January."
+   },
+   {
+    "q": "About what premium over the previous close does Ares' XPLR offer carry?",
+    "options": [
+     "10%",
+     "32.5%",
+     "100%",
+     "50%"
+    ],
+    "answer": 2,
+    "explain": "$11 versus $5.51 is about a 100% premium."
+   },
+   {
+    "q": "How long is the go-shop period in the XPLR deal?",
+    "options": [
+     "45 days",
+     "30 days",
+     "60 days",
+     "90 days"
+    ],
+    "answer": 0,
+    "explain": "The agreement has a 45-day go-shop period."
+   },
+   {
+    "q": "Until what date has the US-China trade truce now been extended?",
+    "options": [
+     "10 January 2027",
+     "10 July 2027",
+     "10 July 2026",
+     "31 December 2027"
+    ],
+    "answer": 1,
+    "explain": "Extended by six months to 10 July 2027."
+   }
+  ],
+  "caseStudy": {
+   "week": "2026-W52",
+   "weekLabel": "21 – 27 December 2026",
+   "company": "Tata Nano",
+   "title": "Tata Nano: why the \"world's cheapest car\" could not succeed",
+   "concept": "Product positioning and low-cost innovation",
+   "intro": "At the 2008 Auto Expo, Tata Motors announced the Nano, aiming at a four-wheel car for around one lakh rupees so that families riding scooters could move up to a safer car. The idea was bold, but the market result was mixed. It is a popular positioning case.",
+   "sections": [
+    {
+     "h": "What it did",
+     "p": "Tata Motors designed deliberately for low cost. The car was kept small, materials and parts were simplified, and extra features were dropped. The aim was to make price the first attraction so that first-time buyers could afford a car. The company promoted the Nano as the common person's car."
+    },
+    {
+     "h": "The result",
+     "p": "The Nano got huge attention, but sales did not grow as Tata had hoped. Sales fell after a few years, and production stopped around 2019. Having to shift the plant from Singur in West Bengal to Sanand in Gujarat also caused early delays and extra cost."
+    },
+    {
+     "h": "Why it did not work",
+     "p": "The biggest reason was perception. The \"cheapest car\" label often turned into \"a poor man's car\", and buying a car is about social standing as well as transport. Many who could afford a Nano paid a little more for another small car."
+    },
+    {
+     "h": "Risks and criticism",
+     "p": "Critics say the focus on price left too little thought for quality, safety and brand image. In low-cost products it is hard to cut costs without buyers feeling they are getting less. Still, this effort at simple, low-cost design (frugal innovation) is still discussed in business education."
+    }
+   ],
+   "lesson": "When you build a low-cost product, fix the buyer's picture of it (positioning) before the price: the difference between \"cheap\" and \"smart value\" is made in the customer's mind.",
+   "question": "How would you position a low-cost product you like so that buyers see it as a smart choice, not a cheap one?"
+  }
+ }
+}

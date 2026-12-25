@@ -1,6 +1,23 @@
 {
  "terms": [
   {
+   "date": "2026-12-25",
+   "term": "Put Up or Shut Up (PUSU) Deadline",
+   "bangla": "হয় firm offer দাও, নয়তো সরে যাও: takeover-এর সময়সীমা",
+   "definition": "UK Takeover Code-এর নিয়ম: কোনো সম্ভাব্য ক্রেতার নাম প্রকাশ্যে এলে তাকে নির্দিষ্ট সময়ের (সাধারণত 28 দিন) মধ্যে firm offer ঘোষণা করতে হয়, নয়তো সরে দাঁড়াতে হয়। Takeover Panel-এর অনুমতিতে এই সময়সীমা বাড়ানো যায়। এতে লক্ষ্য কোম্পানি দীর্ঘদিন অনিশ্চয়তায় থাকে না।",
+   "example": "Imperial Brands-এর ক্ষেত্রে Altria ও Japan Tobacco-কে এখন 15 January পর্যন্ত সময় দেওয়া হয়েছে: তার মধ্যে firm offer দিতে হবে, নয়তো সরে যেতে হবে।",
+   "formula": "",
+   "tip": "Interview-তে বলো: PUSU ক্রেতার ওপর চাপ রাখে ও target-এর কর্মী-বিনিয়োগকারীদের অনিশ্চয়তা কমায়; 'minded to recommend' মানে firm offer নয়।",
+   "en": {
+    "term": "Put Up or Shut Up (PUSU) Deadline",
+    "bangla": "Make a firm offer or walk away: the takeover clock",
+    "definition": "A rule under the UK Takeover Code: once a potential bidder is publicly named, it must announce a firm offer within a set time (usually 28 days) or walk away. The Takeover Panel can extend the deadline with consent. It stops the target company from living in uncertainty for long.",
+    "example": "For Imperial Brands, Altria and Japan Tobacco now have until 15 January to announce a firm offer or walk away.",
+    "formula": "",
+    "tip": "In an interview say: the PUSU rule puts pressure on the bidder and limits uncertainty for the target's staff and investors; 'minded to recommend' is not a firm offer."
+   }
+  },
+  {
    "date": "2026-12-24",
    "term": "Enterprise Value (EV)",
    "bangla": "একটি কোম্পানির মোট মূল্য (ঋণসহ)",
