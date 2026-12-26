@@ -1,0 +1,546 @@
+{
+ "date": "2026-12-26",
+ "dateLabel": "২৬ ডিসেম্বর ২০২৬, শনিবার",
+ "edition": 1,
+ "updatedAt": "2026-12-26T07:03:54+05:30",
+ "generatedBy": "claude",
+ "caseStudy": {
+  "week": "2026-W52",
+  "weekLabel": "২১ – ২৭ ডিসেম্বর ২০২৬",
+  "company": "Tata Nano",
+  "title": "Tata Nano: \"বিশ্বের সবচেয়ে সস্তা গাড়ি\" কেন সফল হতে পারল না",
+  "concept": "Product positioning ও low-cost innovation",
+  "intro": "2008 সালের Auto Expo-তে Tata Motors ঘোষণা করেছিল Nano, যার লক্ষ্য ছিল প্রায় এক লক্ষ টাকায় একটি চার-চাকার গাড়ি, যাতে স্কুটারে চড়া পরিবারগুলো সুরক্ষিত গাড়িতে উঠতে পারে। ধারণাটি ছিল সাহসী, কিন্তু বাজারে ফল হলো মিশ্র। এটি positioning-এর একটি জনপ্রিয় কেস।",
+  "sections": [
+   {
+    "h": "কী করেছিল",
+    "p": "Tata Motors ইচ্ছাকৃতভাবে খরচ কমানোর নকশা করেছিল। গাড়ি ছোট রাখা হয়, উপকরণ ও যন্ত্রাংশ সরল করা হয় এবং বাড়তি সুবিধা বাদ দেওয়া হয়। লক্ষ্য ছিল দামকে প্রথম আকর্ষণ বানানো, যাতে প্রথমবার গাড়ি কেনা ক্রেতারা হাতের নাগালে পান। কোম্পানি Nano-কে সাধারণ মানুষের গাড়ি হিসেবে প্রচার করেছিল।"
+   },
+   {
+    "h": "ফলাফল",
+    "p": "Nano প্রচুর আলোচনা পেয়েছিল, কিন্তু বিক্রি Tata-র প্রত্যাশা অনুযায়ী বাড়েনি। কয়েক বছর পর বিক্রি কমতে থাকে, আর 2019 সালের কাছাকাছি সময়ে গাড়িটির উৎপাদন বন্ধ হয়ে যায়। উৎপাদন-কেন্দ্র পশ্চিমবঙ্গের সিঙ্গুর থেকে গুজরাটের সানন্দে সরাতে হওয়ায় শুরুতেই দেরি ও বাড়তি খরচও হয়েছিল।"
+   },
+   {
+    "h": "কেন কাজ করেনি",
+    "p": "সবচেয়ে বড় কারণ ছিল ধারণার ছাপ। \"সবচেয়ে সস্তা গাড়ি\" পরিচয় ক্রেতাদের কাছে অনেক সময় \"গরিবের গাড়ি\" হয়ে দাঁড়ায়, আর গাড়ি কেনা শুধু যাতায়াতের প্রয়োজন নয়, সামাজিক মর্যাদারও ব্যাপার। যাদের Nano কেনার সামর্থ্য ছিল, তাদের অনেকে একটু বেশি টাকা দিয়ে অন্য ছোট গাড়ি পছন্দ করেছেন।"
+   },
+   {
+    "h": "ঝুঁকি আর সমালোচনা",
+    "p": "সমালোচকদের মতে শুধু দামের ওপর জোর দিয়ে গাড়িটির মান, নিরাপত্তা ও ব্র্যান্ড-ইমেজ নিয়ে ভাবনা কম হয়েছিল। Low-cost পণ্যে খরচ কমাতে গিয়ে ক্রেতা যেন \"কম পাচ্ছে\" মনে না করেন, সে ভারসাম্য রাখা কঠিন। তবে সরল ও কম খরচের নকশা নিয়ে (frugal innovation) এই চেষ্টা আজও ব্যবসা-শিক্ষায় আলোচিত।"
+   }
+  ],
+  "lesson": "Low-cost পণ্য বানালে দাম নয়, ক্রেতার চোখে পণ্যটির ছবি (positioning) আগে ঠিক করতে হবে: \"সস্তা\" আর \"স্মার্ট মূল্যের\" মধ্যে পার্থক্য ক্রেতার মনে তৈরি হয়।",
+  "question": "তোমার পছন্দের কোনো low-cost পণ্যকে কীভাবে positioning করলে ক্রেতা সেটিকে \"সস্তা\" নয়, \"স্মার্ট পছন্দ\" ভাববে?"
+ },
+ "news": [
+  {
+   "id": "n1",
+   "category": "বাণিজ্য",
+   "title": "Trump AI chip রপ্তানি-নিয়ন্ত্রণ বিলে সই করবেন বলেছেন; চীন rare earth রপ্তানিতে বিধিনিষেধের হুমকি দিচ্ছে",
+   "summary": "US কংগ্রেস সোমবার (21 December) উন্নত AI chip ও তা বানানোর যন্ত্রপাতির রপ্তানি-নিয়ন্ত্রণ কড়া করার বিল পাস করেছে; House-এ ভোট দেওয়া 331 জন সদস্য সবাই পক্ষে ছিলেন। Trump বৃহস্পতিবার বলেছেন তিনি বিলে সই করবেন, যদিও আগে সতর্ক করেছিলেন এতে বড় trade war লাগতে পারে। ওয়াশিংটনে চীনা দূতাবাসের মুখপাত্র \"resolute countermeasures\"-এর হুঁশিয়ারি দিয়েছেন এবং Reuters জানিয়েছে বেইজিং rare earth রপ্তানিতে বিধিনিষেধ বা পুরো নিষেধাজ্ঞার কথা ভাবছে, যদিও এখনও কোনো ঘোষণা আসেনি। অক্টোবর 2025-এ ঘোষিত চীনের বড় rare-earth নিয়ম trade truce-এ স্থগিত আছে, যার মেয়াদ 10 January-তে শেষ।",
+   "why": "Export controls আর retaliation কীভাবে সরবরাহ-শৃঙ্খল (supply chain) ও আন্তর্জাতিক বাণিজ্যকে নাড়া দেয়, তা International Business-এর মূল বিষয়।",
+   "source": {
+    "name": "Fox Business",
+    "url": "https://www.foxbusiness.com/politics/trump-ai-chip-export-bill-china-retaliation"
+   }
+  },
+  {
+   "id": "n2",
+   "category": "শেয়ারবাজার",
+   "title": "Christmas Day-র পাতলা লেনদেনে chip শেয়ারের পতনে Nikkei 225 প্রায় 0.6% কমেছে",
+   "summary": "25 December জাপানের Nikkei 225 প্রায় 0.6% কমে 60,200-র ঘরে বন্ধ হয়েছে। Trump chip-রপ্তানি বিলে সই করার কথা বলার পর chip-সংশ্লিষ্ট শেয়ার পড়েছে: Advantest প্রায় 2.2% ও Tokyo Electron প্রায় 1.75% কমেছে। বেশিরভাগ বিদেশি বাজার বন্ধ থাকায় Prime Market-এর লেনদেন ছিল মাত্র প্রায় 4.33 ট্রিলিয়ন ইয়েন, যা 2026 সালের সবচেয়ে কম বলে জানানো হয়েছে। সাংহাইয়ের বাজারও নেমেছে।",
+   "why": "একটি নীতিগত খবর কীভাবে নির্দিষ্ট sector-এর শেয়ার ও পুরো index-কে প্রভাবিত করে (sector risk, market sentiment), তা এখানে দেখা যায়।",
+   "source": {
+    "name": "QNC News",
+    "url": "https://qncnews.com/2026/12/25/nikkei-225-falls-0-61-per-cent-to-60245-04-as-chip-stocks-slide-in-thin-christmas-day-trading/"
+   }
+  },
+  {
+   "id": "n3",
+   "category": "মার্কিন অর্থনীতি",
+   "title": "US-তে নভেম্বরে new home sales 11.1% কমে 562,000-এ, September 2022-এর পর সর্বনিম্ন",
+   "summary": "Census Bureau-র তথ্য অনুযায়ী নভেম্বরে US-তে নতুন বাড়ি বিক্রি 11.1% কমে seasonally adjusted annual rate-এ 562,000 ইউনিটে নেমেছে, যা September 2022-এর পর সর্বনিম্ন (চার বছরের বেশি সময়ের নিম্ন)। Reuters-এর মতে উচ্চ mortgage rate চাহিদা কমিয়েছে। অর্থাৎ সুদের হার বেশি থাকায় ঋণ নিয়ে বাড়ি কেনা ব্যয়বহুল হয়ে পড়ছে।",
+   "why": "সুদের হারের প্রতি চাহিদার সংবেদনশীলতা (interest-rate sensitivity) আর monetary policy-র প্রভাব বোঝার জন্য housing data ভালো উদাহরণ।",
+   "source": {
+    "name": "Reuters (via Investing.com)",
+    "url": "https://www.investing.com/news/economic-indicators/us-new-home-sales-drop-to-more-than-fouryear-low-in-november-5102594"
+   }
+  },
+  {
+   "id": "n4",
+   "category": "M&A",
+   "title": "Imperial Brands-এর বিক্রি হলে London Stock Exchange থেকে আরেকটি বড় কোম্পানি বিদায় নেবে",
+   "summary": "Imperial Brands-এর board জানিয়েছে Altria ও Japan Tobacco-র শেয়ারপ্রতি £40 নগদের প্রস্তাবে তারা সমর্থন দিতে ঝুঁকছে, তবে এখনও firm offer আসেনি। প্রস্তাবে কোম্পানির মূল্য প্রায় £30 বিলিয়ন। Japan Times-এর খবরে বলা হয়েছে, চুক্তি হলে তিন দশক ধরে London-এ তালিকাভুক্ত এই কোম্পানি বাজার ছাড়বে এবং এটি আট বছরের বেশি সময়ের মধ্যে কোনো listed UK কোম্পানির সবচেয়ে বড় takeover হবে। ক্রেতাদের firm offer দেওয়ার সময়সীমা 15 January।",
+   "why": "Takeover সম্পূর্ণ হলে কোম্পানি delist হয়; M&A-তে premium, board-এর সুপারিশ ও সময়সীমার ভূমিকা এখান থেকে বোঝা যায়।",
+   "source": {
+    "name": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/business/2026/12/25/companies/imperial-brands-takeover-talks/"
+   }
+  },
+  {
+   "id": "n5",
+   "category": "ভারতের বাজার",
+   "title": "বড়দিনের ছুটির আগে সপ্তাহে Sensex 1.1% ও Nifty 1.74% কমেছে; এখন নজর Budget ও FII flow-এ",
+   "summary": "25 December NSE ও BSE বন্ধ ছিল। Christmas-এর আগের সপ্তাহে 30-শেয়ারের Sensex 1.1% এবং Nifty 1.74% কমেছে। বিশ্লেষকরা বলছেন Nifty 26,000-এর ওপরে টিকতে পারেনি এবং 25,500-এর নিচে নেমেছে, ফলে আরও দুর্বলতার আশঙ্কা আছে। আগামী সপ্তাহে বাজারের নজর Budget-এর প্রত্যাশা, বৈশ্বিক সংকেত ও বিদেশি প্রতিষ্ঠানগত বিনিয়োগকারীদের (FII) প্রবাহের দিকে।",
+   "why": "বাজারের সাপ্তাহিক প্রবণতা, technical level (support/resistance) ও বিদেশি বিনিয়োগের প্রভাব—Investment Analysis-এর মূল ধারণা।",
+   "source": {
+    "name": "Goodreturns",
+    "url": "https://www.goodreturns.in/news/nse-bse-holiday-today-december-25-why-is-indian-stock-market-holiday-for-3-days-sensex-nifty-outlook-1556467.html"
+   }
+  },
+  {
+   "id": "n6",
+   "category": "কমোডিটি",
+   "title": "সোনার দাম প্রতি আউন্স প্রায় $3,636-এ স্থির, ছুটির লেনদেনে বড় নড়াচড়া নেই",
+   "summary": "Kitco-র তথ্য অনুযায়ী 25 December সন্ধ্যায় spot gold প্রতি troy ounce $3,636.10-এ ছিল। Statmuse-এর হিসাবে 24 December-এর closing ছিল $3,636.79। উৎসভেদে কয়েক ডলারের পার্থক্য থাকে, কারণ spot দাম সারাক্ষণ বদলায় এবং সময়ও আলাদা। ছুটির কারণে US ও ভারতের বাজার বন্ধ থাকায় লেনদেনের পরিমাণ কম ছিল।",
+   "why": "সোনা safe-haven asset; অনিশ্চয়তার সময় বিনিয়োগকারীরা কেন সোনায় যান আর spot price কীভাবে নির্ধারিত হয় তা portfolio management-এ জরুরি।",
+   "source": {
+    "name": "Mitrade",
+    "url": "https://www.mitrade.com/au/insights/daily-market-outlook/news-today/market-news-today-australia-december-25-2026"
+   }
+  },
+  {
+   "id": "n7",
+   "category": "তেল",
+   "title": "Middle East উত্তেজনা কমার আশায় তেলের দাম চাপে; Brent প্রায় $90, WTI প্রায় $81",
+   "summary": "Mitrade-এর বাজার-বিবরণ অনুযায়ী Middle East-এ সামরিক উত্তেজনা বাড়ার তাৎক্ষণিক আশঙ্কা কমায় তেলের দাম চাপে আছে। 24 December-এর শেষে Brent futures প্রায় $90 এবং WTI প্রায় $81 প্রতি ব্যারেলে ছিল (উৎসভেদে সামান্য তফাত আছে)। 25 December এই বাজারে লেনদেন হয়নি।",
+   "why": "তেলের দাম বাড়লে খরচ, মূল্যস্ফীতি ও ভারতের মতো আমদানিকারক দেশের বাণিজ্য ঘাটতির ওপর চাপ পড়ে—এটি supply shock-এর ধারণার উদাহরণ।",
+   "source": {
+    "name": "Mitrade",
+    "url": "https://www.mitrade.com/au/insights/daily-market-outlook/news-today/market-news-today-australia-december-25-2026"
+   }
+  }
+ ],
+ "market": {
+  "asOf": "২৪ ডিসেম্বর ২০২৬, বৃহস্পতিবারের ক্লোজিং (২৫ ডিসেম্বর US ও ভারতের বাজার বন্ধ ছিল)",
+  "items": [
+   {
+    "name": "S&P 500",
+    "region": "US",
+    "value": "7,430.93",
+    "change": "+0.71%",
+    "dir": "up"
+   },
+   {
+    "name": "Dow Jones",
+    "region": "US",
+    "value": "50,539.15",
+    "change": "+0.86%",
+    "dir": "up"
+   },
+   {
+    "name": "Nasdaq",
+    "region": "US",
+    "value": "25,187.15",
+    "change": "+0.63%",
+    "dir": "up"
+   },
+   {
+    "name": "Sensex",
+    "region": "India",
+    "value": "82,179.20",
+    "change": "-0.95%",
+    "dir": "down"
+   },
+   {
+    "name": "Nifty 50",
+    "region": "India",
+    "value": "25,280.40",
+    "change": "-0.96%",
+    "dir": "down"
+   },
+   {
+    "name": "USD/INR",
+    "region": "₹ প্রতি ডলার",
+    "value": "93.00",
+    "change": "+21 paise",
+    "dir": "up"
+   },
+   {
+    "name": "Gold",
+    "region": "$ প্রতি আউন্স",
+    "value": "3,636",
+    "change": "",
+    "dir": "flat"
+   }
+  ]
+ },
+ "term": {
+  "term": "Seasonally Adjusted Annual Rate (SAAR)",
+  "bangla": "মৌসুমি প্রভাব বাদ দিয়ে বছরের হারে প্রকাশ",
+  "definition": "অর্থনৈতিক তথ্য (যেমন বাড়ি বিক্রি) প্রথমে মৌসুমি ওঠানামা (seasonal adjustment) বাদ দেওয়া হয়, তারপর মাসের গতিকে এমনভাবে দেখানো হয় যেন সেই গতি পুরো বছর চললে মোট কত হতো। এতে এক মাসের সঙ্গে অন্য মাসের তুলনা সহজ হয়। এটা সেই মাসের আসল বিক্রি নয়, বরং বার্ষিক হারের হিসাব।",
+  "example": "নভেম্বরে US-তে new home sales seasonally adjusted annual rate-এ 562,000 ইউনিটে নেমেছে। মানে নভেম্বরের গতি পুরো বছর চললে বছরে প্রায় 562,000 বাড়ি বিক্রি হতো।",
+  "formula": "SAAR ≈ seasonally adjusted মাসিক সংখ্যা × 12",
+  "tip": "Interview-তে বলো: SAAR ব্যবহার করলে ডিসেম্বরের ছুটি বা শীতের মতো মৌসুমি প্রভাব বাদ পড়ে, তাই মাসে-মাসে তুলনা সৎ হয়। তবে এটি একটি অনুমান-হার, আসল মাসিক বিক্রি নয়।"
+ },
+ "gd": {
+  "topic": "চীনের rare earth-এর ওপর নির্ভরতা কমাতে কি দেশগুলোর ব্যয়বহুল বিকল্প সরবরাহ-শৃঙ্খল গড়া উচিত?",
+  "context": "2024 সালে বিশ্বে magnet-এর জন্য ব্যবহৃত refined rare earth-এর 91% চীনে উৎপাদিত। US AI chip বিল নিয়ে চীন rare earth রপ্তানিতে বিধিনিষেধের হুমকি দিচ্ছে।",
+  "for": [
+   "এক দেশের ওপর নির্ভরতা কমলে হঠাৎ রপ্তানি-নিষেধে উৎপাদন বন্ধ হওয়ার ঝুঁকি কমে।",
+   "একাধিক সরবরাহকারী থাকলে দরকষাকষির ক্ষমতা (bargaining power) বাড়ে।",
+   "দীর্ঘমেয়াদে নতুন প্রযুক্তি ও কর্মসংস্থান তৈরি হয়।"
+  ],
+  "against": [
+   "নতুন খনি ও প্রক্রিয়াকরণ কারখানা গড়তে অনেক টাকা ও বছর লাগে, খরচ বেড়ে ভোক্তার দামে পড়ে।",
+   "চীনের স্কেল ও কম খরচের সুবিধা সহজে ধরা যায় না, তাই দক্ষতা কমতে পারে।",
+   "পরিবেশগত ক্ষতি ও অনুমোদন-জটিলতা বিকল্প খনির বাধা।"
+  ]
+ },
+ "blog": {
+  "title": "এক দেশের ওপর নির্ভরতার ঝুঁকি: rare earth ও supply chain concentration",
+  "topic": "Supply chain concentration risk, diversification ও bargaining power",
+  "readMin": 5,
+  "body": [
+   "## আজকের খবর থেকে শুরু",
+   "US কংগ্রেস উন্নত AI chip ও তা বানানোর যন্ত্রপাতির রপ্তানি-নিয়ন্ত্রণ কড়া করার বিল পাস করেছে, আর Trump বলেছেন তিনি সই করবেন। এর জবাবে চীনের দূতাবাস \"resolute countermeasures\"-এর হুঁশিয়ারি দিয়েছে এবং Reuters জানিয়েছে বেইজিং rare earth রপ্তানিতে বিধিনিষেধ বা পুরো নিষেধাজ্ঞার কথা ভাবছে। এই খবরের গুরুত্ব বুঝতে একটা সংখ্যা মনে রাখো: 2024 সালে magnet-এর জন্য ব্যবহৃত refined rare earth-এর প্রায় 91% এবং high-performance sintered permanent magnet-এর প্রায় 94% উৎপাদন হয়েছে চীনে। অর্থাৎ বিশ্বের অনেক শিল্প একটি দেশের সিদ্ধান্তের ওপর ঝুলে আছে।",
+   "## Concentration risk কী?",
+   "Concentration risk মানে হলো আপনার ব্যবসার গুরুত্বপূর্ণ অংশ একটি মাত্র সরবরাহকারী, একটি মাত্র দেশ বা একটি মাত্র গ্রাহকের ওপর নির্ভরশীল থাকা। যতক্ষণ সব ঠিক চলে, এই ব্যবস্থা সস্তা ও সহজ মনে হয়। কিন্তু সমস্যা হলো একটি জায়গায় ধাক্কা লাগলে পুরো ব্যবস্থা থেমে যায়। বিনিয়োগে একে বলে \"সব ডিম এক ঝুড়িতে রাখা\"। Portfolio-র ক্ষেত্রে আমরা diversification করে ঝুঁকি কমাই; supply chain-এও একই যুক্তি খাটে।",
+   "## কেন এটি কেবল খরচের প্রশ্ন নয়, ক্ষমতারও প্রশ্ন",
+   "Michael Porter-এর Five Forces-এ supplier-এর bargaining power একটি মূল শক্তি। কোনো উপকরণের উৎস যত কম, সরবরাহকারীর হাতে ক্ষমতা তত বেশি: সে দাম বাড়াতে পারে, শর্ত দিতে পারে, এমনকি সরবরাহ বন্ধও করতে পারে। আজকের ঘটনায় সেই ক্ষমতা সরাসরি রাজনৈতিক হাতিয়ার হিসেবে দেখা যাচ্ছে। এখানে মনে রাখার বিষয়: ঝুঁকি শুধু কোম্পানির নয়, দেশেরও। Export control এক পক্ষ বসালে অন্য পক্ষ retaliation দিতে পারে, আর তার ধাক্কা পড়ে তৃতীয় দেশের কোম্পানিগুলোর ওপরও।",
+   "## কোম্পানিরা কীভাবে ঝুঁকি কমায়?",
+   "প্রথম উপায় dual sourcing বা multi-sourcing: একই উপকরণ অন্তত দুই-তিনটি উৎস থেকে নেওয়া। দ্বিতীয় উপায় inventory buffer: \"just-in-time\" পদ্ধতিতে গুদামে কম মাল রাখা হয় বলে খরচ কমে, কিন্তু সরবরাহ বন্ধ হলে বিপদ বাড়ে; তাই অনেক কোম্পানি এখন \"just-in-case\" ভাবনায় কিছু মজুত বেশি রাখে। তৃতীয় উপায় বিকল্প উপকরণ বা প্রযুক্তি খোঁজা, যাতে একটি নির্দিষ্ট খনিজের ওপর নির্ভরতাই কমে। চতুর্থ উপায় দীর্ঘমেয়াদি চুক্তি ও অংশীদারি, যাতে দাম ও পরিমাণ আগে থেকে ঠিক থাকে।",
+   "## বিকল্পের দামও আছে",
+   "এখানেই ট্রেড-অফ। বিকল্প উৎস গড়তে নতুন খনি, প্রক্রিয়াকরণ কারখানা ও সময় লাগে; স্কেলে পিছিয়ে থাকলে একক খরচও বেশি পড়ে। অর্থাৎ দক্ষতা (efficiency) আর স্থিতিস্থাপকতা (resilience)-র মধ্যে বেছে নিতে হয়। বীমা কিনলে যেমন প্রিমিয়াম দিতে হয়, তেমনি supply chain diversification-ও এক ধরনের বীমা: স্বাভাবিক সময়ে একটু বেশি খরচ, সংকটের সময় বড় সুরক্ষা। কতটা বীমা নেবেন, তা নির্ভর করে ঝুঁকির সম্ভাবনা আর ক্ষতির আকারের ওপর।",
+   "## একটি কাল্পনিক উদাহরণ",
+   "ধরো, একটি কাল্পনিক কোম্পানি electric motor বানায় এবং তার প্রয়োজনীয় magnet-এর 100% একটি দেশের একটি সরবরাহকারী থেকে আসে। হঠাৎ রপ্তানি বন্ধ হলে কারখানা কয়েক সপ্তাহের মধ্যেই থেমে যেতে পারে, অর্ডার বাতিল হবে, আর গ্রাহক প্রতিযোগীর কাছে চলে যাবে। এবার ধরো, কোম্পানিটি 60% আনে প্রধান সরবরাহকারী থেকে, 30% দ্বিতীয় উৎস থেকে এবং তিন মাসের মজুত রাখে। এখানে খরচ কিছুটা বেশি, কিন্তু সংকটে কারখানা চালু থাকবে। হিসাবটা তাই কেবল \"আজ কত সাশ্রয়\" নয়, বরং \"সংকটে কত ক্ষতি এড়ানো গেল\"। Finance-এর ভাষায় এটি ঝুঁকি-সমন্বিত চিন্তা (risk-adjusted thinking)।",
+   "## নীতিনির্ধারকদের জন্য শিক্ষা",
+   "সরকারগুলোও এই যুক্তিতে কৌশলগত মজুত (strategic reserve), দেশীয় প্রক্রিয়াকরণে ভর্তুকি আর মিত্র দেশের সঙ্গে সরবরাহ-চুক্তির দিকে যাচ্ছে। আজকের আরেকটি খবরও একই ধরনের শিক্ষা দেয়: Nikkei-তে chip শেয়ার পড়েছে শুধু একটি নীতিগত ঘোষণায়। অর্থাৎ বাজার এসব ঝুঁকিকে সঙ্গে সঙ্গে দামে ধরে নেয়।",
+   "## BBA শিক্ষার্থীদের জন্য ব্যবহারিক শিক্ষা",
+   "কোনো কেস বা interview-তে supply chain নিয়ে প্রশ্ন এলে তিনটি ধাপে ভাবো। এক, কোন উপকরণ বা দেশের ওপর সবচেয়ে বেশি নির্ভরতা (concentration) আছে? দুই, সেটা বন্ধ হলে ক্ষতি কত বড় এবং কত দ্রুত? তিন, বিকল্পের খরচ বনাম সম্ভাব্য ক্ষতি তুলনা করে কোন সুরক্ষা (dual sourcing, buffer, বিকল্প প্রযুক্তি) যুক্তিসঙ্গত? এই কাঠামোতে উত্তর দিলে তুমি শুধু খবর বলছ না, সিদ্ধান্তের যুক্তিও দেখাচ্ছ। নিজের ক্যারিয়ার বা ছোট ব্যবসাতেও একই কথা: একটি মাত্র আয়ের উৎস বা একটি মাত্র গ্রাহকের ওপর ভরসা করো না। মনে রেখো, ঝুঁকি কখনো শূন্য হয় না; লক্ষ্য হলো তাকে চিনে নিয়ে সহনীয় মাত্রায় রাখা, আর সিদ্ধান্তের পেছনের যুক্তি পরিষ্কারভাবে বলতে পারা।"
+  ],
+  "takeaways": [
+   "Concentration risk মানে একটি উৎস, দেশ বা গ্রাহকের ওপর অতিনির্ভরতা; এতে সরবরাহকারীর bargaining power বাড়ে।",
+   "Dual sourcing, inventory buffer ও বিকল্প প্রযুক্তি ঝুঁকি কমায়, কিন্তু খরচ বাড়ায়: efficiency বনাম resilience-এর ট্রেড-অফ।",
+   "কোনো supply-chain প্রশ্নে তিন ধাপ: নির্ভরতা চিহ্নিত করো, ক্ষতির আকার মাপো, বিকল্পের খরচের সঙ্গে তুলনা করো।"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "2024 সালে magnet-এর জন্য ব্যবহৃত refined rare earth উৎপাদনের প্রায় কত শতাংশ চীনে হয়েছে?",
+   "options": [
+    "71%",
+    "81%",
+    "91%",
+    "99%"
+   ],
+   "answer": 2,
+   "explain": "প্রতিবেদন অনুযায়ী প্রায় 91%, এজন্য সরবরাহ-ঝুঁকি বেশি।"
+  },
+  {
+   "q": "নভেম্বরে US-তে new home sales কত শতাংশ কমেছে?",
+   "options": [
+    "11.1%",
+    "1.1%",
+    "21.1%",
+    "6.1%"
+   ],
+   "answer": 0,
+   "explain": "Census Bureau অনুযায়ী 11.1% কমে 562,000-এ নেমেছে।"
+  },
+  {
+   "q": "SAAR-এর মূল উদ্দেশ্য কী?",
+   "options": [
+    "দাম বাড়ানো",
+    "কর কমানো",
+    "মুনাফা গণনা",
+    "মৌসুমি প্রভাব বাদ দিয়ে মাসগুলোর তুলনা সহজ করা"
+   ],
+   "answer": 3,
+   "explain": "SAAR মৌসুমি ওঠানামা বাদ দিয়ে বছরের হারে দেখায়।"
+  },
+  {
+   "q": "Christmas-এর আগের সপ্তাহে Nifty কত শতাংশ কমেছিল (রিপোর্ট অনুযায়ী)?",
+   "options": [
+    "0.74%",
+    "1.74%",
+    "2.74%",
+    "3.74%"
+   ],
+   "answer": 1,
+   "explain": "Sensex 1.1% ও Nifty 1.74% কমেছিল।"
+  },
+  {
+   "q": "Supply chain-এ concentration risk কমানোর একটি উপায় কোনটি?",
+   "options": [
+    "একটি মাত্র সরবরাহকারীর সঙ্গে চুক্তি",
+    "Buffer stock পুরো বন্ধ করা",
+    "Dual sourcing",
+    "সব উৎপাদন এক দেশে সরানো"
+   ],
+   "answer": 2,
+   "explain": "দুই বা বেশি উৎস থাকলে একটি বন্ধ হলেও সরবরাহ চলে।"
+  }
+ ],
+ "en": {
+  "dateLabel": "Saturday, 26 December 2026",
+  "news": [
+   {
+    "id": "n1",
+    "category": "Trade",
+    "title": "Trump says he will sign AI chip export-control bill; China threatens rare earth curbs",
+    "summary": "The US Congress on Monday (21 December) passed a bill tightening export controls on advanced AI chips and the equipment used to make them; all 331 House members who voted backed it. Trump said on Thursday he would sign it, though he had earlier warned it could spark a major trade war. A Chinese embassy spokesperson in Washington warned of \"resolute countermeasures\", and Reuters reported Beijing is weighing curbs or a full ban on rare earth exports, though nothing has been announced. China's broader rare-earth rules from October 2025 are suspended under the trade truce, which expires on 10 January.",
+    "why": "It shows how export controls and retaliation shake supply chains and international trade, a core International Business topic.",
+    "source": {
+     "name": "Fox Business",
+     "url": "https://www.foxbusiness.com/politics/trump-ai-chip-export-bill-china-retaliation"
+    }
+   },
+   {
+    "id": "n2",
+    "category": "Stock market",
+    "title": "Nikkei 225 falls about 0.6% on chip-stock losses in thin Christmas Day trading",
+    "summary": "On 25 December Japan's Nikkei 225 closed about 0.6% lower, in the 60,200s. Chip-related shares fell after Trump said he would sign the chip export bill: Advantest dropped about 2.2% and Tokyo Electron about 1.75%. With most overseas markets shut, Prime Market turnover was only about 4.33 trillion yen, reported as the lowest of 2026. Shanghai also fell.",
+    "why": "A single policy headline can hit one sector and a whole index: a clear example of sector risk and market sentiment.",
+    "source": {
+     "name": "QNC News",
+     "url": "https://qncnews.com/2026/12/25/nikkei-225-falls-0-61-per-cent-to-60245-04-as-chip-stocks-slide-in-thin-christmas-day-trading/"
+    }
+   },
+   {
+    "id": "n3",
+    "category": "US economy",
+    "title": "US new home sales fall 11.1% in November to 562,000, lowest since September 2022",
+    "summary": "Census Bureau data show US new home sales fell 11.1% in November to a seasonally adjusted annual rate of 562,000 units, the lowest since September 2022 (more than four years). Reuters attributed the drop to higher mortgage rates dampening demand. In short, higher interest rates make buying a home with a loan more expensive.",
+    "why": "Housing data is a good example of interest-rate sensitivity of demand and the reach of monetary policy.",
+    "source": {
+     "name": "Reuters (via Investing.com)",
+     "url": "https://www.investing.com/news/economic-indicators/us-new-home-sales-drop-to-more-than-fouryear-low-in-november-5102594"
+    }
+   },
+   {
+    "id": "n4",
+    "category": "M&A",
+    "title": "If Imperial Brands is sold, another big company will leave the London Stock Exchange",
+    "summary": "Imperial Brands' board said it is inclined to back Altria and Japan Tobacco's £40-a-share cash proposal, but there is still no firm offer. The deal values the company at about £30 billion. The Japan Times reports that if completed, a company listed in London for three decades would leave the market, and it would be the largest takeover of a listed UK company in more than eight years. The bidders have until 15 January to make a firm offer.",
+    "why": "A completed takeover ends a company's listing; it shows the roles of premium, board recommendation and deadlines in M&A.",
+    "source": {
+     "name": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/business/2026/12/25/companies/imperial-brands-takeover-talks/"
+    }
+   },
+   {
+    "id": "n5",
+    "category": "India markets",
+    "title": "Sensex down 1.1% and Nifty 1.74% in the week before Christmas; focus shifts to Budget and FII flows",
+    "summary": "NSE and BSE were closed on 25 December. In the week before Christmas the 30-share Sensex fell 1.1% and the Nifty 1.74%. Analysts note the Nifty could not hold above 26,000 and slipped below 25,500, raising the risk of further weakness. Next week, markets will watch Budget expectations, global cues and foreign institutional investor (FII) flows.",
+    "why": "Weekly trends, technical levels (support/resistance) and foreign flows are core ideas in Investment Analysis.",
+    "source": {
+     "name": "Goodreturns",
+     "url": "https://www.goodreturns.in/news/nse-bse-holiday-today-december-25-why-is-indian-stock-market-holiday-for-3-days-sensex-nifty-outlook-1556467.html"
+    }
+   },
+   {
+    "id": "n6",
+    "category": "Commodities",
+    "title": "Gold steady near $3,636 an ounce, no big moves in holiday trading",
+    "summary": "Kitco put spot gold at $3,636.10 per troy ounce on the evening of 25 December. Statmuse shows the 24 December close at $3,636.79. Sources differ by a few dollars because spot prices move constantly and timestamps differ. With US and Indian markets shut for the holiday, volumes were light.",
+    "why": "Gold is a safe-haven asset; knowing why investors turn to it in uncertain times and how spot prices are set matters for portfolio management.",
+    "source": {
+     "name": "Mitrade",
+     "url": "https://www.mitrade.com/au/insights/daily-market-outlook/news-today/market-news-today-australia-december-25-2026"
+    }
+   },
+   {
+    "id": "n7",
+    "category": "Oil",
+    "title": "Oil under pressure as Middle East escalation fears ease; Brent about $90, WTI about $81",
+    "summary": "Mitrade's market note says oil prices stayed under pressure as immediate fears of military escalation in the Middle East eased. At the end of 24 December, Brent futures were around $90 and WTI around $81 a barrel (sources differ slightly). There was no trading in this market on 25 December.",
+    "why": "Higher oil raises costs, inflation and the trade deficit of importers like India: an example of a supply shock.",
+    "source": {
+     "name": "Mitrade",
+     "url": "https://www.mitrade.com/au/insights/daily-market-outlook/news-today/market-news-today-australia-december-25-2026"
+    }
+   }
+  ],
+  "market": {
+   "asOf": "Close of Thursday, 24 December 2026 (US and Indian markets were closed on 25 December)",
+   "items": [
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": "7,430.93",
+     "change": "+0.71%",
+     "dir": "up"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": "50,539.15",
+     "change": "+0.86%",
+     "dir": "up"
+    },
+    {
+     "name": "Nasdaq",
+     "region": "US",
+     "value": "25,187.15",
+     "change": "+0.63%",
+     "dir": "up"
+    },
+    {
+     "name": "Sensex",
+     "region": "India",
+     "value": "82,179.20",
+     "change": "-0.95%",
+     "dir": "down"
+    },
+    {
+     "name": "Nifty 50",
+     "region": "India",
+     "value": "25,280.40",
+     "change": "-0.96%",
+     "dir": "down"
+    },
+    {
+     "name": "USD/INR",
+     "region": "₹ per dollar",
+     "value": "93.00",
+     "change": "+21 paise",
+     "dir": "up"
+    },
+    {
+     "name": "Gold",
+     "region": "$ per ounce",
+     "value": "3,636",
+     "change": "",
+     "dir": "flat"
+    }
+   ]
+  },
+  "term": {
+   "term": "Seasonally Adjusted Annual Rate (SAAR)",
+   "bangla": "Shown as a yearly rate after removing seasonal effects",
+   "definition": "Economic data (such as home sales) is first adjusted to remove seasonal swings, then the month's pace is shown as if it continued for a whole year. This makes month-to-month comparison easier. It is not the actual sales of that month but an annualised rate.",
+   "example": "In November, US new home sales fell to 562,000 units at a seasonally adjusted annual rate. If November's pace lasted all year, about 562,000 homes would be sold.",
+   "formula": "SAAR ≈ seasonally adjusted monthly figure × 12",
+   "tip": "In an interview say: SAAR strips out effects like holidays or winter, so month-to-month comparisons are fair. But it is an estimated rate, not the actual monthly count."
+  },
+  "gd": {
+   "topic": "Should countries pay for costly alternative supply chains to reduce reliance on China's rare earths?",
+   "context": "In 2024 China produced 91% of the world's refined rare earths used in magnets. China is threatening rare earth export curbs over the US AI chip bill.",
+   "for": [
+    "Less reliance on one country reduces the risk of production stopping after a sudden export ban.",
+    "Several suppliers raise buyers' bargaining power.",
+    "Over time it creates new technology and jobs."
+   ],
+   "against": [
+    "New mines and processing plants take huge money and years, and costs pass to consumers.",
+    "China's scale and low-cost edge is hard to match, so efficiency may fall.",
+    "Environmental damage and permitting delays hold back alternative mining."
+   ]
+  },
+  "blog": {
+   "title": "The risk of depending on one country: rare earths and supply chain concentration",
+   "topic": "Supply chain concentration risk, diversification and bargaining power",
+   "readMin": 5,
+   "body": [
+    "## Starting with today's news",
+    "The US Congress passed a bill tightening export controls on advanced AI chips and the equipment to make them, and Trump says he will sign it. In reply, China's embassy warned of \"resolute countermeasures\", and Reuters reports Beijing is weighing curbs or a full ban on rare earth exports. Remember one number to see why this matters: in 2024 about 91% of refined rare earths used in magnets, and about 94% of high-performance sintered permanent magnets, were produced in China. Many of the world's industries hang on one country's decision.",
+    "## What is concentration risk?",
+    "Concentration risk means a key part of your business depends on a single supplier, a single country or a single customer. While everything runs smoothly it looks cheap and simple. The trouble is that one shock in one place can stop the whole system. In investing we call it \"putting all your eggs in one basket\". In a portfolio we diversify to cut risk; the same logic applies to supply chains.",
+    "## Why it is about power, not just cost",
+    "In Michael Porter's Five Forces, the bargaining power of suppliers is a core force. The fewer sources of an input, the more power the supplier holds: it can raise prices, set terms, even stop supply. In today's story that power looks like a political tool. Note that the risk belongs not only to companies but to countries. When one side imposes export controls the other can retaliate, and the shock lands on third-country firms too.",
+    "## How companies reduce the risk",
+    "First is dual or multi-sourcing: take the same input from two or three sources. Second is an inventory buffer: \"just-in-time\" keeps stock low and costs down but is dangerous when supply stops, so many firms now think \"just-in-case\" and hold more. Third is looking for substitute materials or technologies so that dependence on one mineral shrinks. Fourth is long-term contracts and partnerships that fix price and quantity in advance.",
+    "## Alternatives have a price",
+    "Here is the trade-off. Building alternative sources needs new mines, processing plants and time, and falling behind on scale pushes unit costs up. You choose between efficiency and resilience. Diversification is like insurance: a slightly higher cost in normal times, strong protection in a crisis. How much insurance to buy depends on the chance of the risk and the size of the loss.",
+    "## A hypothetical example",
+    "Suppose a fictional company makes electric motors and 100% of its magnets come from one supplier in one country. If exports suddenly stop, the factory could halt within weeks, orders get cancelled and customers move to a rival. Now suppose it buys 60% from the main supplier, 30% from a second source and holds three months of stock. Costs are a little higher, but the factory keeps running in a crisis. So the calculation is not only \"how much do we save today\" but \"how much loss did we avoid in a crisis\". In finance terms this is risk-adjusted thinking.",
+    "## A lesson for policymakers",
+    "Governments follow the same logic with strategic reserves, subsidies for domestic processing and supply deals with allies. Another story today teaches the same: chip shares fell in Nikkei trading just on a policy announcement. Markets price such risks in immediately.",
+    "## A practical lesson for BBA students",
+    "When a case or interview asks about supply chains, think in three steps. One, which input or country carries the most dependence (concentration)? Two, how big and how fast would the loss be if it stopped? Three, comparing the cost of alternatives with the possible loss, which protection (dual sourcing, buffer, substitute technology) is reasonable? Answering this way shows you are not just reciting news but justifying a decision. The same holds for your career or a small business: do not rely on a single source of income or a single customer."
+   ],
+   "takeaways": [
+    "Concentration risk means over-reliance on one source, country or customer; it raises the supplier's bargaining power.",
+    "Dual sourcing, inventory buffers and substitutes cut risk but add cost: the efficiency-versus-resilience trade-off.",
+    "For any supply-chain question use three steps: identify dependence, size the loss, compare with the cost of alternatives."
+   ]
+  },
+  "quiz": [
+   {
+    "q": "About what share of refined rare earths used in magnets did China produce in 2024?",
+    "options": [
+     "71%",
+     "81%",
+     "91%",
+     "99%"
+    ],
+    "answer": 2,
+    "explain": "About 91% according to reports, which is why supply risk is high."
+   },
+   {
+    "q": "By what percentage did US new home sales fall in November?",
+    "options": [
+     "11.1%",
+     "1.1%",
+     "21.1%",
+     "6.1%"
+    ],
+    "answer": 0,
+    "explain": "The Census Bureau says they fell 11.1% to 562,000."
+   },
+   {
+    "q": "What is the main purpose of SAAR?",
+    "options": [
+     "To raise prices",
+     "To cut taxes",
+     "To compute profit",
+     "To remove seasonal effects so months compare easily"
+    ],
+    "answer": 3,
+    "explain": "SAAR removes seasonal swings and shows a yearly rate."
+   },
+   {
+    "q": "By what percentage did the Nifty fall in the week before Christmas (as reported)?",
+    "options": [
+     "0.74%",
+     "1.74%",
+     "2.74%",
+     "3.74%"
+    ],
+    "answer": 1,
+    "explain": "The Sensex fell 1.1% and the Nifty 1.74%."
+   },
+   {
+    "q": "Which is one way to reduce concentration risk in a supply chain?",
+    "options": [
+     "Contract with just one supplier",
+     "Stop all buffer stock",
+     "Dual sourcing",
+     "Move all production to one country"
+    ],
+    "answer": 2,
+    "explain": "With two or more sources, supply continues if one stops."
+   }
+  ],
+  "caseStudy": {
+   "week": "2026-W52",
+   "weekLabel": "21 – 27 December 2026",
+   "company": "Tata Nano",
+   "title": "Tata Nano: why the \"world's cheapest car\" could not succeed",
+   "concept": "Product positioning and low-cost innovation",
+   "intro": "At the 2008 Auto Expo, Tata Motors announced the Nano, aiming at a four-wheel car for around one lakh rupees so that families riding scooters could move up to a safer car. The idea was bold, but the market result was mixed. It is a popular positioning case.",
+   "sections": [
+    {
+     "h": "What it did",
+     "p": "Tata Motors designed deliberately for low cost. The car was kept small, materials and parts were simplified, and extra features were dropped. The aim was to make price the first attraction so that first-time buyers could afford a car. The company promoted the Nano as the common person's car."
+    },
+    {
+     "h": "The result",
+     "p": "The Nano got huge attention, but sales did not grow as Tata had hoped. Sales fell after a few years, and production stopped around 2019. Having to shift the plant from Singur in West Bengal to Sanand in Gujarat also caused early delays and extra cost."
+    },
+    {
+     "h": "Why it did not work",
+     "p": "The biggest reason was perception. The \"cheapest car\" label often turned into \"a poor man's car\", and buying a car is about social standing as well as transport. Many who could afford a Nano paid a little more for another small car."
+    },
+    {
+     "h": "Risks and criticism",
+     "p": "Critics say the focus on price left too little thought for quality, safety and brand image. In low-cost products it is hard to cut costs without buyers feeling they are getting less. Still, this effort at simple, low-cost design (frugal innovation) is still discussed in business education."
+    }
+   ],
+   "lesson": "When you build a low-cost product, fix the buyer's picture of it (positioning) before the price: the difference between \"cheap\" and \"smart value\" is made in the customer's mind.",
+   "question": "How would you position a low-cost product you like so that buyers see it as a smart choice, not a cheap one?"
+  }
+ }
+}

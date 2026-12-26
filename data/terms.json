@@ -1,6 +1,23 @@
 {
  "terms": [
   {
+   "date": "2026-12-26",
+   "term": "Seasonally Adjusted Annual Rate (SAAR)",
+   "bangla": "মৌসুমি প্রভাব বাদ দিয়ে বছরের হারে প্রকাশ",
+   "definition": "অর্থনৈতিক তথ্য (যেমন বাড়ি বিক্রি) প্রথমে মৌসুমি ওঠানামা (seasonal adjustment) বাদ দেওয়া হয়, তারপর মাসের গতিকে এমনভাবে দেখানো হয় যেন সেই গতি পুরো বছর চললে মোট কত হতো। এতে এক মাসের সঙ্গে অন্য মাসের তুলনা সহজ হয়। এটা সেই মাসের আসল বিক্রি নয়, বরং বার্ষিক হারের হিসাব।",
+   "example": "নভেম্বরে US-তে new home sales seasonally adjusted annual rate-এ 562,000 ইউনিটে নেমেছে। মানে নভেম্বরের গতি পুরো বছর চললে বছরে প্রায় 562,000 বাড়ি বিক্রি হতো।",
+   "formula": "SAAR ≈ seasonally adjusted মাসিক সংখ্যা × 12",
+   "tip": "Interview-তে বলো: SAAR ব্যবহার করলে ডিসেম্বরের ছুটি বা শীতের মতো মৌসুমি প্রভাব বাদ পড়ে, তাই মাসে-মাসে তুলনা সৎ হয়। তবে এটি একটি অনুমান-হার, আসল মাসিক বিক্রি নয়।",
+   "en": {
+    "term": "Seasonally Adjusted Annual Rate (SAAR)",
+    "bangla": "Shown as a yearly rate after removing seasonal effects",
+    "definition": "Economic data (such as home sales) is first adjusted to remove seasonal swings, then the month's pace is shown as if it continued for a whole year. This makes month-to-month comparison easier. It is not the actual sales of that month but an annualised rate.",
+    "example": "In November, US new home sales fell to 562,000 units at a seasonally adjusted annual rate. If November's pace lasted all year, about 562,000 homes would be sold.",
+    "formula": "SAAR ≈ seasonally adjusted monthly figure × 12",
+    "tip": "In an interview say: SAAR strips out effects like holidays or winter, so month-to-month comparisons are fair. But it is an estimated rate, not the actual monthly count."
+   }
+  },
+  {
    "date": "2026-12-25",
    "term": "Put Up or Shut Up (PUSU) Deadline",
    "bangla": "হয় firm offer দাও, নয়তো সরে যাও: takeover-এর সময়সীমা",
