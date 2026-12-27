@@ -1,0 +1,790 @@
+{
+ "date": "2026-12-27",
+ "dateLabel": "২৭ ডিসেম্বর ২০২৬, রবিবার",
+ "edition": 1,
+ "updatedAt": "2026-12-27T07:10:00+05:30",
+ "generatedBy": "claude",
+ "caseStudy": {
+  "week": "2026-W52",
+  "weekLabel": "২১ – ২৭ ডিসেম্বর ২০২৬",
+  "company": "Tata Nano",
+  "title": "Tata Nano: \"বিশ্বের সবচেয়ে সস্তা গাড়ি\" কেন সফল হতে পারল না",
+  "concept": "Product positioning ও low-cost innovation",
+  "intro": "2008 সালের Auto Expo-তে Tata Motors ঘোষণা করেছিল Nano, যার লক্ষ্য ছিল প্রায় এক লক্ষ টাকায় একটি চার-চাকার গাড়ি, যাতে স্কুটারে চড়া পরিবারগুলো সুরক্ষিত গাড়িতে উঠতে পারে। ধারণাটি ছিল সাহসী, কিন্তু বাজারে ফল হলো মিশ্র। এটি positioning-এর একটি জনপ্রিয় কেস।",
+  "sections": [
+   {
+    "h": "কী করেছিল",
+    "p": "Tata Motors ইচ্ছাকৃতভাবে খরচ কমানোর নকশা করেছিল। গাড়ি ছোট রাখা হয়, উপকরণ ও যন্ত্রাংশ সরল করা হয় এবং বাড়তি সুবিধা বাদ দেওয়া হয়। লক্ষ্য ছিল দামকে প্রথম আকর্ষণ বানানো, যাতে প্রথমবার গাড়ি কেনা ক্রেতারা হাতের নাগালে পান। কোম্পানি Nano-কে সাধারণ মানুষের গাড়ি হিসেবে প্রচার করেছিল।"
+   },
+   {
+    "h": "ফলাফল",
+    "p": "Nano প্রচুর আলোচনা পেয়েছিল, কিন্তু বিক্রি Tata-র প্রত্যাশা অনুযায়ী বাড়েনি। কয়েক বছর পর বিক্রি কমতে থাকে, আর 2019 সালের কাছাকাছি সময়ে গাড়িটির উৎপাদন বন্ধ হয়ে যায়। উৎপাদন-কেন্দ্র পশ্চিমবঙ্গের সিঙ্গুর থেকে গুজরাটের সানন্দে সরাতে হওয়ায় শুরুতেই দেরি ও বাড়তি খরচও হয়েছিল।"
+   },
+   {
+    "h": "কেন কাজ করেনি",
+    "p": "সবচেয়ে বড় কারণ ছিল ধারণার ছাপ। \"সবচেয়ে সস্তা গাড়ি\" পরিচয় ক্রেতাদের কাছে অনেক সময় \"গরিবের গাড়ি\" হয়ে দাঁড়ায়, আর গাড়ি কেনা শুধু যাতায়াতের প্রয়োজন নয়, সামাজিক মর্যাদারও ব্যাপার। যাদের Nano কেনার সামর্থ্য ছিল, তাদের অনেকে একটু বেশি টাকা দিয়ে অন্য ছোট গাড়ি পছন্দ করেছেন।"
+   },
+   {
+    "h": "ঝুঁকি আর সমালোচনা",
+    "p": "সমালোচকদের মতে শুধু দামের ওপর জোর দিয়ে গাড়িটির মান, নিরাপত্তা ও ব্র্যান্ড-ইমেজ নিয়ে ভাবনা কম হয়েছিল। Low-cost পণ্যে খরচ কমাতে গিয়ে ক্রেতা যেন \"কম পাচ্ছে\" মনে না করেন, সে ভারসাম্য রাখা কঠিন। তবে সরল ও কম খরচের নকশা নিয়ে (frugal innovation) এই চেষ্টা আজও ব্যবসা-শিক্ষায় আলোচিত।"
+   }
+  ],
+  "lesson": "Low-cost পণ্য বানালে দাম নয়, ক্রেতার চোখে পণ্যটির ছবি (positioning) আগে ঠিক করতে হবে: \"সস্তা\" আর \"স্মার্ট মূল্যের\" মধ্যে পার্থক্য ক্রেতার মনে তৈরি হয়।",
+  "question": "তোমার পছন্দের কোনো low-cost পণ্যকে কীভাবে positioning করলে ক্রেতা সেটিকে \"সস্তা\" নয়, \"স্মার্ট পছন্দ\" ভাববে?"
+ },
+ "news": [
+  {
+   "id": "n1",
+   "category": "ভারত",
+   "title": "RBI Bulletin: মূল্যবৃদ্ধির চাপ আরও বদ্ধমূল ও ব্যাপক; November-এ CPI 6.17%",
+   "summary": "RBI-র December Bulletin (24 December) বলছে, মূল্যবৃদ্ধির চাপ ক্রমশ বদ্ধমূল (entrenched) ও ব্যাপক (broad-based) হয়ে উঠছে। November-এ খুচরা মূল্যবৃদ্ধি (CPI) ছিল 6.17%, October-এ ছিল 6.09%; টানা দ্বিতীয় মাসে তা RBI-র সহনসীমার ওপরের ধাপ 6% ছাড়িয়েছে। Bulletin-এর মতে অর্থনীতি তবু স্থিতিশীল (resilient) এবং current account deficit GDP-র 2.0%-এ নেমেছে, এক বছর আগে ছিল 2.1%। RBI আরও সতর্ক করেছে যে বিশ্বে liquidity কড়া হচ্ছে এবং পণ্যের দাম ওঠানামা করছে।",
+   "why": "মূল্যবৃদ্ধি কেন্দ্রীয় ব্যাংকের সুদের হার (monetary policy) সিদ্ধান্তকে কীভাবে চালায়, আর মূল্যবৃদ্ধি 'বদ্ধমূল' হওয়া কেন বিপজ্জনক, তা Macroeconomics-এর মূল বিষয়।",
+   "source": {
+    "name": "Business Standard",
+    "url": "https://www.business-standard.com/amp/economy/news/inflationary-pressures-becoming-entrenched-and-broad-based-rbi-bulletin-126122401264_1.html"
+   }
+  },
+  {
+   "id": "n2",
+   "category": "M&A",
+   "title": "Altria ও Japan Tobacco-র 'best and final' প্রস্তাব শেয়ারপ্রতি £40; Imperial Brands সমর্থন দিতে ঝুঁকছে",
+   "summary": "Altria ও Japan Tobacco 23 December Imperial Brands-কে শেয়ারপ্রতি £40 নগদের 'best and final' প্রস্তাব দিয়েছে, সঙ্গে 2027 পর্যন্ত শেয়ারপ্রতি সর্বোচ্চ £1.70 dividend-এর সুযোগ। Imperial-এর board জানিয়েছে তারা প্রস্তাবে সমর্থন দিতে ঝুঁকছে ('minded to recommend') এবং firm offer-এর সময়সীমা 15 January পর্যন্ত বাড়িয়েছে। প্রতিবেদনে মোট মূল্য প্রায় £30 বিলিয়ন বলা হয়েছে। চুক্তি হলে Altria Imperial-এর নিয়ন্ত্রণ নেবে, Japan Tobacco কিনবে এর US ব্যবসা, আর Imperial London Stock Exchange থেকে বিদায় নেবে। এটি এখনও চূড়ান্ত চুক্তি নয়।",
+   "why": "Takeover bid-এ premium, board-এর সুপারিশ আর সময়সীমা (deadline) কীভাবে কাজ করে, তা Corporate Finance ও M&A-র মূল বিষয়।",
+   "source": {
+    "name": "City A.M.",
+    "url": "https://www.cityam.com/imperial-to-accept-sweetened-30bn-altria-and-japan-tobacco-offer/"
+   }
+  },
+  {
+   "id": "n3",
+   "category": "M&A",
+   "title": "Progressive Warburg Pincus-এর কাছ থেকে $1.2 বিলিয়ন নগদে Fetch Pet Insurance কিনছে",
+   "summary": "Progressive 18 December ঘোষণা করেছে যে তারা Warburg Pincus-এর কাছ থেকে Fetch Pet Insurance-কে প্রায় $1.2 বিলিয়ন নগদে কিনবে। Fetch একটি managing general agent (MGA), যারা অনলাইনে এবং animal shelter, breeder ও পশুচিকিৎসকদের মাধ্যমে policy বিক্রি করে; তাদের প্রায় 600,000 পোষা প্রাণী বিমার আওতায়। বর্তমানে AXIS-এর কোম্পানিগুলো ঝুঁকি underwrite করে। Progressive বলেছে একাধিক পণ্য থাকলে গ্রাহক বেশি দিন থাকে। চুক্তি এখনও নিয়ন্ত্রক অনুমোদনসহ শর্তসাপেক্ষ।",
+   "why": "বিমা কোম্পানি কেন নতুন পণ্য-লাইন কেনে (cross-selling, customer retention) আর MGA মডেলে ঝুঁকি কার কাছে থাকে, তা Insurance ও Strategy-র বিষয়।",
+   "source": {
+    "name": "Progressive (SEC Form 8-K)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000080661/000008066126000396/progressivedecember2026ann.htm"
+   }
+  },
+  {
+   "id": "n4",
+   "category": "M&A",
+   "title": "Goldman Sachs KraneShares-এর thematic ETF-এর সংগ্রহ কিনছে, দাম প্রকাশ হয়নি",
+   "summary": "Goldman Sachs 23 December জানিয়েছে তারা KraneShares-এর investment advisory ব্যবসা থেকে একগুচ্ছ thematic ETF কিনবে, যা এক বছরের মধ্যে তাদের তৃতীয় ETF অধিগ্রহণ। আগের দুটি ছিল Innovator Capital Management ও NEOS Investments। চুক্তির দাম প্রকাশ করা হয়নি, আর সম্পন্ন হতে funds-এর board ও shareholder-দের অনুমোদন লাগবে। একটি প্রতিবেদন অনুযায়ী KraneShares-এর মোট সম্পদ প্রায় $7 বিলিয়ন।",
+   "why": "বড় ব্যাংক কেন asset management ও ETF ব্যবসায় অধিগ্রহণের মাধ্যমে বাড়ছে (inorganic growth, fee-based income) তা Financial Management-এর বিষয়।",
+   "source": {
+    "name": "KraneShares",
+    "url": "https://kraneshares.com/goldman-sachs-agrees-to-acquire-suite-of-flagship-etfs-from-kraneshares/"
+   }
+  },
+  {
+   "id": "n5",
+   "category": "জ্বালানি",
+   "title": "Trump Iran-এ তাৎক্ষণিক হামলার পরিকল্পনা নেই বলায় 23 December Brent 3.46% কমে $90.65-এ বন্ধ",
+   "summary": "23 December Brent crude futures $3.25 বা 3.46% কমে ব্যারেলপ্রতি $90.65-এ বন্ধ হয়েছে। US West Texas Intermediate (WTI) $3.05 বা 3.62% কমে $81.29 হয়েছে। দাম কমার কারণ, প্রেসিডেন্ট Trump বলেছেন Iran-এ তাৎক্ষণিক হামলার পরিকল্পনা নেই, ফলে সরবরাহ-ঝুঁকির ভয় কমেছে। Christmas উপলক্ষে শুক্রবার এই contract-গুলোতে লেনদেন হয়নি।",
+   "why": "ভূরাজনৈতিক ঝুঁকি (geopolitical risk) কীভাবে 'risk premium' হয়ে তেলের দামে ঢোকে আর খবর বদলালে বেরিয়ে যায়, তা Commodity Markets-এর মূল বিষয়।",
+   "source": {
+    "name": "Nation Thailand",
+    "url": "https://www.nationthailand.com/news/world/40075000"
+   }
+  },
+  {
+   "id": "n6",
+   "category": "বাজার",
+   "title": "ছোট Christmas সপ্তাহে Wall Street-এ S&P 500 1.78% ও Dow 1.95% বেড়েছে",
+   "summary": "চার দিনের ছুটির সপ্তাহে S&P 500 বেড়েছে 1.78%, Dow 1.95% ও Nasdaq 1.20%। Christmas Eve (24 December)-এর ছোট session-এ S&P 500 0.71% বেড়ে 7,430.93-এ এবং Dow 0.86% বেড়ে 50,539.15-এ বন্ধ হয়েছে। 25 December NYSE ও Nasdaq বন্ধ ছিল, লেনদেন ফিরবে সোমবার 28 December।",
+   "why": "ছুটির পাতলা লেনদেনে (thin liquidity) সূচক কীভাবে আচরণ করে আর সাপ্তাহিক রিটার্ন কীভাবে পড়তে হয়, তা Investment Analysis-এর বিষয়।",
+   "source": {
+    "name": "FinanceFeeds",
+    "url": "https://financefeeds.com/dow-jones-today-market-closed-christmas/"
+   }
+  },
+  {
+   "id": "n7",
+   "category": "কেন্দ্রীয় ব্যাংক",
+   "title": "Brazil-এর কেন্দ্রীয় ব্যাংক Selic 13.75%-এ স্থির রেখেছে, 2027 GDP পূর্বাভাস কমে 0.7%",
+   "summary": "Brazil-এর Copom December-এ Selic সুদের হার টানা দ্বিতীয়বার 13.75%-এ ধরে রেখেছে; এর আগে 2026-এ পাঁচ দফা কাটছাঁটে হার 15% থেকে নেমেছিল। ব্যাংকের policy report-এ 2027-এর GDP বৃদ্ধির পূর্বাভাস কমিয়ে 0.7% করা হয়েছে। ব্যাংক পরবর্তী কর্তনের কোনো তারিখ ঠিক করেনি; পরের Copom বৈঠক 26–27 January 2027। শিল্প ও শ্রমিক সংগঠনগুলো সিদ্ধান্তের সমালোচনা করেছে।",
+   "why": "উচ্চ সুদের হার কীভাবে ঋণ ব্যয় ও প্রবৃদ্ধি চেপে ধরে (growth-inflation trade-off), তা Monetary Policy-র বিষয়।",
+   "source": {
+    "name": "The Rio Times",
+    "url": "https://www.riotimesonline.com/brazil-holds-selic-rate-13-75-december-2026/"
+   }
+  }
+ ],
+ "market": {
+  "asOf": "২৪ ডিসেম্বর ২০২৬, বৃহস্পতিবারের ক্লোজিং (২৫ ও ২৬ ডিসেম্বর US ও ভারতের শেয়ারবাজার বন্ধ ছিল)",
+  "items": [
+   {
+    "name": "S&P 500",
+    "region": "US",
+    "value": "7,430.93",
+    "change": "+0.71%",
+    "dir": "up"
+   },
+   {
+    "name": "Dow Jones",
+    "region": "US",
+    "value": "50,539.15",
+    "change": "+0.86%",
+    "dir": "up"
+   },
+   {
+    "name": "Nasdaq",
+    "region": "US",
+    "value": "25,187.15",
+    "change": "+0.63%",
+    "dir": "up"
+   },
+   {
+    "name": "Sensex",
+    "region": "India",
+    "value": "82,179.20",
+    "change": "-0.95%",
+    "dir": "down"
+   },
+   {
+    "name": "Nifty 50",
+    "region": "India",
+    "value": "25,280.40",
+    "change": "-0.96%",
+    "dir": "down"
+   },
+   {
+    "name": "USD/INR",
+    "region": "₹ প্রতি ডলার",
+    "value": "93.00",
+    "change": "+21 paise",
+    "dir": "up"
+   },
+   {
+    "name": "Gold",
+    "region": "$ প্রতি আউন্স",
+    "value": "3,636",
+    "change": "",
+    "dir": "flat"
+   }
+  ]
+ },
+ "term": {
+  "term": "Managing General Agent (MGA)",
+  "bangla": "বিমাকারীর হয়ে পলিসি বিক্রি ও পরিচালনার এজেন্ট",
+  "definition": "MGA হলো এমন একটি প্রতিষ্ঠান যা কোনো বিমা কোম্পানির (insurer) হয়ে গ্রাহক খোঁজে, policy বিক্রি করে ও প্রশাসন চালায়। কখনও underwriting-এর ক্ষমতাও তার থাকে। কিন্তু ঝুঁকি (risk) থাকে মূল বিমা কোম্পানির balance sheet-এ, MGA-র নয়। তাই MGA কম মূলধনে দ্রুত বাড়তে পারে।",
+  "example": "Fetch Pet Insurance একটি MGA: তারা অনলাইনে ও shelter-এর মাধ্যমে policy বিক্রি করে, আর AXIS-এর কোম্পানিগুলো ঝুঁকি underwrite করে। Progressive $1.2 বিলিয়নে Fetch কিনছে।",
+  "formula": "",
+  "tip": "Interview-তে বলো: MGA মডেলে distribution আর risk-bearing আলাদা। কেনার পর Progressive ঝুঁকি নিজের কাছে নেবে কি না, সেটাই অধিগ্রহণের মূল কৌশলগত প্রশ্ন।"
+ },
+ "gd": {
+  "topic": "মূল্যবৃদ্ধি 6%-এর ওপরে থাকলে কি সুদের হার বাড়ানোই কেন্দ্রীয় ব্যাংকের একমাত্র পথ?",
+  "context": "ভারতে November-এ CPI 6.17%, আর RBI Bulletin বলছে চাপ বদ্ধমূল ও ব্যাপক হচ্ছে। একই সময়ে বিশ্ব জুড়ে তেলের দাম ও সুদের হার নিয়ে অনিশ্চয়তা রয়েছে।",
+  "for": [
+   "সুদ বাড়ালে ঋণ ব্যয়বহুল হয়, চাহিদা কমে এবং মূল্যবৃদ্ধির প্রত্যাশা (inflation expectations) নিয়ন্ত্রণে থাকে।",
+   "দ্রুত পদক্ষেপ না নিলে মূল্যবৃদ্ধি বদ্ধমূল হয়ে পরে আরও কড়া ওষুধ লাগে।",
+   "উচ্চ সুদ বিদেশি বিনিয়োগ টানে ও রুপিকে কিছুটা সুরক্ষা দেয়।"
+  ],
+  "against": [
+   "মূল্যবৃদ্ধির বড় অংশ তেল ও সরবরাহের সমস্যা থেকে আসে, সুদ বাড়িয়ে তা কমানো কঠিন।",
+   "সুদ বাড়লে শিল্পের ঋণ ব্যয় ও কর্মসংস্থানে চাপ পড়ে, প্রবৃদ্ধি কমে।",
+   "সরকারের শুল্ক কমানো বা সরবরাহ বাড়ানোর মতো বিকল্পও আছে।"
+  ]
+ },
+ "blog": {
+  "title": "মূল্যবৃদ্ধি কেন 'বদ্ধমূল' হয়: RBI-র হুঁশিয়ারি সহজ ভাষায়",
+  "topic": "Inflation ও Monetary Policy",
+  "readMin": 5,
+  "body": [
+   "## আজকের খবর থেকে শুরু",
+   "RBI-র December Bulletin বলেছে, মূল্যবৃদ্ধির চাপ ক্রমশ 'entrenched' বা বদ্ধমূল এবং 'broad-based' বা ব্যাপক হয়ে উঠছে। November-এ ভারতের খুচরা মূল্যবৃদ্ধি (CPI) 6.17%, October-এ ছিল 6.09%; দুই মাসই RBI-র সহনসীমার ওপরের ধাপ 6% ছাড়িয়ে গেছে। কিন্তু 'বদ্ধমূল' শব্দটার মানে কী, আর এটা কেন এত চিন্তার? চলো গোড়া থেকে বুঝি।",
+   "## মূল্যবৃদ্ধি কী ও কেন হয়",
+   "Inflation মানে জিনিসপত্রের গড় দাম ধারাবাহিকভাবে বাড়া। অর্থনীতিতে এর দুটি প্রধান কারণ পড়ানো হয়। প্রথমটি demand-pull: মানুষের হাতে টাকা বেশি, কেনার চাহিদা সরবরাহের চেয়ে দ্রুত বাড়ছে, তাই দাম ওঠে। দ্বিতীয়টি cost-push: তেল, কাঁচামাল বা মজুরির মতো উৎপাদন-খরচ বাড়লে কোম্পানি তা দামে চাপায়। সাম্প্রতিক সপ্তাহে Hormuz-এর ঘটনায় Brent একসময় $93.90 পর্যন্ত উঠেছিল; এর পরে Trump তাৎক্ষণিক হামলার পরিকল্পনা নেই বলায় 23 December তা $90.65-এ নামে। তেলের এমন ওঠানামা cost-push চাপের একটি উদাহরণ।",
+   "## 'বদ্ধমূল' মানে কী",
+   "কোনো একটি জিনিসের দাম একবার বাড়লে সেটাকে বলে দামের ধাক্কা। কিন্তু যখন চাপ খাবার, পরিবহন, সেবা, ভাড়া, অনেক খাতেই ছড়িয়ে পড়ে, তখন তা broad-based। আর যখন মানুষ ও কোম্পানি ধরে নেয় ভবিষ্যতেও দাম বাড়বেই, তখন তা বদ্ধমূল হতে শুরু করে। কারণ এই প্রত্যাশা (inflation expectations) নিজেই আচরণ বদলে দেয়: শ্রমিক বেশি মজুরি চায়, কোম্পানি আগেভাগেই দাম বাড়ায়, ব্যবসায়ী মজুত করে। মজুরি বাড়লে খরচ বাড়ে, খরচ বাড়লে দাম আরও বাড়ে। একে বলে wage-price spiral। একবার এই চক্র চালু হলে তা ভাঙা কঠিন ও ব্যয়বহুল।",
+   "## কেন্দ্রীয় ব্যাংকের হাতিয়ার",
+   "RBI-র মূল দায়িত্ব মূল্যবৃদ্ধি সহনসীমার মধ্যে রাখা। এর প্রধান হাতিয়ার repo rate। সুদের হার বাড়লে ঋণ ব্যয়বহুল হয়, মানুষ ও কোম্পানি কম ঋণ নেয়, চাহিদা কমে এবং দামের চাপ কমে। কিন্তু এর দাম আছে: উচ্চ সুদ প্রবৃদ্ধি ও কর্মসংস্থানে চাপ ফেলতে পারে। Brazil-এর উদাহরণ দেখো। সেখানে Selic 13.75%-এ স্থির আছে আর শিল্প ও শ্রমিক সংগঠনগুলো এর সমালোচনা করেছে; ব্যাংকের 2027 GDP পূর্বাভাস কমে 0.7%। এই ভারসাম্যকেই বলে growth-inflation trade-off।",
+   "## ভারতের জন্য আলাদা ঝুঁকি",
+   "RBI Bulletin-এ আরও বলা হয়েছে বিশ্বে liquidity কড়া হচ্ছে এবং পণ্যের দাম ওঠানামা করছে। ভারত তেলের বড় আমদানিকারক, তাই তেলের দাম বাড়লে একদিকে মূল্যবৃদ্ধি বাড়ে, অন্যদিকে ডলারের চাহিদা বেড়ে রুপি দুর্বল হয়। 24 December রুপি 93.00-এ বন্ধ হয়েছে। দুর্বল রুপি আমদানি আরও ব্যয়বহুল করে, ফলে মূল্যবৃদ্ধি আরও বাড়ার ঝুঁকি থাকে। অর্থাৎ তেল, মুদ্রা ও মূল্যবৃদ্ধি একে অন্যের সঙ্গে জড়ানো।",
+   "## একটি সহজ হিসাব",
+   "ধরো একটি দোকানে এক বছর আগে একটি জিনিসের দাম ছিল 100 টাকা। মূল্যবৃদ্ধি 6.17% হলে একই জিনিসের দাম এখন প্রায় 106.17 টাকা। তোমার আয় যদি একই থাকে, তাহলে একই টাকায় তুমি আগের চেয়ে কম জিনিস কিনতে পারছ; একে বলে ক্রয়ক্ষমতা (purchasing power) কমে যাওয়া। এজন্য আসল আয় (real income) বোঝার সময় শুধু বেতনের অঙ্ক নয়, মূল্যবৃদ্ধির হারও বিয়োগ করে দেখতে হয়। আয় যদি 6% বাড়ে আর দাম 6.17% বাড়ে, তবে আসলে তোমার অবস্থা সামান্য খারাপই হয়েছে।",
+   "## সাধারণ ভুল ধারণা",
+   "অনেকে ভাবে মূল্যবৃদ্ধি মানে দাম কমা বন্ধ। আসলে মূল্যবৃদ্ধি কমলেও (disinflation) দাম বাড়তেই থাকে, কেবল বাড়ার গতি কমে। দাম আসলে কমলে তাকে বলে deflation, যা আবার অন্য ধরনের সমস্যা তৈরি করে, কারণ মানুষ কেনা পিছিয়ে দেয়। তাই কেন্দ্রীয় ব্যাংক শূন্য মূল্যবৃদ্ধি চায় না; তারা একটি মাঝারি, স্থিতিশীল হার চায় যাতে অর্থনীতি চলে এবং মানুষের প্রত্যাশা অনিশ্চিত না হয়। ব্যবসার দিক থেকেও এটা গুরুত্বপূর্ণ: মূল্যবৃদ্ধি অনুমানযোগ্য থাকলে কোম্পানি দীর্ঘমেয়াদি দাম, মজুরি ও বিনিয়োগের পরিকল্পনা করতে পারে, কিন্তু হঠাৎ লাফ দিলে খরচ-হিসাব ও লাভের অনুমান দুটোই এলোমেলো হয়ে যায়।",
+   "## BBA ছাত্রের জন্য ব্যবহারিক শিক্ষা",
+   "প্রথমত, মূল্যবৃদ্ধির খবর পড়ার সময় শুধু সংখ্যা নয়, তার ধরনটা দেখো: এটা কি একটা-দুটো পণ্যের ধাক্কা, নাকি ব্যাপক ও টেকসই চাপ? দ্বিতীয়ত, কোম্পানির ব্যবসায়িক পরিকল্পনায় সুদের হার বাড়ার ঝুঁকি ধরো: ঋণ নির্ভর কোম্পানির সুদ-ব্যয় বাড়বে। তৃতীয়ত, Interview-তে প্রশ্ন এলে demand-pull আর cost-push আলাদা করে বলো এবং কোন ক্ষেত্রে সুদের হার কাজ করে আর কোন ক্ষেত্রে সরবরাহ-নীতি দরকার, তা ব্যাখ্যা করো। যে ছাত্র কারণ আর প্রতিকারের সংযোগটা দেখাতে পারে, সে বাকিদের চেয়ে এগিয়ে থাকে।"
+  ],
+  "takeaways": [
+   "Broad-based ও প্রত্যাশা-নির্ভর মূল্যবৃদ্ধিই 'বদ্ধমূল' হয়; তাই কেন্দ্রীয় ব্যাংক তা আগেভাগে ঠেকাতে চায়।",
+   "Demand-pull ও cost-push আলাদা: সুদের হার চাহিদা কমায়, কিন্তু তেলের মতো সরবরাহ-ধাক্কা সরাসরি ঠেকাতে পারে না।",
+   "সুদ বাড়ালে মূল্যবৃদ্ধি কমতে পারে, কিন্তু প্রবৃদ্ধি ও কর্মসংস্থানের ওপর চাপ পড়ে (trade-off)।"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "November-এ ভারতের খুচরা মূল্যবৃদ্ধি (CPI) কত ছিল?",
+   "options": [
+    "5.17%",
+    "6.17%",
+    "6.71%",
+    "7.17%"
+   ],
+   "answer": 1,
+   "explain": "RBI Bulletin অনুযায়ী November-এ CPI 6.17%, October-এ 6.09%।"
+  },
+  {
+   "q": "Altria ও Japan Tobacco Imperial Brands-কে শেয়ারপ্রতি কত নগদ দেওয়ার 'best and final' প্রস্তাব দিয়েছে?",
+   "options": [
+    "£30",
+    "£36.40",
+    "£40",
+    "£45"
+   ],
+   "answer": 2,
+   "explain": "প্রস্তাব শেয়ারপ্রতি £40 নগদ, সঙ্গে 2027 পর্যন্ত সর্বোচ্চ £1.70 dividend।"
+  },
+  {
+   "q": "Progressive Fetch Pet Insurance কিনছে কত দামে?",
+   "options": [
+    "$1.2 বিলিয়ন",
+    "$12 বিলিয়ন",
+    "$120 মিলিয়ন",
+    "$2.1 বিলিয়ন"
+   ],
+   "answer": 0,
+   "explain": "Warburg Pincus-এর কাছ থেকে প্রায় $1.2 বিলিয়ন নগদে।"
+  },
+  {
+   "q": "Managing General Agent (MGA) সম্পর্কে কোনটি সঠিক?",
+   "options": [
+    "সে নিজের balance sheet-এ সব ঝুঁকি রাখে",
+    "সে শুধু শেয়ার লেনদেন করে",
+    "সে সরকারি কর আদায় করে",
+    "সে বিমাকারীর হয়ে policy বিক্রি ও পরিচালনা করে, ঝুঁকি থাকে মূল বিমাকারীর কাছে"
+   ],
+   "answer": 3,
+   "explain": "MGA distribution ও প্রশাসন করে; ঝুঁকি বহন করে বিমা কোম্পানি।"
+  },
+  {
+   "q": "Brazil-এর কেন্দ্রীয় ব্যাংক December-এ Selic কত শতাংশে স্থির রেখেছে?",
+   "options": [
+    "15%",
+    "13.75%",
+    "12.5%",
+    "14.25%"
+   ],
+   "answer": 1,
+   "explain": "Copom টানা দ্বিতীয়বার Selic 13.75%-এ ধরে রেখেছে।"
+  }
+ ],
+ "weekly": {
+  "title": "সপ্তাহের সারাংশ: মূল্যবৃদ্ধি, AI chip বাণিজ্য-যুদ্ধ আর M&A-র সপ্তাহ",
+  "summary": [
+   "US-এ November-এ core PCE inflation 3.4% (মোট PCE 3.8%), আর January-এ Fed rate hike-এর সম্ভাবনা প্রায় 85%: মূল্যবৃদ্ধি সুদের হারের পথ ঠিক করে।",
+   "US কংগ্রেস AI chip রপ্তানি-নিয়ন্ত্রণ বিল পাস করেছে, Trump সই করবেন বলেছেন, আর চীন rare earth-এ বিধিনিষেধের হুমকি দিচ্ছে: এক দেশের ওপর নির্ভরতা (supply chain concentration) বড় ঝুঁকি।",
+   "M&A-তে ঢেউ: Capital One–Cars.com (শেয়ারপ্রতি $17), Trane–Baltimore Aircoil ($6.75 বিলিয়ন), Ares–XPLR (প্রতি unit $11), Altria/JT-র Imperial-এর জন্য £40 প্রস্তাব ও Progressive–Fetch ($1.2 বিলিয়ন)।",
+   "Hormuz-এর ঘটনায় Brent $93.90-এ উঠে Trump-এর বক্তব্যে $90.65-এ নেমেছে: ভূরাজনৈতিক ঝুঁকি তেলের দামে risk premium যোগ করে।",
+   "ভারতে November-এ CPI 6.17% (সীমা 6%), RBI বলছে চাপ বদ্ধমূল; US–চীন trade truce 10 July 2027 পর্যন্ত বাড়ানো হয়েছে।"
+  ],
+  "quiz": [
+   {
+    "q": "November-এ US-এ core PCE inflation কত ছিল?",
+    "options": [
+     "2.4%",
+     "3.4%",
+     "3.8%",
+     "4.3%"
+    ],
+    "answer": 1,
+    "explain": "Core PCE 3.4%, মোট PCE 3.8%।"
+   },
+   {
+    "q": "Nike-এর Greater China-য় প্রান্তিক রাজস্ব কত শতাংশ কমেছে?",
+    "options": [
+     "9%",
+     "19%",
+     "11%",
+     "29%"
+    ],
+    "answer": 3,
+    "explain": "Greater China-য় রাজস্ব 29% কমেছে।"
+   },
+   {
+    "q": "Capital One Cars.com-কে শেয়ারপ্রতি কত নগদে কিনছে?",
+    "options": [
+     "$17",
+     "$13",
+     "$27",
+     "$32.5"
+    ],
+    "answer": 0,
+    "explain": "শেয়ারপ্রতি $17 নগদ, premium 32.5%।"
+   },
+   {
+    "q": "Hormuz-এর ট্যাংকার হামলার পর Brent কত ডলারে বন্ধ হয়েছিল?",
+    "options": [
+     "$88.90",
+     "$90.61",
+     "$93.90",
+     "$96.90"
+    ],
+    "answer": 2,
+    "explain": "Brent 3.63% বেড়ে $93.90-এ বন্ধ হয়েছিল।"
+   },
+   {
+    "q": "Altria ও Japan Tobacco Imperial Brands-এর জন্য শেয়ারপ্রতি কত নগদ প্রস্তাব দিয়েছে?",
+    "options": [
+     "£30",
+     "£40",
+     "£50",
+     "£36"
+    ],
+    "answer": 1,
+    "explain": "শেয়ারপ্রতি £40 নগদ।"
+   },
+   {
+    "q": "US–চীন trade truce কত তারিখ পর্যন্ত বাড়ানো হয়েছে?",
+    "options": [
+     "10 January 2027",
+     "10 March 2027",
+     "10 June 2027",
+     "10 July 2027"
+    ],
+    "answer": 3,
+    "explain": "আরও ছয় মাস বাড়িয়ে 10 July 2027 পর্যন্ত।"
+   },
+   {
+    "q": "November-এ US-এ new home sales কত ইউনিটে নেমেছে (seasonally adjusted annual rate)?",
+    "options": [
+     "462,000",
+     "662,000",
+     "562,000",
+     "762,000"
+    ],
+    "answer": 2,
+    "explain": "11.1% কমে 562,000-এ।"
+   },
+   {
+    "q": "US-এ বেকার-ভাতার আবেদনের চার সপ্তাহের গড় কোন সালের পর সর্বনিম্ন?",
+    "options": [
+     "1969",
+     "1979",
+     "1989",
+     "1999"
+    ],
+    "answer": 0,
+    "explain": "আবেদন 181,000, চার সপ্তাহের গড় 184,500: June 1969-এর পর সর্বনিম্ন।"
+   },
+   {
+    "q": "RBI-র মূল্যবৃদ্ধি সহনসীমার ওপরের ধাপ কত?",
+    "options": [
+     "5%",
+     "6%",
+     "7%",
+     "8%"
+    ],
+    "answer": 1,
+    "explain": "সহনসীমার ওপরের ধাপ 6%, আর November-এ CPI 6.17%।"
+   },
+   {
+    "q": "Ares XPLR Infrastructure-কে প্রতি unit কত নগদে কিনছে?",
+    "options": [
+     "$5.5",
+     "$8",
+     "$11",
+     "$22"
+    ],
+    "answer": 2,
+    "explain": "প্রতি unit $11 নগদ, আগের বন্ধ দামের প্রায় দ্বিগুণ।"
+   }
+  ]
+ },
+ "en": {
+  "dateLabel": "Sunday, 27 December 2026",
+  "news": [
+   {
+    "id": "n1",
+    "category": "India",
+    "title": "RBI Bulletin: inflation pressure is becoming more entrenched and broad-based; November CPI at 6.17%",
+    "summary": "The RBI's December Bulletin (24 December) says inflation pressures are becoming more entrenched and broad-based. Retail inflation (CPI) was 6.17% in November against 6.09% in October, staying above the 6% upper end of the RBI's tolerance band for a second month in a row. The Bulletin still calls the economy resilient and says the current account deficit eased to 2.0% of GDP from 2.1% a year earlier. The RBI also warned of tighter global liquidity and volatile commodity prices.",
+    "why": "How inflation drives central-bank interest-rate decisions, and why 'entrenched' inflation is dangerous, is core Macroeconomics.",
+    "source": {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/amp/economy/news/inflationary-pressures-becoming-entrenched-and-broad-based-rbi-bulletin-126122401264_1.html"
+    }
+   },
+   {
+    "id": "n2",
+    "category": "M&A",
+    "title": "Altria and Japan Tobacco's 'best and final' offer is £40 a share; Imperial Brands is inclined to back it",
+    "summary": "On 23 December Altria and Japan Tobacco made a 'best and final' cash offer of £40 per share for Imperial Brands, plus the chance of up to £1.70 per share in dividends through 2027. Imperial's board said it is minded to recommend the offer and extended the firm-offer deadline to 15 January. Reports put the total value at about £30 billion. If completed, Altria would take control of Imperial, Japan Tobacco would buy its US business, and Imperial would leave the London Stock Exchange. It is not yet a final deal.",
+    "why": "How premiums, board recommendations and deadlines work in a takeover bid is core Corporate Finance and M&A.",
+    "source": {
+     "name": "City A.M.",
+     "url": "https://www.cityam.com/imperial-to-accept-sweetened-30bn-altria-and-japan-tobacco-offer/"
+    }
+   },
+   {
+    "id": "n3",
+    "category": "M&A",
+    "title": "Progressive to buy Fetch Pet Insurance from Warburg Pincus for $1.2 billion in cash",
+    "summary": "Progressive announced on 18 December that it will buy Fetch Pet Insurance from Warburg Pincus for about $1.2 billion in cash. Fetch is a managing general agent (MGA) that sells policies online and through animal shelters, breeders and vets; it covers about 600,000 pets. AXIS companies currently underwrite the risk. Progressive says customers with several products tend to stay longer. The deal still needs regulatory approvals and other closing conditions.",
+    "why": "Why insurers buy new product lines (cross-selling, customer retention) and who holds the risk in an MGA model is a Strategy and Insurance topic.",
+    "source": {
+     "name": "Progressive (SEC Form 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000080661/000008066126000396/progressivedecember2026ann.htm"
+    }
+   },
+   {
+    "id": "n4",
+    "category": "M&A",
+    "title": "Goldman Sachs to buy KraneShares' suite of thematic ETFs; price not disclosed",
+    "summary": "Goldman Sachs said on 23 December it will buy a suite of thematic ETFs from KraneShares' investment advisory business, its third ETF acquisition in about a year after Innovator Capital Management and NEOS Investments. The price was not disclosed, and completion needs approval from the funds' boards and shareholders. One report puts KraneShares' total assets at about $7 billion.",
+    "why": "Why big banks grow asset management through acquisitions (inorganic growth, fee income) is a Financial Management topic.",
+    "source": {
+     "name": "KraneShares",
+     "url": "https://kraneshares.com/goldman-sachs-agrees-to-acquire-suite-of-flagship-etfs-from-kraneshares/"
+    }
+   },
+   {
+    "id": "n5",
+    "category": "Energy",
+    "title": "Brent falls 3.46% to $90.65 on 23 December as Trump says no immediate plans to strike Iran",
+    "summary": "On 23 December Brent crude futures settled $3.25, or 3.46%, lower at $90.65 a barrel, and US West Texas Intermediate fell $3.05, or 3.62%, to $81.29. Prices dropped because President Trump said there were no immediate plans to attack Iran, easing fears of supply disruption. These contracts did not trade on Friday for Christmas.",
+    "why": "How geopolitical risk enters oil prices as a 'risk premium' and leaves when the news changes is core Commodity Markets.",
+    "source": {
+     "name": "Nation Thailand",
+     "url": "https://www.nationthailand.com/news/world/40075000"
+    }
+   },
+   {
+    "id": "n6",
+    "category": "Markets",
+    "title": "Wall Street's short Christmas week: S&P 500 up 1.78%, Dow up 1.95%",
+    "summary": "In the four-day holiday week the S&P 500 rose 1.78%, the Dow 1.95% and the Nasdaq 1.20%. In the shortened Christmas Eve (24 December) session the S&P 500 gained 0.71% to close at 7,430.93 and the Dow gained 0.86% to 50,539.15. NYSE and Nasdaq were closed on 25 December and trading resumes on Monday 28 December.",
+    "why": "How indices behave in thin holiday trading and how to read weekly returns is an Investment Analysis topic.",
+    "source": {
+     "name": "FinanceFeeds",
+     "url": "https://financefeeds.com/dow-jones-today-market-closed-christmas/"
+    }
+   },
+   {
+    "id": "n7",
+    "category": "Central banks",
+    "title": "Brazil's central bank holds Selic at 13.75%; 2027 GDP forecast cut to 0.7%",
+    "summary": "Brazil's Copom kept the Selic rate at 13.75% in December, its second straight hold after five cuts in 2026 took it down from 15%. The bank's policy report cut its 2027 GDP growth forecast to 0.7%. It has set no date for the next cut; the next Copom meeting is 26–27 January 2027. Industry and union groups criticised the decision.",
+    "why": "How high interest rates squeeze borrowing and growth (the growth-inflation trade-off) is core Monetary Policy.",
+    "source": {
+     "name": "The Rio Times",
+     "url": "https://www.riotimesonline.com/brazil-holds-selic-rate-13-75-december-2026/"
+    }
+   }
+  ],
+  "market": {
+   "asOf": "Close of Thursday, 24 December 2026 (US and Indian stock markets were closed on 25 and 26 December)",
+   "items": [
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": "7,430.93",
+     "change": "+0.71%",
+     "dir": "up"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": "50,539.15",
+     "change": "+0.86%",
+     "dir": "up"
+    },
+    {
+     "name": "Nasdaq",
+     "region": "US",
+     "value": "25,187.15",
+     "change": "+0.63%",
+     "dir": "up"
+    },
+    {
+     "name": "Sensex",
+     "region": "India",
+     "value": "82,179.20",
+     "change": "-0.95%",
+     "dir": "down"
+    },
+    {
+     "name": "Nifty 50",
+     "region": "India",
+     "value": "25,280.40",
+     "change": "-0.96%",
+     "dir": "down"
+    },
+    {
+     "name": "USD/INR",
+     "region": "₹ per dollar",
+     "value": "93.00",
+     "change": "+21 paise",
+     "dir": "up"
+    },
+    {
+     "name": "Gold",
+     "region": "$ per ounce",
+     "value": "3,636",
+     "change": "",
+     "dir": "flat"
+    }
+   ]
+  },
+  "term": {
+   "term": "Managing General Agent (MGA)",
+   "bangla": "An agent that sells and runs policies on behalf of an insurer",
+   "definition": "An MGA is a firm that finds customers, sells policies and handles administration for an insurance company (the insurer), and sometimes has underwriting authority too. But the risk sits on the insurer's balance sheet, not the MGA's. That lets an MGA grow quickly with little capital.",
+   "example": "Fetch Pet Insurance is an MGA: it sells policies online and through shelters while AXIS companies underwrite the risk. Progressive is buying Fetch for $1.2 billion.",
+   "formula": "",
+   "tip": "In an interview say: in the MGA model distribution and risk-bearing are separate. After the purchase, whether Progressive takes the risk in-house is the key strategic question."
+  },
+  "gd": {
+   "topic": "If inflation stays above 6%, is raising interest rates the central bank's only option?",
+   "context": "India's November CPI was 6.17%, and the RBI Bulletin says pressures are becoming entrenched and broad-based. Meanwhile oil prices and interest rates remain uncertain worldwide.",
+   "for": [
+    "Higher rates make borrowing costlier, cool demand and keep inflation expectations in check.",
+    "Without quick action, inflation becomes entrenched and needs harsher medicine later.",
+    "High rates attract foreign investment and give the rupee some support."
+   ],
+   "against": [
+    "Much of the inflation comes from oil and supply problems, which rate hikes cannot easily fix.",
+    "Higher rates raise business borrowing costs and hurt jobs and growth.",
+    "The government has other tools, such as cutting duties or boosting supply."
+   ]
+  },
+  "blog": {
+   "title": "Why inflation becomes 'entrenched': the RBI's warning in plain words",
+   "topic": "Inflation and Monetary Policy",
+   "readMin": 5,
+   "body": [
+    "## Starting with today's news",
+    "The RBI's December Bulletin says inflation pressures are becoming more 'entrenched' and 'broad-based'. India's retail inflation (CPI) was 6.17% in November and 6.09% in October, both above the 6% upper end of the RBI's tolerance band. But what does 'entrenched' mean, and why does it worry central bankers? Let's start from scratch.",
+    "## What inflation is and why it happens",
+    "Inflation means the average price level keeps rising. Textbooks give two main causes. Demand-pull: people have more money, demand grows faster than supply, so prices rise. Cost-push: when inputs such as oil, raw materials or wages get costlier, firms pass the cost on. In recent weeks, events around Hormuz pushed Brent as high as $93.90, and it fell to $90.65 on 23 December after Trump said there were no immediate plans to strike Iran. Such oil swings are an example of cost-push pressure.",
+    "## What 'entrenched' means",
+    "A price rise in one item is a one-off shock. When pressure spreads across food, transport, services and rent, it is broad-based. And when people and firms start to assume prices will keep rising, it becomes entrenched. These inflation expectations change behaviour: workers ask for higher wages, firms raise prices early, traders hoard stock. Higher wages raise costs, higher costs raise prices, and so on. This is the wage-price spiral, and once it starts it is hard and costly to stop.",
+    "## The central bank's tools",
+    "The RBI's job is to keep inflation within its tolerance band. Its main tool is the repo rate. Higher rates make loans costlier, people and firms borrow less, demand cools and price pressure eases. But there is a price: high rates can hurt growth and jobs. Look at Brazil, where the Selic is held at 13.75%, industry and union groups have criticised the stance, and the central bank has cut its 2027 GDP forecast to 0.7%. This balance is the growth-inflation trade-off.",
+    "## A special risk for India",
+    "The Bulletin also flags tighter global liquidity and volatile commodity prices. India is a big oil importer, so higher oil prices raise inflation and also raise demand for dollars, weakening the rupee. The rupee closed at 93.00 on 24 December. A weaker rupee makes imports costlier and can push inflation up further. Oil, the currency and inflation are tied together.",
+    "## A simple calculation",
+    "Suppose an item cost 100 rupees a year ago. With 6.17% inflation, the same item now costs about 106.17 rupees. If your income stayed the same, you can buy less with it; this is the fall in purchasing power. That is why, when judging real income, you must subtract the inflation rate from the pay rise rather than look at the salary figure alone. If your pay rises 6% and prices rise 6.17%, you are actually slightly worse off.",
+    "## A common misconception",
+    "Many people think falling inflation means prices are falling. In fact when inflation falls (disinflation) prices still rise, just more slowly. When prices actually fall it is called deflation, which creates a different problem because people delay purchases. So central banks do not aim for zero inflation; they want a moderate, stable rate so the economy keeps moving and expectations stay anchored.",
+    "## Practical lessons for BBA students",
+    "First, when you read an inflation headline, look beyond the number: is it a shock in one or two items, or broad and persistent pressure? Second, build interest-rate risk into business plans: a firm with a lot of debt will face higher interest costs. Third, in an interview separate demand-pull from cost-push, and explain when interest rates work and when supply-side policy is needed. A student who can link cause and remedy stands out."
+   ],
+   "takeaways": [
+    "Broad-based, expectation-driven inflation becomes 'entrenched', so central banks try to stop it early.",
+    "Demand-pull and cost-push differ: interest rates cool demand but cannot directly fix supply shocks such as oil.",
+    "Raising rates can lower inflation but puts pressure on growth and jobs (the trade-off)."
+   ]
+  },
+  "quiz": [
+   {
+    "q": "What was India's retail inflation (CPI) in November?",
+    "options": [
+     "5.17%",
+     "6.17%",
+     "6.71%",
+     "7.17%"
+    ],
+    "answer": 1,
+    "explain": "Per the RBI Bulletin, November CPI was 6.17% against 6.09% in October."
+   },
+   {
+    "q": "What cash price per share did Altria and Japan Tobacco offer for Imperial Brands in their 'best and final' bid?",
+    "options": [
+     "£30",
+     "£36.40",
+     "£40",
+     "£45"
+    ],
+    "answer": 2,
+    "explain": "The offer is £40 a share in cash, plus up to £1.70 in dividends through 2027."
+   },
+   {
+    "q": "How much is Progressive paying for Fetch Pet Insurance?",
+    "options": [
+     "$1.2 billion",
+     "$12 billion",
+     "$120 million",
+     "$2.1 billion"
+    ],
+    "answer": 0,
+    "explain": "About $1.2 billion in cash, from Warburg Pincus."
+   },
+   {
+    "q": "Which statement about a Managing General Agent (MGA) is correct?",
+    "options": [
+     "It keeps all the risk on its own balance sheet",
+     "It only trades shares",
+     "It collects government taxes",
+     "It sells and runs policies for an insurer while the insurer holds the risk"
+    ],
+    "answer": 3,
+    "explain": "An MGA handles distribution and administration; the insurance company bears the risk."
+   },
+   {
+    "q": "At what level did Brazil's central bank hold the Selic rate in December?",
+    "options": [
+     "15%",
+     "13.75%",
+     "12.5%",
+     "14.25%"
+    ],
+    "answer": 1,
+    "explain": "Copom held the Selic at 13.75% for a second straight time."
+   }
+  ],
+  "caseStudy": {
+   "week": "2026-W52",
+   "weekLabel": "21 – 27 December 2026",
+   "company": "Tata Nano",
+   "title": "Tata Nano: why the \"world's cheapest car\" could not succeed",
+   "concept": "Product positioning and low-cost innovation",
+   "intro": "At the 2008 Auto Expo, Tata Motors announced the Nano, aiming at a four-wheel car for around one lakh rupees so that families riding scooters could move up to a safer car. The idea was bold, but the market result was mixed. It is a popular positioning case.",
+   "sections": [
+    {
+     "h": "What it did",
+     "p": "Tata Motors designed deliberately for low cost. The car was kept small, materials and parts were simplified, and extra features were dropped. The aim was to make price the first attraction so that first-time buyers could afford a car. The company promoted the Nano as the common person's car."
+    },
+    {
+     "h": "The result",
+     "p": "The Nano got huge attention, but sales did not grow as Tata had hoped. Sales fell after a few years, and production stopped around 2019. Having to shift the plant from Singur in West Bengal to Sanand in Gujarat also caused early delays and extra cost."
+    },
+    {
+     "h": "Why it did not work",
+     "p": "The biggest reason was perception. The \"cheapest car\" label often turned into \"a poor man's car\", and buying a car is about social standing as well as transport. Many who could afford a Nano paid a little more for another small car."
+    },
+    {
+     "h": "Risks and criticism",
+     "p": "Critics say the focus on price left too little thought for quality, safety and brand image. In low-cost products it is hard to cut costs without buyers feeling they are getting less. Still, this effort at simple, low-cost design (frugal innovation) is still discussed in business education."
+    }
+   ],
+   "lesson": "When you build a low-cost product, fix the buyer's picture of it (positioning) before the price: the difference between \"cheap\" and \"smart value\" is made in the customer's mind.",
+   "question": "How would you position a low-cost product you like so that buyers see it as a smart choice, not a cheap one?"
+  },
+  "weekly": {
+   "title": "Week in review: inflation, the AI chip trade fight and M&A",
+   "summary": [
+    "US core PCE inflation was 3.4% in November (headline PCE 3.8%) and the odds of a January Fed hike rose to about 85%: inflation shapes the interest-rate path.",
+    "The US Congress passed the AI chip export-control bill, Trump said he will sign it, and China threatens rare earth curbs: dependence on one country (supply chain concentration) is a big risk.",
+    "An M&A wave: Capital One–Cars.com ($17 a share), Trane–Baltimore Aircoil ($6.75 billion), Ares–XPLR ($11 a unit), the Altria/JT £40 offer for Imperial and Progressive–Fetch ($1.2 billion).",
+    "Brent rose to $93.90 after the Hormuz incident and fell to $90.65 after Trump's remarks: geopolitical risk adds a risk premium to oil.",
+    "India's November CPI was 6.17% (limit 6%) and the RBI says pressures are entrenched; the US–China trade truce was extended to 10 July 2027."
+   ],
+   "quiz": [
+    {
+     "q": "What was US core PCE inflation in November?",
+     "options": [
+      "2.4%",
+      "3.4%",
+      "3.8%",
+      "4.3%"
+     ],
+     "answer": 1,
+     "explain": "Core PCE was 3.4%, headline PCE 3.8%."
+    },
+    {
+     "q": "By what percentage did Nike's Greater China revenue fall in the quarter?",
+     "options": [
+      "9%",
+      "19%",
+      "11%",
+      "29%"
+     ],
+     "answer": 3,
+     "explain": "Greater China revenue fell 29%."
+    },
+    {
+     "q": "What cash price per share is Capital One paying for Cars.com?",
+     "options": [
+      "$17",
+      "$13",
+      "$27",
+      "$32.5"
+     ],
+     "answer": 0,
+     "explain": "$17 a share in cash, a 32.5% premium."
+    },
+    {
+     "q": "At what level did Brent close after the Hormuz tanker attacks?",
+     "options": [
+      "$88.90",
+      "$90.61",
+      "$93.90",
+      "$96.90"
+     ],
+     "answer": 2,
+     "explain": "Brent rose 3.63% to close at $93.90."
+    },
+    {
+     "q": "What cash price per share did Altria and Japan Tobacco offer for Imperial Brands?",
+     "options": [
+      "£30",
+      "£40",
+      "£50",
+      "£36"
+     ],
+     "answer": 1,
+     "explain": "£40 a share in cash."
+    },
+    {
+     "q": "Until what date was the US–China trade truce extended?",
+     "options": [
+      "10 January 2027",
+      "10 March 2027",
+      "10 June 2027",
+      "10 July 2027"
+     ],
+     "answer": 3,
+     "explain": "Extended by six months to 10 July 2027."
+    },
+    {
+     "q": "To what level did US new home sales fall in November (seasonally adjusted annual rate)?",
+     "options": [
+      "462,000",
+      "662,000",
+      "562,000",
+      "762,000"
+     ],
+     "answer": 2,
+     "explain": "Down 11.1% to 562,000."
+    },
+    {
+     "q": "US four-week average jobless claims were the lowest since which year?",
+     "options": [
+      "1969",
+      "1979",
+      "1989",
+      "1999"
+     ],
+     "answer": 0,
+     "explain": "Claims were 181,000 and the four-week average 184,500, the lowest since June 1969."
+    },
+    {
+     "q": "What is the upper end of the RBI's inflation tolerance band?",
+     "options": [
+      "5%",
+      "6%",
+      "7%",
+      "8%"
+     ],
+     "answer": 1,
+     "explain": "The upper end is 6%, and November CPI was 6.17%."
+    },
+    {
+     "q": "What cash price per unit is Ares paying for XPLR Infrastructure?",
+     "options": [
+      "$5.5",
+      "$8",
+      "$11",
+      "$22"
+     ],
+     "answer": 2,
+     "explain": "$11 a unit in cash, about double the prior closing price."
+    }
+   ]
+  }
+ }
+}

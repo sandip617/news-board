@@ -1,6 +1,23 @@
 {
  "terms": [
   {
+   "date": "2026-12-27",
+   "term": "Managing General Agent (MGA)",
+   "bangla": "বিমাকারীর হয়ে পলিসি বিক্রি ও পরিচালনার এজেন্ট",
+   "definition": "MGA হলো এমন একটি প্রতিষ্ঠান যা কোনো বিমা কোম্পানির (insurer) হয়ে গ্রাহক খোঁজে, policy বিক্রি করে ও প্রশাসন চালায়। কখনও underwriting-এর ক্ষমতাও তার থাকে। কিন্তু ঝুঁকি (risk) থাকে মূল বিমা কোম্পানির balance sheet-এ, MGA-র নয়। তাই MGA কম মূলধনে দ্রুত বাড়তে পারে।",
+   "example": "Fetch Pet Insurance একটি MGA: তারা অনলাইনে ও shelter-এর মাধ্যমে policy বিক্রি করে, আর AXIS-এর কোম্পানিগুলো ঝুঁকি underwrite করে। Progressive $1.2 বিলিয়নে Fetch কিনছে।",
+   "formula": "",
+   "tip": "Interview-তে বলো: MGA মডেলে distribution আর risk-bearing আলাদা। কেনার পর Progressive ঝুঁকি নিজের কাছে নেবে কি না, সেটাই অধিগ্রহণের মূল কৌশলগত প্রশ্ন।",
+   "en": {
+    "term": "Managing General Agent (MGA)",
+    "bangla": "An agent that sells and runs policies on behalf of an insurer",
+    "definition": "An MGA is a firm that finds customers, sells policies and handles administration for an insurance company (the insurer), and sometimes has underwriting authority too. But the risk sits on the insurer's balance sheet, not the MGA's. That lets an MGA grow quickly with little capital.",
+    "example": "Fetch Pet Insurance is an MGA: it sells policies online and through shelters while AXIS companies underwrite the risk. Progressive is buying Fetch for $1.2 billion.",
+    "formula": "",
+    "tip": "In an interview say: in the MGA model distribution and risk-bearing are separate. After the purchase, whether Progressive takes the risk in-house is the key strategic question."
+   }
+  },
+  {
    "date": "2026-12-26",
    "term": "Seasonally Adjusted Annual Rate (SAAR)",
    "bangla": "মৌসুমি প্রভাব বাদ দিয়ে বছরের হারে প্রকাশ",
