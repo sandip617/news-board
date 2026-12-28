@@ -1,6 +1,23 @@
 {
  "terms": [
   {
+   "date": "2026-12-28",
+   "term": "Base Effect",
+   "bangla": "তুলনার ভিত্তির প্রভাব",
+   "definition": "Year-on-year বৃদ্ধির বা মূল্যবৃদ্ধির হার হিসাব হয় গত বছরের একই সময়ের সংখ্যার সঙ্গে তুলনা করে। গত বছরের সংখ্যা (base) অস্বাভাবিক কম থাকলে এ বছরের হার বড় দেখায়, আর base বেশি থাকলে হার ছোট দেখায়। তাই শুধু হার দেখে প্রকৃত পরিস্থিতি বোঝা যায় না।",
+   "example": "Tokyo-র core CPI December 2026-এ 3.1% বেড়েছে, আর December 2025-এ বেড়েছিল 2.3%। নিচু base-এর কারণে বৃদ্ধির হার তুলনামূলক বড় দেখাচ্ছে; জ্বালানি-ছাড়া হার 2.6%।",
+   "formula": "মূল্যবৃদ্ধি (%) = (এ বছরের CPI ÷ গত বছরের একই মাসের CPI − 1) × 100",
+   "tip": "Interview-তে কোনো growth বা inflation সংখ্যা শুনলেই জিজ্ঞেস করো: 'কীসের তুলনায়?' Base effect উল্লেখ করলে বোঝা যায় তুমি সংখ্যার পেছনের গল্প পড়তে পারো।",
+   "en": {
+    "term": "Base Effect",
+    "bangla": "How last year's level changes this year's growth rate",
+    "definition": "Year-on-year growth or inflation is calculated against the same period last year. If last year's figure (the base) was unusually low, this year's rate looks bigger; if the base was high, the rate looks smaller. So a rate alone doesn't show the real picture.",
+    "example": "Tokyo core CPI rose 3.1% in December 2026 after rising 2.3% in December 2025. The low base makes the rate look larger; excluding fresh food and energy it is 2.6%.",
+    "formula": "Inflation (%) = (CPI this year ÷ CPI same month last year − 1) × 100",
+    "tip": "In interviews, whenever you hear a growth or inflation number, ask 'compared to what?' Mentioning base effect shows you can read the story behind a number."
+   }
+  },
+  {
    "date": "2026-12-27",
    "term": "Managing General Agent (MGA)",
    "bangla": "বিমাকারীর হয়ে পলিসি বিক্রি ও পরিচালনার এজেন্ট",

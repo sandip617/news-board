@@ -1,0 +1,518 @@
+{
+ "date": "2026-12-28",
+ "dateLabel": "২৮ ডিসেম্বর ২০২৬, সোমবার",
+ "edition": 1,
+ "updatedAt": "2026-12-28T07:10:00+05:30",
+ "generatedBy": "claude",
+ "caseStudy": {
+  "week": "2026-W53",
+  "weekLabel": "২৮ ডিসেম্বর ২০২৬ – ৩ জানুয়ারি ২০২৭",
+  "company": "Amazon Prime",
+  "title": "Amazon Prime: একটি সাবস্ক্রিপশন কীভাবে গ্রাহকের কেনাকাটার অভ্যাস বদলে দিল",
+  "concept": "Customer loyalty, switching cost ও subscription মডেল",
+  "intro": "2005 সালে Amazon চালু করে Prime, বছরে একটি নির্দিষ্ট ফি-র বিনিময়ে অসীমসংখ্যক অর্ডারে দ্রুত ডেলিভারি। সে সময় অনেকের মনে হয়েছিল এতে Amazon-এর লোকসান হবে। পরে সেটিই Amazon-এর সবচেয়ে শক্তিশালী গ্রাহক-ধরে-রাখার (customer retention) হাতিয়ার হয়ে দাঁড়ায়।",
+  "sections": [
+   {
+    "h": "কী করেছিল",
+    "p": "February 2005-এ US-এ Amazon Prime চালু হয়: বছরে $79 দিলে কোনো ন্যূনতম অর্ডার ছাড়াই দুই দিনে ডেলিভারি। পরে Prime-এর সঙ্গে Video, Music-সহ আরও সুবিধা যোগ হয়, ফলে সদস্যপদ শুধু ডেলিভারির ছাড় না থেকে একটা প্যাকেজ হয়ে ওঠে।"
+   },
+   {
+    "h": "ফলাফল",
+    "p": "Amazon নিজেই জানিয়েছে, 2021 সালের মধ্যে বিশ্বে 200 মিলিয়নের বেশি Prime সদস্য ছিল। US-এ বার্ষিক ফি ধাপে ধাপে বেড়ে $99, $119 ও $139 হয়েছে, এবং গ্রাহকরা সাধারণত সদস্য থেকে গেছেন।"
+   },
+   {
+    "h": "কেন কাজ করল",
+    "p": "বার্ষিক ফি আগে দিয়ে দেওয়ায় 'আমার তো ডেলিভারি ফ্রি' মানসিকতায় সদস্যরা অন্য সাইটের বদলে Amazon-এই বেশি কেনেন। এতে switching cost বাড়ে। বেশি ক্রেতা মানে বেশি বিক্রেতা, বেশি পণ্য ও কম খরচ, যা আবার আরও ক্রেতা টানে (flywheel)।"
+   },
+   {
+    "h": "ঝুঁকি আর সমালোচনা",
+    "p": "ফ্রি ডেলিভারির খরচ Amazon-কেই বহন করতে হয়, তাই ফি ও খরচের ভারসাম্য রাখা কঠিন। 2023 সালে US-এর FTC অভিযোগ আনে যে সাইন-আপ ও বাতিল করার পদ্ধতিতে গ্রাহককে বিভ্রান্ত করা হয়েছে; 2025 সালে প্রায় $2.5 বিলিয়নের একটি settlement হয়। অর্থাৎ লক-ইন কৌশলে গ্রাহকের আস্থার প্রশ্নও জড়িয়ে থাকে।"
+   }
+  ],
+  "lesson": "Subscription মডেল শুধু নিয়মিত আয় আনে না, গ্রাহকের আচরণও বদলে দেয়। তবে এর সাফল্য নির্ভর করে সদস্য সত্যিই মূল্য পাচ্ছেন কি না তার ওপর, আর বাতিল করার পথ স্বচ্ছ রাখাও ব্র্যান্ডের আস্থার অংশ।",
+  "question": "তোমার পছন্দের কোনো সাবস্ক্রিপশন সেবার (যেমন OTT বা delivery pass) switching cost কী কী? কোম্পানি কীভাবে গ্রাহককে ধরে রাখে, আর সেটা কখন অনৈতিক হয়ে যেতে পারে?"
+ },
+ "news": [
+  {
+   "id": "n1",
+   "category": "ভারত · বাজার",
+   "title": "ছুটির সপ্তাহে Sensex 82,179.20-এ বন্ধ, সাপ্তাহিক পতন প্রায় 1.8%",
+   "summary": "বড়দিনের ছুটির আগে ছোট সপ্তাহে Sensex 1,475.20 পয়েন্ট (1.76%) হারিয়ে 82,179.20-এ শেষ করেছে। Nifty 50 নেমেছে 448.15 পয়েন্ট (1.74%), বন্ধ হয়েছে 25,280.40-এ। বৃহস্পতিবার (24 December) একদিনেই দুই সূচক প্রায় 0.95–0.96% কমেছে। 25 December বাজার বন্ধ ছিল; সোমবার (28 December) সকাল 9:15-এ লেনদেন আবার শুরু হচ্ছে।",
+   "why": "সূচকের সাপ্তাহিক ওঠানামা পড়তে শেখা Investment ও Portfolio Management-এর প্রথম ধাপ; আর কম লেনদেনের ছুটির সপ্তাহে ওঠানামা কেন বড় দেখায়, সেটা market liquidity-র ধারণা বোঝায়।",
+   "source": {
+    "name": "BBN Times",
+    "url": "https://www.bbntimes.com/financial/bse-sensex-closed-for-christmas-at-82-179-20-after-1-8-weekly-loss"
+   }
+  },
+  {
+   "id": "n2",
+   "category": "বিশ্ব · কেন্দ্রীয় ব্যাংক",
+   "title": "Tokyo-র core মূল্যবৃদ্ধি December-এ 3.1%, BOJ-র আরও সুদ বাড়ানোর জল্পনা বহাল",
+   "summary": "Tokyo-তে core CPI December-এ বছরের হিসাবে 3.1% বেড়েছে, যা অর্থনীতিবিদদের প্রত্যাশা 3.2%-এর সামান্য নিচে। তাজা খাবার ও জ্বালানি বাদ দিলে হার 2.6%, অর্থাৎ বড় চালিকাশক্তি জ্বালানির দাম। এক বছর আগে, December 2025-এ একই সূচক বেড়েছিল 2.3%। Bank of Japan 18 December নীতিনির্ধারণী সুদের হার 1.5%-এ তুলেছে (31 বছরে সর্বোচ্চ, ভোট 7–2)। পরের বৈঠক 21–22 January।",
+   "why": "এটি base effect ও core inflation বোঝার নিখুঁত উদাহরণ, আর দেখায় কীভাবে মূল্যবৃদ্ধির তথ্য কেন্দ্রীয় ব্যাংকের monetary policy-কে প্রভাবিত করে।",
+   "source": {
+    "name": "Business Today Malaysia",
+    "url": "https://www.businesstoday.com.my/2026/12/25/tokyo-core-inflation-accelerates-to-3-1-keeping-boj-rate-hike-in-view/"
+   }
+  },
+  {
+   "id": "n3",
+   "category": "বিশ্ব · ভোক্তা বাজার",
+   "title": "Mastercard: US-এ holiday retail sales 5.7% বেড়েছে, সবচেয়ে বেশি electronics-এ",
+   "summary": "Mastercard SpendingPulse অনুযায়ী 1 November থেকে 20 December পর্যন্ত US-এ holiday retail sales (গাড়ি ও গ্যাস বাদে) 5.7% বেড়েছে; পূর্বাভাস ছিল 5.5%। Online বিক্রি বেড়েছে 13.7%, আর দোকানে (in-store) 2.9%। Electronics ও software বিক্রি 18.4% বেড়ে সবচেয়ে দ্রুত বাড়া ক্যাটাগরি। তথ্যটি আগাম (preliminary) এবং মূল্যবৃদ্ধি সমন্বয় করা নয়।",
+   "why": "ভোক্তা ব্যয় (consumer spending) GDP-র সবচেয়ে বড় অংশগুলোর একটি; আর omnichannel retail ও Marketing-এ online বনাম in-store প্রবণতা বোঝা জরুরি।",
+   "source": {
+    "name": "Mastercard",
+    "url": "https://www.mastercard.com/us/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html"
+   }
+  },
+  {
+   "id": "n4",
+   "category": "ভারত · স্টার্টআপ",
+   "title": "Battery Smart SEBI-তে জমা দিল ₹1,650 কোটির IPO-র খসড়া প্রস্তাব (DRHP)",
+   "summary": "Tiger Global-সমর্থিত EV battery-swapping স্টার্টআপ Battery Smart ₹1,650 কোটি তোলার জন্য DRHP জমা দিয়েছে: ₹1,500 কোটির নতুন শেয়ার (fresh issue) ও ₹150 কোটির offer for sale। FY26-এ মোট আয় প্রায় ₹340 কোটি, FY25-এর ₹266 কোটির চেয়ে 28% বেশি; consolidated নিট ক্ষতি ₹280.1 কোটি। RedSeer-এর রিপোর্ট অনুযায়ী স্টেশন সংখ্যায় এটি ভারতের বৃহত্তম battery swapping নেটওয়ার্ক। DRHP প্রাথমিক ধাপ; SEBI-র অনুমোদন বাকি।",
+   "why": "IPO-র প্রক্রিয়া (DRHP, fresh issue বনাম OFS) এবং ক্ষতিতে থাকা growth কোম্পানির মূল্যায়ন কীভাবে হয়, তা Corporate Finance-এর মূল বিষয়।",
+   "source": {
+    "name": "YourStory",
+    "url": "https://yourstory.com/2026/12/battery-smart-files-draft-papers-for-rs-1650-cr-ipo"
+   }
+  },
+  {
+   "id": "n5",
+   "category": "বিশ্ব · M&A",
+   "title": "stc জর্ডানের Umniah-র 96% শেয়ার কিনছে, চুক্তির মূল্য প্রায় $575 মিলিয়ন",
+   "summary": "Saudi Telecom (stc) বাহরাইনভিত্তিক Beyon-এর কাছ থেকে জর্ডানের টেলিকম সংস্থা Umniah-র 96% অংশীদারি কেনার বাধ্যতামূলক (binding) চুক্তি করেছে। চুক্তির মূল্য প্রায় $575 মিলিয়ন। এখনও নিয়ন্ত্রক অনুমোদন ও অন্যান্য শর্ত পূরণ বাকি। একটি সূত্র অনুযায়ী ঘোষণা 27 December, অন্য সূত্রে চুক্তি সইয়ের একদিন পর।",
+   "why": "আন্তঃসীমান্ত অধিগ্রহণ (cross-border M&A) ও regulatory approval কীভাবে চুক্তির ঝুঁকি বাড়ায়, তা Strategic Management ও Corporate Finance-এ পড়ানো হয়।",
+   "source": {
+    "name": "TechHelp",
+    "url": "https://techhelp.ca/saudi-telecom-umniah-acquisition/"
+   }
+  },
+  {
+   "id": "n6",
+   "category": "বিশ্ব · প্রযুক্তি শেয়ার",
+   "title": "2026-এ Magnificent Seven: Apple প্রায় 27.6% বেড়েছে, Nvidia 23.6% কমেছে",
+   "summary": "NewsBytes-এর হিসাবে 2026-এ Magnificent Seven-এর মধ্যে সেরা পারফরম্যান্স Apple-এর, প্রায় 27.6% বৃদ্ধি। দ্বিতীয় সেরা Amazon (প্রায় 18.8%)। সবচেয়ে খারাপ Nvidia, প্রায় 23.6% পতন; Tesla কমেছে প্রায় 12.5%। প্রতিবেদনে AI নিয়ে বাড়াবাড়ি ও কড়া নিয়ন্ত্রণের আশঙ্কাকে Nvidia-র পতনের কারণ বলা হয়েছে।",
+   "why": "একই খাতের শেয়ারও আলাদা চলে কেন, আর valuation ও sentiment কীভাবে দামকে চালায়, তা Investment Analysis-এর কেন্দ্রীয় প্রশ্ন।",
+   "source": {
+    "name": "NewsBytes",
+    "url": "https://www.newsbytesapp.com/news/business/magnificent-seven-stocks-in-2026-apple-tops-nvidia-sinks/story"
+   }
+  },
+  {
+   "id": "n7",
+   "category": "ভারত · অর্থনীতি",
+   "title": "অক্টোবর পর্যন্ত ভারতের রাজকোষ ঘাটতি ₹9.54 লক্ষ কোটি, বার্ষিক লক্ষ্যের 56.3%",
+   "summary": "সরকারি হিসাবে অক্টোবর পর্যন্ত কেন্দ্রের রাজকোষ ঘাটতি (fiscal deficit) ₹9.54 লক্ষ কোটি, গত বছরের একই সময়ের চেয়ে 15.7% বেশি এবং বার্ষিক লক্ষ্যের 56.3%। অর্থমন্ত্রী সীতারামন ব্যয় ছাঁটাই করবেন না বলে জানিয়েছেন। EY-র মতে FY27-এর 4.3% (GDP-র) লক্ষ্য এখনও অর্জনযোগ্য, তবে রাজস্ব সংগ্রহ কম হলে বা ভর্তুকি বাড়লে ঝুঁকি আছে।",
+   "why": "রাজকোষ ঘাটতি আর সরকারি ঋণ সুদের হার ও বেসরকারি বিনিয়োগকে কীভাবে প্রভাবিত করে (crowding out), তা Macroeconomics ও Public Finance-এর মূল বিষয়।",
+   "source": {
+    "name": "NiftyTrader",
+    "url": "https://www.niftytrader.in/markets/indias-fiscal-deficit-rises-15-7-yoy-fy27/"
+   }
+  }
+ ],
+ "market": {
+  "asOf": "২৪ ডিসেম্বর ২০২৬, বৃহস্পতিবারের ক্লোজিং (২৫ ডিসেম্বর বড়দিনে বাজার বন্ধ ছিল)",
+  "items": [
+   {
+    "name": "S&P 500",
+    "region": "US",
+    "value": "7,430.93",
+    "change": "+0.71%",
+    "dir": "up"
+   },
+   {
+    "name": "Dow Jones",
+    "region": "US",
+    "value": "50,539.15",
+    "change": "+0.86%",
+    "dir": "up"
+   },
+   {
+    "name": "Nasdaq",
+    "region": "US",
+    "value": "25,187.15",
+    "change": "+0.63%",
+    "dir": "up"
+   },
+   {
+    "name": "Sensex",
+    "region": "India",
+    "value": "82,179.20",
+    "change": "-0.95%",
+    "dir": "down"
+   },
+   {
+    "name": "Nifty 50",
+    "region": "India",
+    "value": "25,280.40",
+    "change": "-0.96%",
+    "dir": "down"
+   }
+  ]
+ },
+ "term": {
+  "term": "Base Effect",
+  "bangla": "তুলনার ভিত্তির প্রভাব",
+  "definition": "Year-on-year বৃদ্ধির বা মূল্যবৃদ্ধির হার হিসাব হয় গত বছরের একই সময়ের সংখ্যার সঙ্গে তুলনা করে। গত বছরের সংখ্যা (base) অস্বাভাবিক কম থাকলে এ বছরের হার বড় দেখায়, আর base বেশি থাকলে হার ছোট দেখায়। তাই শুধু হার দেখে প্রকৃত পরিস্থিতি বোঝা যায় না।",
+  "example": "Tokyo-র core CPI December 2026-এ 3.1% বেড়েছে, আর December 2025-এ বেড়েছিল 2.3%। নিচু base-এর কারণে বৃদ্ধির হার তুলনামূলক বড় দেখাচ্ছে; জ্বালানি-ছাড়া হার 2.6%।",
+  "formula": "মূল্যবৃদ্ধি (%) = (এ বছরের CPI ÷ গত বছরের একই মাসের CPI − 1) × 100",
+  "tip": "Interview-তে কোনো growth বা inflation সংখ্যা শুনলেই জিজ্ঞেস করো: 'কীসের তুলনায়?' Base effect উল্লেখ করলে বোঝা যায় তুমি সংখ্যার পেছনের গল্প পড়তে পারো।"
+ },
+ "gd": {
+  "topic": "2026-এ Nvidia প্রায় 23.6% কমল আর Apple বাড়ল প্রায় 27.6%: AI-কেন্দ্রিক বিনিয়োগ কি 'bubble'-এর লক্ষণ?",
+  "context": "NewsBytes-এর হিসাবে Magnificent Seven-এর মধ্যে এ বছর সেরা Apple, সবচেয়ে দুর্বল Nvidia; কারণ হিসেবে AI নিয়ে বাড়াবাড়ি ও নিয়ন্ত্রণের আশঙ্কা বলা হচ্ছে।",
+  "for": [
+   "উঁচু valuation টেকসই আয়ের চেয়ে প্রত্যাশার ওপর দাঁড়ালে সামান্য হতাশাতেই দাম বড় পড়তে পারে।",
+   "Nvidia-র মতো প্রধান নাম এক বছরে এতটা কমা বাজারে সংশোধন (correction) ও ঝুঁকি-বিমুখতার ইঙ্গিত।",
+   "বিনিয়োগকারীরা AI-র বাইরে Apple-এর মতো স্থিতিশীল আয়ের শেয়ারে সরে যাচ্ছেন, যা hype-এর ঠান্ডা হওয়ার লক্ষণ।"
+  ],
+  "against": [
+   "এক বছরের পতন মানেই bubble নয়; কোম্পানির আয় ও চাহিদা আলাদাভাবে দেখতে হয়।",
+   "AI-র দীর্ঘমেয়াদি ব্যবহার বাড়ছে, তাই স্বল্পমেয়াদি দামের ওঠানামা মূল প্রবণতা বদলায় না।",
+   "একটি কোম্পানির শেয়ার কমা মানে পুরো খাত bubble নয়; বিভিন্ন কোম্পানির পারফরম্যান্স ভিন্ন হতেই পারে।"
+  ]
+ },
+ "blog": {
+  "title": "Base Effect: কেন একই দামবৃদ্ধি কখনো বড়, কখনো ছোট দেখায়",
+  "topic": "Inflation ও Statistics",
+  "readMin": 5,
+  "body": [
+   "## আজকের খবর থেকে শুরু",
+   "Tokyo-র core CPI December-এ বছরের হিসাবে 3.1% বেড়েছে। কিন্তু একটা তথ্য খেয়াল করো: এক বছর আগে, December 2025-এ একই সূচক বেড়েছিল মাত্র 2.3%। তাহলে 3.1% কি সত্যিই বলছে যে দাম খুব দ্রুত বাড়ছে, নাকি তুলনার ভিত্তিটা নিচু ছিল বলে সংখ্যাটা বড় দেখাচ্ছে? এই প্রশ্নের উত্তর খুঁজতে গেলেই আমরা পৌঁছে যাই base effect-এ।",
+   "## Base effect কী?",
+   "মূল্যবৃদ্ধির হার সাধারণত year-on-year (YoY) হিসাব করা হয়: এ বছরের দামের সূচককে গত বছরের একই মাসের সূচক দিয়ে ভাগ করে 1 বিয়োগ করা হয়। এখানে ভাগের নিচের সংখ্যাটা, অর্থাৎ গত বছরের সূচকটাই base। হরের সংখ্যা ছোট হলে ভাগফল বড় হয়, আর বড় হলে ছোট হয়। তাই গত বছর দাম অস্বাভাবিক কম ছিল, বা কোনো কারণে চাপা ছিল, এ বছরের YoY হার সেই তুলনায় চড়া দেখায়। একে বলে base effect। উল্টোটাও সত্য: গত বছর দাম খুব বেশি থাকলে এ বছরের হার কম দেখায়।",
+   "## একটা কাল্পনিক উদাহরণ",
+   "ধরো একটি পণ্যের দাম গত বছর জানুয়ারি থেকে ডিসেম্বর পর্যন্ত 100 টাকা ছিল। এ বছর জানুয়ারিতে এক লাফে 110 হলো, তারপর বছরভর 110-ই থাকল। ফেব্রুয়ারি থেকে ডিসেম্বর, প্রতি মাসে YoY মূল্যবৃদ্ধি দেখাবে 10%, যদিও দাম আর বাড়েইনি। পরের বছর জানুয়ারিতে সেই লাফ base-এর মধ্যে ঢুকে যাবে, তখন YoY হার হঠাৎ 0%-এ নেমে যাবে, যদিও কিছুই বদলায়নি। (সংখ্যাগুলো বোঝানোর জন্য বানানো, বাস্তব তথ্য নয়।) অর্থাৎ হার বদলাতে পারে শুধু তুলনার ভিত্তি বদলালেই।",
+   "## Tokyo-র ক্ষেত্রে কী ঘটছে?",
+   "প্রতিবেদন অনুযায়ী Tokyo-র core CPI-র (তাজা খাবার বাদে) 3.1% বৃদ্ধির বড় কারণ জ্বালানির দাম; আর জ্বালানি ও তাজা খাবার দুটোই বাদ দিলে হার 2.6%। তাই 3.1%-এর একটা অংশ জ্বালানি থেকে আসছে, যা সরবরাহের ধাক্কা (supply shock) ও ভর্তুকির সঙ্গে জড়িত। তার ওপর December 2025-এর base ছিল নিচু (2.3%), ফলে YoY সংখ্যা আরও বড় দেখাচ্ছে। এই তিনটি সংখ্যা পাশাপাশি রাখলেই ছবিটা পরিষ্কার হয়: 3.1% (core), 2.6% (জ্বালানি ও তাজা খাবার ছাড়া), আর গত বছরের 2.3%।",
+   "## কেন্দ্রীয় ব্যাংক শুধু একটা সংখ্যা দেখে না",
+   "Bank of Japan 18 December নীতিনির্ধারণী সুদের হার 1.5%-এ তুলেছে, আর পরের বৈঠক 21–22 January। সিদ্ধান্ত নেওয়ার আগে কেন্দ্রীয় ব্যাংক তাই কয়েকটি জিনিস একসঙ্গে দেখে: headline বনাম core মূল্যবৃদ্ধি, মাসভিত্তিক (month-on-month) পরিবর্তন, জ্বালানির মতো অস্থায়ী উপাদান, মজুরি বৃদ্ধি, আর মানুষের মূল্যবৃদ্ধি-প্রত্যাশা। শুধু YoY সংখ্যায় ভর করলে base effect-এর ফাঁদে পড়ে ভুল সময়ে সুদ বাড়ানো বা কমানো হতে পারে। তাই ব্যাংকের অর্থনীতিবিদরা প্রতিটি সংখ্যাকে আলাদা করে ভেঙে দেখেন, কোন অংশটা স্থায়ী চাপ আর কোনটা সাময়িক ধাক্কা, সেটাই নীতির আসল প্রশ্ন।",
+   "## Year-on-year বনাম month-on-month",
+   "Base effect এড়াতে অর্থনীতিবিদরা প্রায়ই month-on-month (MoM) পরিবর্তনও দেখেন, অর্থাৎ আগের মাসের তুলনায় দাম কতটা বদলেছে। MoM সংখ্যায় গত বছরের base-এর কোনো ভূমিকা নেই, তাই এটি সাম্প্রতিক গতি ভালো দেখায়। তবে MoM সংখ্যা মৌসুমি ওঠানামায় (যেমন উৎসবের মাসে চাহিদা বাড়া) প্রভাবিত হয়, তাই অনেক দেশ seasonally adjusted হিসাবও প্রকাশ করে। কোনো একটি পদ্ধতি নিখুঁত নয়; YoY বড় ছবি দেখায়, MoM সাম্প্রতিক প্রবণতা দেখায়, আর দুটো একসঙ্গে পড়লে ভুল সিদ্ধান্তের ঝুঁকি কমে।",
+   "## Business-এর জগতে base effect",
+   "এই ফাঁদ শুধু মূল্যবৃদ্ধিতে নয়। কোনো স্টার্টআপের আয় 'দ্বিগুণ' হলে জানতে হবে আগের বছর কত থেকে শুরু হয়েছিল। ছোট base থেকে 100% বৃদ্ধি আর বড় base থেকে 10% বৃদ্ধির মধ্যে টাকার অঙ্কে ব্যবধান উল্টেও যেতে পারে। একইভাবে মহামারীর পরের বছরে GDP-র বড় বৃদ্ধি অনেকটাই নিচু base-এর ফল। আজকের খবরেই দেখো: Battery Smart-এর আয় FY26-এ প্রায় ₹340 কোটি, FY25-এর ₹266 কোটির চেয়ে 28% বেশি; এই 28% কতটা ভালো, তা বুঝতে সংখ্যাটা কত থেকে শুরু হলো, তা-ও জানা দরকার।",
+   "## BBA ছাত্রের জন্য ব্যবহারিক শিক্ষা",
+   "যেকোনো growth বা inflation সংখ্যা দেখলে তিনটি প্রশ্ন করো। এক, কীসের তুলনায় (base কত)? দুই, অস্থায়ী কিছু কি সংখ্যাটাকে ঠেলছে (জ্বালানি, ভর্তুকি, এককালীন ঘটনা)? তিন, মাসভিত্তিক বা কোয়ার্টারভিত্তিক প্রবণতা কী বলছে? Exam-এ বা Interview-তে এই তিন প্রশ্নের উত্তর দিতে পারলে তুমি সংখ্যা মুখস্থ করা প্রার্থী থেকে সংখ্যা বিশ্লেষণ করা প্রার্থী হয়ে যাবে।"
+  ],
+  "takeaways": [
+   "YoY হার নির্ভর করে গত বছরের base-এর ওপর; নিচু base হার বড় দেখায়, উঁচু base ছোট।",
+   "Tokyo-তে 3.1% core CPI-র পেছনে জ্বালানির দাম আর নিচু base (2.3%) দুই-ই আছে; জ্বালানি-ছাড়া হার 2.6%।",
+   "যেকোনো growth সংখ্যা পড়ার আগে জিজ্ঞেস করো: কীসের তুলনায়, অস্থায়ী কিছু আছে কি, আর মাসভিত্তিক প্রবণতা কী?"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "December 2026-এ Tokyo-র core CPI বছরের হিসাবে কত বেড়েছে?",
+   "options": [
+    "2.3%",
+    "3.1%",
+    "3.2%",
+    "2.6%"
+   ],
+   "answer": 1,
+   "explain": "প্রতিবেদন অনুযায়ী 3.1%; প্রত্যাশা ছিল 3.2%, আর 2.3% ছিল December 2025-এর হার।"
+  },
+  {
+   "q": "Mastercard SpendingPulse অনুযায়ী US holiday sales-এ কোন ক্যাটাগরি সবচেয়ে দ্রুত বেড়েছে?",
+   "options": [
+    "পোশাক",
+    "মুদি",
+    "গৃহসজ্জা",
+    "Electronics ও software"
+   ],
+   "answer": 3,
+   "explain": "Electronics ও software বিক্রি 18.4% বেড়েছে, যা সব ক্যাটাগরির মধ্যে দ্রুততম।"
+  },
+  {
+   "q": "গত বছরের নিচু তুলনা-ভিত্তির কারণে এ বছরের বৃদ্ধির হার বড় দেখানোকে কী বলে?",
+   "options": [
+    "Base effect",
+    "Crowding out",
+    "Greenshoe option",
+    "Hedging"
+   ],
+   "answer": 0,
+   "explain": "YoY হিসাবে গত বছরের সংখ্যা (base) কম হলে এ বছরের হার বড় দেখায়; একে base effect বলে।"
+  },
+  {
+   "q": "Battery Smart-এর ₹1,650 কোটির IPO-তে নতুন শেয়ার (fresh issue) থেকে কত তোলার প্রস্তাব?",
+   "options": [
+    "₹150 কোটি",
+    "₹1,650 কোটি",
+    "₹1,500 কোটি",
+    "₹300 কোটি"
+   ],
+   "answer": 2,
+   "explain": "₹1,500 কোটি fresh issue ও ₹150 কোটি offer for sale মিলিয়ে ₹1,650 কোটি।"
+  },
+  {
+   "q": "18 December Bank of Japan নীতিনির্ধারণী সুদের হার কত করেছে?",
+   "options": [
+    "1.25%",
+    "1.5%",
+    "1.75%",
+    "2.0%"
+   ],
+   "answer": 1,
+   "explain": "BOJ 25 basis point বাড়িয়ে 1.5% করেছে, যা 31 বছরের সর্বোচ্চ।"
+  }
+ ],
+ "en": {
+  "dateLabel": "Monday, 28 December 2026",
+  "news": [
+   {
+    "id": "n1",
+    "category": "India · Markets",
+    "title": "Sensex ends holiday-shortened week at 82,179.20, down about 1.8% for the week",
+    "summary": "In the short week before the Christmas holiday, the Sensex lost 1,475.20 points (1.76%) to end at 82,179.20. The Nifty 50 fell 448.15 points (1.74%) to close at 25,280.40. On Thursday (24 December) alone, both indices fell about 0.95–0.96%. Markets were shut on 25 December and trading resumes at 9:15 a.m. on Monday, 28 December.",
+    "why": "Reading weekly index moves is the first step in Investments and Portfolio Management, and thin holiday trading shows why liquidity matters.",
+    "source": {
+     "name": "BBN Times",
+     "url": "https://www.bbntimes.com/financial/bse-sensex-closed-for-christmas-at-82-179-20-after-1-8-weekly-loss"
+    }
+   },
+   {
+    "id": "n2",
+    "category": "World · Central banks",
+    "title": "Tokyo core inflation hits 3.1% in December, keeping BOJ rate-hike talk alive",
+    "summary": "Tokyo core CPI rose 3.1% year on year in December, just below the 3.2% economists expected. Excluding fresh food and energy it was 2.6%, so energy costs are a main driver. A year earlier, in December 2025, the same index rose 2.3%. The Bank of Japan raised its policy rate to 1.5% on 18 December (a 31-year high, 7–2 vote). Its next meeting is 21–22 January.",
+    "why": "A perfect case of base effect and core inflation, and of how inflation data shapes a central bank's monetary policy.",
+    "source": {
+     "name": "Business Today Malaysia",
+     "url": "https://www.businesstoday.com.my/2026/12/25/tokyo-core-inflation-accelerates-to-3-1-keeping-boj-rate-hike-in-view/"
+    }
+   },
+   {
+    "id": "n3",
+    "category": "World · Consumer market",
+    "title": "Mastercard: US holiday retail sales up 5.7%, led by electronics",
+    "summary": "Mastercard SpendingPulse says US holiday retail sales (excluding autos and gas) rose 5.7% from 1 November to 20 December, against a 5.5% forecast. Online sales rose 13.7% and in-store sales 2.9%. Electronics and software grew 18.4%, the fastest category. The data are preliminary and not adjusted for inflation.",
+    "why": "Consumer spending is one of the biggest parts of GDP, and online-versus-in-store trends matter for omnichannel retail and Marketing.",
+    "source": {
+     "name": "Mastercard",
+     "url": "https://www.mastercard.com/us/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html"
+    }
+   },
+   {
+    "id": "n4",
+    "category": "India · Startups",
+    "title": "Battery Smart files draft papers with SEBI for a ₹1,650 crore IPO (DRHP)",
+    "summary": "Tiger Global-backed EV battery-swapping startup Battery Smart has filed a DRHP to raise ₹1,650 crore: a ₹1,500 crore fresh issue and a ₹150 crore offer for sale. In FY26 total income was about ₹340 crore, up 28% from ₹266 crore in FY25, with a consolidated net loss of ₹280.1 crore. A RedSeer report calls it India's largest battery-swapping network by number of stations. The DRHP is only the first step; SEBI approval is still pending.",
+    "why": "The IPO process (DRHP, fresh issue vs OFS) and how loss-making growth companies are valued are core Corporate Finance topics.",
+    "source": {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/battery-smart-files-draft-papers-for-rs-1650-cr-ipo"
+    }
+   },
+   {
+    "id": "n5",
+    "category": "World · M&A",
+    "title": "stc to buy 96% of Jordan's Umniah in a deal worth about $575 million",
+    "summary": "Saudi Telecom (stc) has signed a binding agreement to buy a 96% stake in Jordanian telecom company Umniah from Bahrain-based Beyon. The deal is worth about $575 million. It still needs regulatory approvals and other closing conditions. One source says it was announced on 27 December, another a day after signing.",
+    "why": "Cross-border M&A and how regulatory approval adds deal risk are taught in Strategic Management and Corporate Finance.",
+    "source": {
+     "name": "TechHelp",
+     "url": "https://techhelp.ca/saudi-telecom-umniah-acquisition/"
+    }
+   },
+   {
+    "id": "n6",
+    "category": "World · Tech stocks",
+    "title": "Magnificent Seven in 2026: Apple up about 27.6%, Nvidia down 23.6%",
+    "summary": "NewsBytes reports that in 2026 Apple was the best of the Magnificent Seven, up about 27.6%. Amazon was second at about 18.8%. Nvidia was the weakest, down about 23.6%, and Tesla fell about 12.5%. The report links Nvidia's fall to worries about AI hype and tighter regulation.",
+    "why": "Why stocks in the same sector move differently, and how valuation and sentiment drive prices, is a central question in Investment Analysis.",
+    "source": {
+     "name": "NewsBytes",
+     "url": "https://www.newsbytesapp.com/news/business/magnificent-seven-stocks-in-2026-apple-tops-nvidia-sinks/story"
+    }
+   },
+   {
+    "id": "n7",
+    "category": "India · Economy",
+    "title": "India's fiscal deficit at ₹9.54 lakh crore by October, 56.3% of the annual target",
+    "summary": "Government accounts show the Centre's fiscal deficit at ₹9.54 lakh crore by October, 15.7% higher than a year earlier and 56.3% of the annual target. Finance Minister Sitharaman has ruled out spending cuts. EY says the FY27 target of 4.3% of GDP is still achievable, but weaker revenue or higher subsidies are risks.",
+    "why": "How the fiscal deficit and government borrowing affect interest rates and private investment (crowding out) is core Macroeconomics and Public Finance.",
+    "source": {
+     "name": "NiftyTrader",
+     "url": "https://www.niftytrader.in/markets/indias-fiscal-deficit-rises-15-7-yoy-fy27/"
+    }
+   }
+  ],
+  "market": {
+   "asOf": "Close of Thursday, 24 December 2026 (markets were closed on 25 December for Christmas)",
+   "items": [
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": "7,430.93",
+     "change": "+0.71%",
+     "dir": "up"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": "50,539.15",
+     "change": "+0.86%",
+     "dir": "up"
+    },
+    {
+     "name": "Nasdaq",
+     "region": "US",
+     "value": "25,187.15",
+     "change": "+0.63%",
+     "dir": "up"
+    },
+    {
+     "name": "Sensex",
+     "region": "India",
+     "value": "82,179.20",
+     "change": "-0.95%",
+     "dir": "down"
+    },
+    {
+     "name": "Nifty 50",
+     "region": "India",
+     "value": "25,280.40",
+     "change": "-0.96%",
+     "dir": "down"
+    }
+   ]
+  },
+  "term": {
+   "term": "Base Effect",
+   "bangla": "How last year's level changes this year's growth rate",
+   "definition": "Year-on-year growth or inflation is calculated against the same period last year. If last year's figure (the base) was unusually low, this year's rate looks bigger; if the base was high, the rate looks smaller. So a rate alone doesn't show the real picture.",
+   "example": "Tokyo core CPI rose 3.1% in December 2026 after rising 2.3% in December 2025. The low base makes the rate look larger; excluding fresh food and energy it is 2.6%.",
+   "formula": "Inflation (%) = (CPI this year ÷ CPI same month last year − 1) × 100",
+   "tip": "In interviews, whenever you hear a growth or inflation number, ask 'compared to what?' Mentioning base effect shows you can read the story behind a number."
+  },
+  "gd": {
+   "topic": "Nvidia fell about 23.6% in 2026 while Apple rose about 27.6%: is AI-focused investing showing signs of a bubble?",
+   "context": "NewsBytes says Apple was the best Magnificent Seven stock this year and Nvidia the weakest, citing AI hype and regulation worries.",
+   "for": [
+    "If high valuations rest on expectations rather than steady earnings, even mild disappointment can cause big falls.",
+    "A leading name like Nvidia falling so far in a year hints at a market correction and risk aversion.",
+    "Investors moving to steady earners like Apple suggests the hype is cooling."
+   ],
+   "against": [
+    "One year's fall is not a bubble; company earnings and demand must be judged separately.",
+    "Long-term AI use is growing, so short-term price swings don't change the main trend.",
+    "One company's shares falling doesn't make the whole sector a bubble; firms perform differently."
+   ]
+  },
+  "blog": {
+   "title": "Base Effect: why the same price rise looks big one time and small another",
+   "topic": "Inflation and Statistics",
+   "readMin": 5,
+   "body": [
+    "## Starting from today's news",
+    "Tokyo core CPI rose 3.1% year on year in December. But notice one thing: a year earlier, in December 2025, the same index rose only 2.3%. So does 3.1% really say prices are rising very fast, or does the number look big because the comparison base was low? Answering that question leads us to the base effect.",
+    "## What is the base effect?",
+    "Inflation is usually calculated year on year (YoY): this year's price index divided by the index for the same month last year, minus 1. The number in the denominator, last year's index, is the base. A smaller denominator gives a bigger result. So if prices were unusually low last year, or held down for some reason, this year's YoY rate looks high against it. The reverse is also true: if last year's prices were very high, this year's rate looks low.",
+    "## A made-up example",
+    "Suppose a product cost 100 every month last year. This January the price jumps to 110 and then stays at 110 all year. From February to December, YoY inflation shows 10% every month, even though the price has stopped rising. Next January the jump enters the base, and YoY inflation suddenly drops to 0%, though nothing changed. (These numbers are invented to explain the idea, not real data.) The rate can change just because the base changed.",
+    "## What is happening in Tokyo?",
+    "Reports say energy costs are a main reason behind Tokyo's 3.1% core CPI, and excluding fresh food and energy the rate is 2.6%. So part of the 3.1% comes from energy, linked to supply shocks and subsidies. On top of that, the December 2025 base was low (2.3%), which makes the YoY figure look bigger. Put the three numbers side by side and the picture clears: 3.1% (core), 2.6% (without fresh food and energy), and last year's 2.3%.",
+    "## Central banks don't look at one number",
+    "The Bank of Japan raised its policy rate to 1.5% on 18 December, and its next meeting is on 21–22 January. Before deciding, a central bank looks at several things together: headline versus core inflation, month-on-month changes, temporary factors like energy, wage growth, and people's inflation expectations. Relying only on the YoY number risks falling into the base-effect trap and raising or cutting rates at the wrong time.",
+    "## Year on year versus month on month",
+    "To avoid the base effect, economists often also look at month-on-month (MoM) changes, meaning how much prices moved compared with the previous month. The base plays no role in MoM numbers, so they show recent momentum well. But MoM figures are affected by seasonal swings (for example, festive-season demand), which is why many countries also publish seasonally adjusted data. No single method is perfect: YoY shows the big picture, MoM shows the recent trend, and reading both together lowers the risk of a wrong conclusion.",
+    "## Base effect in business",
+    "The trap isn't limited to inflation. If a startup's revenue 'doubles', you need to know what it started from last year. 100% growth from a small base and 10% growth from a large base can mean the reverse in rupee terms. Likewise, big GDP growth in the year after a crisis is largely a low-base effect. See today's news: Battery Smart's income was about ₹340 crore in FY26, up 28% from ₹266 crore in FY25. To judge how good 28% is, you also need to know where the number started.",
+    "## A practical lesson for BBA students",
+    "Whenever you see a growth or inflation number, ask three questions. One, compared to what (how big is the base)? Two, is something temporary pushing the number (energy, subsidies, one-off events)? Three, what do month-on-month or quarter-on-quarter trends say? If you can answer these in an exam or interview, you move from a candidate who memorises numbers to one who analyses them."
+   ],
+   "takeaways": [
+    "YoY rates depend on last year's base; a low base makes the rate look bigger, a high base smaller.",
+    "Tokyo's 3.1% core CPI reflects both energy prices and a low base (2.3%); excluding fresh food and energy it is 2.6%.",
+    "Before reading any growth number, ask: compared to what, is anything temporary involved, and what is the month-on-month trend?"
+   ]
+  },
+  "quiz": [
+   {
+    "q": "By how much did Tokyo core CPI rise year on year in December 2026?",
+    "options": [
+     "2.3%",
+     "3.1%",
+     "3.2%",
+     "2.6%"
+    ],
+    "answer": 1,
+    "explain": "Reports say 3.1%; the forecast was 3.2%, and 2.3% was the December 2025 rate."
+   },
+   {
+    "q": "In Mastercard SpendingPulse's US holiday sales data, which category grew fastest?",
+    "options": [
+     "Apparel",
+     "Groceries",
+     "Home furnishings",
+     "Electronics and software"
+    ],
+    "answer": 3,
+    "explain": "Electronics and software sales rose 18.4%, the fastest of any category."
+   },
+   {
+    "q": "What is it called when a low comparison base from last year makes this year's growth rate look bigger?",
+    "options": [
+     "Base effect",
+     "Crowding out",
+     "Greenshoe option",
+     "Hedging"
+    ],
+    "answer": 0,
+    "explain": "In YoY calculations a low base makes this year's rate look bigger; this is the base effect."
+   },
+   {
+    "q": "How much does Battery Smart propose to raise through the fresh issue in its ₹1,650 crore IPO?",
+    "options": [
+     "₹150 crore",
+     "₹1,650 crore",
+     "₹1,500 crore",
+     "₹300 crore"
+    ],
+    "answer": 2,
+    "explain": "₹1,500 crore fresh issue plus ₹150 crore offer for sale makes ₹1,650 crore."
+   },
+   {
+    "q": "To what level did the Bank of Japan raise its policy rate on 18 December?",
+    "options": [
+     "1.25%",
+     "1.5%",
+     "1.75%",
+     "2.0%"
+    ],
+    "answer": 1,
+    "explain": "The BOJ raised the rate by 25 basis points to 1.5%, a 31-year high."
+   }
+  ],
+  "caseStudy": {
+   "week": "2026-W53",
+   "weekLabel": "28 December 2026 – 3 January 2027",
+   "company": "Amazon Prime",
+   "title": "Amazon Prime: how one subscription changed the way customers shop",
+   "concept": "Customer loyalty, switching cost and the subscription model",
+   "intro": "In 2005 Amazon launched Prime: for a fixed annual fee, fast delivery on unlimited orders. Many thought Amazon would lose money on it. It later became Amazon's most powerful customer-retention tool.",
+   "sections": [
+    {
+     "h": "What it did",
+     "p": "In February 2005 Amazon Prime launched in the US: pay $79 a year and get two-day shipping with no minimum order. Video, Music and other perks were added later, so membership became a package rather than just a shipping discount."
+    },
+    {
+     "h": "The result",
+     "p": "Amazon itself said that by 2021 it had more than 200 million Prime members worldwide. The US annual fee rose step by step to $99, $119 and $139, and members generally stayed."
+    },
+    {
+     "h": "Why it worked",
+     "p": "Paying the fee upfront makes members think 'my shipping is free', so they buy more on Amazon instead of other sites, raising switching costs. More shoppers attract more sellers, more products and lower costs, which draw more shoppers (a flywheel)."
+    },
+    {
+     "h": "Risks and criticism",
+     "p": "Amazon bears the cost of free shipping, so balancing fee and cost is hard. In 2023 the US FTC alleged that sign-up and cancellation flows misled customers; in 2025 a settlement of about $2.5 billion followed. A lock-in strategy also depends on customer trust."
+    }
+   ],
+   "lesson": "A subscription model brings recurring revenue and changes customer behaviour. But success depends on members truly getting value, and a transparent way to cancel is part of brand trust.",
+   "question": "Think of a subscription you use (OTT or a delivery pass). What are its switching costs? How does the company keep you, and when could that become unethical?"
+  }
+ }
+}
