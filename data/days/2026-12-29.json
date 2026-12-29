@@ -1,0 +1,570 @@
+{
+ "date": "2026-12-29",
+ "dateLabel": "২৯ ডিসেম্বর ২০২৬, মঙ্গলবার",
+ "edition": 1,
+ "updatedAt": "2026-12-29T15:30:35+05:30",
+ "generatedBy": "claude",
+ "caseStudy": {
+  "week": "2026-W53",
+  "weekLabel": "২৮ ডিসেম্বর ২০২৬ – ৩ জানুয়ারি ২০২৭",
+  "company": "Amazon Prime",
+  "title": "Amazon Prime: একটি সাবস্ক্রিপশন কীভাবে গ্রাহকের কেনাকাটার অভ্যাস বদলে দিল",
+  "concept": "Customer loyalty, switching cost ও subscription মডেল",
+  "intro": "2005 সালে Amazon চালু করে Prime, বছরে একটি নির্দিষ্ট ফি-র বিনিময়ে অসীমসংখ্যক অর্ডারে দ্রুত ডেলিভারি। সে সময় অনেকের মনে হয়েছিল এতে Amazon-এর লোকসান হবে। পরে সেটিই Amazon-এর সবচেয়ে শক্তিশালী গ্রাহক-ধরে-রাখার (customer retention) হাতিয়ার হয়ে দাঁড়ায়।",
+  "sections": [
+   {
+    "h": "কী করেছিল",
+    "p": "February 2005-এ US-এ Amazon Prime চালু হয়: বছরে $79 দিলে কোনো ন্যূনতম অর্ডার ছাড়াই দুই দিনে ডেলিভারি। পরে Prime-এর সঙ্গে Video, Music-সহ আরও সুবিধা যোগ হয়, ফলে সদস্যপদ শুধু ডেলিভারির ছাড় না থেকে একটা প্যাকেজ হয়ে ওঠে।"
+   },
+   {
+    "h": "ফলাফল",
+    "p": "Amazon নিজেই জানিয়েছে, 2021 সালের মধ্যে বিশ্বে 200 মিলিয়নের বেশি Prime সদস্য ছিল। US-এ বার্ষিক ফি ধাপে ধাপে বেড়ে $99, $119 ও $139 হয়েছে, এবং গ্রাহকরা সাধারণত সদস্য থেকে গেছেন।"
+   },
+   {
+    "h": "কেন কাজ করল",
+    "p": "বার্ষিক ফি আগে দিয়ে দেওয়ায় 'আমার তো ডেলিভারি ফ্রি' মানসিকতায় সদস্যরা অন্য সাইটের বদলে Amazon-এই বেশি কেনেন। এতে switching cost বাড়ে। বেশি ক্রেতা মানে বেশি বিক্রেতা, বেশি পণ্য ও কম খরচ, যা আবার আরও ক্রেতা টানে (flywheel)।"
+   },
+   {
+    "h": "ঝুঁকি আর সমালোচনা",
+    "p": "ফ্রি ডেলিভারির খরচ Amazon-কেই বহন করতে হয়, তাই ফি ও খরচের ভারসাম্য রাখা কঠিন। 2023 সালে US-এর FTC অভিযোগ আনে যে সাইন-আপ ও বাতিল করার পদ্ধতিতে গ্রাহককে বিভ্রান্ত করা হয়েছে; 2025 সালে প্রায় $2.5 বিলিয়নের একটি settlement হয়। অর্থাৎ লক-ইন কৌশলে গ্রাহকের আস্থার প্রশ্নও জড়িয়ে থাকে।"
+   }
+  ],
+  "lesson": "Subscription মডেল শুধু নিয়মিত আয় আনে না, গ্রাহকের আচরণও বদলে দেয়। তবে এর সাফল্য নির্ভর করে সদস্য সত্যিই মূল্য পাচ্ছেন কি না তার ওপর, আর বাতিল করার পথ স্বচ্ছ রাখাও ব্র্যান্ডের আস্থার অংশ।",
+  "question": "তোমার পছন্দের কোনো সাবস্ক্রিপশন সেবার (যেমন OTT বা delivery pass) switching cost কী কী? কোম্পানি কীভাবে গ্রাহককে ধরে রাখে, আর সেটা কখন অনৈতিক হয়ে যেতে পারে?"
+ },
+ "news": [
+  {
+   "id": "n1",
+   "category": "ভারত · ব্যাংকিং নীতি",
+   "title": "সরকারি ব্যাংকে FDI সীমা বাড়ানোর পরিকল্পনা, শেয়ারে ২২% পর্যন্ত বৃদ্ধির পূর্বাভাস Jefferies-এর",
+   "summary": "বর্তমানে ভারতের রাষ্ট্রায়ত্ত ব্যাংকগুলোতে (PSBs) বিদেশি প্রত্যক্ষ বিনিয়োগের (FDI) সর্বোচ্চ সীমা পরিশোধিত মূলধনের ২০% পর্যন্ত সীমাবদ্ধ। সরকার এই সীমা বাড়ানোর পরিকল্পনা করছে বলে জানা গেছে। বৈশ্বিক ব্রোকারেজ সংস্থা Jefferies জানিয়েছে, এই সীমা বাড়ানো হলে বিদেশি প্রাতিষ্ঠানিক বিনিয়োগকারীদের অংশগ্রহণ বাড়বে এবং শেয়ারের তারল্য (liquidity) উন্নত হবে; সংস্থাটি SBI, PNB ও Bank of Baroda-র শেয়ারে ২২% পর্যন্ত ঊর্ধ্বগতির সম্ভাবনা দেখছে।",
+   "why": "ব্যাংকিং রেগুলেশন ও Foreign Direct Investment (FDI)-এর নিয়মাবলি কীভাবে রাষ্ট্রায়ত্ত ব্যাংকের মূল্যায়ন এবং মূলধন কাঠামোকে প্রভাবিত করে, তা Corporate Finance ও Banking কোর্সের মূল পাঠ।",
+   "source": {
+    "name": "Mint",
+    "url": "https://www.livemint.com/market/stock-market-news/sbi-pnb-bank-of-baroda-shares-jefferies-sees-up-to-22-upside-in-psu-bank-stocks-as-government-plans-fdi-limit-hike-11798530174970.html"
+   }
+  },
+  {
+   "id": "n2",
+   "category": "ভারত · আন্তর্জাতিক বাণিজ্য",
+   "title": "April-November-এ ইলেকট্রনিক্স রপ্তানি $45.59 বিলিয়ন, অর্থবছর শেষে $60 বিলিয়ন ছাড়ানোর সম্ভাবনা",
+   "summary": "২০২৬ সালের এপ্রিল থেকে নভেম্বর মেয়াদে ভারতের ইলেকট্রনিক্স পণ্য রপ্তানি ৪৫.৫৯ বিলিয়ন ডলারে পৌঁছেছে। চলতি অর্থবছর (FY27) শেষে মোট ইলেকট্রনিক্স রপ্তানি ৬০ বিলিয়ন ডলার ছাড়িয়ে যাবে বলে সরকারি নীতি ও শিল্প মহলে প্রত্যাশা তৈরি হয়েছে। যন্ত্রাংশ তৈরির প্রণোদনা বৃদ্ধি, অনুমোদিত সেমিকন্ডাক্টর প্রকল্প এবং রাজ্য পর্যায়ের বিভিন্ন সহায়তা নীতি এই প্রবৃদ্ধিতে বড় ভূমিকা রাখছে।",
+   "why": "রপ্তানিভিত্তিক শিল্পোন্নয়ন (Export-Led Growth) এবং উৎপাদন খাতের সরকারি ইনসেনটিভ কীভাবে দেশের ব্যালেন্স অব ট্রেড শক্তিশালী করে, তা International Trade ও Macroeconomics-এর আলোচ্য বিষয়।",
+   "source": {
+    "name": "Economic Times",
+    "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/policies-put-electronics-sector-in-top-gear-in-2026-exports-to-cross-60-bn-by-fy27-end/articleshow/137131652.cms"
+   }
+  },
+  {
+   "id": "n3",
+   "category": "ভারত · কর্পোরেট গভর্ন্যান্স",
+   "title": "একই দিনে Vedanta গ্রুপের দুই সংস্থায় CFO-র ইস্তফা: Vedanta Aluminium ও Vedanta Oil & Gas",
+   "summary": "বেদান্ত গ্রুপের দুটি পৃথক কোম্পানি—Vedanta Aluminium Metal এবং Vedanta Oil & Gas-এ একই দিনে প্রধান আর্থিক কর্মকর্তাদের (CFO) পদত্যাগের ঘটনা ঘটেছে। Vedanta Aluminium Metal-এর CFO অনুপ আগরওয়াল ২৮ ডিসেম্বর পদত্যাগ করেন এবং অন্তর্বর্তীকালীন CFO হিসেবে ১৮ বছরের অভিজ্ঞতাসম্পন্ন রাহুল অরোরাকে নিয়োগ দেওয়া হয়েছে। একই সঙ্গে Vedanta Oil & Gas-এর CFO অর্পিত মুন্দ্রাও গ্রুপের বাইরের সুযোগ গ্রহণের কারণ দেখিয়ে পদ ছেড়েছেন।",
+   "why": "শীর্ষ নেতৃত্বের ধারাবাহিকতা এবং কর্পোরেট পুনর্বিন্যাসের সময় Key-Person Risk কীভাবে বিনিয়োগকারীদের আস্থাকে নাড়া দেয়, তা Strategic Management ও Governance-এ গুরুত্বপূর্ণ।",
+   "source": {
+    "name": "Mint",
+    "url": "https://www.livemint.com/companies/two-cfo-resignations-in-single-day-at-2-vedanta-group-companies-vedanta-aluminium-metal-and-vedanta-oil-gas-11798515926938.html"
+   }
+  },
+  {
+   "id": "n4",
+   "category": "ভারত · ডেরিভেটিভস বাজার",
+   "title": "১ জানুয়ারি থেকে ২২টি F&O স্টকে অতিরিক্ত ১৫% exposure margin বসাচ্ছে BSECL",
+   "summary": "বোম্বে স্টক এক্সচেঞ্জের শতভাগ সহযোগী ক্লিয়ারিং সংস্থা BSE Clearing Limited (BSECL) জানিয়েছে, ১ জানুয়ারি ২০২৭ থেকে ২২টি ফিউচারস অ্যান্ড অপশনস (F&O) শেয়ারে অতিরিক্ত ১৫% exposure margin আরোপ করা হবে। ডেরিভেটিভস বাজারের ঝুঁকি হ্রাস ও অতিরিক্ত স্পেকুলেশন নিয়ন্ত্রণের লক্ষ্যে এই অতিরিক্ত মার্জিন কার্যকর করা হচ্ছে, যা ট্রেডারদের মূলধনী প্রয়োজনীয়তা বাড়িয়ে দেবে।",
+   "why": "ডেরিভেটিভস ট্রেডিংয়ে Margin Requirements ও Leverage নিয়ন্ত্রণ কীভাবে সিস্টেমিক ঝুঁকি কমায়, তা Financial Derivatives ও Risk Management-এর অপরিহার্য বিষয়।",
+   "source": {
+    "name": "Mint",
+    "url": "https://www.livemint.com/market/stock-market-news/fo-trading-bse-to-charge-15-additional-exposure-margin-on-22-futures-and-options-stocks-from-january-1-list-11798535162376.html"
+   }
+  },
+  {
+   "id": "n5",
+   "category": "ভারত · মুদ্রা ও বন্ড",
+   "title": "ডলারের শক্তিবৃদ্ধি ও তেলের চড়া দামে রুপি কমে ৯৩.৬৩-তে, দুর্বল ভারতীয় বন্ডের লেনদেন",
+   "summary": "মঙ্গলবার আন্তঃব্যাংক বৈদেশিক মুদ্রা বাজারে মার্কিন ডলারের বিপরীতে রুপির মান ৫ পয়সা কমে ৯৩.৬৩-তে নেমেছে। ব্রেন্ট ক্রুড প্রতি ব্যারেল ৯১.৩৩ ডলারে ওঠা এবং ডলার সূচক (DXY) ১০৬.৪৫-এ পৌঁছানোয় মুদ্রার ওপর চাপ বাড়ে। একই সঙ্গে মার্কিন ট্রেজারি ইল্ড বাড়ায় ভারতীয় সরকারি বন্ড চাপের মুখে পড়ে এবং আগের দিনের বন্ড লেনদেনের পরিমাণ চার বছরের সর্বনিম্নে (১১৮ বিলিয়ন রুপি) নেমে আসে।",
+   "why": "মুদ্রার বিনিময় হার (Exchange Rate), অপরিশোধিত জ্বালানি তেল এবং বন্ড ইল্ডের পারস্পরিক সম্পর্ক বোঝা International Finance ও Macroeconomics-এর ভিত্তি।",
+   "source": {
+    "name": "Economic Times",
+    "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-5-paise-to-93-63-against-us-dollar-in-early-trade/articleshow/137127654.cms"
+   }
+  },
+  {
+   "id": "n6",
+   "category": "ভারত · পুঁজিবাজার",
+   "title": "আয়ের লক্ষ্যমাত্রা ছাঁটাইয়ের জেরে তিন দিনে Cyient DLM-এর শেয়ার দর ৪২% পতন",
+   "summary": "সরবরাহ সংক্রান্ত জটিলতার কারণে চলতি অর্থবছর FY27-এর রাজস্ব বৃদ্ধির পূর্বাভাস কমানোয় Cyient DLM-এর শেয়ারে তীব্র ধস নেমেছে। মাত্র তিনটি ট্রেডিং সেশনে কোম্পানিটির শেয়ার দর ৪২% পড়ে গেছে, যার ফলে প্রায় ₹১,৭৯০ কোটি বাজার মূলধন (market cap) মুছে গেছে। অতীতে চড়া ভ্যালুয়েশন ও মার্জিন সংকুচিত হওয়ার কারণে বিশ্লেষকরাও এই পতনকে ত্বরান্বিত হিসেবে দেখছেন।",
+   "why": "কোম্পানির আয় সংক্রান্ত পূর্বাভাস বা Earnings Guidance কাট করলে বাজারের আস্থায় কতটা দ্রুত ধস নামতে পারে, তা Security Analysis ও Valuation-এর বাস্তব শিক্ষা।",
+   "source": {
+    "name": "Mint",
+    "url": "https://www.livemint.com/market/stock-market-news/cyient-dlm-shares-crash-42-in-3-days-rs-1-790-crore-m-cap-gone-what-went-wrong-should-you-buy-or-sell-or-hold-11798518938567.html"
+   }
+  },
+  {
+   "id": "n7",
+   "category": "ভারত · ব্যাংকিং ও ঋণপত্র",
+   "title": "১০০ বিলিয়ন রুপির ইনফ্রাস্ট্রাকচার বন্ড ছাড়ার পরিকল্পনা করছে Union Bank of India",
+   "summary": "দীর্ঘমেয়াদি অবকাঠামো প্রকল্পে ঋণ জোগাতে আগামী মাসে প্রায় ১০০ বিলিয়ন রুপি (প্রায় ১ বিলিয়ন ডলার) মূল্যের পরিকাঠামো বন্ড বিক্রির প্রস্তুতি নিচ্ছে রাষ্ট্রায়ত্ত ইউনিয়ন ব্যাংক অব ইন্ডিয়া। এর আগে ব্যাংকটি ৭.৯৪% বার্ষিক কুপন হারে ৭০ বিলিয়ন রুপির বন্ড ইস্যু করেছিল। এই ধরনের বন্ড ব্যাংকগুলোকে দীর্ঘমেয়াদি ঋণের বিপরীতে সমমেয়াদের তহবিল গঠনে (asset-liability matching) সহায়তা করে।",
+   "why": "ব্যাংকের Asset-Liability Management (ALM) এবং মেয়াদি অসঙ্গতি (Maturity Mismatch) দূর করতে ইনফ্রাস্ট্রাকচার বন্ডের ব্যবহার Treasury Management-এর মৌলিক কৌশল।",
+   "source": {
+    "name": "Economic Times",
+    "url": "https://economictimes.indiatimes.com/markets/bonds/union-bank-of-india-eyes-1-billion-infrastructure-bond-sale-bankers-say/articleshow/137126908.cms"
+   }
+  },
+  {
+   "id": "n8",
+   "category": "বিশ্ব · প্রযুক্তি",
+   "title": "$২০০ বিলিয়নের ভারী AI ব্যয় ও চিপ রফতানি কড়াকড়িতে চাপে Alphabet-এর শেয়ার দর",
+   "summary": "গুগলের মূল সংস্থা অ্যালফাবেটের শেয়ার দর চাপের মধ্যে পড়েছে, কারণ প্রায় ২০০ বিলিয়ন ডলারের মূলধনী ব্যয় (Capex) তাদের মুক্ত নগদ প্রবাহের (Free Cash Flow) ওপর চাপ সৃষ্টি করছে এবং বিনিয়োগকারীরা কৃত্রিম বুদ্ধিমত্তার বিনিয়োগ থেকে কাঙ্ক্ষিত রিটার্ন নিয়ে প্রশ্ন তুলছেন। পাশাপাশি ১ জানুয়ারি থেকে মার্কিন প্রশাসন এআই চিপ রফতানিতে আরও কঠোর বিধিনিষেধ কার্যকর করতে যাচ্ছে, যা ভূরাজনৈতিক অনিশ্চয়তার সাথে সাথে প্রযুক্তি শেয়ারে প্রফিট বুকিং বাড়িয়েছে।",
+   "why": "বিশাল মূলধনী ব্যয়ের রিটার্ন অন ইনভেস্টমেন্ট (ROI) এবং নিয়ন্ত্রক ও ভূরাজনৈতিক ঝুঁকি কীভাবে টেক জায়ান্টদের শেয়ারদরকে আলোড়িত করে, তা Corporate Strategy-র গুরুত্বপূর্ণ অংশ।",
+   "source": {
+    "name": "Economic Times",
+    "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/alphabet-stock-why-google-parent-shares-are-under-pressure/slideshow/137130345.cms"
+   }
+  }
+ ],
+ "market": {
+  "asOf": "২৯ ডিসেম্বর ২০২৬, মঙ্গলবারের ক্লোজিং",
+  "items": [
+   {
+    "name": "S&P 500",
+    "region": "US",
+    "value": "7,418.97",
+    "change": "-0.16%",
+    "dir": "down"
+   },
+   {
+    "name": "Dow Jones",
+    "region": "US",
+    "value": "50,481.92",
+    "change": "-0.11%",
+    "dir": "down"
+   },
+   {
+    "name": "Nasdaq",
+    "region": "US",
+    "value": "25,090.63",
+    "change": "-0.38%",
+    "dir": "down"
+   },
+   {
+    "name": "Sensex",
+    "region": "ভারত",
+    "value": "81,907.37",
+    "change": "-0.74%",
+    "dir": "down"
+   },
+   {
+    "name": "Nifty 50",
+    "region": "ভারত",
+    "value": "25,199.20",
+    "change": "-0.75%",
+    "dir": "down"
+   },
+   {
+    "name": "Brent Crude",
+    "region": "$ প্রতি ব্যারেল",
+    "value": "88.95",
+    "change": "-1.33%",
+    "dir": "down"
+   },
+   {
+    "name": "Gold",
+    "region": "$ প্রতি আউন্স",
+    "value": "3,623.00",
+    "change": "+0.55%",
+    "dir": "up"
+   },
+   {
+    "name": "USD/INR",
+    "region": "₹ প্রতি $",
+    "value": "93.57",
+    "change": "+0.79%",
+    "dir": "up"
+   }
+  ]
+ },
+ "term": {
+  "term": "Foreign Direct Investment (FDI)",
+  "bangla": "প্রত্যক্ষ বিদেশি বিনিয়োগ",
+  "definition": "যখন কোনো বিদেশি ব্যক্তি, প্রাতিষ্ঠানিক বিনিয়োগকারী বা কোম্পানি অন্য দেশের কোনো ব্যবসায় সরাসরি উল্লেখযোগ্য অংশীদারিত্ব অর্জন করে এবং দীর্ঘমেয়াদে ব্যবসায়িক পরিচালনা বা নীতি নির্ধারণে নিয়ন্ত্রক প্রভাব রাখে, তখন তাকে প্রত্যক্ষ বিদেশি বিনিয়োগ (FDI) বলে। এটি শেয়ারবাজারের ক্ষণস্থায়ী পোর্টফোলিও বিনিয়োগ (FPI) থেকে ভিন্ন, কারণ এখানে দীর্ঘমেয়াদি সম্পদ গঠন ও ব্যবস্থাপনায় সরাসরি অংশগ্রহণ থাকে।",
+  "example": "ভারত সরকার রাষ্ট্রায়ত্ত ব্যাংকে (PSBs) বর্তমান ২০% FDI সীমা বাড়ানোর কথা বিবেচনা করছে, যার ফলে বিদেশি কৌশলগত বিনিয়োগকারীরা সরকারি ব্যাংকে বৃহত্তর অংশীদারি কিনতে পারবে।",
+  "formula": "Net FDI Flow = Gross FDI Inflows - Gross FDI Outflows (বা মূলধন প্রত্যাহার)",
+  "tip": "পরীক্ষা বা ভাইভাতে মনে রাখবে: FDI সাধারণত ব্যবস্থাপনার নিয়ন্ত্রণ বা ভোটিং অধিকার এনে দেয় (ন্যূনতম ১০% বা তদূর্ধ্ব ইক্যুইটি শেয়ার), পক্ষান্তরে FPI হলো শুধু মূলধনী লাভের জন্য বাজারে সিকিউরিটিজ কেনাবেচা করা।"
+ },
+ "gd": {
+  "topic": "ভারতের রাষ্ট্রায়ত্ত ব্যাংকে (PSBs) FDI সীমা ২০% থেকে বাড়ানো কি আর্থিক খাতের জন্য ইতিবাচক পদক্ষেপ?",
+  "context": "ভারত সরকার সরকারি ব্যাংকগুলোতে বিদেশি বিনিয়োগের বর্তমান ২০% সীমা শিথিল করার পরিকল্পনা করছে। এর সমর্থনে ও বিপক্ষে ব্যাংকিং এবং নীতি বিশেষজ্ঞদের মধ্যে নানা বিতর্ক রয়েছে।",
+  "for": [
+   "উচ্চতর FDI সীমা বৈশ্বিক প্রাতিষ্ঠানিক বিনিয়োগকারীদের দীর্ঘমেয়াদি মূলধন আনবে, যা ভারতীয় সরকারি ব্যাংকগুলোর মূলধন পর্যাপ্ততা (capital adequacy) মজবুত করবে।",
+   "বিদেশি কৌশলগত বিনিয়োগকারীদের অংশগ্রহণ বাড়লে ব্যাংকগুলোর কর্পোরেট গভর্ন্যান্স, প্রযুক্তিগত রূপান্তর এবং পরিচালন দক্ষতা বৃদ্ধি পাবে।",
+   "ব্যাংক শেয়ারগুলোর বাজারে লেনদেন ও লিকুইডিটি বাড়বে, যার ফলে শেয়ারের ভ্যালুয়েশন বেসরকারি ব্যাংকের কাছাকাছি পৌঁছানোর সুযোগ তৈরি হবে।"
+  ],
+  "against": [
+   "সরকারি ব্যাংকে বিদেশি নিয়ন্ত্রণ বা অংশীদারি বাড়লে সামাজিক ব্যাংকিং, অগ্রাধিকারমূলক খাতে ঋণ বিতরণ এবং গ্রামীণ আর্থিক অন্তর্ভুক্তির মতো সামাজিক লক্ষ্যগুলো ব্যাহত হতে পারে।",
+   "বৈশ্বিক অর্থনৈতিক অস্থিরতার সময় বিদেশি অংশীদারদের সিদ্ধান্তে অভ্যন্তরীণ ব্যাংকিং খাতে অতিরিক্ত অস্থিরতা ও নির্ভরতা তৈরি হতে পারে।",
+   "নিয়ন্ত্রক স্বাধীনতা ও রাষ্ট্রায়ত্ত ব্যবস্থার সার্বভৌমত্ব হ্রাস পাওয়ার আশঙ্কা থেকে কর্মচারী সংগঠন ও বিরোধী মহলে তীব্র প্রতিরোধ তৈরি হতে পারে।"
+  ]
+ },
+ "blog": {
+  "title": "সরকারি ব্যাংকে FDI সীমা শিথিল: ভারতীয় ব্যাংকিংয়ে নতুন দিগন্ত নাকি নিয়ন্ত্রণ হারানোর ঝুঁকি?",
+  "topic": "ব্যাংকিং নীতিমালা ও আন্তর্জাতিক বিনিয়োগ",
+  "readMin": 5,
+  "body": [
+   "## সাম্প্রতিক খবরের প্রেক্ষাপট",
+   "ভারতের সরকারি ব্যাংকিং খাতে একটি বড় ধরনের নীতিনির্ধারণী সংস্কারের ইঙ্গিত মিলছে। বর্তমান নিয়ম অনুযায়ী, রাষ্ট্রায়ত্ত ব্যাংকগুলোতে (Public Sector Banks বা PSBs) বিদেশি প্রত্যক্ষ বিনিয়োগের (FDI) ঊর্ধ্বসীমা ২০ শতাংশে বেঁধে রাখা আছে। সংবাদমাধ্যমের রিপোর্ট অনুযায়ী, কেন্দ্রীয় সরকার এই সীমা উল্লেখযোগ্য হারে বৃদ্ধির পরিকল্পনা করছে। এই খবরের পর বৈশ্বিক বিনিয়োগ সংস্থা Jefferies জানিয়েছে, সীমা বাড়লে বিদেশি প্রাতিষ্ঠানিক বিনিয়োগ বৃদ্ধি পাবে এবং State Bank of India, PNB ও Bank of Baroda-র মতো শেয়ারগুলোতে ২২ শতাংশ পর্যন্ত উত্থান দেখা যেতে পারে। কিন্তু একজন ম্যানেজমেন্ট শিক্ষার্থীর চোখে এই খবরের তাৎপর্য কেবল শেয়ারদরের বাড়াবাড়িতে সীমাবদ্ধ নয়।",
+   "## FDI বনাম FPI: পার্থক্যটা কোথায়?",
+   "কর্পোরেট ফিন্যান্সে বিদেশি মূলধনকে প্রধানত দুটি ভাগে ভাগ করা হয়: Foreign Portfolio Investment (FPI) এবং Foreign Direct Investment (FDI)। FPI হলো সেকেন্ডারি মার্কেটে কেবল লভ্যাংশ বা ক্যাপিটাল গেইনের আশায় শেয়ার বা বন্ড কেনা, যেখানে বিনিয়োগকারী কোনো ব্যবস্থাপকীয় নিয়ন্ত্রণ দাবি করে না এবং বাজার খারাপ দেখলে দ্রুত মূলধন প্রত্যাহার করে নিতে পারে। একে প্রায়ই 'হট মানি' বলা হয়। অপরদিকে, FDI হলো এমন এক প্রত্যক্ষ বিনিয়োগ যেখানে বিনিয়োগকারী কোনো কোম্পানির বাস্তব সম্পদে দীর্ঘমেয়াদি মালিকানা নেয়, পর্ষদে ভোটিং পাওয়ার পায় এবং কোম্পানির পরিচালনায় কার্যকর ভূমিকা রাখে।",
+   "## কেন সরকারি ব্যাংকে FDI সীমা বাড়ানো জরুরি?",
+   "প্রথমত, ভারতীয় অর্থনীতির বৃদ্ধির সাথে তাল মিলিয়ে ঋণ বিতরণের জন্য রাষ্ট্রায়ত্ত ব্যাংকগুলোর বিপুল পরিমাণ মূলধন প্রয়োজন। ব্যাসেল-৩ (Basel III) মূলধন পর্যাপ্ততার নিয়ম মেনে চলা এবং ভবিষ্যৎ অনুৎপাদক সম্পদ (NPA) সামলানোর জন্য ব্যাংকগুলোর অভ্যন্তরীণ ব্যালেন্স শিট শক্তিশালী হওয়া আবশ্যক। প্রতিবার জনগণের করের টাকায় ব্যাংক রিক্যাপিটালাইজেশন করার চেয়ে বৈশ্বিক বাজার থেকে দীর্ঘমেয়াদি মূলধন সংগ্রহ করা সরকারের রাজকোষের জন্য অনেক স্বস্তিদায়ক। দ্বিতীয়ত, বিদেশি বিনিয়োগের সাথে কেবল ডলার আসে না; আসে উন্নত ঝুঁকি ব্যবস্থাপনা ব্যবস্থা, উন্নততর তথ্যপ্রযুক্তি অবকাঠামো এবং আন্তর্জাতিক ব্যাংকিং মানদণ্ড।",
+   "## আশঙ্কার দিকগুলো কী কী?",
+   "তবে রাষ্ট্রায়ত্ত ব্যাংকে বিদেশি সীমা উন্মুক্ত করার পেছনে বেশ কিছু কাঠামোগত উদ্বেগ রয়েছে। ভারতের মতো উন্নয়নশীল অর্থনীতিতে সরকারি ব্যাংক কেবল মুনাফা করার যন্ত্র নয়; তারা জনধন যোজনা, কৃষিঋণ, এমএসএমই খাতের সহজ শর্তের অর্থায়ন এবং গ্রামীণ অন্তর্ভুক্তির মতো জাতীয় সামাজিক উদ্দেশ্য বাস্তবায়ন করে। বিদেশি অংশীদারদের প্রধান লক্ষ্য থাকে রিটার্ন অন ইক্যুইটি (ROE) সর্বোচ্চ করা, যার ফলে তারা হয়তো কম লাভজনক সামাজিক উদ্যোগ থেকে সরে আসতে চাইতে পারে। তদুপরি, পরিচালনা পর্ষদে বিদেশি প্রভাব দেশের আর্থিক সার্বভৌমত্ব নিয়ে প্রশ্ন তুলতে পারে।",
+   "## আগামীর শিক্ষা ও উপসংহার",
+   "অর্থনীতির ভারসাম্য রক্ষা করাই হলো আদর্শ নীতি। সরকার যদি FDI সীমা বাড়ায়ও, তবে হয়তো ভোটিং অধিকারের ওপর কিছু বিধিনিষেধ রেখে কেবল মূলধনী অংশীদারি উন্মুক্ত করতে পারে, যাতে রাষ্ট্রায়ত্ত চরিত্র অক্ষুণ্ণ থাকে। BBA শিক্ষার্থীদের জন্য এই নীতিগত পরিবর্তনের মূল শিক্ষা হলো: কীভাবে একটি দেশের নিয়ন্ত্রক কাঠামো (regulatory framework) একযোগে ব্যালেন্স শিটের স্বাস্থ্য, ব্যাংকের শেয়ার মূল্যায়ন এবং জাতীয় অর্থনীতির সামাজিক দায়বদ্ধতাকে সমন্বয় করে।"
+  ],
+  "takeaways": [
+   "রাষ্ট্রায়ত্ত ব্যাংকে বর্তমান ২০% FDI সীমা বাড়ানো হলে বিদেশি দীর্ঘমেয়াদি মূলধন প্রবাহ বাড়বে এবং শেয়ার তারল্য উন্নত হবে।",
+   "FPI কেবল স্বল্পমেয়াদি বাজার বিনিয়োগ, যেখানে FDI কোম্পানির কৌশলগত সিদ্ধান্ত ও দীর্ঘমেয়াদি মূলধন কাঠামোর সাথে যুক্ত।",
+   "মূলধন বৃদ্ধির সুবিধার বিপরীতে সামাজিক ব্যাংকিং ও আর্থিক সার্বভৌমত্ব অক্ষুণ্ণ রাখাই এই নীতিগত পরিবর্তনের মূল চ্যালেঞ্জ।"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "বর্তমান নিয়ম অনুযায়ী ভারতের রাষ্ট্রায়ত্ত ব্যাংকগুলোতে (PSBs) FDI-এর সর্বোচ্চ সীমা কত শতাংশ?",
+   "options": [
+    "১০%",
+    "২০%",
+    "৪৯%",
+    "৭৪%"
+   ],
+   "answer": 1,
+   "explain": "বর্তমানে ভারতে সরকারি ব্যাংকগুলোতে (PSBs) বিদেশি প্রত্যক্ষ বিনিয়োগের (FDI) সর্বোচ্চ সীমা পরিশোধিত মূলধনের ২০%।"
+  },
+  {
+   "q": "April-November ২০২৬ সময়কালে ভারতের ইলেকট্রনিক্স পণ্য রপ্তানির পরিমাণ কত ছিল?",
+   "options": [
+    "$৩০.৫০ বিলিয়ন",
+    "$৩৫.২০ বিলিয়ন",
+    "$৪৫.৫৯ বিলিয়ন",
+    "$৬০.০০ বিলিয়ন"
+   ],
+   "answer": 2,
+   "explain": "সরকারি তথ্য অনুযায়ী, এপ্রিল-নভেম্বর ২০২৬ মেয়াদে ভারতের ইলেকট্রনিক্স রপ্তানি পৌঁছেছে ৪৫.৫৯ বিলিয়ন ডলারে।"
+  },
+  {
+   "q": "BSECL আগামী ১ জানুয়ারি ২০২৭ থেকে ২২টি F&O স্টকের ওপর কত শতাংশ অতিরিক্ত exposure margin আরোপের ঘোষণা দিয়েছে?",
+   "options": [
+    "৫%",
+    "১০%",
+    "১৫%",
+    "২০%"
+   ],
+   "answer": 2,
+   "explain": "বোম্বে স্টক এক্সচেঞ্জের ক্লিয়ারিং সংস্থা BSECL ২২টি F&O শেয়ারে অতিরিক্ত ১৫% exposure margin নির্ধারণ করেছে।"
+  },
+  {
+   "q": "আয়ের পূর্বাভাস (guidance) ছাঁটাই করার পর তিন ট্রেডিং সেশনে Cyient DLM-এর শেয়ার দর কত শতাংশ কমেছে?",
+   "options": [
+    "২০%",
+    "২৮%",
+    "৩৫%",
+    "৪২%"
+   ],
+   "answer": 3,
+   "explain": "Cyient DLM-এর রাজস্ব পূর্বাভাস ছাঁটাইয়ের জেরে মাত্র তিন দিনে শেয়ার দর ৪২% কমেছে এবং প্রায় ₹১,৭৯০ কোটি বাজার মূলধন হ্রাস পেয়েছে।"
+  },
+  {
+   "q": "কোন রাষ্ট্রায়ত্ত ব্যাংক দীর্ঘমেয়াদি ঋণ তহবিলের জন্য প্রায় ১০০ বিলিয়ন রুপির ইনফ্রাস্ট্রাকচার বন্ড ছাড়ার প্রস্তুতি নিচ্ছে?",
+   "options": [
+    "Union Bank of India",
+    "Punjab National Bank",
+    "Bank of India",
+    "Canara Bank"
+   ],
+   "answer": 0,
+   "explain": "Union Bank of India দীর্ঘমেয়াদি প্রকল্প অর্থায়নের লক্ষ্যে ১০০ বিলিয়ন রুপির অবকাঠামো বন্ড বিক্রির পরিকল্পনা করছে।"
+  }
+ ],
+ "en": {
+  "dateLabel": "Tuesday, 29 December 2026",
+  "caseStudy": {
+   "week": "2026-W53",
+   "weekLabel": "28 December 2026 – 3 January 2027",
+   "company": "Amazon Prime",
+   "title": "Amazon Prime: how one subscription changed the way customers shop",
+   "concept": "Customer loyalty, switching cost and the subscription model",
+   "intro": "In 2005 Amazon launched Prime: for a fixed annual fee, fast delivery on unlimited orders. Many thought Amazon would lose money on it. It later became Amazon's most powerful customer-retention tool.",
+   "sections": [
+    {
+     "h": "What it did",
+     "p": "In February 2005 Amazon Prime launched in the US: pay $79 a year and get two-day shipping with no minimum order. Video, Music and other perks were added later, so membership became a package rather than just a shipping discount."
+    },
+    {
+     "h": "The result",
+     "p": "Amazon itself said that by 2021 it had more than 200 million Prime members worldwide. The US annual fee rose step by step to $99, $119 and $139, and members generally stayed."
+    },
+    {
+     "h": "Why it worked",
+     "p": "Paying the fee upfront makes members think 'my shipping is free', so they buy more on Amazon instead of other sites, raising switching costs. More shoppers attract more sellers, more products and lower costs, which draw more shoppers (a flywheel)."
+    },
+    {
+     "h": "Risks and criticism",
+     "p": "Amazon bears the cost of free shipping, so balancing fee and cost is hard. In 2023 the US FTC alleged that sign-up and cancellation flows misled customers; in 2025 a settlement of about $2.5 billion followed. A lock-in strategy also depends on customer trust."
+    }
+   ],
+   "lesson": "A subscription model brings recurring revenue and changes customer behaviour. But success depends on members truly getting value, and a transparent way to cancel is part of brand trust.",
+   "question": "Think of a subscription you use (OTT or a delivery pass). What are its switching costs? How does the company keep you, and when could that become unethical?"
+  },
+  "news": [
+   {
+    "id": "n1",
+    "category": "India · Banking Policy",
+    "title": "Govt plans FDI limit hike in public sector banks; Jefferies sees up to 22% upside in PSU bank stocks",
+    "summary": "Foreign Direct Investment (FDI) in Indian Public Sector Banks (PSBs) is currently capped at 20% of paid-up capital. With the government considering raising this limit, global brokerage Jefferies stated that such a hike would broaden foreign institutional participation and improve stock liquidity, seeing up to a 22% upside in stocks such as SBI, PNB, and Bank of Baroda.",
+    "why": "Understanding how regulatory FDI caps influence public bank valuations and capital structures is a fundamental lesson in Corporate Finance and Banking.",
+    "source": {
+     "name": "Mint",
+     "url": "https://www.livemint.com/market/stock-market-news/sbi-pnb-bank-of-baroda-shares-jefferies-sees-up-to-22-upside-in-psu-bank-stocks-as-government-plans-fdi-limit-hike-11798530174970.html"
+    }
+   },
+   {
+    "id": "n2",
+    "category": "India · Foreign Trade",
+    "title": "Electronics exports hit $45.59 bn during April-November; expected to cross $60 bn by FY27-end",
+    "summary": "India's electronics exports reached $45.59 billion during the April-November 2026 period, strengthening expectations that total shipments will exceed $60 billion this fiscal year. Increased component incentives, approved semiconductor programs, and targeted state-level policies have significantly boosted manufacturing momentum.",
+    "why": "This illustrates Export-Led Growth and the impact of production-linked incentives on a nation's balance of trade, central to International Business studies.",
+    "source": {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/policies-put-electronics-sector-in-top-gear-in-2026-exports-to-cross-60-bn-by-fy27-end/articleshow/137131652.cms"
+    }
+   },
+   {
+    "id": "n3",
+    "category": "India · Corporate Governance",
+    "title": "Two CFO resignations in a single day across Vedanta Group: Vedanta Aluminium and Oil & Gas",
+    "summary": "Vedanta Group reported CFO resignations at two distinct group entities on the same day. Vedanta Aluminium Metal's CFO Anup Agarwal resigned effective December 28, with Rahul Arora named interim CFO, while Vedanta Oil & Gas CFO Arpit Mundra also stepped down to pursue opportunities outside the group.",
+    "why": "Top-tier executive departures and succession challenges introduce Key-Person Risk and governance scrutiny, critical concepts in Strategic Management.",
+    "source": {
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/two-cfo-resignations-in-single-day-at-2-vedanta-group-companies-vedanta-aluminium-metal-and-vedanta-oil-gas-11798515926938.html"
+    }
+   },
+   {
+    "id": "n4",
+    "category": "India · Derivatives Market",
+    "title": "BSECL to levy additional 15% exposure margin on 22 F&O stocks starting January 1",
+    "summary": "BSE Clearing Limited (BSECL), a wholly owned subsidiary of BSE Limited, announced that it will impose an additional exposure margin of 15% on 22 futures and options (F&O) stocks starting January 1, 2027. The regulatory step is designed to curb excessive leverage and mitigate speculative risks across derivative contracts.",
+    "why": "Margin Requirements and leverage controls are essential tools to reduce systemic market risks, covered in Financial Derivatives and Risk Management.",
+    "source": {
+     "name": "Mint",
+     "url": "https://www.livemint.com/market/stock-market-news/fo-trading-bse-to-charge-15-additional-exposure-margin-on-22-futures-and-options-stocks-from-january-1-list-11798535162376.html"
+    }
+   },
+   {
+    "id": "n5",
+    "category": "India · Forex & Bonds",
+    "title": "Rupee weakens 5 paise to 93.63 on strong dollar and crude oil; bond market volumes stay muted",
+    "summary": "The Indian rupee weakened 5 paise to 93.63 against the US dollar in early interbank trade on Tuesday, pressured by higher crude prices (Brent at $91.33/barrel) and a strong Dollar Index at 106.45. Concurrently, rising US Treasury yields weighed on domestic government bonds, following Monday's four-year record low trading volume of 118 billion rupees.",
+    "why": "The interrelationship between exchange rates, energy import costs, and sovereign bond yields is foundational to Macroeconomics and International Finance.",
+    "source": {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-5-paise-to-93-63-against-us-dollar-in-early-trade/articleshow/137127654.cms"
+    }
+   },
+   {
+    "id": "n6",
+    "category": "India · Equities",
+    "title": "Cyient DLM shares plunge 42% in three sessions as revenue guidance cut wipes ₹1,790 cr m-cap",
+    "summary": "Shares of Cyient DLM plummeted 42% over three consecutive trading sessions, erasing ₹1,790 crore in market capitalization following a downward revision in its FY27 revenue guidance. Analysts pointed out that supply-chain constraints, compressed operating margins, and steep initial valuations intensified the sharp sell-off.",
+    "why": "Earnings Guidance revisions illustrate how rapidly market sentiment and valuation multiples adjust when growth projections falter.",
+    "source": {
+     "name": "Mint",
+     "url": "https://www.livemint.com/market/stock-market-news/cyient-dlm-shares-crash-42-in-3-days-rs-1-790-crore-m-cap-gone-what-went-wrong-should-you-buy-or-sell-or-hold-11798518938567.html"
+    }
+   },
+   {
+    "id": "n7",
+    "category": "India · Banking & Debt",
+    "title": "Union Bank of India eyes $1 billion infrastructure bond issuance to fund long-term assets",
+    "summary": "State-run Union Bank of India is preparing to raise 100 billion rupees (approximately $1 billion) through long-term infrastructure bonds next month, following an earlier 70-billion-rupee issuance that carried a 7.94% annual coupon. These dedicated debt instruments enable banks to match long-gestation infrastructure loans with similar-tenure liabilities.",
+    "why": "Asset-Liability Management (ALM) and the mitigation of maturity mismatches through bond issuance are critical elements of Commercial Banking and Treasury Management.",
+    "source": {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/markets/bonds/union-bank-of-india-eyes-1-billion-infrastructure-bond-sale-bankers-say/articleshow/137126908.cms"
+    }
+   },
+   {
+    "id": "n8",
+    "category": "Global · Technology",
+    "title": "Alphabet shares face pressure over $200 bn AI capex and tighter chip export controls",
+    "summary": "Alphabet shares faced downward pressure as investors grew concerned over whether its massive capital expenditure—amounting to roughly $200 billion—is weighing heavily on free cash flow without immediate return visibility. Adding to the strain are tighter US export controls on AI chips taking effect on January 1, alongside year-end geopolitical profit-taking.",
+    "why": "Evaluating Return on Investment (ROI) on mega-scale capital expenditures alongside geopolitical regulatory barriers is central to Corporate Strategy.",
+    "source": {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/alphabet-stock-why-google-parent-shares-are-under-pressure/slideshow/137130345.cms"
+    }
+   }
+  ],
+  "market": {
+   "asOf": "Close of Tuesday, 29 December 2026",
+   "items": [
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": "7,418.97",
+     "change": "-0.16%",
+     "dir": "down"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": "50,481.92",
+     "change": "-0.11%",
+     "dir": "down"
+    },
+    {
+     "name": "Nasdaq",
+     "region": "US",
+     "value": "25,090.63",
+     "change": "-0.38%",
+     "dir": "down"
+    },
+    {
+     "name": "Sensex",
+     "region": "India",
+     "value": "81,907.37",
+     "change": "-0.74%",
+     "dir": "down"
+    },
+    {
+     "name": "Nifty 50",
+     "region": "India",
+     "value": "25,199.20",
+     "change": "-0.75%",
+     "dir": "down"
+    },
+    {
+     "name": "Brent Crude",
+     "region": "$ per barrel",
+     "value": "88.95",
+     "change": "-1.33%",
+     "dir": "down"
+    },
+    {
+     "name": "Gold",
+     "region": "$ per ounce",
+     "value": "3,623.00",
+     "change": "+0.55%",
+     "dir": "up"
+    },
+    {
+     "name": "USD/INR",
+     "region": "₹ per $",
+     "value": "93.57",
+     "change": "+0.79%",
+     "dir": "up"
+    }
+   ]
+  },
+  "term": {
+   "term": "Foreign Direct Investment (FDI)",
+   "bangla": "Cross-border direct corporate investment",
+   "definition": "An investment made by an individual, corporation, or entity from one country into business operations in another country, where the investor acquires a lasting interest and substantial management influence (typically 10% or more of voting power). Unlike liquid portfolio flows, FDI entails enduring operational involvement and capital deployment.",
+   "example": "The Indian government is evaluating raising the 20% FDI ceiling in public sector banks, allowing global institutions to take strategic equity stakes in state-run lenders.",
+   "formula": "Net FDI Flow = Gross FDI Inflows - Gross FDI Outflows (or Disinvestments)",
+   "tip": "In interviews, distinguish FDI from FPI: FDI establishes operational influence and lasting assets, whereas FPI is liquid investment in exchange-traded securities primarily targeting quick capital gains."
+  },
+  "gd": {
+   "topic": "Is hiking the FDI limit in Indian Public Sector Banks beyond 20% beneficial for the banking system?",
+   "context": "The government is considering relaxing the 20% FDI ceiling in PSBs, opening discussions among policymakers, unions, and institutional investors on capital health versus public mandate.",
+   "for": [
+    "Higher foreign equity will infuse much-needed durable capital, enhancing capital adequacy ratios without burdening taxpayers.",
+    "Global strategic investors bring advanced risk-management frameworks, technological sophistication, and operational excellence to public lenders.",
+    "Broadened institutional participation will improve equity liquidity and re-rate valuations closer to private sector peers."
+   ],
+   "against": [
+    "Increased foreign control may dilute the social banking mandate, compromising priority sector lending, financial inclusion, and rural credit delivery.",
+    "Higher foreign ownership exposure could import external financial shocks and market volatility into domestic state-owned institutions.",
+    "Diluting public control raises sovereignty concerns over critical domestic financial assets, meeting significant opposition from employee unions."
+   ]
+  },
+  "blog": {
+   "title": "Hiking FDI in Public Sector Banks: Capital Injection vs Sovereign Control",
+   "topic": "Banking Regulation & Cross-Border Capital",
+   "readMin": 5,
+   "body": [
+    "## The Policy Trigger",
+    "India's state-owned banking sector appears poised for a regulatory transformation. Currently, Foreign Direct Investment (FDI) in public sector banks (PSBs) is strictly capped at 20% of paid-up capital. Reports indicate that New Delhi is actively evaluating a hike in this ceiling. Global brokerage Jefferies highlighted that expanding the FDI room would broaden institutional participation and could unlock up to a 22% upside in marquee state lenders like State Bank of India, PNB, and Bank of Baroda. For management students, this goes beyond stock rallies into the heart of banking capital structures.",
+    "## Differentiating FDI from FPI",
+    "In international finance, foreign capital enters through two primary channels: Foreign Portfolio Investment (FPI) and Foreign Direct Investment (FDI). FPI involves passive purchases of shares or bonds on public exchanges seeking dividend income or price appreciation, with investors exerting no direct control and retaining the flexibility to exit rapidly. In contrast, FDI represents an enduring, strategic stake where the investor acquires substantial ownership, board representation, and direct operational influence.",
+    "## Why Relax the PSB FDI Limit?",
+    "Indian banks require massive capital buffers to sustain credit growth alongside an expanding economy. Meeting Basel III capital adequacy ratios and preparing for potential future non-performing assets (NPAs) demands continuous capital infusion. Raising long-term funds from global strategic investors reduces the fiscal pressure on the central government, which otherwise relies on taxpayer-funded recapitalization. Furthermore, foreign strategic partners introduce best-in-class risk underwriting systems, digital banking infrastructure, and global governance practices.",
+    "## The Strategic Dilemmas",
+    "State-run lenders in emerging economies are not purely profit-maximizing corporations; they serve as critical public instruments executing government initiatives like zero-balance accounts, subsidized farm loans, and MSME credit support. Foreign investors typically demand Return on Equity (ROE) maximization, creating potential friction with developmental mandates. Additionally, excessive foreign influence over essential financial institutions can raise questions regarding domestic financial independence and regulatory control.",
+    "## Key Takeaways for Students",
+    "Regulatory policy is an exercise in balancing trade-offs. The government may consider raising the overall foreign ownership limit while retaining safeguards on voting caps to safeguard the public character of these institutions. For BBA students, the lesson is clear: national economic policy must harmonize balance sheet resilience with macroeconomic accountability."
+   ],
+   "takeaways": [
+    "Lifting the 20% PSB FDI cap will attract stable global capital and improve market liquidity across public bank stocks.",
+    "FDI provides long-term operational engagement, distinct from short-term speculative FPI portfolio flows.",
+    "The core regulatory challenge lies in balancing bank capitalization against the critical public and social mandates of state lenders."
+   ]
+  },
+  "quiz": [
+   {
+    "q": "What is the current regulatory FDI limit in Indian Public Sector Banks (PSBs)?",
+    "options": [
+     "10%",
+     "20%",
+     "49%",
+     "74%"
+    ],
+    "answer": 1,
+    "explain": "Foreign Direct Investment (FDI) in Indian Public Sector Banks is currently restricted to 20% of paid-up capital."
+   },
+   {
+    "q": "What was the total value of India's electronics exports during the April-November 2026 period?",
+    "options": [
+     "$30.50 billion",
+     "$35.20 billion",
+     "$45.59 billion",
+     "$60.00 billion"
+    ],
+    "answer": 2,
+    "explain": "India's electronics exports reached $45.59 billion during April-November 2026, on track to cross $60 billion for the fiscal year."
+   },
+   {
+    "q": "What percentage of additional exposure margin will BSECL levy on 22 F&O stocks effective January 1, 2027?",
+    "options": [
+     "5%",
+     "10%",
+     "15%",
+     "20%"
+    ],
+    "answer": 2,
+    "explain": "BSE Clearing Limited announced an additional exposure margin of 15% on 22 derivatives stocks from January 1, 2027."
+   },
+   {
+    "q": "By how much did Cyient DLM's share price fall over three trading sessions following its revenue guidance cut?",
+    "options": [
+     "20%",
+     "28%",
+     "35%",
+     "42%"
+    ],
+    "answer": 3,
+    "explain": "Cyient DLM's shares crashed 42% over three sessions, erasing approximately ₹1,790 crore in market cap after lowering revenue guidance."
+   },
+   {
+    "q": "Which public sector lender is preparing to raise approximately 100 billion rupees via infrastructure bonds next month?",
+    "options": [
+     "Union Bank of India",
+     "Punjab National Bank",
+     "Bank of India",
+     "Canara Bank"
+    ],
+    "answer": 0,
+    "explain": "Union Bank of India is planning to issue 100 billion rupees (~$1 billion) in infrastructure bonds to fund long-term assets."
+   }
+  ]
+ }
+}

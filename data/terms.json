@@ -1,6 +1,23 @@
 {
  "terms": [
   {
+   "date": "2026-12-29",
+   "term": "Foreign Direct Investment (FDI)",
+   "bangla": "প্রত্যক্ষ বিদেশি বিনিয়োগ",
+   "definition": "যখন কোনো বিদেশি ব্যক্তি, প্রাতিষ্ঠানিক বিনিয়োগকারী বা কোম্পানি অন্য দেশের কোনো ব্যবসায় সরাসরি উল্লেখযোগ্য অংশীদারিত্ব অর্জন করে এবং দীর্ঘমেয়াদে ব্যবসায়িক পরিচালনা বা নীতি নির্ধারণে নিয়ন্ত্রক প্রভাব রাখে, তখন তাকে প্রত্যক্ষ বিদেশি বিনিয়োগ (FDI) বলে। এটি শেয়ারবাজারের ক্ষণস্থায়ী পোর্টফোলিও বিনিয়োগ (FPI) থেকে ভিন্ন, কারণ এখানে দীর্ঘমেয়াদি সম্পদ গঠন ও ব্যবস্থাপনায় সরাসরি অংশগ্রহণ থাকে।",
+   "example": "ভারত সরকার রাষ্ট্রায়ত্ত ব্যাংকে (PSBs) বর্তমান ২০% FDI সীমা বাড়ানোর কথা বিবেচনা করছে, যার ফলে বিদেশি কৌশলগত বিনিয়োগকারীরা সরকারি ব্যাংকে বৃহত্তর অংশীদারি কিনতে পারবে।",
+   "formula": "Net FDI Flow = Gross FDI Inflows - Gross FDI Outflows (বা মূলধন প্রত্যাহার)",
+   "tip": "পরীক্ষা বা ভাইভাতে মনে রাখবে: FDI সাধারণত ব্যবস্থাপনার নিয়ন্ত্রণ বা ভোটিং অধিকার এনে দেয় (ন্যূনতম ১০% বা তদূর্ধ্ব ইক্যুইটি শেয়ার), পক্ষান্তরে FPI হলো শুধু মূলধনী লাভের জন্য বাজারে সিকিউরিটিজ কেনাবেচা করা।",
+   "en": {
+    "term": "Foreign Direct Investment (FDI)",
+    "bangla": "Cross-border direct corporate investment",
+    "definition": "An investment made by an individual, corporation, or entity from one country into business operations in another country, where the investor acquires a lasting interest and substantial management influence (typically 10% or more of voting power). Unlike liquid portfolio flows, FDI entails enduring operational involvement and capital deployment.",
+    "example": "The Indian government is evaluating raising the 20% FDI ceiling in public sector banks, allowing global institutions to take strategic equity stakes in state-run lenders.",
+    "formula": "Net FDI Flow = Gross FDI Inflows - Gross FDI Outflows (or Disinvestments)",
+    "tip": "In interviews, distinguish FDI from FPI: FDI establishes operational influence and lasting assets, whereas FPI is liquid investment in exchange-traded securities primarily targeting quick capital gains."
+   }
+  },
+  {
    "date": "2026-12-28",
    "term": "Base Effect",
    "bangla": "তুলনার ভিত্তির প্রভাব",
