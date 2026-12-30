@@ -1,0 +1,568 @@
+{
+ "date": "2026-12-30",
+ "dateLabel": "৩০ ডিসেম্বর ২০২৬, বুধবার",
+ "edition": 1,
+ "updatedAt": "2026-12-30T15:35:21+05:30",
+ "generatedBy": "claude",
+ "caseStudy": {
+  "week": "2026-W53",
+  "weekLabel": "২৮ ডিসেম্বর ২০২৬ – ৩ জানুয়ারি ২০২৭",
+  "company": "Amazon Prime",
+  "title": "Amazon Prime: একটি সাবস্ক্রিপশন কীভাবে গ্রাহকের কেনাকাটার অভ্যাস বদলে দিল",
+  "concept": "Customer loyalty, switching cost ও subscription মডেল",
+  "intro": "2005 সালে Amazon চালু করে Prime, বছরে একটি নির্দিষ্ট ফি-র বিনিময়ে অসীমসংখ্যক অর্ডারে দ্রুত ডেলিভারি। সে সময় অনেকের মনে হয়েছিল এতে Amazon-এর লোকসান হবে। পরে সেটিই Amazon-এর সবচেয়ে শক্তিশালী গ্রাহক-ধরে-রাখার (customer retention) হাতিয়ার হয়ে দাঁড়ায়।",
+  "sections": [
+   {
+    "h": "কী করেছিল",
+    "p": "February 2005-এ US-এ Amazon Prime চালু হয়: বছরে $79 দিলে কোনো ন্যূনতম অর্ডার ছাড়াই দুই দিনে ডেলিভারি। পরে Prime-এর সঙ্গে Video, Music-সহ আরও সুবিধা যোগ হয়, ফলে সদস্যপদ শুধু ডেলিভারির ছাড় না থেকে একটা প্যাকেজ হয়ে ওঠে।"
+   },
+   {
+    "h": "ফলাফল",
+    "p": "Amazon নিজেই জানিয়েছে, 2021 সালের মধ্যে বিশ্বে 200 মিলিয়নের বেশি Prime সদস্য ছিল। US-এ বার্ষিক ফি ধাপে ধাপে বেড়ে $99, $119 ও $139 হয়েছে, এবং গ্রাহকরা সাধারণত সদস্য থেকে গেছেন।"
+   },
+   {
+    "h": "কেন কাজ করল",
+    "p": "বার্ষিক ফি আগে দিয়ে দেওয়ায় 'আমার তো ডেলিভারি ফ্রি' মানসিকতায় সদস্যরা অন্য সাইটের বদলে Amazon-এই বেশি কেনেন। এতে switching cost বাড়ে। বেশি ক্রেতা মানে বেশি বিক্রেতা, বেশি পণ্য ও কম খরচ, যা আবার আরও ক্রেতা টানে (flywheel)।"
+   },
+   {
+    "h": "ঝুঁকি আর সমালোচনা",
+    "p": "ফ্রি ডেলিভারির খরচ Amazon-কেই বহন করতে হয়, তাই ফি ও খরচের ভারসাম্য রাখা কঠিন। 2023 সালে US-এর FTC অভিযোগ আনে যে সাইন-আপ ও বাতিল করার পদ্ধতিতে গ্রাহককে বিভ্রান্ত করা হয়েছে; 2025 সালে প্রায় $2.5 বিলিয়নের একটি settlement হয়। অর্থাৎ লক-ইন কৌশলে গ্রাহকের আস্থার প্রশ্নও জড়িয়ে থাকে।"
+   }
+  ],
+  "lesson": "Subscription মডেল শুধু নিয়মিত আয় আনে না, গ্রাহকের আচরণও বদলে দেয়। তবে এর সাফল্য নির্ভর করে সদস্য সত্যিই মূল্য পাচ্ছেন কি না তার ওপর, আর বাতিল করার পথ স্বচ্ছ রাখাও ব্র্যান্ডের আস্থার অংশ।",
+  "question": "তোমার পছন্দের কোনো সাবস্ক্রিপশন সেবার (যেমন OTT বা delivery pass) switching cost কী কী? কোম্পানি কীভাবে গ্রাহককে ধরে রাখে, আর সেটা কখন অনৈতিক হয়ে যেতে পারে?"
+ },
+ "news": [
+  {
+   "id": "n1",
+   "category": "বিশ্ব · প্রতিযোগিতা ও নীতি",
+   "title": "দক্ষিণ কোরিয়ায় Naver-এর $11 বিলিয়ন মূল্যের ক্রিপ্টো টেকওভার আটকে দিল নিয়ন্ত্রক সংস্থা",
+   "summary": "দক্ষিণ কোরিয়ার ফেয়ার ট্রেড কমিশন (FTC) প্রযুক্তি সংস্থা Naver Financial কর্তৃক Upbit-এর পরিচালনকারী প্রতিষ্ঠান Dunamu-র পরিকল্পিত $১১.৩৪ বিলিয়ন (১৫.১ ট্রিলিয়ন ওন) মূল্যের অধিগ্রহণ প্রস্তাব বাতিল করে দিয়েছে। নিয়ন্ত্রক সংস্থাটি জানিয়েছে, এই অধিগ্রহণ সম্পন্ন হলে ক্রিপ্টো লেনদেন ও ডিজিটাল পেমেন্ট খাতে প্রতিযোগিতা মারাত্মকভাবে ব্যাহত হতো।",
+   "why": "প্রতিযোগিতা আইন (Antitrust Law) এবং ক্রিপ্টো ট্রেডিং ও পেমেন্ট ইকোসিস্টেমে বাজারের একচেটিয়া আধিপত্য নিয়ন্ত্রণ কীভাবে বড় M&A ডিলকে প্রভাবিত করে, তা Corporate Strategy-র অংশ।",
+   "source": {
+    "name": "Economic Times",
+    "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator/articleshow/137164391.cms"
+   }
+  },
+  {
+   "id": "n2",
+   "category": "বিশ্ব · রাজস্ব নীতি",
+   "title": "কনজিউমার গুডস ও ট্রেড-ইন কর্মসূচির জন্য $6 বিলিয়নের বিশেষ বন্ড ইস্যু করল চীন",
+   "summary": "চীন সরকার ২০২৭ সালের জন্য ৪০ বিলিয়ন ইউয়ান (প্রায় ৬ বিলিয়ন ডলার) মূল্যের বিশেষ বন্ড ইস্যু করেছে। এই তহবিলের লক্ষ্য ভোক্তা পণ্যের পুরোনো-বদলে-নতুন (trade-in) কর্মসূচি, শিল্প যন্ত্রপাতির আধুনিকীকরণ এবং প্রায় ২,৫০০টি লিফট সংস্কার সংক্রান্ত গণপ্রকল্পে সহায়তা প্রদান করা।",
+   "why": "সরকারি বিশেষ বন্ডের মাধ্যমে মূলধনী সহায়তা (Fiscal Stimulus) জোগানো এবং ভোগ বৃদ্ধি সংক্রান্ত স্টিমুলাস কীভাবে সামষ্টিক চাহিদাকে ত্বরান্বিত করে, তা Macroeconomics-এ পঠিত হয়।",
+   "source": {
+    "name": "Economic Times",
+    "url": "https://economictimes.indiatimes.com/markets/bonds/china-issues-6-billion-in-special-bonds-for-goods-trade-in-funds/articleshow/137164410.cms"
+   }
+  },
+  {
+   "id": "n3",
+   "category": "ভারত · স্টার্টআপ ও প্রযুক্তি",
+   "title": "বাণিজ্যিক সম্ভাবনার অভাবে বন্ধ হচ্ছে বেঙ্গালুরুর ডিপটেক স্টার্টআপ Minus Zero",
+   "summary": "ভারতে স্বয়ংক্রিয় ড্রাইভিং বা সেলফ-ড্রাইভিং প্রযুক্তি তৈরির ৫ বছর পর অপারেশন বন্ধ করার ঘোষণা দিয়েছে বেঙ্গালুরু-ভিত্তিক ডিপটেক স্টার্টআপ Minus Zero। সহ-প্রতিষ্ঠাতা গগনদীপ রিহাল জানান, প্রযুক্তিগত উপযোগিতা, বাণিজ্যিক সম্ভাব্যতা (commercial viability) এবং ইকোসিস্টেমের প্রস্তুতির মধ্যকার ব্যবধান বুঝতে তারা ব্যর্থ হয়েছিলেন।",
+   "why": "উদ্ভাবনী স্টার্টআপের জন্য কেবল প্রযুক্তি তৈরি করাই যথেষ্ট নয়, বরঞ্চ প্রোডাক্ট-মার্কেট ফিট (Product-Market Fit) ও বার্ন রেট পরিচালনা কতখানি জরুরি, তা Venture Capital ও Entrepreneurship-এর মূল শিক্ষা।",
+   "source": {
+    "name": "Mint",
+    "url": "https://www.livemint.com/companies/news/bengalurubased-deeptech-startup-minus-zero-to-wind-down-operations-after-five-years-announces-co-founder-here-s-why-11798601067784.html"
+   }
+  },
+  {
+   "id": "n4",
+   "category": "বিশ্ব · কমোডিটি বাজার",
+   "title": "সুদের হার বৃদ্ধির আশঙ্কায় ২০২৬ সালের রেকর্ড সর্বোচ্চ দাম থেকে ৩৬% কমেছে সোনা",
+   "summary": "বৈশ্বিক বাজারে স্বর্ণের দাম ২০২৬ সালের জানুয়ারির রেকর্ড উচ্চতা থেকে ৩৬%-এরও বেশি হ্রাস পেয়েছে। কেবল ২০২৬ সালেই স্বর্ণের দাম কমেছে ১৭%-এর বেশি। মার্কিন ফেডারেল রিজার্ভের সুদের হার বৃদ্ধির সম্ভাবনা এবং সুদের হারের পূর্বাভাস সংক্রান্ত নিয়ন্ত্রকদের ইঙ্গিতের কারণে স্বর্ণ বাজারে এই মন্দা দেখা দিয়েছে।",
+   "why": "সুদের হার বৃদ্ধির সাথে অ-আয়কারী সম্পদ (non-yielding asset) হিসেবে স্বর্ণের বিনিয়োগ চাহিদার বিপরীতমুখী সম্পর্ক Commodities & Derivatives-এর গুরুত্বপূর্ণ ধারণা।",
+   "source": {
+    "name": "Mint",
+    "url": "https://www.livemint.com/market/commodities/gold-prices-crash-over-36-from-jan-2026-record-high-can-rates-bounce-back-in-2027-forecast-by-expert-11798608474255.html"
+   }
+  },
+  {
+   "id": "n5",
+   "category": "বিশ্ব · পুঁজিবাজার ও নিয়ন্ত্রণ",
+   "title": "MSCI ইনডেক্স মর্যাদা রক্ষায় ফ্রি-ফ্লোট নিয়ম কঠোর করল তুরস্ক",
+   "summary": "তুরস্কের পুঁজিবাজার নিয়ন্ত্রক সংস্থা তালিকাভুক্ত কোম্পানিগুলোর জন্য অতিরিক্ত ডিসক্লোজার বা তথ্য প্রকাশের নিয়ম চালু করেছে। বৈশ্বিক ইনডেক্স প্রোভাইডার MSCI Inc.-এর মালিকানা স্বচ্ছতা নিয়ে উদ্বেগের জবাবে তুরস্ক তাদের আন্তর্জাতিক শেয়ারবাজার সূচকের অবস্থান নিরাপদ রাখতে এই পদক্ষেপ নিয়েছে।",
+   "why": "বিশ্বমানের ইনডেক্সগুলোতে শেয়ারের ওজন ধরে রাখতে ফ্রি-ফ্লোট (Free Float) এবং তথ্য প্রকাশের স্বচ্ছতা কীভাবে কাজ করে, তা Equity Capital Markets-এর মূল আলোচ্য।",
+   "source": {
+    "name": "Mint",
+    "url": "https://www.livemint.com/market/turkey-tweaks-free-float-rules-to-appease-msci-protect-status-11798619890450.html"
+   }
+  },
+  {
+   "id": "n6",
+   "category": "ভারত · কর্পোরেট পুঁজিবাজার",
+   "title": "বাইব্যাক প্রস্তাব পর্যালোচনার পর্ষদ বৈঠকের আগে Patanjali Foods-এর শেয়ারে ২৭% ধস",
+   "summary": "পতাঞ্জলি ফুডস (Patanjali Foods)-এর শেয়ার দর বুধবার লেন চলাকালীন ২৭% পর্যন্ত পড়ে নতুন ৫২-সপ্তাহের সর্বনিম্ন ২১৯.৭০ রুপিতে নেমেছে। আগামী ৪ জানুয়ারি কোম্পানির পর্ষদ সভায় শেয়ার বাইব্যাক প্রস্তাব পুনর্বিবেচনা করার কথা রয়েছে, যার আগেই বিনিয়োগকারীদের মধ্যে ব্যাপক বিক্রির চাপ তৈরি হয়।",
+   "why": "শেয়ার বাইব্যাক (Share Buyback) সিদ্ধান্তের পূর্বে বাজারের প্রতিক্রিয়া এবং প্রাতিষ্ঠানিক বিনিয়োগকারীদের প্রত্যাশা কীভাবে শেয়ারের মূল্যায়নে পরিবর্তন আনে, তা Corporate Finance-এ শেখানো হয়।",
+   "source": {
+    "name": "Mint",
+    "url": "https://www.livemint.com/market/stock-market-news/patanjali-foods-shares-whats-behind-mega-27-stock-crash-at-52-week-low-ahead-of-board-meeting-for-buyback-11798619562335.html"
+   }
+  },
+  {
+   "id": "n7",
+   "category": "ভারত · সামষ্টিক অর্থনীতি ও কৃষি",
+   "title": "এল নিনো খরা ঝুঁকির মোকাবিলায় ১৫টি রাজ্যের ২৬৩ জেলায় আকস্মিক পরিকল্পনা",
+   "summary": "এল নিনো (El Nino) সম্পর্কিত খরার ঝুঁকি মোকাবিলায় ভারতের কৃষি মন্ত্রণালয় ১৫টি রাজ্যের ২৬৩টি জেলার জন্য আকস্মিক পরিকল্পনা (contingency plans) প্রস্তুত করেছে। কৃষি মন্ত্রী শিবরাজ সিং চৌহান জানিয়েছেন, রাজ্যগুলোতে বিকল্প ফসল চাষ এবং উপযোগী বীজ বিতরণের কৌশল ইতিমধ্যেই পাঠানো হয়েছে এবং ক্ষতিগ্রস্ত অঞ্চল পরিদর্শনে বিশেষ টিম পাঠানো হয়েছে।",
+   "why": "জলবায়ুগত ঝুঁকি (Agri-climatic Risk) কীভাবে গ্রামীণ অর্থনীতি, খাদ্য মূল্যস্ফীতি এবং সামগ্রিক সামষ্টিক অর্থনৈতিক স্থিতিশীলতাকে প্রভাবিত করে, তা Macroeconomics-এর প্রাসঙ্গিক পাঠ।",
+   "source": {
+    "name": "Economic Times",
+    "url": "https://economictimes.indiatimes.com/news/economy/agriculture/contingency-plans-prepared-for-263-districts-across-15-states-for-el-nino-related-drought-risk-says-agriculture-minister/articleshow/137164667.cms"
+   }
+  },
+  {
+   "id": "n8",
+   "category": "বিশ্ব · সাইবার নিরাপত্তা",
+   "title": "ক্রিসমাস হ্যাকিংয়ে সর্বাধুনিক AI কোড চুরি গেছে বলে নিশ্চিত করল Google",
+   "summary": "গুগল জানিয়েছে যে ক্রিসমাস উৎসবের সময় হওয়া এক বড় ধরণের সাইবার হামলায় তাদের সর্বাধুনিক কৃত্রিম বুদ্ধিমত্তা বা AI কোড চুরি হয়ে গেছে। সাম্প্রতিক সময়ে উন্নত এআই সিস্টেমের উত্থানের সাথে সাথে সাইবার নিরাপত্তা সংক্রান্ত হুমকি যেভাবে বাড়ছে, এই ঘটনা তাকে আরও স্পষ্ট করে তুলেছে।",
+   "why": "প্রযুক্তি সংস্থাগুলোর বুদ্ধিবৃত্তিক সম্পদ (Intellectual Property) এবং সাইবার ঝুঁকি ব্যবস্থাপনা (Cyber Risk Management) কীভাবে কোম্পানির ভ্যালুয়েশন ও নিরাপত্তার সঙ্গে যুক্ত, তা Risk Management-এ গুরুত্বপূর্ণ।",
+   "source": {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+   }
+  }
+ ],
+ "market": {
+  "asOf": "৩০ ডিসেম্বর ২০২৬, বুধবারের ক্লোজিং",
+  "items": [
+   {
+    "name": "S&P 500",
+    "region": "US",
+    "value": "7,393.40",
+    "change": "-0.34%",
+    "dir": "down"
+   },
+   {
+    "name": "Dow Jones",
+    "region": "US",
+    "value": "50,455.94",
+    "change": "-0.05%",
+    "dir": "down"
+   },
+   {
+    "name": "Nasdaq",
+    "region": "US",
+    "value": "24,936.33",
+    "change": "-0.61%",
+    "dir": "down"
+   },
+   {
+    "name": "Sensex",
+    "region": "ভারত",
+    "value": "81,530.88",
+    "change": "-0.79%",
+    "dir": "down"
+   },
+   {
+    "name": "Nifty 50",
+    "region": "ভারত",
+    "value": "25,068.35",
+    "change": "-0.82%",
+    "dir": "down"
+   },
+   {
+    "name": "Brent Crude",
+    "region": "$ প্রতি ব্যারেল",
+    "value": "85.72",
+    "change": "-4.08%",
+    "dir": "down"
+   },
+   {
+    "name": "Gold",
+    "region": "$ প্রতি আউন্স",
+    "value": "3,561.50",
+    "change": "-0.08%",
+    "dir": "down"
+   },
+   {
+    "name": "USD/INR",
+    "region": "₹ প্রতি $",
+    "value": "93.69",
+    "change": "+0.20%",
+    "dir": "up"
+   }
+  ]
+ },
+ "term": {
+  "term": "Free Float",
+  "bangla": "ফ্রি ফ্লোট (উন্মুক্ত শেয়ার সংখ্যা)",
+  "definition": "ফ্রি ফ্লোট (Free Float) বলতে কোনো কোম্পানির মোট ইস্যুকৃত শেয়ারের সেই অংশকে বোঝায় যা শেয়ারবাজারে সাধারণ বিনিয়োগকারীদের লেনদেনের জন্য উন্মুক্ত থাকে। এতে কোম্পানির প্রমোটর, সরকার বা অন্যান্য কৌশলগত বিনিয়োগকারীদের হাতে থাকা নিবন্ধিত ও লকড-ইন শেয়ার অন্তর্ভুক্ত করা হয় না।",
+  "example": "তুরস্কের শেয়ারবাজার নিয়ন্ত্রক সংস্থা তালিকাভুক্ত কোম্পানিগুলোর ফ্রি ফ্লোট সংক্রান্ত অতিরিক্ত তথ্য প্রকাশের নির্দেশ দিয়েছে, যাতে বৈশ্বিক ইনডেক্স প্রোভাইডার MSCI-এর স্বচ্ছতার প্রয়োজনীয়তা পূরণ হয়।",
+  "formula": "Free Float = Total Outstanding Shares - Restricted / Strategic Shares",
+  "tip": "পরীক্ষায় মনে রাখবে: MSCI, BSE Sensex এবং NSE Nifty-র মতো বড় বৈশ্বিক ও দেশীয় শেয়ারবাজার সূচকগুলো মূল্যায়নে কোম্পানির মোট মার্কেট ক্যাপ নয়, বরং 'Free-Float Market Capitalization' ব্যবহার করে।"
+ },
+ "gd": {
+  "topic": "ডিপটেক স্টার্টআপের পতন: প্রযুক্তিগত উদ্ভাবন নাকি বাণিজ্যিক সম্ভাব্যতা—কোনটিতে আগে জোর দেওয়া উচিত?",
+  "context": "বেঙ্গালুরু-ভিত্তিক অটোমেটেড ড্রাইভিং স্টার্টআপ Minus Zero ৫ বছর সাফল্যের সাথে প্রযুক্তি উন্নয়নের পর তাদের কার্যক্রম বন্ধের সিদ্ধান্ত নিয়েছে। সহ-প্রতিষ্ঠাতা জানিয়েছেন, প্রযুক্তিগত উপযোগিতা থাকলেও বাণিজ্যিক সম্ভাব্যতা ও বাজার প্রস্তুতির অভাবই এর মূল কারণ। এতে প্রশ্ন উঠেছে যে স্টার্টআপগুলোতে গবেষণার আগে বাণিজ্যিক মডেল নিশ্চিত করা জরুরি কি না।",
+  "for": [
+   "বাণিজ্যিক রূপরেখা ও প্রোডাক্ট-মার্কেট ফিট (Product-Market Fit) প্রাথমিক পর্যায় থেকেই নিশ্চিত না করলে ভেনচার ক্যাপিটাল ফান্ড ফুরিয়ে গিয়ে পতন অবধারিত হয়।",
+   "বাজারের বাস্তব চাহিদা এবং গ্রাহকদের অর্থ প্রদানের সক্ষমতা বিবেচনা না করে কেবল জটিল প্রযুক্তি বানালে তা বাণিজ্যিক সফলতা পায় না।",
+   "বিনিয়োগকারীদের লভ্যাংশ প্রদান ও ক্যাশ বার্ন নিয়ন্ত্রণের জন্য স্পষ্ট রেভিনিউ মডেল ও কমার্শিয়াল স্কেলেবিলিটি প্রথম দিন থেকেই দরকার।"
+  ],
+  "against": [
+   "ডিপটেক (Deeptech) ক্ষেত্রে যুগান্তকারী উদ্ভাবনের জন্য দীর্ঘমেয়াদি গবেষণা প্রয়োজন, যা শুরুতে বাণিজ্যিক লাভজনকতার চেয়ে প্রযুক্তি উন্নয়নে বেশি গুরুত্ব দেয়।",
+   "অতিরিক্ত বাণিজ্যিক চাপের কারণে অনেক সময় বিশ্বমানের বৈপ্লবিক পেটেন্ট ও অ্যালগোরিদমিক উদ্ভাবন অংকুরেই বিনষ্ট হয়।",
+   "স্বয়ংক্রিয় গাড়ি বা স্পেস-টেকের মতো প্রযুক্তিতে আগে ইকোসিস্টেম ও টেকনোলজিকাল ফিজিবিলিটি প্রমাণ করা আবশ্যক, বাজার তার পর তৈরি হয়।"
+  ]
+ },
+ "blog": {
+  "title": "ফ্রি ফ্লোট ও ইনডেক্স গভার্নেন্স: বিশ্ববাজার কেন উন্মুক্ত শেয়ারের ওপর নজরদারি বাড়াচ্ছে?",
+  "topic": "Free Float, Index Weighting (MSCI), Market Liquidity & Governance",
+  "readMin": 5,
+  "body": [
+   "শেয়ারবাজার এবং ইক্যুইটি ভ্যালুয়েশনের আলোচনায় একটি বহুল ব্যবহৃত ধারণা হলো 'মার্কেট ক্যাপিটালাইজেশন' বা বাজার মূলধন। তবে প্রাতিষ্ঠানিক বিনিয়োগকারী ও বৈশ্বিক সূচক প্রদানকারী সংস্থাগুলোর কাছে একটি কোম্পানির মোট শেয়ার সংখ্যার চেয়েও বেশি গুরুত্বপূর্ণ হলো এর 'ফ্রি ফ্লোট' (Free Float)। সহজ কথায়, ফ্রি ফ্লোট হলো একটি কোম্পানির মোট শেয়ারের সেই অংশ, যা সাধারণ বিনিয়োগকারীদের কেনাবেচার জন্য বাজারে অবাধে প্রবাহিত হয়। আজ তুরস্কের শেয়ারবাজার নিয়ন্ত্রক সংস্থার একটি সিদ্ধান্ত বৈশ্বিক বাজারে আলোচনার কেন্দ্রবিন্দুতে এসেছে, যেখানে তারা MSCI সূচকে নিজেদের অবস্থান বাঁচাতে ফ্রি ফ্লোট সংক্রান্ত ডিসক্লোজার নিয়ম আরও কঠোর করেছে।",
+   "## ফ্রি ফ্লোট কেন এত গুরুত্বপূর্ণ?",
+   "একটি কোম্পানিতে যদি প্রমোটর, প্রতিষ্ঠাতা বা সরকারের হাতে ৯০% শেয়ার আটকে থাকে, তবে মাত্র ১০% শেয়ার বাজারে লেনদেনের জন্য উন্মুক্ত থাকে। এই ১০% উন্মুক্ত শেয়ারই হলো কোম্পানির ফ্রি ফ্লোট। যদি ফ্রি ফ্লোট খুব কম হয়, তবে অল্প পরিমাণ শেয়ার কেনাবেচাতেই শেয়ারের দামে চরম অস্থিরতা তৈরি হতে পারে। এটিকে বলা হয় তারল্য ঝুঁকি (Liquidity Risk)। বিদেশি প্রাতিষ্ঠানিক বিনিয়োগকারীরা (FPIs) সব সময় উচ্চ তারল্যযুক্ত শেয়ারে বিনিয়োগ করতে পছন্দ করেন, যাতে তারা প্রয়োজনমতো দ্রুত শেয়ার কেনাবেচা করতে পারেন।",
+   "## MSCI সূচক ও ফ্রি ফ্লোট-ভিত্তিক ওজন",
+   "MSCI (Morgan Stanley Capital International) হলো বিশ্বের অন্যতম শীর্ষ ইনডেক্স প্রোভাইডার। বিশ্বজুড়ে ট্রিলিয়ন ডলারের প্যাসিভ ফান্ড (যেমন ETF) এই MSCI সূচকগুলোকে অনুসরণ করে শেয়ারবাজারে অর্থ বিনিয়োগ করে। MSCI কোনো দেশের বা কোম্পানির শেয়ারের ওজন (weightage) নির্ধারণের ক্ষেত্রে 'Free-Float Market Capitalization' পদ্ধতি ব্যবহার করে। যদি কোনো কোম্পানির ফ্রি ফ্লোট অস্বচ্ছ হয় বা নিয়ন্ত্রকের সঠিক নজরদারি না থাকে, তবে MSCI সেই শেয়ারের ওয়েটেজ কমিয়ে দেয় বা সূচক থেকে বাদ দেয়। তুরস্কের সাম্প্রতিক পদক্ষেপটির মূল উদ্দেশ্য ছিল MSCI-এর এই অস্বচ্ছতার আশঙ্কা দূর করে বিদেশি বিনিয়োগ ধরে রাখা।",
+   "## কর্পোরেট গভর্ন্যান্স ও বাজার ম্যানিপুলেশন রোধ",
+   "ফ্রি ফ্লোট বাড়ানো এবং এ সংক্রান্ত সঠিক ডিসক্লোজার দেওয়া কর্পোরেট গভর্ন্যান্সের একটি বড় অংশ। কম ফ্রি ফ্লোট থাকা কোম্পানিতে অনেক সময় অভ্যন্তরীণ ব্যক্তিবর্গ (insiders) শেয়ারের দাম কৃত্রিমভাবে বাড়ানো বা কমানোর সুযোগ পান। ভারতেও SEBI নিয়ম জারি করেছে যে তালিকাভুক্ত কোম্পানিগুলোতে কমপক্ষে ২৫% পাবলিক শেয়ারহোল্ডিং (ফ্রি ফ্লোট) থাকতে হবে। এটি না থাকলে বাজারের গভীরতা সংকুচিত হয় এবং স্পেকুলেটিভ ডেরিভেটিভস ট্রেডিংয়ের ঝুঁকি বাড়ে।",
+   "## BBA শিক্ষার্থীদের জন্য কৌশলগত পাঠ",
+   "ফিন্যান্সের শিক্ষার্থীদের বুঝতে হবে যে শেয়ারের ভ্যালুয়েশন শুধু পেছনের আয়ের ওপর নির্ভর করে না, বরং বাজারের তারল্য এবং বৈশ্বিক ইনডেক্স মেকানিক্সের ওপরও অনেকাংশে নির্ভরশীল। একটি কোম্পানি যত বড় লাভই করুক না কেন, যদি তার ফ্রি ফ্লোট কম থাকে এবং আন্তর্জাতিক সূচক থেকে বাদ পড়ে, তবে বড় প্রাতিষ্ঠানিক মূলধন টানা কঠিন হয়ে পড়ে। তাই গ্লোবাল ক্যাপিটাল মার্কেটস এবং পোর্টফোলিও ম্যানেজমেন্টে ফ্রি ফ্লোটের ভূমিকা অপরিসীম।"
+  ],
+  "takeaways": [
+   "ফ্রি ফ্লোট বলতে বাজারে উন্মুক্ত ও কেনাবেচাযোধ্য শেয়ারের পরিমাণকে বোঝায়, যা প্রমোটরদের লকড-ইন শেয়ারকে বাদ দিয়ে গণনা করা হয়।",
+   "MSCI-এর মতো বৈশ্বিক সূচকগুলো পোর্টফোলিও অ্যালটেশনের জন্য ফ্রি-ফ্লোট মার্কেট ক্যাপ ব্যবহার করে, তাই নিয়ন্ত্রকদের তারল্য ও স্বচ্ছতা নিশ্চিত করতে হয়।",
+   "স্বচ্ছ ফ্রি ফ্লোট বাজারের স্পেকুলেশন ও দামের কৃত্রিম হেরফের কমায় এবং প্রাতিষ্ঠানিক বিনিয়োগকারীদের আস্থা বৃদ্ধি করে।"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "দক্ষিণ কোরিয়ার ফেয়ার ট্রেড কমিশন (FTC) সম্প্রতি কোন দুটি প্রতিষ্ঠানের মধ্যকার $১১.৩৪ বিলিয়ন ডলারের অধিগ্রহণ প্রস্তাব আটকে দিয়েছে?",
+   "options": [
+    "Samsung ও Upbit",
+    "Naver Financial ও Dunamu",
+    "Kakao ও Bithumb",
+    "Nokia ও BSNL"
+   ],
+   "answer": 1,
+   "explain": "দক্ষিণ কোরিয়ার FTC প্রতিযোগিতা হ্রাসের উদ্বেগে Naver Financial কর্তৃক Upbit-এর পরিচালক Dunamu-র অধিগ্রহণ পরিকল্পনা স্থগিত করেছে।"
+  },
+  {
+   "q": "চীন সরকার ২০২৭ সালের জন্য কিসের সমর্থনে ৪০ বিলিয়ন ইউয়ান ($৬ বিলিয়ন) মূল্যের বিশেষ বন্ড ইস্যু করেছে?",
+   "options": [
+    "কনজিউমার গুডস ট্রেড-ইন ও ইকুইপমেন্ট আপগ্রেড",
+    "সেমিকন্ডাক্টর রপ্তানি ভাসা",
+    "সৌর বিদ্যুৎ উৎপাদন",
+    "টেলিযোগাযোগ ফাইভ-জি সম্প্রসারণ"
+   ],
+   "answer": 0,
+   "explain": "চীন ৪০ বিলিয়ন ইউয়ান মূল্যের বিশেষ বন্ড ইস্যু করেছে পুরোনো কনজিউমার গুডস পরিবর্তন, শিল্প যন্ত্রপাতি আধুনিকীকরণ ও লিফট সংস্কারের জন্য।"
+  },
+  {
+   "q": "কোন কারণটির জন্য বেঙ্গালুরু-ভিত্তিক ডিপটেক স্টার্টআপ 'Minus Zero' তাদের কার্যক্রম বন্ধ করার সিদ্ধান্ত নিয়েছে?",
+   "options": [
+    "প্রযুক্তিগত ফিজিবিলিটি ও বাণিজ্যিক সম্ভাবনার মধ্যকার ব্যবধান",
+    "সরকারের আইনি নিষেধাজ্ঞা",
+    "প্রতিষ্ঠাতাদের অভ্যন্তরীণ আইনি মামলা",
+    "সাইবার নিরাপত্তা হ্যাকিং"
+   ],
+   "answer": 0,
+   "explain": "Minus Zero-র সহ-প্রতিষ্ঠাতা জানান, প্রযুক্তিগত সক্ষমতা থাকলেও বাণিজ্যিক সম্ভাব্যতা ও বাজার প্রস্তুতির অভাবের কারণে তারা কার্যক্রম বন্ধ করছেন।"
+  },
+  {
+   "q": "স্বর্ণের বৈশ্বিক দর ২০২৬ সালের জানুয়ারির রেকর্ড সর্বোচ্চ অবস্থান থেকে কত শতাংশ পড়ে গেছে?",
+   "options": [
+    "১০%-এর কম",
+    "১৫%",
+    "২৫%",
+    "৩৬%-এর বেশি"
+   ],
+   "answer": 3,
+   "explain": "সংবাদ প্রতিবেদন অনুযায়ী, সুদের হার বৃদ্ধির আশঙ্কায় স্বর্ণের দাম ২০২৬ সালের জানুয়ারির রেকর্ড স্তর থেকে ৩৬%-এর বেশি হ্রাস পেয়েছে।"
+  },
+  {
+   "q": "শেয়ারবাজার সূচকে 'Free Float' বলতে কোনটি বোঝানো হয়?",
+   "options": [
+    "কোম্পানির প্রমোটরদের কাছে থাকা মোট শেয়ার",
+    "সাধারণ বিনিয়োগকারীদের লেনদেনের জন্য উন্মুক্ত মোট শেয়ার",
+    "কোম্পানির সরকার কর্তৃক নিয়ন্ত্রিত বন্ডের পরিমাণ",
+    "বিদেশি প্রাতিষ্ঠানিক বিনিয়োগকারীদের সংরক্ষিত তহবিল"
+   ],
+   "answer": 1,
+   "explain": "ফ্রি ফ্লোট হলো প্রমোটর বা কৌশলগত অংশীদারদের শেয়ার বাদ দিয়ে বাজারে সাধারণের কেনাবেচার জন্য উন্মুক্ত থাকা শেয়ার সংখ্যা।"
+  }
+ ],
+ "en": {
+  "dateLabel": "Wednesday, 30 December 2026",
+  "caseStudy": {
+   "week": "2026-W53",
+   "weekLabel": "28 December 2026 – 3 January 2027",
+   "company": "Amazon Prime",
+   "title": "Amazon Prime: how one subscription changed the way customers shop",
+   "concept": "Customer loyalty, switching cost and the subscription model",
+   "intro": "In 2005 Amazon launched Prime: for a fixed annual fee, fast delivery on unlimited orders. Many thought Amazon would lose money on it. It later became Amazon's most powerful customer-retention tool.",
+   "sections": [
+    {
+     "h": "What it did",
+     "p": "In February 2005 Amazon Prime launched in the US: pay $79 a year and get two-day shipping with no minimum order. Video, Music and other perks were added later, so membership became a package rather than just a shipping discount."
+    },
+    {
+     "h": "The result",
+     "p": "Amazon itself said that by 2021 it had more than 200 million Prime members worldwide. The US annual fee rose step by step to $99, $119 and $139, and members generally stayed."
+    },
+    {
+     "h": "Why it worked",
+     "p": "Paying the fee upfront makes members think 'my shipping is free', so they buy more on Amazon instead of other sites, raising switching costs. More shoppers attract more sellers, more products and lower costs, which draw more shoppers (a flywheel)."
+    },
+    {
+     "h": "Risks and criticism",
+     "p": "Amazon bears the cost of free shipping, so balancing fee and cost is hard. In 2023 the US FTC alleged that sign-up and cancellation flows misled customers; in 2025 a settlement of about $2.5 billion followed. A lock-in strategy also depends on customer trust."
+    }
+   ],
+   "lesson": "A subscription model brings recurring revenue and changes customer behaviour. But success depends on members truly getting value, and a transparent way to cancel is part of brand trust.",
+   "question": "Think of a subscription you use (OTT or a delivery pass). What are its switching costs? How does the company keep you, and when could that become unethical?"
+  },
+  "news": [
+   {
+    "id": "n1",
+    "category": "Global · Antitrust & Policy",
+    "title": "South Korea blocks Naver's $11 billion takeover of crypto exchange operator",
+    "summary": "South Korea’s Fair Trade Commission (FTC) blocked Naver Financial’s planned acquisition of Dunamu, operator of Upbit, valued at 15.1 trillion won ($11.34 billion). The regulator cited severe competition risks in the crypto trading and digital payments space.",
+    "why": "How Antitrust Law and market concentration controls in crypto trading and payments affect large M&A deals is a core strategic management lesson.",
+    "source": {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator/articleshow/137164391.cms"
+    }
+   },
+   {
+    "id": "n2",
+    "category": "Global · Fiscal Policy",
+    "title": "China issues $6 billion in special bonds for goods trade-in funds",
+    "summary": "China has issued 40 billion yuan (approx. $6 billion) in special bonds for 2027 to support consumer-goods replacement, equipment upgrades, and public infrastructure projects such as renovating roughly 2,500 elevators.",
+    "why": "The application of Fiscal Stimulus through government special bonds to spur consumption and aggregate demand is a key macroeconomic concept.",
+    "source": {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/markets/bonds/china-issues-6-billion-in-special-bonds-for-goods-trade-in-funds/articleshow/137164410.cms"
+    }
+   },
+   {
+    "id": "n3",
+    "category": "India · Startups & Tech",
+    "title": "Bengaluru deeptech startup Minus Zero to wind down operations after 5 years",
+    "summary": "Bengaluru-based deeptech startup Minus Zero is shutting down after five years of developing self-driving technology for Indian roads. Co-founder Gagandeep Reehal stated they underestimated the gap between technological feasibility, commercial viability, and ecosystem readiness.",
+    "why": "Why tech innovation alone is insufficient without achieving Product-Market Fit and managing burn rates is an essential lesson in Venture Capital and Entrepreneurship.",
+    "source": {
+     "name": "Mint",
+     "url": "https://www.livemint.com/companies/news/bengalurubased-deeptech-startup-minus-zero-to-wind-down-operations-after-five-years-announces-co-founder-here-s-why-11798601067784.html"
+    }
+   },
+   {
+    "id": "n4",
+    "category": "Global · Commodities",
+    "title": "Gold prices crash over 36% from Jan 2026 record high amid rate hike fears",
+    "summary": "Gold prices in global markets have dropped more than 36% from their January 2026 record high, declining over 17% in 2026 alone. The slump is driven by rising US Federal Reserve interest rate expectations and hawkish central bank signals.",
+    "why": "The inverse relationship between rising interest rates and non-yielding assets like gold is a fundamental principle in Commodities & Financial Derivatives.",
+    "source": {
+     "name": "Mint",
+     "url": "https://www.livemint.com/market/commodities/gold-prices-crash-over-36-from-jan-2026-record-high-can-rates-bounce-back-in-2027-forecast-by-expert-11798608474255.html"
+    }
+   },
+   {
+    "id": "n5",
+    "category": "Global · Capital Markets & Regulation",
+    "title": "Turkey tweaks free-float rules to appease MSCI, protect index status",
+    "summary": "Turkey’s market regulator introduced additional disclosure requirements for listed companies to address concerns raised by global index provider MSCI Inc. regarding ownership transparency, safeguarding Turkey's standing in international equity indices.",
+    "why": "How Free Float transparency and regulatory disclosures affect index inclusion and global capital flows is central to Equity Capital Markets.",
+    "source": {
+     "name": "Mint",
+     "url": "https://www.livemint.com/market/turkey-tweaks-free-float-rules-to-appease-msci-protect-status-11798619890450.html"
+    }
+   },
+   {
+    "id": "n6",
+    "category": "India · Corporate Finance",
+    "title": "Patanjali Foods stock crashes 27% ahead of board meeting for buyback reconsider",
+    "summary": "Shares of Patanjali Foods plunged up to 27% in intraday trade on Wednesday to hit a 52-week low of ₹219.70. The sharp decline comes ahead of a January 4 board meeting to reconsider a share buyback proposal.",
+    "why": "Understanding how investor expectations around Share Buybacks and board decisions impact equity valuations is vital in Corporate Finance.",
+    "source": {
+     "name": "Mint",
+     "url": "https://www.livemint.com/market/stock-market-news/patanjali-foods-shares-whats-behind-mega-27-stock-crash-at-52-week-low-ahead-of-board-meeting-for-buyback-11798619562335.html"
+    }
+   },
+   {
+    "id": "n7",
+    "category": "India · Macroeconomy & Agriculture",
+    "title": "Contingency plans prepared for 263 districts across 15 states for El Nino drought risk",
+    "summary": "The Ministry of Agriculture has prepared contingency plans for 263 districts in 15 states facing El Nino-related drought risks. Agriculture Minister Shivraj Singh Chouhan confirmed that states have been guided on alternative crops and resilient seeds.",
+    "why": "How agri-climatic risks influence rural consumption, food inflation, and overall macroeconomic stability is a relevant topic in Macroeconomics.",
+    "source": {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/economy/agriculture/contingency-plans-prepared-for-263-districts-across-15-states-for-el-nino-related-drought-risk-says-agriculture-minister/articleshow/137164667.cms"
+    }
+   },
+   {
+    "id": "n8",
+    "category": "Global · Cybersecurity",
+    "title": "Google says cutting-edge AI code stolen in Christmas hack",
+    "summary": "Google confirmed that its cutting-edge artificial intelligence code was stolen during a major cyber-attack over the Christmas period. The incident highlights growing cyber threats associated with the rapid expansion of advanced AI systems.",
+    "why": "How Intellectual Property protection and Cyber Risk Management impact tech enterprise valuation is critical in Enterprise Risk Management.",
+    "source": {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+    }
+   }
+  ],
+  "market": {
+   "asOf": "Close of Wednesday, 30 December 2026",
+   "items": [
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": "7,393.40",
+     "change": "-0.34%",
+     "dir": "down"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": "50,455.94",
+     "change": "-0.05%",
+     "dir": "down"
+    },
+    {
+     "name": "Nasdaq",
+     "region": "US",
+     "value": "24,936.33",
+     "change": "-0.61%",
+     "dir": "down"
+    },
+    {
+     "name": "Sensex",
+     "region": "India",
+     "value": "81,530.88",
+     "change": "-0.79%",
+     "dir": "down"
+    },
+    {
+     "name": "Nifty 50",
+     "region": "India",
+     "value": "25,068.35",
+     "change": "-0.82%",
+     "dir": "down"
+    },
+    {
+     "name": "Brent Crude",
+     "region": "$ per barrel",
+     "value": "85.72",
+     "change": "-4.08%",
+     "dir": "down"
+    },
+    {
+     "name": "Gold",
+     "region": "$ per ounce",
+     "value": "3,561.50",
+     "change": "-0.08%",
+     "dir": "down"
+    },
+    {
+     "name": "USD/INR",
+     "region": "₹ per $",
+     "value": "93.69",
+     "change": "+0.20%",
+     "dir": "up"
+    }
+   ]
+  },
+  "term": {
+   "term": "Free Float",
+   "bangla": "Free Float (Publicly Traded Shares)",
+   "definition": "Free Float refers to the proportion of a company's total outstanding shares that are freely available for trading by the general public in secondary equity markets, excluding locked-in shares held by promoters, governments, or strategic insiders.",
+   "example": "Turkey's market regulator introduced enhanced free-float disclosure rules for listed companies to satisfy MSCI's ownership transparency requirements.",
+   "formula": "Free Float = Total Outstanding Shares - Restricted & Strategic Shares",
+   "tip": "Remember for exams: Major equity indices like MSCI, BSE Sensex, and NSE Nifty calculate company weightings using 'Free-Float Market Capitalization' rather than total market cap."
+  },
+  "gd": {
+   "topic": "Startup Shut Down: Commercial Viability vs Technological Innovation—What should come first?",
+   "context": "Bengaluru-based deeptech startup Minus Zero decided to shut down after five years of developing self-driving tech, citing a gap between technological feasibility and commercial viability. This has sparked a debate on whether startups should prioritize business models before R&D.",
+   "for": [
+    "Without establishing Product-Market Fit and commercial viability early, venture capital funds eventually run out, leading to failure.",
+    "Building complex technology without assessing market demand or customer willingness to pay rarely generates sustainable business success.",
+    "Clear revenue models and scalability are essential from day one to manage cash burn and yield returns for investors."
+   ],
+   "against": [
+    "Deeptech innovations require long-term fundamental R&D that must prioritize technological breakthroughs over immediate profitability.",
+    "Excessive early commercial pressure can suppress world-class technological patents and algorithmic innovations before they mature.",
+    "For sectors like autonomous driving or space tech, establishing technological feasibility and infrastructure is a prerequisite before a market can emerge."
+   ]
+  },
+  "blog": {
+   "title": "Free Float and Index Governance: Why Global Markets are Scrutinizing Tradable Shares",
+   "topic": "Free Float Market Capitalization, Index Inclusion (MSCI), Market Liquidity & Governance",
+   "readMin": 5,
+   "body": [
+    "In equity valuation and stock market analysis, 'market capitalization' is a widely cited metric. However, for institutional investors and global index providers, what matters far more than total shares is a company's 'Free Float'. Put simply, Free Float represents the portion of a company's total shares that are freely available for public trading in secondary markets. Today, Turkey's market regulator made headlines by tightening free-float disclosure rules to protect its standing in MSCI equity indices.",
+    "## Why is Free Float Critical?",
+    "If 90% of a company's shares are held tightly by promoters, founders, or governments, only 10% remain open for public trading. That 10% constitutes the firm's free float. When free float is extremely low, even small buy or sell orders can cause dramatic price swings—a phenomenon known as liquidity risk. Foreign Portfolio Investors (FPIs) strongly prefer stocks with high free float so they can enter and exit positions swiftly without disturbing market prices.",
+    "## MSCI Indices and Free-Float Weighting",
+    "MSCI (Morgan Stanley Capital International) is a leading global index provider. Trillions of dollars in passive funds and ETFs benchmark their investments against MSCI indices. When assigning stock weightings within an index, MSCI relies on 'Free-Float Market Capitalization'. If a company's free float is opaque or lacks regulatory oversight, MSCI lowers its weighting or removes the stock altogether. Turkey's regulatory update aimed precisely at removing transparency concerns to retain international capital.",
+    "## Corporate Governance & Preventing Manipulation",
+    "Enhancing free float and transparency is an essential pillar of corporate governance. Stocks with very low free float are prone to price manipulation by insiders or speculative cornering. In India, SEBI mandates a minimum public shareholding (free float) of 25% for listed firms to ensure adequate market depth and mitigate systemic risks in derivatives trading.",
+    "## Strategic Takeaways for BBA Students",
+    "Finance students must recognize that equity valuation depends not only on reported earnings but also on market liquidity and index mechanics. A firm may report strong net profits, but if its free float is inadequate or opaque, it risks exclusion from major global indices, restricting institutional capital inflows. Understanding free float is therefore essential in corporate finance and portfolio management."
+   ],
+   "takeaways": [
+    "Free Float measures the proportion of shares available for public trading, excluding promoter and strategic holdings.",
+    "Global indices like MSCI use Free-Float Market Cap to allocate capital weightings, making transparency critical for cross-border investment.",
+    "Adequate free float enhances market liquidity, prevents price manipulation, and boosts institutional investor confidence."
+   ]
+  },
+  "quiz": [
+   {
+    "q": "Which two entities were involved in the $11.34 billion takeover attempt blocked by South Korea's FTC?",
+    "options": [
+     "Samsung and Upbit",
+     "Naver Financial and Dunamu",
+     "Kakao and Bithumb",
+     "Nokia and BSNL"
+    ],
+    "answer": 1,
+    "explain": "South Korea's FTC blocked Naver Financial's acquisition of Dunamu (operator of Upbit) citing competition risks."
+   },
+   {
+    "q": "China issued 40 billion yuan ($6 billion) in special bonds primarily to fund which initiative?",
+    "options": [
+     "Consumer goods trade-in and equipment upgrades",
+     "Semiconductor export subsidies",
+     "Solar panel manufacturing",
+     "5G telecom expansion"
+    ],
+    "answer": 0,
+    "explain": "China's special bond issuance targets consumer goods trade-in programs, industrial equipment upgrades, and elevator renovations."
+   },
+   {
+    "q": "Why did Bengaluru-based startup 'Minus Zero' decide to wind down operations after 5 years?",
+    "options": [
+     "The gap between tech feasibility and commercial viability",
+     "Government regulatory ban on autonomous vehicles",
+     "Internal fraud and co-founder litigation",
+     "A devastating cyber-attack"
+    ],
+    "answer": 0,
+    "explain": "Minus Zero's co-founder cited the gap between technological feasibility, commercial viability, and ecosystem readiness as the key reason for shutting down."
+   },
+   {
+    "q": "By how much have global gold prices fallen from their January 2026 record peak?",
+    "options": [
+     "Less than 10%",
+     "15%",
+     "25%",
+     "Over 36%"
+    ],
+    "answer": 3,
+    "explain": "Gold prices crashed more than 36% from their January 2026 record high amid rising interest rate expectations."
+   },
+   {
+    "q": "What does 'Free Float' refer to in stock market terminology?",
+    "options": [
+     "Shares held permanently by founding promoters",
+     "Shares freely available for public trading in the market",
+     "Government-issued sovereign bonds",
+     "Reserved equity held exclusively for institutional investors"
+    ],
+    "answer": 1,
+    "explain": "Free float represents the portion of a company's shares open for public trading, excluding promoter and locked-in strategic holdings."
+   }
+  ]
+ }
+}

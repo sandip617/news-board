@@ -1,6 +1,23 @@
 {
  "terms": [
   {
+   "date": "2026-12-30",
+   "term": "Free Float",
+   "bangla": "ফ্রি ফ্লোট (উন্মুক্ত শেয়ার সংখ্যা)",
+   "definition": "ফ্রি ফ্লোট (Free Float) বলতে কোনো কোম্পানির মোট ইস্যুকৃত শেয়ারের সেই অংশকে বোঝায় যা শেয়ারবাজারে সাধারণ বিনিয়োগকারীদের লেনদেনের জন্য উন্মুক্ত থাকে। এতে কোম্পানির প্রমোটর, সরকার বা অন্যান্য কৌশলগত বিনিয়োগকারীদের হাতে থাকা নিবন্ধিত ও লকড-ইন শেয়ার অন্তর্ভুক্ত করা হয় না।",
+   "example": "তুরস্কের শেয়ারবাজার নিয়ন্ত্রক সংস্থা তালিকাভুক্ত কোম্পানিগুলোর ফ্রি ফ্লোট সংক্রান্ত অতিরিক্ত তথ্য প্রকাশের নির্দেশ দিয়েছে, যাতে বৈশ্বিক ইনডেক্স প্রোভাইডার MSCI-এর স্বচ্ছতার প্রয়োজনীয়তা পূরণ হয়।",
+   "formula": "Free Float = Total Outstanding Shares - Restricted / Strategic Shares",
+   "tip": "পরীক্ষায় মনে রাখবে: MSCI, BSE Sensex এবং NSE Nifty-র মতো বড় বৈশ্বিক ও দেশীয় শেয়ারবাজার সূচকগুলো মূল্যায়নে কোম্পানির মোট মার্কেট ক্যাপ নয়, বরং 'Free-Float Market Capitalization' ব্যবহার করে।",
+   "en": {
+    "term": "Free Float",
+    "bangla": "Free Float (Publicly Traded Shares)",
+    "definition": "Free Float refers to the proportion of a company's total outstanding shares that are freely available for trading by the general public in secondary equity markets, excluding locked-in shares held by promoters, governments, or strategic insiders.",
+    "example": "Turkey's market regulator introduced enhanced free-float disclosure rules for listed companies to satisfy MSCI's ownership transparency requirements.",
+    "formula": "Free Float = Total Outstanding Shares - Restricted & Strategic Shares",
+    "tip": "Remember for exams: Major equity indices like MSCI, BSE Sensex, and NSE Nifty calculate company weightings using 'Free-Float Market Capitalization' rather than total market cap."
+   }
+  },
+  {
    "date": "2026-12-29",
    "term": "Foreign Direct Investment (FDI)",
    "bangla": "প্রত্যক্ষ বিদেশি বিনিয়োগ",
