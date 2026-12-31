@@ -1,0 +1,562 @@
+{
+ "date": "2026-12-31",
+ "dateLabel": "৩১ ডিসেম্বর ২০২৬, বৃহস্পতিবার",
+ "edition": 1,
+ "updatedAt": "2026-12-31T07:10:00+05:30",
+ "generatedBy": "claude",
+ "caseStudy": {
+  "week": "2026-W53",
+  "weekLabel": "২৮ ডিসেম্বর ২০২৬ – ৩ জানুয়ারি ২০২৭",
+  "company": "Amazon Prime",
+  "title": "Amazon Prime: একটি সাবস্ক্রিপশন কীভাবে গ্রাহকের কেনাকাটার অভ্যাস বদলে দিল",
+  "concept": "Customer loyalty, switching cost ও subscription মডেল",
+  "intro": "2005 সালে Amazon চালু করে Prime, বছরে একটি নির্দিষ্ট ফি-র বিনিময়ে অসীমসংখ্যক অর্ডারে দ্রুত ডেলিভারি। সে সময় অনেকের মনে হয়েছিল এতে Amazon-এর লোকসান হবে। পরে সেটিই Amazon-এর সবচেয়ে শক্তিশালী গ্রাহক-ধরে-রাখার (customer retention) হাতিয়ার হয়ে দাঁড়ায়।",
+  "sections": [
+   {
+    "h": "কী করেছিল",
+    "p": "February 2005-এ US-এ Amazon Prime চালু হয়: বছরে $79 দিলে কোনো ন্যূনতম অর্ডার ছাড়াই দুই দিনে ডেলিভারি। পরে Prime-এর সঙ্গে Video, Music-সহ আরও সুবিধা যোগ হয়, ফলে সদস্যপদ শুধু ডেলিভারির ছাড় না থেকে একটা প্যাকেজ হয়ে ওঠে।"
+   },
+   {
+    "h": "ফলাফল",
+    "p": "Amazon নিজেই জানিয়েছে, 2021 সালের মধ্যে বিশ্বে 200 মিলিয়নের বেশি Prime সদস্য ছিল। US-এ বার্ষিক ফি ধাপে ধাপে বেড়ে $99, $119 ও $139 হয়েছে, এবং গ্রাহকরা সাধারণত সদস্য থেকে গেছেন।"
+   },
+   {
+    "h": "কেন কাজ করল",
+    "p": "বার্ষিক ফি আগে দিয়ে দেওয়ায় 'আমার তো ডেলিভারি ফ্রি' মানসিকতায় সদস্যরা অন্য সাইটের বদলে Amazon-এই বেশি কেনেন। এতে switching cost বাড়ে। বেশি ক্রেতা মানে বেশি বিক্রেতা, বেশি পণ্য ও কম খরচ, যা আবার আরও ক্রেতা টানে (flywheel)।"
+   },
+   {
+    "h": "ঝুঁকি আর সমালোচনা",
+    "p": "ফ্রি ডেলিভারির খরচ Amazon-কেই বহন করতে হয়, তাই ফি ও খরচের ভারসাম্য রাখা কঠিন। 2023 সালে US-এর FTC অভিযোগ আনে যে সাইন-আপ ও বাতিল করার পদ্ধতিতে গ্রাহককে বিভ্রান্ত করা হয়েছে; 2025 সালে প্রায় $2.5 বিলিয়নের একটি settlement হয়। অর্থাৎ লক-ইন কৌশলে গ্রাহকের আস্থার প্রশ্নও জড়িয়ে থাকে।"
+   }
+  ],
+  "lesson": "Subscription মডেল শুধু নিয়মিত আয় আনে না, গ্রাহকের আচরণও বদলে দেয়। তবে এর সাফল্য নির্ভর করে সদস্য সত্যিই মূল্য পাচ্ছেন কি না তার ওপর, আর বাতিল করার পথ স্বচ্ছ রাখাও ব্র্যান্ডের আস্থার অংশ।",
+  "question": "তোমার পছন্দের কোনো সাবস্ক্রিপশন সেবার (যেমন OTT বা delivery pass) switching cost কী কী? কোম্পানি কীভাবে গ্রাহককে ধরে রাখে, আর সেটা কখন অনৈতিক হয়ে যেতে পারে?"
+ },
+ "news": [
+  {
+   "id": "n1",
+   "category": "বিশ্ব · কেন্দ্রীয় ব্যাংক",
+   "title": "Fed minutes: প্রায় সব কর্মকর্তাই আরও সুদ বাড়ানোর পক্ষে, 2027-এ দুই-তিনবার hike-এর বিতর্ক",
+   "summary": "Fed-এর 8–9 December বৈঠকের minutes বুধবার প্রকাশ হয়েছে। তাতে বলা হয়েছে, \"almost all\" কর্মকর্তা মনে করেন আরও সুদের হার বাড়ানো দরকার এবং মূল্যস্ফীতির ঝুঁকি ওপরের দিকে ঝুঁকে আছে। কর্মকর্তারা 2027-এ দুইবার নাকি তিনবার hike হবে, তা নিয়ে একমত নন। Axios-এর হিসাবে Fed-এর পছন্দের মূল্যস্ফীতির মাপকাঠি November পর্যন্ত বছরে 3.8%, আর core 3.4%। December বৈঠকে সুদের হার বাড়িয়ে 4.00%–4.25% করা হয়েছিল।",
+   "why": "Monetary policy (আর্থিক নীতি) আর inflation targeting পড়ার সময় এটা জীবন্ত উদাহরণ: সুদের হার বাড়লে ঋণ ব্যয়বহুল হয়, শেয়ার, সোনা আর উদীয়মান দেশের মুদ্রা চাপে পড়ে।",
+   "source": {
+    "name": "The National",
+    "url": "https://thenationalnews.com/business/economy/2026/12/30/fed-minutes-rate-hikes"
+   }
+  },
+  {
+   "id": "n2",
+   "category": "ভারত · M&A ও ব্যাংকিং",
+   "title": "Japan-এর SMBC Yes Bank-এর নিয়ন্ত্রণ নিচ্ছে, ₹53,180 কোটির নতুন ইক্যুইটি বিনিয়োগ",
+   "summary": "Business Standard-এর প্রতিবেদন অনুযায়ী Japan-এর Sumitomo Mitsui Banking Corporation (SMBC) Yes Bank-এ নিয়ন্ত্রণ নেবে। নতুন ইক্যুইটি শেয়ার ইস্যুর মাধ্যমে প্রায় ₹53,180 কোটি ঢুকবে, শেয়ারপ্রতি দাম ₹22.10। এর ফলে SMBC-র অংশীদারি অন্তত 62%-এ পৌঁছাবে। পরিকল্পনায় আছে নতুন ইক্যুইটি, ভারতে SMBC-র শাখাগুলোর amalgamation এবং open offer। পুরো প্রক্রিয়া 2027 সালের মধ্যে শেষ হওয়ার কথা, আর Yes Bank-এর শেয়ারহোল্ডারদের ভোট 23 January।",
+   "why": "এটা foreign investment (FDI) আর takeover regulation-এর কেস: নিয়ন্ত্রণ বদলালে open offer লাগে, আর ছোট শেয়ারহোল্ডাররা কীভাবে সুরক্ষিত থাকে তা Corporate Finance-এর অংশ।",
+   "source": {
+    "name": "Business Standard",
+    "url": "https://www.business-standard.com/companies/news/smbc-yes-bank-acquisition-62-per-cent-stake-7-5-billion-deal-largest-fdi-financial-services-126123000690_1.html"
+   }
+  },
+  {
+   "id": "n3",
+   "category": "বিশ্ব · শেয়ারবাজার",
+   "title": "Fed-এর কড়া সুর: Wall Street টানা তৃতীয় দিন নামল, Dow 50,000-এর নিচে",
+   "summary": "বুধবার S&P 500 61.96 পয়েন্ট কমে 7,331.44-এ বন্ধ হয়েছে, আর Dow 493.43 পয়েন্ট কমে 49,962.51-এ নেমে 50,000-এর নিচে গেছে। Nasdaq Composite 206.51 পয়েন্ট কমে 24,729.82। বিক্রির চাপ ছিল প্রযুক্তি শেয়ারে; Nvidia 2.5% আর Alphabet 1.2% কমেছে। S&P 500 22 December-এর পর সবচেয়ে নিচে বন্ধ হয়েছে।",
+   "why": "সুদের হার বাড়ার আশঙ্কায় শেয়ারের valuation কমে, কারণ ভবিষ্যৎ আয়ের present value হিসাবের discount rate বাড়ে। এটাই Valuation আর Cost of Capital-এর সম্পর্ক।",
+   "source": {
+    "name": "WTOP (AP)",
+    "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-wednesday-12-30-2026/"
+   }
+  },
+  {
+   "id": "n4",
+   "category": "বিশ্ব · জ্বালানি",
+   "title": "মার্কিন মজুত বাড়ায় তেলের দাম প্রায় 3% কমল, Brent $87.03",
+   "summary": "EIA জানিয়েছে মার্কিন crude মজুত 5 মিলিয়ন ব্যারেল বেড়ে 428.3 মিলিয়ন ব্যারেল হয়েছে, যেখানে বিশ্লেষকরা 2.1 মিলিয়ন ব্যারেল কমার আশা করেছিলেন। Brent $87.03-এ settle করেছে, আগের দিনের চেয়ে প্রায় 2.62% কম, আর WTI $76.36। Houthi-দের সৌদি জ্বালানি স্থাপনায় হামলার দাবি থাকলেও দাম কমেছে। তবে Brent এ বছর এখনও প্রায় 43% বেশি।",
+   "why": "Demand-supply আর inventory data কীভাবে দাম বদলায় তার সরল উদাহরণ। ভারতের মতো আমদানিকারক দেশে তেল সস্তা হলে চলতি হিসাবের ঘাটতি (CAD) আর inflation-এ স্বস্তি আসে।",
+   "source": {
+    "name": "Korea Times",
+    "url": "https://www.koreatimes.co.kr/world/20261231/oil-down-3-as-us-inventories-rise-prices-still-up-sharply-for-year"
+   }
+  },
+  {
+   "id": "n5",
+   "category": "ভারত · শেয়ারবাজার",
+   "title": "Sensex টানা দ্বিতীয় দিন কমে 81,546; Nifty 25,079",
+   "summary": "বুধবার Sensex 635.56 পয়েন্ট (0.77%) কমে 81,546.42-এ বন্ধ হয়েছে। Nifty 50 কমেছে 196.20 পয়েন্ট (0.78%), বন্ধ হয়েছে 25,078.65-এ। দিনের শুরুতে বাজার ঊর্ধ্বমুখী ছিল; Sensex দিনের সর্বোচ্চ 82,940.27 থেকে প্রায় 1,394 পয়েন্ট নেমে আসে। Nifty Realty ভালো করেছে, কিন্তু Nifty Smallcap 100 কমেছে 1.94%।",
+   "why": "Intraday volatility আর market breadth বোঝার ভালো উদাহরণ: সূচক সামান্য কমলেও smallcap বেশি পড়লে ঝুঁকি-বিমুখতা বাড়ছে বোঝা যায়।",
+   "source": {
+    "name": "Business Standard",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-30-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-share-price-ipo-today-126123000078_1.html"
+   }
+  },
+  {
+   "id": "n6",
+   "category": "ইউরোপ · M&A",
+   "title": "Liberty Global Wyre-র 56.8% অংশ বিক্রি করছে Ardian-কে €711 মিলিয়নে",
+   "summary": "Liberty Global ঘোষণা করেছে, ফ্ল্যান্ডার্সের নেটওয়ার্ক জয়েন্ট ভেঞ্চার Wyre-র 56.8% অংশ Ardian-কে €711 মিলিয়নে বিক্রি হবে। এর মধ্যে Telenet-এর অংশ 33.4% (মোট আয় €418 মিলিয়ন) আর Liberty Global-এর 23.4% (€293 মিলিয়ন)। চুক্তি 2027-এর মাঝামাঝি শেষ হওয়ার আশা, তবে European Commission-এর merger অনুমোদন লাগবে। Liberty Global প্রায় 10% অংশ ধরে রাখবে।",
+   "why": "এটা divestiture আর deleveraging-এর উদাহরণ: সম্পদের অংশ বেচে ঋণ কমানো। Telenet আয় দিয়ে ঋণ কমাবে, আর regulatory approval M&A-র সময় ও ঝুঁকি বাড়ায়।",
+   "source": {
+    "name": "SEC filing (Liberty Global)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001570585/000157058526000178/ex991libertyglobalannounce.htm"
+   }
+  },
+  {
+   "id": "n7",
+   "category": "ভারত · মুদ্রা",
+   "title": "ডলার শক্তিশালী হওয়ায় রুপি 5 পয়সা কমে 93.68",
+   "summary": "বুধবার রুপি 5 পয়সা কমে ডলারপ্রতি 93.68-এ (provisional) বন্ধ হয়েছে। কারণ হিসেবে বলা হয়েছে শক্তিশালী ডলার এবং US–Cuba ও West Asia-র উত্তেজনা। FXStreet লিখেছে রুপি টানা চতুর্থ দিন কমেছে, আর ট্রেডাররা 2027-এর প্রথম কোয়ার্টারে অন্তত একটি Fed hike আশা করছেন। একজন dealer বৃহস্পতিবারের জন্য 93.25–94 সীমা আশা করেন।",
+   "why": "Exchange rate আর interest rate differential-এর সম্পর্ক: US-এ সুদ বাড়লে ডলারে মূলধন টানে, রুপি দুর্বল হয়, আর আমদানি ব্যয় বাড়ে।",
+   "source": {
+    "name": "Daily Pioneer (PTI)",
+    "url": "https://dailypioneer.com/business/rupee-falls-5-paise-to-close-at-9368-against-us-dollar"
+   }
+  }
+ ],
+ "market": {
+  "asOf": "৩০ ডিসেম্বর ২০২৬, বুধবারের ক্লোজিং",
+  "items": [
+   {
+    "name": "S&P 500",
+    "region": "US",
+    "value": "7,331.44",
+    "change": "-0.84%",
+    "dir": "down"
+   },
+   {
+    "name": "Dow Jones",
+    "region": "US",
+    "value": "49,962.51",
+    "change": "-0.98%",
+    "dir": "down"
+   },
+   {
+    "name": "Nasdaq",
+    "region": "US",
+    "value": "24,729.82",
+    "change": "-0.83%",
+    "dir": "down"
+   },
+   {
+    "name": "Sensex",
+    "region": "ভারত",
+    "value": "81,546.42",
+    "change": "-0.77%",
+    "dir": "down"
+   },
+   {
+    "name": "Nifty 50",
+    "region": "ভারত",
+    "value": "25,078.65",
+    "change": "-0.78%",
+    "dir": "down"
+   },
+   {
+    "name": "Brent Crude",
+    "region": "$ প্রতি ব্যারেল",
+    "value": "87.03",
+    "change": "-2.62%",
+    "dir": "down"
+   },
+   {
+    "name": "Gold",
+    "region": "$ প্রতি আউন্স",
+    "value": "3,522.00",
+    "change": "-0.57%",
+    "dir": "down"
+   },
+   {
+    "name": "USD/INR",
+    "region": "₹ প্রতি $",
+    "value": "93.68",
+    "change": "+0.05%",
+    "dir": "up"
+   }
+  ]
+ },
+ "term": {
+  "term": "Controlling Stake",
+  "bangla": "নিয়ন্ত্রণকারী অংশীদারি",
+  "definition": "কোনো কোম্পানির এতটা শেয়ার (সাধারণত 50%-এর বেশি) যা দিয়ে মালিক বোর্ড, ম্যানেজমেন্ট আর বড় সিদ্ধান্ত নিয়ন্ত্রণ করতে পারে। ভারতের নিয়মে নিয়ন্ত্রণ বদলালে বা নির্দিষ্ট সীমা পেরোলে সাধারণ শেয়ারহোল্ডারদের জন্য open offer দিতে হয়।",
+  "example": "SMBC নতুন ইক্যুইটি ইস্যুর মাধ্যমে Yes Bank-এ অন্তত 62% অংশীদারি পেয়ে ব্যাংকটির নিয়ন্ত্রণ নেবে।",
+  "formula": "",
+  "tip": "Interview-তে বলো: নিয়ন্ত্রণ শুধু শেয়ারসংখ্যায় নয়, বোর্ডে মনোনয়নের ক্ষমতাতেও থাকে। Control premium আর open offer এর সঙ্গে জুড়ে দিলে উত্তর শক্তিশালী হয়।"
+ },
+ "gd": {
+  "topic": "বিদেশি ব্যাংকের হাতে ভারতীয় ব্যাংকের নিয়ন্ত্রণ: ভারতের অর্থনীতির জন্য লাভ নাকি ঝুঁকি?",
+  "context": "Japan-এর SMBC ₹53,180 কোটির নতুন ইক্যুইটির মাধ্যমে Yes Bank-এ অন্তত 62% অংশীদারি নিয়ে নিয়ন্ত্রণ নিচ্ছে। এটি ভারতের ব্যাংকিংয়ে বড় বিদেশি বিনিয়োগ হলেও জাতীয় স্বার্থ ও নিয়ন্ত্রণ নিয়ে প্রশ্ন তোলে।",
+  "for": [
+   "বড় মূলধন ঢুকলে ব্যাংকের ভিত শক্ত হয় এবং ঋণ দেওয়ার সক্ষমতা বাড়ে।",
+   "আন্তর্জাতিক ব্যাংকের অভিজ্ঞতা ও risk management ব্যবস্থা আসে।",
+   "বিদেশি বিনিয়োগ (FDI) বাড়লে ভারতের আর্থিক খাতে আস্থা বাড়ে।"
+  ],
+  "against": [
+   "ব্যাংকের সিদ্ধান্ত বিদেশি মালিকের স্বার্থে চলার ঝুঁকি থাকে।",
+   "ছোট শেয়ারহোল্ডারদের শেয়ারের দাম ও ক্ষমতা কমে যেতে পারে (dilution)।",
+   "দেশের আর্থিক ব্যবস্থায় বিদেশি প্রভাব বাড়লে নীতিগত স্বাধীনতা নিয়ে উদ্বেগ থাকে।"
+  ]
+ },
+ "blog": {
+  "title": "Fed minutes পড়ে বুঝবে কেন সুদ বাড়লে শেয়ার, সোনা আর রুপি একসঙ্গে পড়ে",
+  "topic": "আর্থিক নীতি ও সুদের হার",
+  "readMin": 5,
+  "body": [
+   "## আজকের খবর থেকে শুরু",
+   "বুধবার Fed-এর minutes প্রকাশ হতেই Wall Street টানা তৃতীয় দিন নামল, Dow 50,000-এর নিচে গেল, তেল প্রায় 3% কমল, সোনা পাঁচ সপ্তাহের নিচু দামে এল, আর ভারতে রুপি 93.68-এ নামল। একটা নথি এতগুলো বাজারকে একসঙ্গে নাড়াল কীভাবে? উত্তরটা সুদের হারে।",
+   "## Fed minutes আসলে কী",
+   "Fed-এর নীতি-নির্ধারক কমিটি (FOMC) বৈঠকের পর সিদ্ধান্ত জানায়, আর তিন সপ্তাহ পরে বৈঠকের বিস্তারিত বিবরণ প্রকাশ করে। এটাই minutes। এখানে বোঝা যায় কর্মকর্তারা কী ভাবছেন, কারা কোন দিকে ঝুঁকে আছেন। এবারের minutes-এ বলা হয়েছে \"almost all\" কর্মকর্তা আরও সুদ বাড়ানো দরকার মনে করেন এবং মূল্যস্ফীতির ঝুঁকি ওপরের দিকে। তারা শুধু ঠিক করতে পারছেন না যে 2027-এ দুইবার বাড়বে নাকি তিনবার। বর্তমানে সুদের হার 4.00%–4.25%।",
+   "## সুদের হার বাড়লে বাজারে কী ঘটে",
+   "প্রথমে শেয়ার। একটা কোম্পানির দাম হলো তার ভবিষ্যৎ আয়ের বর্তমান মূল্য। ভবিষ্যতের টাকাকে আজকের মূল্যে আনতে আমরা একটা discount rate ব্যবহার করি। সুদের হার বাড়লে discount rate বাড়ে, ফলে একই আয়ের বর্তমান মূল্য কমে। সহজ উদাহরণ: ধরো এক বছর পর তুমি 110 টাকা পাবে। ব্যাংকে সুদ 5% হলে এর আজকের মূল্য প্রায় 104.8 টাকা। সুদ 10% হলে সেটা 100 টাকা। একই ভবিষ্যৎ টাকার দাম কমে গেল। প্রযুক্তি কোম্পানির আয় আসবে অনেক দূর ভবিষ্যতে, তাই তাদের শেয়ার সবচেয়ে বেশি পড়ে। আজ Nvidia ও Alphabet-এর পতন ঠিক এই কারণে।",
+   "দ্বিতীয়ত সোনা। সোনা কোনো সুদ বা লভ্যাংশ দেয় না। সুদের হার বাড়লে ব্যাংকে টাকা রাখলে বা বন্ড কিনলে আয় হয়, তাই সোনা ধরে রাখার opportunity cost বাড়ে। সঙ্গে ডলারও শক্ত হয়, আর ডলারে দাম নির্ধারিত সোনা অন্য দেশের ক্রেতাদের কাছে ব্যয়বহুল হয়ে যায়। তাই আজ সোনা পাঁচ সপ্তাহের নিচু দামে এল।",
+   "তৃতীয়ত রুপির মতো মুদ্রা। US-এ সুদ বেশি হলে বিনিয়োগকারীরা ডলারে বন্ড বা আমানত কিনতে চান। ভারত থেকে মূলধন বেরিয়ে যেতে পারে, ডলারের চাহিদা বাড়ে, আর রুপি দুর্বল হয়। রুপি দুর্বল হলে ভারতের আমদানি ব্যয় বাড়ে, বিশেষ করে তেল, যা inflation-এ চাপ দেয়।",
+   "## তেল কেন আলাদা আচরণ করল",
+   "আজ তেলের দাম কমার মূল কারণ ছিল মার্কিন মজুত বাড়া। EIA-র তথ্যে crude মজুত 5 মিলিয়ন ব্যারেল বেড়েছে, যেখানে কমার আশা ছিল। সরবরাহ বেশি হলে দাম কমে, এটা demand-supply-র মূল নিয়ম। কিন্তু একই সঙ্গে শক্তিশালী ডলার আর মন্দার আশঙ্কাও তেলের দামে চাপ দেয়। অর্থাৎ একটা ঘটনা সবসময় একটাই কারণে হয় না; একাধিক শক্তি একসঙ্গে কাজ করে।",
+   "## ভারতের জন্য এর মানে",
+   "ভারত তেল আমদানি করে, তাই তেলের দাম কমা ভালো খবর। কিন্তু রুপি দুর্বল হলে সেই সুবিধা কিছুটা কমে যায়। RBI-কে তখন সুদের হার, মুদ্রার স্থিতিশীলতা আর বৃদ্ধির মধ্যে ভারসাম্য রাখতে হয়। একই সময়ে বিদেশি বিনিয়োগকারীরা ভারত থেকে টাকা সরালে Sensex-এর ওপরও চাপ পড়ে, যেমন আজ Sensex 0.77% কমেছে।",
+   "## আরেকটা সংযোগ: ঋণ আর কোম্পানির খরচ",
+   "সুদের হার শুধু শেয়ারবাজারে সীমাবদ্ধ নয়; কোম্পানির নিজস্ব খরচেও এর প্রভাব পড়ে। কোনো কোম্পানি ব্যাংক থেকে ঋণ নিলে সুদের হার বাড়লে তার কিস্তি বাড়ে, ফলে মুনাফা কমে। যেসব কোম্পানির ঋণ বেশি, তারা সবচেয়ে বেশি চাপে পড়ে। এজন্যই বিনিয়োগকারীরা সুদ বাড়ার সময় কম ঋণের শক্ত balance sheet-এর কোম্পানি খোঁজেন। Yes Bank-এর মতো ব্যাংকের ক্ষেত্রে অবশ্য ঋণের চেয়ে মূলধনের পর্যাপ্ততা বেশি গুরুত্বপূর্ণ, আর সে কারণেই নতুন ইক্যুইটি ঢোকা ব্যাংকের জন্য ইতিবাচক সংকেত হতে পারে। একই সঙ্গে ক্ষুদ্র ব্যবসা বা স্টার্টআপের জন্য ঋণ ব্যয়বহুল হলে তাদের সম্প্রসারণ ধীর হয়, আর কর্মসংস্থানে তার প্রভাব পড়ে।",
+   "## BBA ছাত্রের জন্য ব্যবহারিক শিক্ষা",
+   "প্রথম, কোনো সংখ্যা বা খবর দেখলে জিজ্ঞেস করো এটা কোন চ্যানেলে অন্য বাজারকে প্রভাবিত করে। সুদের হার, discount rate আর opportunity cost এই তিনটি ধারণা দিয়ে আজকের অনেক ঘটনা ব্যাখ্যা করা যায়। দ্বিতীয়ত, Fed minutes বা RBI policy প্রকাশের আগের দিনগুলোতে বাজার সতর্ক থাকে, কারণ বিনিয়োগকারীরা ইঙ্গিত খোঁজেন। তৃতীয়ত, ব্যবসার সিদ্ধান্তেও এটা কাজে লাগে: সুদের হার বাড়ার সময় ঋণ নিয়ে বিনিয়োগ করার আগে ভাবো প্রকল্পের return ঋণের খরচের চেয়ে বেশি কি না। Interview-তে এভাবে সংযোগ দেখাতে পারলে তুমি আলাদা হয়ে যাবে।",
+   "পরীক্ষার জন্য মনে রাখো: সুদ বাড়লে শেয়ারের মূল্যায়ন কমে, সোনার আকর্ষণ কমে, ডলার শক্ত হয়, আর উদীয়মান দেশের মুদ্রা দুর্বল হয়। এই চেইনটা একবার বুঝে নিলে যেকোনো মার্কেট নিউজ সহজে পড়তে পারবে।"
+  ],
+  "takeaways": [
+   "সুদের হার বাড়লে discount rate বাড়ে, তাই শেয়ারের বর্তমান মূল্য কমে।",
+   "সোনা সুদ দেয় না, তাই সুদ বাড়লে সোনা ধরে রাখার opportunity cost বাড়ে।",
+   "শক্তিশালী ডলার রুপির মতো মুদ্রাকে দুর্বল করে এবং আমদানি ব্যয় বাড়ায়।"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Fed minutes অনুযায়ী 2027 নিয়ে কর্মকর্তাদের মধ্যে প্রধান বিতর্ক কী?",
+   "options": [
+    "সুদ কমানো হবে কি না",
+    "দুইবার নাকি তিনবার সুদ বাড়ানো হবে",
+    "সুদ অপরিবর্তিত থাকবে কি না",
+    "Fed ভেঙে দেওয়া হবে কি না"
+   ],
+   "answer": 1,
+   "explain": "প্রতিবেদন অনুযায়ী 2027-এ দুইবার নাকি তিনবার hike হবে তা নিয়ে কর্মকর্তারা একমত নন।"
+  },
+  {
+   "q": "SMBC Yes Bank-এ কত শতাংশ অংশীদারি নিতে চলেছে (অন্তত)?",
+   "options": [
+    "24.99%",
+    "51%",
+    "62%",
+    "20%"
+   ],
+   "answer": 2,
+   "explain": "নতুন ইক্যুইটি ইস্যুর পর SMBC-র অংশীদারি অন্তত 62% হওয়ার কথা।"
+  },
+  {
+   "q": "বুধবার Brent crude কত ডলারে settle করেছে?",
+   "options": [
+    "$91.04",
+    "$87.03",
+    "$76.36",
+    "$89.37"
+   ],
+   "answer": 1,
+   "explain": "Brent $87.03-এ settle করেছে; $76.36 ছিল WTI।"
+  },
+  {
+   "q": "সুদের হার বাড়লে সোনার ওপর কী প্রভাব পড়ে?",
+   "options": [
+    "opportunity cost বাড়ে, দাম চাপে পড়ে",
+    "সোনা সুদ দিতে শুরু করে",
+    "সোনার চাহিদা সবসময় বাড়ে",
+    "কোনো প্রভাব পড়ে না"
+   ],
+   "answer": 0,
+   "explain": "সোনা সুদ দেয় না, তাই সুদ বাড়লে এটি ধরে রাখার opportunity cost বাড়ে।"
+  },
+  {
+   "q": "আজকের Term of the Day 'Controlling Stake' বলতে কী বোঝায়?",
+   "options": [
+    "ছোট শেয়ারহোল্ডারের অংশ",
+    "শুধু ঋণের পরিমাণ",
+    "কোম্পানির মোট আয়",
+    "কোম্পানির বোর্ড ও বড় সিদ্ধান্ত নিয়ন্ত্রণের মতো শেয়ার অংশীদারি"
+   ],
+   "answer": 3,
+   "explain": "Controlling stake মানে বোর্ড ও ম্যানেজমেন্ট নিয়ন্ত্রণের মতো অংশীদারি, সাধারণত 50%-এর বেশি।"
+  }
+ ],
+ "en": {
+  "dateLabel": "Thursday, 31 December 2026",
+  "news": [
+   {
+    "id": "n1",
+    "category": "Global · Central Banks",
+    "title": "Fed minutes: almost all officials want more rate hikes; debate is over two or three in 2027",
+    "summary": "Minutes of the Fed's 8–9 December meeting, released Wednesday, said \"almost all\" participants saw the need for further rate increases and viewed inflation risks as tilted to the upside. Officials are split on whether 2027 will bring two or three more hikes. Axios reports the Fed's preferred inflation gauge ran at 3.8% year on year through November, with core at 3.4%. The December meeting raised the policy range to 4.00%–4.25%.",
+    "why": "A live case of monetary policy: higher rates make borrowing costlier and pressure equities, gold and emerging-market currencies.",
+    "source": {
+     "name": "The National",
+     "url": "https://thenationalnews.com/business/economy/2026/12/30/fed-minutes-rate-hikes"
+    }
+   },
+   {
+    "id": "n2",
+    "category": "India · M&A and Banking",
+    "title": "Japan's SMBC to take control of Yes Bank with about ₹53,180 crore of new equity",
+    "summary": "Business Standard reports that Japan's Sumitomo Mitsui Banking Corporation (SMBC) will take control of Yes Bank. About ₹53,180 crore will come in through fresh equity at ₹22.10 per share, lifting SMBC's holding to at least 62%. The plan combines new equity, the amalgamation of SMBC's India branches and an open offer. It is expected to complete during 2027, with a Yes Bank shareholder vote on 23 January.",
+    "why": "A case on foreign investment (FDI) and takeover rules: a change of control triggers an open offer, and minority shareholder protection is core Corporate Finance.",
+    "source": {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/companies/news/smbc-yes-bank-acquisition-62-per-cent-stake-7-5-billion-deal-largest-fdi-financial-services-126123000690_1.html"
+    }
+   },
+   {
+    "id": "n3",
+    "category": "Global · Stock Markets",
+    "title": "Hawkish Fed tone sends Wall Street lower for a third day; Dow slips below 50,000",
+    "summary": "On Wednesday the S&P 500 fell 61.96 points to 7,331.44 and the Dow lost 493.43 points to 49,962.51, dropping below 50,000. The Nasdaq Composite fell 206.51 points to 24,729.82. Tech led the selling, with Nvidia down 2.5% and Alphabet down 1.2%. The S&P 500 closed at its lowest since 22 December.",
+    "why": "Higher expected rates raise the discount rate used to value future earnings, so share valuations fall. This links Valuation to the Cost of Capital.",
+    "source": {
+     "name": "WTOP (AP)",
+     "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-wednesday-12-30-2026/"
+    }
+   },
+   {
+    "id": "n4",
+    "category": "Global · Energy",
+    "title": "Oil falls nearly 3% on a US inventory build; Brent settles at $87.03",
+    "summary": "The EIA said US crude stocks rose by 5 million barrels to 428.3 million, against analyst expectations of a 2.1 million-barrel draw. Brent settled at $87.03, about 2.62% lower, and WTI at $76.36. Prices fell even though the Houthis claimed attacks on Saudi energy sites. Brent is still up about 43% this year.",
+    "why": "A simple example of how inventory data shifts supply-demand expectations. For an importer like India, cheaper oil eases the current account deficit (CAD) and inflation.",
+    "source": {
+     "name": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261231/oil-down-3-as-us-inventories-rise-prices-still-up-sharply-for-year"
+    }
+   },
+   {
+    "id": "n5",
+    "category": "India · Stock Market",
+    "title": "Sensex falls for a second day to 81,546; Nifty ends at 25,079",
+    "summary": "The Sensex closed 635.56 points (0.77%) lower at 81,546.42, and the Nifty 50 fell 196.20 points (0.78%) to 25,078.65. Markets opened higher, but the Sensex gave up about 1,394 points from its day high of 82,940.27. Nifty Realty gained, while the Nifty Smallcap 100 dropped 1.94%.",
+    "why": "Good practice for reading intraday volatility and market breadth: a small fall in the index with a bigger fall in smallcaps signals rising risk aversion.",
+    "source": {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-30-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-share-price-ipo-today-126123000078_1.html"
+    }
+   },
+   {
+    "id": "n6",
+    "category": "Europe · M&A",
+    "title": "Liberty Global to sell 56.8% of Wyre to Ardian for €711 million",
+    "summary": "Liberty Global announced that a 56.8% stake in Wyre, its network joint venture in Flanders, will be sold to Ardian for €711 million. Telenet's 33.4% brings gross proceeds of €418 million and Liberty Global's 23.4% brings €293 million. Completion is expected in mid-2027, subject to European Commission merger clearance. Liberty Global will keep about 10%.",
+    "why": "An example of divestiture and deleveraging: sell part of an asset to cut debt. Regulatory approval adds time and risk to any M&A deal.",
+    "source": {
+     "name": "SEC filing (Liberty Global)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001570585/000157058526000178/ex991libertyglobalannounce.htm"
+    }
+   },
+   {
+    "id": "n7",
+    "category": "India · Currency",
+    "title": "Rupee slips 5 paise to 93.68 as the dollar stays strong",
+    "summary": "The rupee closed 5 paise lower at 93.68 per dollar (provisional) on Wednesday, hit by a stronger dollar and US–Cuba and West Asia tensions. FXStreet noted the rupee fell for a fourth straight session, with traders expecting at least one Fed hike in Q1 2027. A dealer sees Thursday's range at 93.25–94.",
+    "why": "Exchange rates and interest-rate differentials: higher US rates pull capital into dollars, weaken the rupee and raise import costs.",
+    "source": {
+     "name": "Daily Pioneer (PTI)",
+     "url": "https://dailypioneer.com/business/rupee-falls-5-paise-to-close-at-9368-against-us-dollar"
+    }
+   }
+  ],
+  "market": {
+   "asOf": "Close of Wednesday, 30 December 2026",
+   "items": [
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": "7,331.44",
+     "change": "-0.84%",
+     "dir": "down"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": "49,962.51",
+     "change": "-0.98%",
+     "dir": "down"
+    },
+    {
+     "name": "Nasdaq",
+     "region": "US",
+     "value": "24,729.82",
+     "change": "-0.83%",
+     "dir": "down"
+    },
+    {
+     "name": "Sensex",
+     "region": "India",
+     "value": "81,546.42",
+     "change": "-0.77%",
+     "dir": "down"
+    },
+    {
+     "name": "Nifty 50",
+     "region": "India",
+     "value": "25,078.65",
+     "change": "-0.78%",
+     "dir": "down"
+    },
+    {
+     "name": "Brent Crude",
+     "region": "$ per barrel",
+     "value": "87.03",
+     "change": "-2.62%",
+     "dir": "down"
+    },
+    {
+     "name": "Gold",
+     "region": "$ per ounce",
+     "value": "3,522.00",
+     "change": "-0.57%",
+     "dir": "down"
+    },
+    {
+     "name": "USD/INR",
+     "region": "₹ per $",
+     "value": "93.68",
+     "change": "+0.05%",
+     "dir": "up"
+    }
+   ]
+  },
+  "term": {
+   "term": "Controlling Stake",
+   "bangla": "A shareholding big enough to run the company",
+   "definition": "A shareholding (usually above 50%) large enough for the owner to control the board, management and major decisions. Under Indian rules, a change of control or crossing set thresholds requires an open offer to other shareholders.",
+   "example": "By issuing fresh equity, SMBC will hold at least 62% of Yes Bank and take control of the bank.",
+   "formula": "",
+   "tip": "In interviews say that control is about the power to nominate directors, not just share count. Linking it to control premium and open offers strengthens your answer."
+  },
+  "gd": {
+   "topic": "Foreign bank controlling an Indian bank: gain or risk for India's economy?",
+   "context": "Japan's SMBC will take control of Yes Bank with at least 62% after about ₹53,180 crore of fresh equity. It is a large foreign investment in Indian banking, but raises questions about national interest and control.",
+   "for": [
+    "Large fresh capital strengthens the bank's balance sheet and lending capacity.",
+    "It brings global experience and risk-management systems.",
+    "More FDI raises confidence in India's financial sector."
+   ],
+   "against": [
+    "Decisions could be driven by the foreign owner's interests.",
+    "Small shareholders may face dilution of value and influence.",
+    "Rising foreign influence in finance raises policy-independence concerns."
+   ]
+  },
+  "blog": {
+   "title": "Reading the Fed minutes: why higher rates hit stocks, gold and the rupee together",
+   "topic": "Monetary Policy and Interest Rates",
+   "readMin": 5,
+   "body": [
+    "## Starting from today's news",
+    "When the Fed minutes came out on Wednesday, Wall Street fell for a third day, the Dow dropped below 50,000, oil fell nearly 3%, gold sank to a five-week low and the rupee slipped to 93.68. How can one document move so many markets? The answer is the interest rate.",
+    "## What the minutes are",
+    "After each meeting the Fed's policy committee (FOMC) announces its decision, and about three weeks later publishes a detailed record: the minutes. They show what officials are thinking. These minutes said \"almost all\" participants saw the need for more rate increases, with inflation risks tilted upward. They just can't agree whether 2027 brings two hikes or three. The current range is 4.00%–4.25%.",
+    "## What happens to markets when rates rise",
+    "First, shares. A company's value is the present value of its future earnings. To bring future money to today's value we use a discount rate. When interest rates rise, the discount rate rises and the same earnings are worth less today. Example: you will receive 110 in a year. At 5% interest its value today is about 104.8. At 10% it is 100. The same future money is worth less. Technology companies earn far in the future, so their shares fall most. Today's drop in Nvidia and Alphabet fits this.",
+    "Second, gold. Gold pays no interest or dividend. When rates rise, deposits and bonds pay more, so the opportunity cost of holding gold rises. A stronger dollar also makes dollar-priced gold costlier for foreign buyers. That is why gold hit a five-week low.",
+    "Third, currencies like the rupee. When US rates are high, investors want dollar bonds and deposits. Capital can leave India, demand for dollars rises and the rupee weakens. A weaker rupee raises import costs, especially oil, which pushes inflation up.",
+    "## Why oil behaved differently",
+    "Oil fell mainly because US inventories rose. The EIA showed crude stocks up 5 million barrels when a draw was expected. More supply means lower prices, the basic demand-supply rule. A strong dollar and growth worries also weigh on oil. One event rarely has a single cause; several forces work together.",
+    "## What it means for India",
+    "India imports oil, so cheaper oil is good news. But a weaker rupee eats into that gain. The RBI must balance interest rates, currency stability and growth. When foreign investors pull money out, the Sensex also comes under pressure, as it did today with a 0.77% fall.",
+    "## Another link: debt and company costs",
+    "Interest rates do not stop at the stock market; they also change a company's own costs. If a company has bank loans, higher rates raise its instalments and cut profit. Highly indebted firms feel the most pressure, which is why investors look for strong balance sheets with low debt when rates rise. For a bank like Yes Bank, capital adequacy matters more than debt, so fresh equity can be a positive signal. Meanwhile small businesses and startups find loans costlier, which slows their expansion and affects hiring.",
+    "## A practical lesson for BBA students",
+    "First, whenever you see a headline, ask through which channel it affects other markets. Interest rate, discount rate and opportunity cost explain a lot of today's events. Second, markets are cautious before Fed minutes or RBI policy releases because investors hunt for hints. Third, it applies to business decisions too: before borrowing to invest in a period of rising rates, check whether the project's return beats the cost of debt. Showing this link in an interview will set you apart.",
+    "For exams remember: higher rates lower share valuations, reduce gold's appeal, strengthen the dollar and weaken emerging-market currencies. Once you understand this chain, any market news becomes easier to read."
+   ],
+   "takeaways": [
+    "Higher rates raise the discount rate, so the present value of shares falls.",
+    "Gold pays no interest, so higher rates raise the opportunity cost of holding it.",
+    "A strong dollar weakens currencies like the rupee and raises import costs."
+   ]
+  },
+  "quiz": [
+   {
+    "q": "What is the main debate among Fed officials about 2027, per the minutes?",
+    "options": [
+     "Whether to cut rates",
+     "Whether to raise rates two or three times",
+     "Whether rates stay unchanged",
+     "Whether to abolish the Fed"
+    ],
+    "answer": 1,
+    "explain": "Per the report, officials are split on two versus three hikes in 2027."
+   },
+   {
+    "q": "What stake will SMBC hold in Yes Bank (at least)?",
+    "options": [
+     "24.99%",
+     "51%",
+     "62%",
+     "20%"
+    ],
+    "answer": 2,
+    "explain": "After the fresh equity issue SMBC's holding is expected to be at least 62%."
+   },
+   {
+    "q": "At what price did Brent crude settle on Wednesday?",
+    "options": [
+     "$91.04",
+     "$87.03",
+     "$76.36",
+     "$89.37"
+    ],
+    "answer": 1,
+    "explain": "Brent settled at $87.03; $76.36 was WTI."
+   },
+   {
+    "q": "What happens to gold when interest rates rise?",
+    "options": [
+     "Opportunity cost rises, pressuring its price",
+     "Gold starts paying interest",
+     "Gold demand always rises",
+     "No effect"
+    ],
+    "answer": 0,
+    "explain": "Gold pays no interest, so higher rates raise the opportunity cost of holding it."
+   },
+   {
+    "q": "What does today's term 'Controlling Stake' mean?",
+    "options": [
+     "A small shareholder's holding",
+     "Only the amount of debt",
+     "A company's total income",
+     "A shareholding big enough to control the board and key decisions"
+    ],
+    "answer": 3,
+    "explain": "A controlling stake is enough ownership, usually above 50%, to control the board and management."
+   }
+  ],
+  "caseStudy": {
+   "week": "2026-W53",
+   "weekLabel": "28 December 2026 – 3 January 2027",
+   "company": "Amazon Prime",
+   "title": "Amazon Prime: how one subscription changed the way customers shop",
+   "concept": "Customer loyalty, switching cost and the subscription model",
+   "intro": "In 2005 Amazon launched Prime: for a fixed annual fee, fast delivery on unlimited orders. Many thought Amazon would lose money on it. It later became Amazon's most powerful customer-retention tool.",
+   "sections": [
+    {
+     "h": "What it did",
+     "p": "In February 2005 Amazon Prime launched in the US: pay $79 a year and get two-day shipping with no minimum order. Video, Music and other perks were added later, so membership became a package rather than just a shipping discount."
+    },
+    {
+     "h": "The result",
+     "p": "Amazon itself said that by 2021 it had more than 200 million Prime members worldwide. The US annual fee rose step by step to $99, $119 and $139, and members generally stayed."
+    },
+    {
+     "h": "Why it worked",
+     "p": "Paying the fee upfront makes members think 'my shipping is free', so they buy more on Amazon instead of other sites, raising switching costs. More shoppers attract more sellers, more products and lower costs, which draw more shoppers (a flywheel)."
+    },
+    {
+     "h": "Risks and criticism",
+     "p": "Amazon bears the cost of free shipping, so balancing fee and cost is hard. In 2023 the US FTC alleged that sign-up and cancellation flows misled customers; in 2025 a settlement of about $2.5 billion followed. A lock-in strategy also depends on customer trust."
+    }
+   ],
+   "lesson": "A subscription model brings recurring revenue and changes customer behaviour. But success depends on members truly getting value, and a transparent way to cancel is part of brand trust.",
+   "question": "Think of a subscription you use (OTT or a delivery pass). What are its switching costs? How does the company keep you, and when could that become unethical?"
+  }
+ }
+}

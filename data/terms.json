@@ -1,6 +1,23 @@
 {
  "terms": [
   {
+   "date": "2026-12-31",
+   "term": "Controlling Stake",
+   "bangla": "নিয়ন্ত্রণকারী অংশীদারি",
+   "definition": "কোনো কোম্পানির এতটা শেয়ার (সাধারণত 50%-এর বেশি) যা দিয়ে মালিক বোর্ড, ম্যানেজমেন্ট আর বড় সিদ্ধান্ত নিয়ন্ত্রণ করতে পারে। ভারতের নিয়মে নিয়ন্ত্রণ বদলালে বা নির্দিষ্ট সীমা পেরোলে সাধারণ শেয়ারহোল্ডারদের জন্য open offer দিতে হয়।",
+   "example": "SMBC নতুন ইক্যুইটি ইস্যুর মাধ্যমে Yes Bank-এ অন্তত 62% অংশীদারি পেয়ে ব্যাংকটির নিয়ন্ত্রণ নেবে।",
+   "formula": "",
+   "tip": "Interview-তে বলো: নিয়ন্ত্রণ শুধু শেয়ারসংখ্যায় নয়, বোর্ডে মনোনয়নের ক্ষমতাতেও থাকে। Control premium আর open offer এর সঙ্গে জুড়ে দিলে উত্তর শক্তিশালী হয়।",
+   "en": {
+    "term": "Controlling Stake",
+    "bangla": "A shareholding big enough to run the company",
+    "definition": "A shareholding (usually above 50%) large enough for the owner to control the board, management and major decisions. Under Indian rules, a change of control or crossing set thresholds requires an open offer to other shareholders.",
+    "example": "By issuing fresh equity, SMBC will hold at least 62% of Yes Bank and take control of the bank.",
+    "formula": "",
+    "tip": "In interviews say that control is about the power to nominate directors, not just share count. Linking it to control premium and open offers strengthens your answer."
+   }
+  },
+  {
    "date": "2026-12-30",
    "term": "Free Float",
    "bangla": "ফ্রি ফ্লোট (উন্মুক্ত শেয়ার সংখ্যা)",
