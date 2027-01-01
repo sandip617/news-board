@@ -1,6 +1,23 @@
 {
  "terms": [
   {
+   "date": "2027-01-01",
+   "term": "Safe-Haven Asset",
+   "bangla": "নিরাপদ আশ্রয়ের সম্পদ",
+   "definition": "যে সম্পদের দাম বাজার অস্থির বা সংকটের সময় স্থির থাকে বা বাড়ে বলে বিনিয়োগকারীরা আশা করেন, যেমন সোনা, সরকারি বন্ড বা শক্তিশালী মুদ্রা। তবে এটি গ্যারান্টি নয়: সুদের হার বাড়লে বা ডলার শক্ত হলে safe-haven-ও পড়তে পারে।",
+   "example": "2026-এ যুদ্ধ আর অস্থিরতার বছরেও সোনা প্রায় 18% কমেছে, কারণ ডলার শক্ত হয়েছে আর সুদ বাড়ার প্রত্যাশা ছিল।",
+   "formula": "",
+   "tip": "Interview-তে বলো: safe-haven ধারণাটি সবসময় সত্য নয়; সুদের হার আর ডলারের গতি দেখে সোনার opportunity cost বিচার করতে হয়। 2026-এর সোনার পতন উদাহরণ দাও।",
+   "en": {
+    "term": "Safe-Haven Asset",
+    "bangla": "An asset expected to hold its value in a crisis",
+    "definition": "An asset whose price investors expect to hold steady or rise when markets are turbulent, such as gold, government bonds or a strong currency. It is not a guarantee: when interest rates rise or the dollar strengthens, safe havens can fall too.",
+    "example": "Even in a year of war and turbulence, gold fell about 18% in 2026 because the dollar strengthened and investors expected higher rates.",
+    "formula": "",
+    "tip": "In interviews say that the safe-haven idea does not always hold; judge gold's opportunity cost by interest rates and the dollar. Use 2026's gold fall as your example."
+   }
+  },
+  {
    "date": "2026-12-31",
    "term": "Controlling Stake",
    "bangla": "নিয়ন্ত্রণকারী অংশীদারি",

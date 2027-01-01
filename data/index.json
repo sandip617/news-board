@@ -1,6 +1,13 @@
 {
- "latest": "2026-12-31",
+ "latest": "2027-01-01",
  "days": [
+  {
+   "date": "2027-01-01",
+   "label": "১ জানুয়ারি ২০২৭, শুক্রবার",
+   "headline": "Iran-এ নতুন হামলার জল্পনায় Brent প্রায় 7% বেড়ে $90.33, 2026-এ বার্ষিক লাভ 5 বছরের মধ্যে সবচেয়ে বড়",
+   "labelEn": "Friday, 1 January 2027",
+   "headlineEn": "Brent jumps about 7% to $90.33 on reports of new Iran strikes; biggest annual gain in five years"
+  },
   {
    "date": "2026-12-31",
    "label": "৩১ ডিসেম্বর ২০২৬, বৃহস্পতিবার",

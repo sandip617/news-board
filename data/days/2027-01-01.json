@@ -1,0 +1,573 @@
+{
+ "date": "2027-01-01",
+ "dateLabel": "১ জানুয়ারি ২০২৭, শুক্রবার",
+ "edition": 1,
+ "updatedAt": "2027-01-01T07:00:00+05:30",
+ "generatedBy": "claude",
+ "caseStudy": {
+  "week": "2026-W53",
+  "weekLabel": "২৮ ডিসেম্বর ২০২৬ – ৩ জানুয়ারি ২০২৭",
+  "company": "Amazon Prime",
+  "title": "Amazon Prime: একটি সাবস্ক্রিপশন কীভাবে গ্রাহকের কেনাকাটার অভ্যাস বদলে দিল",
+  "concept": "Customer loyalty, switching cost ও subscription মডেল",
+  "intro": "2005 সালে Amazon চালু করে Prime, বছরে একটি নির্দিষ্ট ফি-র বিনিময়ে অসীমসংখ্যক অর্ডারে দ্রুত ডেলিভারি। সে সময় অনেকের মনে হয়েছিল এতে Amazon-এর লোকসান হবে। পরে সেটিই Amazon-এর সবচেয়ে শক্তিশালী গ্রাহক-ধরে-রাখার (customer retention) হাতিয়ার হয়ে দাঁড়ায়।",
+  "sections": [
+   {
+    "h": "কী করেছিল",
+    "p": "February 2005-এ US-এ Amazon Prime চালু হয়: বছরে $79 দিলে কোনো ন্যূনতম অর্ডার ছাড়াই দুই দিনে ডেলিভারি। পরে Prime-এর সঙ্গে Video, Music-সহ আরও সুবিধা যোগ হয়, ফলে সদস্যপদ শুধু ডেলিভারির ছাড় না থেকে একটা প্যাকেজ হয়ে ওঠে।"
+   },
+   {
+    "h": "ফলাফল",
+    "p": "Amazon নিজেই জানিয়েছে, 2021 সালের মধ্যে বিশ্বে 200 মিলিয়নের বেশি Prime সদস্য ছিল। US-এ বার্ষিক ফি ধাপে ধাপে বেড়ে $99, $119 ও $139 হয়েছে, এবং গ্রাহকরা সাধারণত সদস্য থেকে গেছেন।"
+   },
+   {
+    "h": "কেন কাজ করল",
+    "p": "বার্ষিক ফি আগে দিয়ে দেওয়ায় 'আমার তো ডেলিভারি ফ্রি' মানসিকতায় সদস্যরা অন্য সাইটের বদলে Amazon-এই বেশি কেনেন। এতে switching cost বাড়ে। বেশি ক্রেতা মানে বেশি বিক্রেতা, বেশি পণ্য ও কম খরচ, যা আবার আরও ক্রেতা টানে (flywheel)।"
+   },
+   {
+    "h": "ঝুঁকি আর সমালোচনা",
+    "p": "ফ্রি ডেলিভারির খরচ Amazon-কেই বহন করতে হয়, তাই ফি ও খরচের ভারসাম্য রাখা কঠিন। 2023 সালে US-এর FTC অভিযোগ আনে যে সাইন-আপ ও বাতিল করার পদ্ধতিতে গ্রাহককে বিভ্রান্ত করা হয়েছে; 2025 সালে প্রায় $2.5 বিলিয়নের একটি settlement হয়। অর্থাৎ লক-ইন কৌশলে গ্রাহকের আস্থার প্রশ্নও জড়িয়ে থাকে।"
+   }
+  ],
+  "lesson": "Subscription মডেল শুধু নিয়মিত আয় আনে না, গ্রাহকের আচরণও বদলে দেয়। তবে এর সাফল্য নির্ভর করে সদস্য সত্যিই মূল্য পাচ্ছেন কি না তার ওপর, আর বাতিল করার পথ স্বচ্ছ রাখাও ব্র্যান্ডের আস্থার অংশ।",
+  "question": "তোমার পছন্দের কোনো সাবস্ক্রিপশন সেবার (যেমন OTT বা delivery pass) switching cost কী কী? কোম্পানি কীভাবে গ্রাহককে ধরে রাখে, আর সেটা কখন অনৈতিক হয়ে যেতে পারে?"
+ },
+ "news": [
+  {
+   "id": "n1",
+   "category": "বিশ্ব · জ্বালানি",
+   "title": "Iran-এ নতুন হামলার জল্পনায় Brent প্রায় 7% বেড়ে $90.33, 2026-এ বার্ষিক লাভ 5 বছরের মধ্যে সবচেয়ে বড়",
+   "summary": "বৃহস্পতিবার, 2026-এর শেষ ট্রেডিং দিনে Brent crude প্রায় 7% বেড়ে $90.33 প্রতি ব্যারেলে সেটল করেছে। US WTI futures 5.9% বেড়ে $80.87। New York Times জানিয়েছে, Trump Iran-এ নতুন বড় হামলার কথা ভাবছেন; Axios-কে Trump বলেছেন, এখনও সিদ্ধান্ত হয়নি। পুরো 2026-এ Brent প্রায় 48% এবং WTI প্রায় 41% বেড়েছে। Brent-এর 2026-এর সর্বোচ্চ settlement ছিল 31 March-এ $118.35।",
+   "why": "এটি supply shock-এর জীবন্ত উদাহরণ: জ্বালানির জোগান নিয়ে ভয় বাড়লে দাম লাফায়, আর তেলের চাহিদা স্বল্পমেয়াদে অনমনীয় (inelastic) বলে দাম সহজে নামে না। ভারতের মতো আমদানিকারক দেশে এর ফলে cost-push inflation আর rupee-তে চাপ তৈরি হয়।",
+   "source": {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+   }
+  },
+  {
+   "id": "n2",
+   "category": "বিশ্ব · শেয়ার বাজার",
+   "title": "2026 শেষ হলো S&P 500-এর 6.1% লাভে, 2022-এর পর সবচেয়ে দুর্বল বার্ষিক ফল",
+   "summary": "বৃহস্পতিবার S&P 500 0.9% কমে 7,265.61, Dow 441.73 পয়েন্ট (0.9%) কমে 49,520.78 এবং Nasdaq 1% কমে 24,493.17-এ বন্ধ হয়েছে। বছরে S&P 500 বেড়েছে প্রায় 6.1%, Nasdaq 5.4% এবং Dow 3%। এটি 2022-এর পর S&P 500-এর সবচেয়ে দুর্বল বার্ষিক লাভ। শেষ সপ্তাহে S&P 500 কমেছে 2.2%।",
+   "why": "বাজারের বার্ষিক return দিয়ে পুরো গল্প বোঝা যায় না: বছরের শেষ দিকের পতন দেখায় কীভাবে ঝুঁকি (risk) আর সুদের হারের প্রত্যাশা দাম বদলায়। Portfolio-তে volatility আর time horizon পড়ার সময় এই উদাহরণ কাজে লাগবে।",
+   "source": {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-slide-end-bumpy-2026-215406862.html"
+   }
+  },
+  {
+   "id": "n3",
+   "category": "ভারত · শেয়ার বাজার",
+   "title": "Sensex 702 পয়েন্ট বেড়ে 82,249.19-এ 2026 শেষ করল, কিন্তু 10 বছরের বার্ষিক জয়ের ধারা থামল",
+   "summary": "2026-এর শেষ সেশনে Sensex 702.77 পয়েন্ট (0.86%) বেড়ে 82,249.19 এবং Nifty 231.25 পয়েন্ট (0.92%) বেড়ে 25,309.90-এ বন্ধ হয়েছে। তবু দুই সূচকই বছর শেষ করেছে নিচে, যা 2015-র পর প্রথম বার্ষিক পতন। বিশ্লেষকদের মতে কারণ ছিল West Asia যুদ্ধ, চড়া crude oil, বিদেশি বিনিয়োগকারীদের (FPI) টানা বিক্রি আর দুর্বল রুপি।",
+   "why": "FPI flow, তেলের দাম আর মুদ্রার দুর্বলতা একসঙ্গে কীভাবে একটি বাজারকে টানে, তা বোঝার জন্য এটি দারুণ case। Macroeconomics-এর external sector অধ্যায়ের সঙ্গে মেলাও।",
+   "source": {
+    "name": "Nation Press",
+    "url": "https://www.nationpress.com/sciencetech/sensex-jumps-702-pts-but-2026-ends-in-the-red"
+   }
+  },
+  {
+   "id": "n4",
+   "category": "ভারত · মুদ্রা",
+   "title": "রুপি 2026 শেষ করল $1 = ₹93.45-এ, টানা নবম বার্ষিক পতন",
+   "summary": "বৃহস্পতিবার রুপি 26 paise বেড়ে 93.45 (provisional)-এ বন্ধ হয়েছে, তবু বছরে প্রায় 4% দুর্বল হয়েছে। এটি রুপির নবম বার্ষিক পতন। মে মাসে রুপি প্রায় ₹96.96 প্রতি ডলারের রেকর্ড নিচু স্তরে পৌঁছেছিল। বিশ্লেষকরা বলছেন চড়া তেলের দাম আর বিদেশি বিনিয়োগ বেরিয়ে যাওয়া রুপিতে চাপ রেখেছে।",
+   "why": "Exchange rate আর balance of payments পড়ার সময় মনে রাখো: দুর্বল রুপি রপ্তানিকারকদের সুবিধা দেয়, কিন্তু আমদানিকৃত তেল ও যন্ত্রাংশের খরচ বাড়ায়।",
+   "source": {
+    "name": "Deccan Herald",
+    "url": "https://www.deccanherald.com/business/rupee-ends-2026-at-9345us-dollar-registers-ninth-annual-drop-4273415"
+   }
+  },
+  {
+   "id": "n5",
+   "category": "বিশ্ব · কমোডিটি",
+   "title": "2026-এ সোনা প্রায় 18% কমেছে, 2013-র পর সবচেয়ে খারাপ বছর",
+   "summary": "Spot gold 2026 শেষ করেছে প্রায় $3,500–3,600 প্রতি আউন্সের মধ্যে, বছরে প্রায় 18% কমে। জানুয়ারির শীর্ষ ছিল প্রায় $5,594.82। রিপোর্টে কারণ হিসেবে শক্তিশালী ডলার আর সুদ বাড়ার প্রত্যাশার কথা বলা হয়েছে। ডলার বছরে প্রায় 9% বেড়েছে।",
+   "why": "সোনাকে সাধারণত safe-haven asset ধরা হয়, কিন্তু সুদের হার বাড়লে আর ডলার শক্ত হলে সোনা ধরে রাখার opportunity cost বেড়ে যায়। Asset allocation-এর প্রশ্নে এই উদাহরণ দাও।",
+   "source": {
+    "name": "FinanceFeeds",
+    "url": "https://financefeeds.com/gold-price-today-2026-last-session-down-18/"
+   }
+  },
+  {
+   "id": "n6",
+   "category": "বিশ্ব · বন্ড বাজার",
+   "title": "2026 শেষে 10-year US Treasury yield প্রায় 5%; 2027-এও ওই স্তরের কাছাকাছি থাকার পূর্বাভাস",
+   "summary": "রিপোর্ট অনুযায়ী 10-year Treasury yield 2026 শেষ করেছে প্রায় 5%-এ। Morgan Stanley, JPMorgan ও Barclays 2027-এর শেষেও yield প্রায় 5% থাকবে বলে আশা করছে, আর Goldman Sachs-এর পূর্বাভাস 4.6%-এ নামবে।",
+   "why": "Bond yield বাড়া মানে সরকার ও কোম্পানির ঋণের খরচ বাড়া; শেয়ারের valuation-ও চাপে পড়ে। Time value of money আর discount rate-এর সঙ্গে এটি সরাসরি যুক্ত।",
+   "source": {
+    "name": "GlobeSt",
+    "url": "https://globest.com/2026/12/23/10-year-treasury-yield-forecast-to-stay-at-5-for-most-of-2027/"
+   }
+  },
+  {
+   "id": "n7",
+   "category": "বিশ্ব · চীন",
+   "title": "চীনের কারখানা সূচক (PMI) টানা তৃতীয় মাসে 50-এর নিচে: December-এ 49.5",
+   "summary": "চীনের সরকারি manufacturing PMI November-এর 49.4 থেকে সামান্য বেড়ে December-এ 49.5 হয়েছে, তবু টানা তৃতীয় মাসে 50-এর নিচে, অর্থাৎ সংকোচন। Equipment manufacturing PMI 50.2 এবং high-tech 50.4, দুটিই সম্প্রসারণে। নতুন অর্ডারের সূচক 49.3।",
+   "why": "PMI 50-এর ওপরে মানে সম্প্রসারণ, নিচে মানে সংকোচন। এটি একটি leading indicator, তাই business cycle পড়ার সময় উদাহরণ হিসেবে কাজে লাগবে।",
+   "source": {
+    "name": "StockAnalysis",
+    "url": "https://stockanalysis.com/news/china-official-manufacturing-pmi-december-2026/"
+   }
+  },
+  {
+   "id": "n8",
+   "category": "ভারত · অর্থনীতি",
+   "title": "ভারতের flash composite PMI 58.2-এ, সাত মাসের উচ্চতায়: December-এর প্রাথমিক হিসাব",
+   "summary": "16 December প্রকাশিত HSBC flash হিসাবে ভারতের composite PMI বেড়ে 58.2 হয়েছে, যা সাত মাসের মধ্যে সর্বোচ্চ। Flash manufacturing PMI 56.5, আগের মাসের 55.7 থেকে বেশি। এটি চূড়ান্ত তথ্য নয়; final PMI পরে প্রকাশ হবে।",
+   "why": "Flash আর final estimate-এর পার্থক্য বোঝা জরুরি: প্রাথমিক সমীক্ষা দ্রুত সংকেত দেয়, কিন্তু সংশোধন হতে পারে।",
+   "source": {
+    "name": "Business Standard",
+    "url": "https://www.business-standard.com/economy/news/india-s-flash-composite-pmi-rises-to-58-2-in-december-as-orders-pick-up-126121600274_1.html"
+   }
+  }
+ ],
+ "market": {
+  "asOf": "৩১ ডিসেম্বর ২০২৬, বৃহস্পতিবারের ক্লোজিং",
+  "items": [
+   {
+    "name": "S&P 500",
+    "region": "US",
+    "value": "7,265.61",
+    "change": "-0.9%",
+    "dir": "down"
+   },
+   {
+    "name": "Dow Jones",
+    "region": "US",
+    "value": "49,520.78",
+    "change": "-0.9%",
+    "dir": "down"
+   },
+   {
+    "name": "Nasdaq",
+    "region": "US",
+    "value": "24,493.17",
+    "change": "-1.0%",
+    "dir": "down"
+   },
+   {
+    "name": "Sensex",
+    "region": "ভারত",
+    "value": "82,249.19",
+    "change": "+0.86%",
+    "dir": "up"
+   },
+   {
+    "name": "Nifty 50",
+    "region": "ভারত",
+    "value": "25,309.90",
+    "change": "+0.92%",
+    "dir": "up"
+   },
+   {
+    "name": "Brent Crude",
+    "region": "$ প্রতি ব্যারেল",
+    "value": "90.33",
+    "change": "+7%",
+    "dir": "up"
+   },
+   {
+    "name": "USD/INR",
+    "region": "₹ প্রতি $",
+    "value": "93.45",
+    "change": "-26 paise",
+    "dir": "down"
+   }
+  ]
+ },
+ "term": {
+  "term": "Safe-Haven Asset",
+  "bangla": "নিরাপদ আশ্রয়ের সম্পদ",
+  "definition": "যে সম্পদের দাম বাজার অস্থির বা সংকটের সময় স্থির থাকে বা বাড়ে বলে বিনিয়োগকারীরা আশা করেন, যেমন সোনা, সরকারি বন্ড বা শক্তিশালী মুদ্রা। তবে এটি গ্যারান্টি নয়: সুদের হার বাড়লে বা ডলার শক্ত হলে safe-haven-ও পড়তে পারে।",
+  "example": "2026-এ যুদ্ধ আর অস্থিরতার বছরেও সোনা প্রায় 18% কমেছে, কারণ ডলার শক্ত হয়েছে আর সুদ বাড়ার প্রত্যাশা ছিল।",
+  "formula": "",
+  "tip": "Interview-তে বলো: safe-haven ধারণাটি সবসময় সত্য নয়; সুদের হার আর ডলারের গতি দেখে সোনার opportunity cost বিচার করতে হয়। 2026-এর সোনার পতন উদাহরণ দাও।"
+ },
+ "gd": {
+  "topic": "দুর্বল রুপি কি ভারতের জন্য ভালো না খারাপ?",
+  "context": "রুপি 2026 শেষ করেছে $1 = ₹93.45-এ, টানা নবম বার্ষিক পতন; একই সময়ে Brent বছরে প্রায় 48% বেড়েছে। দুর্বল মুদ্রা রপ্তানিকারকদের সুবিধা দিলেও আমদানির খরচ বাড়ায়।",
+  "for": [
+   "রপ্তানি পণ্য বিদেশি ক্রেতার কাছে সস্তা হয়, ফলে IT ও পণ্য রপ্তানি বাড়ার সুযোগ থাকে।",
+   "প্রবাসীদের পাঠানো অর্থ (remittance) রুপিতে বেশি মূল্য পায়।",
+   "আমদানি ব্যয়বহুল হওয়ায় দেশীয় উৎপাদনের দিকে ঝোঁক বাড়তে পারে।"
+  ],
+  "against": [
+   "তেল ও যন্ত্রাংশ আমদানির খরচ বাড়ে, ফলে মূল্যস্ফীতি বাড়ে।",
+   "বিদেশি ঋণ পরিশোধের বোঝা রুপিতে বেড়ে যায়।",
+   "বিদেশি বিনিয়োগকারীরা ডলার-হিসাবে ক্ষতির ভয়ে টাকা তুলে নিতে পারেন।"
+  ]
+ },
+ "blog": {
+  "title": "এক বছরের return আসলে কত: Nominal, real আর currency-adjusted হিসাব",
+  "topic": "Nominal vs real vs currency-adjusted return",
+  "readMin": 5,
+  "body": [
+   "2026 শেষ হলো এক অদ্ভুত ছবি নিয়ে। Nifty আর Sensex বছরের শেষ দিনে বাড়ল, তবু পুরো বছরের হিসাবে 2015-র পর প্রথমবার নিচে। একই সময়ে রুপি ডলারের বিপরীতে প্রায় 4% দুর্বল হয়েছে। প্রশ্ন হলো, একজন বিনিয়োগকারী আসলে কত লাভ বা ক্ষতিতে থাকলেন? উত্তরটা নির্ভর করে তুমি কোন মাপকাঠিতে দেখছ তার ওপর।",
+   "## Nominal return কী",
+   "Nominal return হলো বাজারে যে সূচক বা দাম দেখা যায় সেই পরিবর্তন, মুদ্রাস্ফীতি বা মুদ্রার দাম ধরা ছাড়া। ধরো তোমার 100 টাকার শেয়ার এক বছরে 103 টাকা হলো, তাহলে nominal return 3%। এটাই সবচেয়ে সহজ হিসাব, আর সংবাদে বেশিরভাগ সময় এটাই দেখানো হয়।",
+   "## Real return কী",
+   "Real return মানে মূল্যস্ফীতি বাদ দেওয়ার পর আসল ক্রয়ক্ষমতার লাভ। মোটামুটি হিসাব: real return ≈ nominal return − inflation। যদি তোমার 3% nominal লাভ হয় কিন্তু জিনিসপত্রের দাম 5% বেড়ে যায়, তাহলে তোমার ক্রয়ক্ষমতা প্রায় 2% কমল। তাই সুদের হার, FD বা বন্ড বিচার করার সময় সবসময় inflation-এর সঙ্গে তুলনা করতে হয়।",
+   "## Currency-adjusted return কী",
+   "বিদেশি বিনিয়োগকারী ভারতে টাকা ঢালেন ডলারে, ফেরত নেন ডলারেই। তাই তাঁর কাছে রুপির দাম পড়াও ক্ষতি। একটি সরল উদাহরণ: ধরো Nifty প্রায় 3% কমল আর রুপি প্রায় 4% দুর্বল হলো। তাহলে ডলারে তাঁর ক্ষতি প্রায় 7% (0.97 ÷ 1.04 ≈ 0.93)। এটি একটি আনুমানিক দৃষ্টান্ত, সঠিক বিনিয়োগ-হিসাব নয়, কিন্তু ধারণাটা পরিষ্কার: শেয়ারের পতন আর মুদ্রার পতন একসঙ্গে জুড়ে যায়।",
+   "## আজকের খবরের সঙ্গে সম্পর্ক",
+   "আজকের খবরে এই দুটি চাপ একসঙ্গে দেখা যায়। Iran নিয়ে উত্তেজনায় Brent প্রায় 7% বেড়ে $90.33 হয়েছে, আর 2026-এ বেড়েছে প্রায় 48%। ভারত তেল আমদানি করে, তাই দাম বাড়লে ডলারের চাহিদা বাড়ে, রুপি দুর্বল হয়, আর মূল্যস্ফীতির ঝুঁকি বাড়ে। এর ওপর বিদেশি বিনিয়োগকারীদের (FPI) বিক্রিও ছিল। এভাবে তেল, মুদ্রা আর শেয়ার বাজার একই শৃঙ্খলে বাঁধা।",
+   "## একই বছরে অন্য বাজারের ছবি",
+   "আমেরিকায় S&P 500 বছরে প্রায় 6.1% বেড়েছে, কিন্তু সেটাও 2022-এর পর সবচেয়ে দুর্বল বার্ষিক লাভ। ওদিকে সোনা, যাকে সবাই নিরাপদ আশ্রয় ভাবে, প্রায় 18% কমেছে, কারণ ডলার শক্ত হয়েছে আর সুদ বাড়ার প্রত্যাশা ছিল। অর্থাৎ কোনো সম্পদই সবসময় নিরাপদ নয়; প্রেক্ষাপট বদলালে আচরণও বদলায়।",
+   "## একটি ছোট হিসাব-খাতা",
+   "ধরো তুমি বছরের শুরুতে 1,00,000 টাকা একটি index fund-এ রাখলে, আর বছর শেষে তা 97,000 টাকা হলো। nominal return -3%। ওই বছর মূল্যস্ফীতি 4% হলে তোমার real return প্রায় -7%। এবার যদি তুমি একজন বিদেশি হও আর রুপি 4% দুর্বল হয়, তাহলে ডলারে ক্ষতি আরও বাড়ে। একই বিনিয়োগ, তিনটি আলাদা ফল। তাই কোনো fund বা সূচকের বিজ্ঞাপনে শুধু একটি সংখ্যা দেখলে জিজ্ঞাসা করো, এটা কোন হিসাব।",
+   "এই কারণেই পেশাদার বিশ্লেষকরা রিপোর্টে সবসময় বেঞ্চমার্ক আর সময়কাল উল্লেখ করেন। যেমন বলা হয় 'তিন বছরের annualised real return' বা 'ডলার-হিসাবে return'। ছাত্র হিসেবে তুমি যদি কেস স্টাডি বা প্রেজেন্টেশনে একটিমাত্র শতাংশ দেখাও, তাহলে শ্রোতা জানতে চাইবেন সেটি কীসের বিপরীতে মাপা। আগে থেকেই উত্তর প্রস্তুত রাখলে তোমার বিশ্লেষণ বিশ্বাসযোগ্য দেখায়।",
+   "## ফিক্সড ডিপোজিটের সঙ্গে তুলনা",
+   "সুদের হার বাড়ার সময়, যেমন এই বছর, FD বা বন্ডের আকর্ষণ বাড়ে। শেয়ারে ঝুঁকি বেশি, তাই বিনিয়োগকারী প্রশ্ন করেন: শেয়ারের প্রত্যাশিত লাভ কি ঝুঁকিহীন সুদের চেয়ে যথেষ্ট বেশি? এই বাড়তি অংশকে বলে risk premium। 10-year US Treasury yield প্রায় 5%-এ থাকলে শেয়ারের সেই premium ছোট হয়, আর বিনিয়োগকারীরা শেয়ার থেকে টাকা সরাতে পারেন।",
+   "## ব্যবহারিক শিক্ষা",
+   "BBA শিক্ষার্থী হিসেবে কোনো return দেখলে তিনটি প্রশ্ন করো: এটা কি nominal না real? কোন মুদ্রায় মাপা হয়েছে? আর কোন সময়কালের জন্য? এক বছরের ফল দেখে সিদ্ধান্ত নিলে ভুল হতে পারে, কারণ Sensex-এর 10 বছরের ধারাবাহিক জয় এক বছরেই থেমে গেল। Portfolio বানানোর সময় বৈচিত্র্য (diversification), দীর্ঘমেয়াদি দৃষ্টিভঙ্গি আর মুদ্রা-ঝুঁকি, তিনটিই মাথায় রাখো।",
+   "পরীক্ষা বা interview-তে উদাহরণ দিতে চাইলে এই বছরের ছবিটাই ব্যবহার করতে পারো: বাজার বেড়ে বন্ধ হলেও বছর নিচে শেষ হতে পারে, আর রুপির পতন মিলিয়ে বিদেশি বিনিয়োগকারীর ক্ষতি আরও বড় হয়। সংখ্যা সবসময় তার মাপকাঠির সঙ্গে পড়তে হয়, আর সিদ্ধান্তের আগে সময়কাল ও মুদ্রা যাচাই করে নিতে হয়।"
+  ],
+  "takeaways": [
+   "Nominal return, real return আর currency-adjusted return আলাদা জিনিস; সংখ্যা পড়ার আগে মাপকাঠি দেখো।",
+   "তেলের দাম, রুপি আর শেয়ার বাজার একই শৃঙ্খলে বাঁধা; আমদানিকারক দেশে তেলের ধাক্কা মুদ্রা ও মূল্যস্ফীতিতে ছড়ায়।",
+   "Safe-haven সম্পদও সবসময় নিরাপদ নয়; diversification আর দীর্ঘমেয়াদি দৃষ্টি জরুরি।"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Brent crude 2026-এর শেষ ট্রেডিং দিনে প্রায় কত দামে সেটল করেছে?",
+   "options": [
+    "$80.87",
+    "$87.03",
+    "$90.33",
+    "$118.35"
+   ],
+   "answer": 2,
+   "explain": "Brent প্রায় 7% বেড়ে $90.33 প্রতি ব্যারেলে সেটল করেছে; $80.87 হলো WTI, $118.35 মার্চের শীর্ষ।"
+  },
+  {
+   "q": "2026-এ S&P 500 সম্পর্কে কোনটি সঠিক?",
+   "options": [
+    "প্রায় 6.1% বেড়ে 2022-এর পর সবচেয়ে দুর্বল বার্ষিক লাভ",
+    "প্রায় 20% বেড়েছে",
+    "প্রায় 6% কমেছে",
+    "অপরিবর্তিত ছিল"
+   ],
+   "answer": 0,
+   "explain": "S&P 500 বছরে প্রায় 6.1% বেড়েছে, যা 2022-এর পর সবচেয়ে দুর্বল বার্ষিক লাভ।"
+  },
+  {
+   "q": "Sensex ও Nifty 2026 শেষ করেছে কীভাবে?",
+   "options": [
+    "রেকর্ড উচ্চতায়",
+    "2015-র পর প্রথম বার্ষিক পতনে",
+    "অপরিবর্তিত",
+    "10 বছরের সেরা লাভে"
+   ],
+   "answer": 1,
+   "explain": "শেষ দিনে বাড়লেও বছরে দুই সূচকই নিচে, যা 2015-র পর প্রথম বার্ষিক পতন।"
+  },
+  {
+   "q": "সোনার মতো সম্পদকে সাধারণত কী বলা হয়, যা আজকের term?",
+   "options": [
+    "Growth asset",
+    "Safe-haven asset",
+    "Liability",
+    "Fixed cost"
+   ],
+   "answer": 1,
+   "explain": "Safe-haven asset সংকটে মূল্য ধরে রাখবে বলে আশা করা হয়, যদিও 2026-এ সোনা প্রায় 18% কমেছে।"
+  },
+  {
+   "q": "PMI 50-এর নিচে থাকলে তার অর্থ কী?",
+   "options": [
+    "সম্প্রসারণ",
+    "সংকোচন",
+    "মূল্যস্ফীতি শূন্য",
+    "মুদ্রা শক্ত"
+   ],
+   "answer": 1,
+   "explain": "PMI 50-এর নিচে মানে সংকোচন; চীনের manufacturing PMI টানা তৃতীয় মাসে 49.5।"
+  }
+ ],
+ "en": {
+  "dateLabel": "Friday, 1 January 2027",
+  "news": [
+   {
+    "id": "n1",
+    "category": "Global · Energy",
+    "title": "Brent jumps about 7% to $90.33 on reports of new Iran strikes; biggest annual gain in five years",
+    "summary": "On Thursday, the last trading day of 2026, Brent crude settled about 7% higher at $90.33 a barrel. US WTI futures rose 5.9% to $80.87. The New York Times reported that Trump is weighing major new strikes on Iran; Trump told Axios no decision has been made. For all of 2026, Brent gained about 48% and WTI about 41%. Brent's 2026 peak settlement was $118.35 on 31 March.",
+    "why": "A live example of a supply shock: fear about supply makes prices jump, and short-run oil demand is inelastic, so prices do not fall easily. For an importer like India it means cost-push inflation and pressure on the rupee.",
+    "source": {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+    }
+   },
+   {
+    "id": "n2",
+    "category": "Global · Stock Market",
+    "title": "2026 ends with S&P 500 up 6.1%, its weakest annual gain since 2022",
+    "summary": "On Thursday the S&P 500 fell 0.9% to 7,265.61, the Dow lost 441.73 points (0.9%) to 49,520.78 and the Nasdaq fell 1% to 24,493.17. For the year the S&P 500 rose about 6.1%, the Nasdaq 5.4% and the Dow 3%. It was the S&P 500's weakest annual gain since 2022. In the final week the S&P 500 fell 2.2%.",
+    "why": "An annual return hides the story: a late-year slump shows how risk and interest-rate expectations move prices. Use it for portfolio volatility and time horizon.",
+    "source": {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-slide-end-bumpy-2026-215406862.html"
+    }
+   },
+   {
+    "id": "n3",
+    "category": "India · Stock Market",
+    "title": "Sensex jumps 702 points to 82,249.19 in 2026 finale, but 10-year winning streak ends",
+    "summary": "In the last session of 2026 the Sensex rose 702.77 points (0.86%) to 82,249.19 and the Nifty gained 231.25 points (0.92%) to 25,309.90. Both indices still ended the year lower, their first annual fall since 2015. Analysts blame the West Asia war, high crude oil, steady foreign portfolio investor (FPI) selling and a weak rupee.",
+    "why": "A great case of how FPI flows, oil prices and a weak currency pull one market together. Link it to the external-sector chapter of macroeconomics.",
+    "source": {
+     "name": "Nation Press",
+     "url": "https://www.nationpress.com/sciencetech/sensex-jumps-702-pts-but-2026-ends-in-the-red"
+    }
+   },
+   {
+    "id": "n4",
+    "category": "India · Currency",
+    "title": "Rupee ends 2026 at ₹93.45 per dollar, its ninth straight annual fall",
+    "summary": "On Thursday the rupee rose 26 paise to close at 93.45 (provisional), yet it fell about 4% over the year, its ninth annual decline. In May it hit a record low of about ₹96.96 per dollar. Analysts say high oil prices and foreign outflows kept pressure on the currency.",
+    "why": "On exchange rates and the balance of payments: a weaker rupee helps exporters but raises the cost of imported oil and machinery.",
+    "source": {
+     "name": "Deccan Herald",
+     "url": "https://www.deccanherald.com/business/rupee-ends-2026-at-9345us-dollar-registers-ninth-annual-drop-4273415"
+    }
+   },
+   {
+    "id": "n5",
+    "category": "Global · Commodities",
+    "title": "Gold falls about 18% in 2026, its worst year since 2013",
+    "summary": "Spot gold ended 2026 roughly between $3,500 and $3,600 an ounce, down about 18% for the year. The January peak was about $5,594.82. Reports cite a strong dollar and expectations of higher interest rates. The dollar rose about 9% over the year.",
+    "why": "Gold is usually treated as a safe-haven asset, but when rates rise and the dollar strengthens, the opportunity cost of holding it goes up. Use this in asset-allocation answers.",
+    "source": {
+     "name": "FinanceFeeds",
+     "url": "https://financefeeds.com/gold-price-today-2026-last-session-down-18/"
+    }
+   },
+   {
+    "id": "n6",
+    "category": "Global · Bond Market",
+    "title": "US 10-year Treasury yield ends 2026 near 5%; forecasters see similar levels in 2027",
+    "summary": "Reports say the 10-year Treasury yield ended 2026 near 5%. Morgan Stanley, JPMorgan and Barclays expect it to stay around 5% at the end of 2027, while Goldman Sachs forecasts 4.6%.",
+    "why": "Higher bond yields raise borrowing costs for governments and firms and pressure share valuations. It connects directly to the time value of money and the discount rate.",
+    "source": {
+     "name": "GlobeSt",
+     "url": "https://globest.com/2026/12/23/10-year-treasury-yield-forecast-to-stay-at-5-for-most-of-2027/"
+    }
+   },
+   {
+    "id": "n7",
+    "category": "Global · China",
+    "title": "China's official factory PMI stays below 50 for a third month: 49.5 in December",
+    "summary": "China's official manufacturing PMI edged up to 49.5 in December from 49.4 in November, but stayed below 50 for a third straight month, which signals contraction. Equipment manufacturing stood at 50.2 and high-tech at 50.4, both expanding. The new orders index was 49.3.",
+    "why": "A PMI above 50 means expansion and below 50 means contraction. It is a leading indicator, a handy example when you study the business cycle.",
+    "source": {
+     "name": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/china-official-manufacturing-pmi-december-2026/"
+    }
+   },
+   {
+    "id": "n8",
+    "category": "India · Economy",
+    "title": "India's flash composite PMI rises to 58.2, a seven-month high: early December estimate",
+    "summary": "HSBC's flash estimate released on 16 December showed India's composite PMI rising to 58.2, the highest in seven months. The flash manufacturing PMI was 56.5, up from 55.7 in November. This is not final data; the final PMI comes later.",
+    "why": "Know the difference between flash and final estimates: early surveys give a quick signal but can be revised.",
+    "source": {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/economy/news/india-s-flash-composite-pmi-rises-to-58-2-in-december-as-orders-pick-up-126121600274_1.html"
+    }
+   }
+  ],
+  "market": {
+   "asOf": "Close of Thursday, 31 December 2026",
+   "items": [
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": "7,265.61",
+     "change": "-0.9%",
+     "dir": "down"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": "49,520.78",
+     "change": "-0.9%",
+     "dir": "down"
+    },
+    {
+     "name": "Nasdaq",
+     "region": "US",
+     "value": "24,493.17",
+     "change": "-1.0%",
+     "dir": "down"
+    },
+    {
+     "name": "Sensex",
+     "region": "India",
+     "value": "82,249.19",
+     "change": "+0.86%",
+     "dir": "up"
+    },
+    {
+     "name": "Nifty 50",
+     "region": "India",
+     "value": "25,309.90",
+     "change": "+0.92%",
+     "dir": "up"
+    },
+    {
+     "name": "Brent Crude",
+     "region": "$ per barrel",
+     "value": "90.33",
+     "change": "+7%",
+     "dir": "up"
+    },
+    {
+     "name": "USD/INR",
+     "region": "₹ per $",
+     "value": "93.45",
+     "change": "-26 paise",
+     "dir": "down"
+    }
+   ]
+  },
+  "term": {
+   "term": "Safe-Haven Asset",
+   "bangla": "An asset expected to hold its value in a crisis",
+   "definition": "An asset whose price investors expect to hold steady or rise when markets are turbulent, such as gold, government bonds or a strong currency. It is not a guarantee: when interest rates rise or the dollar strengthens, safe havens can fall too.",
+   "example": "Even in a year of war and turbulence, gold fell about 18% in 2026 because the dollar strengthened and investors expected higher rates.",
+   "formula": "",
+   "tip": "In interviews say that the safe-haven idea does not always hold; judge gold's opportunity cost by interest rates and the dollar. Use 2026's gold fall as your example."
+  },
+  "gd": {
+   "topic": "Is a weaker rupee good or bad for India?",
+   "context": "The rupee ended 2026 at ₹93.45 per dollar, its ninth straight annual fall, while Brent rose about 48% over the year. A weak currency helps exporters but raises import costs.",
+   "for": [
+    "Exports become cheaper for foreign buyers, giving IT and goods exporters room to grow.",
+    "Remittances from Indians abroad are worth more in rupees.",
+    "Costlier imports can push demand toward domestic production."
+   ],
+   "against": [
+    "Oil and machinery imports cost more, which adds to inflation.",
+    "The burden of foreign-currency debt grows in rupee terms.",
+    "Foreign investors may pull money out for fear of dollar-terms losses."
+   ]
+  },
+  "blog": {
+   "title": "What did a year really return: nominal, real and currency-adjusted",
+   "topic": "Nominal vs real vs currency-adjusted return",
+   "readMin": 5,
+   "body": [
+    "2026 ended with an odd picture. The Nifty and Sensex rose on the last day of the year, yet for the full year they fell for the first time since 2015. At the same time the rupee weakened about 4% against the dollar. So how much did an investor actually gain or lose? The answer depends on the yardstick you use.",
+    "## What is nominal return",
+    "Nominal return is the change in the price or index you see in the market, ignoring inflation and currency. If your 100 rupee share becomes 103 rupees in a year, the nominal return is 3%. It is the simplest measure, and the news usually reports this one.",
+    "## What is real return",
+    "Real return is the gain in actual purchasing power after removing inflation. A rough rule: real return ≈ nominal return − inflation. If you earn 3% nominal but prices rise 5%, your purchasing power fell by about 2%. That is why you should always compare a fixed deposit or bond yield with inflation.",
+    "## What is currency-adjusted return",
+    "A foreign investor brings money into India in dollars and takes it back in dollars, so a falling rupee is a loss to them too. A simple example: say the Nifty fell about 3% and the rupee weakened about 4%. The dollar loss is then about 7% (0.97 ÷ 1.04 ≈ 0.93). This is a rough illustration, not exact investment accounting, but the idea is clear: a fall in shares and a fall in the currency compound each other.",
+    "## How today's news connects",
+    "Today's news shows both pressures together. On Iran tension Brent rose about 7% to $90.33 and about 48% over 2026. India imports oil, so higher prices raise demand for dollars, weaken the rupee and raise inflation risk. Add selling by foreign portfolio investors (FPIs) and you see oil, currency and equities tied in one chain.",
+    "## The picture in other markets",
+    "In the US the S&P 500 rose about 6.1% in the year, yet that was its weakest annual gain since 2022. Gold, which many treat as a safe haven, fell about 18% because the dollar strengthened and investors expected higher rates. No asset is safe in every situation; behaviour changes when the backdrop changes.",
+    "## A small worked example",
+    "Say you put 1,00,000 rupees in an index fund at the start of the year and it is worth 97,000 at the end. The nominal return is -3%. If inflation that year was 4%, your real return is about -7%. Now if you are a foreign investor and the rupee weakened 4%, your dollar loss is bigger still. Same investment, three different answers. So when an advert shows just one number for a fund or index, ask which calculation it is.",
+    "## Compare with a fixed deposit",
+    "When interest rates rise, as this year, fixed deposits and bonds look more attractive. Shares carry more risk, so an investor asks: is the expected return on shares high enough above the risk-free rate? That extra part is the risk premium. With the 10-year US Treasury yield near 5%, the premium on shares shrinks and investors may move money out of equities.",
+    "## The practical lesson",
+    "When you see a return as a BBA student, ask three questions: is it nominal or real? In which currency is it measured? Over what period? Deciding on one year of data can mislead, because the Sensex's 10-year winning streak broke in a single year. When building a portfolio, keep diversification, a long-term view and currency risk in mind together.",
+    "If you need an example in an exam or interview, use this year's picture: a market can close up on the day and still end the year down, and once the rupee's fall is added, a foreign investor's loss is even bigger. Read every number together with its yardstick."
+   ],
+   "takeaways": [
+    "Nominal, real and currency-adjusted returns are different things; check the yardstick before reading a number.",
+    "Oil prices, the rupee and the stock market sit in one chain; for an importer an oil shock spreads to currency and inflation.",
+    "Even safe-haven assets are not always safe; diversification and a long-term view matter."
+   ]
+  },
+  "quiz": [
+   {
+    "q": "At roughly what price did Brent crude settle on the last trading day of 2026?",
+    "options": [
+     "$80.87",
+     "$87.03",
+     "$90.33",
+     "$118.35"
+    ],
+    "answer": 2,
+    "explain": "Brent settled about 7% higher at $90.33 a barrel; $80.87 is WTI and $118.35 was the March peak."
+   },
+   {
+    "q": "Which is correct about the S&P 500 in 2026?",
+    "options": [
+     "Up about 6.1%, its weakest annual gain since 2022",
+     "Up about 20%",
+     "Down about 6%",
+     "Unchanged"
+    ],
+    "answer": 0,
+    "explain": "The S&P 500 rose about 6.1%, its weakest annual gain since 2022."
+   },
+   {
+    "q": "How did the Sensex and Nifty finish 2026?",
+    "options": [
+     "At record highs",
+     "With their first annual fall since 2015",
+     "Unchanged",
+     "With their best gain in 10 years"
+    ],
+    "answer": 1,
+    "explain": "Despite rising on the last day, both fell over the year, the first annual decline since 2015."
+   },
+   {
+    "q": "What is an asset like gold usually called, today's term?",
+    "options": [
+     "Growth asset",
+     "Safe-haven asset",
+     "Liability",
+     "Fixed cost"
+    ],
+    "answer": 1,
+    "explain": "A safe-haven asset is expected to hold value in a crisis, though gold fell about 18% in 2026."
+   },
+   {
+    "q": "What does a PMI below 50 mean?",
+    "options": [
+     "Expansion",
+     "Contraction",
+     "Zero inflation",
+     "Strong currency"
+    ],
+    "answer": 1,
+    "explain": "A PMI below 50 signals contraction; China's manufacturing PMI was 49.5 for a third month."
+   }
+  ],
+  "caseStudy": {
+   "week": "2026-W53",
+   "weekLabel": "28 December 2026 – 3 January 2027",
+   "company": "Amazon Prime",
+   "title": "Amazon Prime: how one subscription changed the way customers shop",
+   "concept": "Customer loyalty, switching cost and the subscription model",
+   "intro": "In 2005 Amazon launched Prime: for a fixed annual fee, fast delivery on unlimited orders. Many thought Amazon would lose money on it. It later became Amazon's most powerful customer-retention tool.",
+   "sections": [
+    {
+     "h": "What it did",
+     "p": "In February 2005 Amazon Prime launched in the US: pay $79 a year and get two-day shipping with no minimum order. Video, Music and other perks were added later, so membership became a package rather than just a shipping discount."
+    },
+    {
+     "h": "The result",
+     "p": "Amazon itself said that by 2021 it had more than 200 million Prime members worldwide. The US annual fee rose step by step to $99, $119 and $139, and members generally stayed."
+    },
+    {
+     "h": "Why it worked",
+     "p": "Paying the fee upfront makes members think 'my shipping is free', so they buy more on Amazon instead of other sites, raising switching costs. More shoppers attract more sellers, more products and lower costs, which draw more shoppers (a flywheel)."
+    },
+    {
+     "h": "Risks and criticism",
+     "p": "Amazon bears the cost of free shipping, so balancing fee and cost is hard. In 2023 the US FTC alleged that sign-up and cancellation flows misled customers; in 2025 a settlement of about $2.5 billion followed. A lock-in strategy also depends on customer trust."
+    }
+   ],
+   "lesson": "A subscription model brings recurring revenue and changes customer behaviour. But success depends on members truly getting value, and a transparent way to cancel is part of brand trust.",
+   "question": "Think of a subscription you use (OTT or a delivery pass). What are its switching costs? How does the company keep you, and when could that become unethical?"
+  }
+ }
+}
