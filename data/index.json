@@ -1,6 +1,13 @@
 {
- "latest": "2027-01-01",
+ "latest": "2027-01-02",
  "days": [
+  {
+   "date": "2027-01-02",
+   "label": "২ জানুয়ারি ২০২৭, শনিবার",
+   "headline": "দক্ষিণ কোরিয়ার ডিসেম্বরের রপ্তানি রেকর্ড $141.3 বিলিয়ন, চিপ রপ্তানি 258.5% বেড়ে প্রায় $74.45 বিলিয়ন",
+   "labelEn": "Saturday, 2 January 2027",
+   "headlineEn": "South Korea's December exports hit a record $141.3 billion; chip exports up 258.5% to about $74.45 billion"
+  },
   {
    "date": "2027-01-01",
    "label": "১ জানুয়ারি ২০২৭, শুক্রবার",

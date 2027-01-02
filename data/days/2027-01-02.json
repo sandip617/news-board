@@ -1,0 +1,572 @@
+{
+ "date": "2027-01-02",
+ "dateLabel": "২ জানুয়ারি ২০২৭, শনিবার",
+ "edition": 1,
+ "updatedAt": "2027-01-02T07:00:00+05:30",
+ "generatedBy": "claude",
+ "caseStudy": {
+  "week": "2026-W53",
+  "weekLabel": "২৮ ডিসেম্বর ২০২৬ – ৩ জানুয়ারি ২০২৭",
+  "company": "Amazon Prime",
+  "title": "Amazon Prime: একটি সাবস্ক্রিপশন কীভাবে গ্রাহকের কেনাকাটার অভ্যাস বদলে দিল",
+  "concept": "Customer loyalty, switching cost ও subscription মডেল",
+  "intro": "2005 সালে Amazon চালু করে Prime, বছরে একটি নির্দিষ্ট ফি-র বিনিময়ে অসীমসংখ্যক অর্ডারে দ্রুত ডেলিভারি। সে সময় অনেকের মনে হয়েছিল এতে Amazon-এর লোকসান হবে। পরে সেটিই Amazon-এর সবচেয়ে শক্তিশালী গ্রাহক-ধরে-রাখার (customer retention) হাতিয়ার হয়ে দাঁড়ায়।",
+  "sections": [
+   {
+    "h": "কী করেছিল",
+    "p": "February 2005-এ US-এ Amazon Prime চালু হয়: বছরে $79 দিলে কোনো ন্যূনতম অর্ডার ছাড়াই দুই দিনে ডেলিভারি। পরে Prime-এর সঙ্গে Video, Music-সহ আরও সুবিধা যোগ হয়, ফলে সদস্যপদ শুধু ডেলিভারির ছাড় না থেকে একটা প্যাকেজ হয়ে ওঠে।"
+   },
+   {
+    "h": "ফলাফল",
+    "p": "Amazon নিজেই জানিয়েছে, 2021 সালের মধ্যে বিশ্বে 200 মিলিয়নের বেশি Prime সদস্য ছিল। US-এ বার্ষিক ফি ধাপে ধাপে বেড়ে $99, $119 ও $139 হয়েছে, এবং গ্রাহকরা সাধারণত সদস্য থেকে গেছেন।"
+   },
+   {
+    "h": "কেন কাজ করল",
+    "p": "বার্ষিক ফি আগে দিয়ে দেওয়ায় 'আমার তো ডেলিভারি ফ্রি' মানসিকতায় সদস্যরা অন্য সাইটের বদলে Amazon-এই বেশি কেনেন। এতে switching cost বাড়ে। বেশি ক্রেতা মানে বেশি বিক্রেতা, বেশি পণ্য ও কম খরচ, যা আবার আরও ক্রেতা টানে (flywheel)।"
+   },
+   {
+    "h": "ঝুঁকি আর সমালোচনা",
+    "p": "ফ্রি ডেলিভারির খরচ Amazon-কেই বহন করতে হয়, তাই ফি ও খরচের ভারসাম্য রাখা কঠিন। 2023 সালে US-এর FTC অভিযোগ আনে যে সাইন-আপ ও বাতিল করার পদ্ধতিতে গ্রাহককে বিভ্রান্ত করা হয়েছে; 2025 সালে প্রায় $2.5 বিলিয়নের একটি settlement হয়। অর্থাৎ লক-ইন কৌশলে গ্রাহকের আস্থার প্রশ্নও জড়িয়ে থাকে।"
+   }
+  ],
+  "lesson": "Subscription মডেল শুধু নিয়মিত আয় আনে না, গ্রাহকের আচরণও বদলে দেয়। তবে এর সাফল্য নির্ভর করে সদস্য সত্যিই মূল্য পাচ্ছেন কি না তার ওপর, আর বাতিল করার পথ স্বচ্ছ রাখাও ব্র্যান্ডের আস্থার অংশ।",
+  "question": "তোমার পছন্দের কোনো সাবস্ক্রিপশন সেবার (যেমন OTT বা delivery pass) switching cost কী কী? কোম্পানি কীভাবে গ্রাহককে ধরে রাখে, আর সেটা কখন অনৈতিক হয়ে যেতে পারে?"
+ },
+ "news": [
+  {
+   "id": "n1",
+   "category": "বিশ্ব · বাণিজ্য",
+   "title": "দক্ষিণ কোরিয়ার ডিসেম্বরের রপ্তানি রেকর্ড $141.3 বিলিয়ন, চিপ রপ্তানি 258.5% বেড়ে প্রায় $74.45 বিলিয়ন",
+   "summary": "দক্ষিণ কোরিয়ার বাণিজ্য মন্ত্রণালয়ের প্রাথমিক তথ্য অনুযায়ী ডিসেম্বরে রপ্তানি বছরে 103.3% বেড়ে $141.3 বিলিয়ন হয়েছে, যা মাসিক রেকর্ড। Semiconductor রপ্তানি প্রায় $74.45 বিলিয়ন, অর্থাৎ মোট রপ্তানির 52.7%। পুরো 2026 সালে রপ্তানি $1.19 ট্রিলিয়ন ছুঁয়েছে এবং প্রথমবার $1 ট্রিলিয়ন পার করেছে। চিপ বাদ দিলেও রপ্তানি 23% বেড়েছে। তথ্যগুলো প্রাথমিক, পরে সংশোধন হতে পারে।",
+   "why": "একটি পণ্যের ওপর অতি-নির্ভরতা (concentration risk) কীভাবে দেশের বাণিজ্যকে চাঙ্গা করে আবার ঝুঁকিও বাড়ায়, এটি তার বাস্তব উদাহরণ। International trade আর comparative advantage অধ্যায়ের সঙ্গে মিলিয়ে পড়ো।",
+   "source": {
+    "name": "The Korea Times",
+    "url": "https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales"
+   }
+  },
+  {
+   "id": "n2",
+   "category": "ভারত · অর্থনীতি",
+   "title": "ডিসেম্বরে ভারতের gross GST সংগ্রহ 24% বেড়ে ₹2.16 লাখ কোটি, আমদানি-সংক্রান্ত GST 38% বেশি",
+   "summary": "সরকারি তথ্য অনুযায়ী ডিসেম্বর 2026-এ gross GST সংগ্রহ প্রায় ₹2,16,363 কোটি, আগের বছরের একই মাসের ₹1,74,550 কোটির তুলনায় প্রায় 24% বেশি। দেশীয় লেনদেন থেকে এসেছে প্রায় ₹1.44 লাখ কোটি (প্রায় 18% বৃদ্ধি), আর আমদানি থেকে ₹71,887 কোটি (প্রায় 38% বৃদ্ধি)। Refund প্রায় 44% বেড়ে ₹41,795 কোটির বেশি হওয়ায় net সংগ্রহ বেড়েছে প্রায় 20%। April–December-এ gross সংগ্রহ প্রায় ₹19.10 লাখ কোটি, 15.8% বেশি। তথ্য provisional।",
+   "why": "GST সংগ্রহ অর্থনীতির কার্যকলাপের একটি দ্রুত সূচক, আর সরকারের রাজস্ব (fiscal policy) বুঝতে এটি জরুরি। Gross আর net সংগ্রহের পার্থক্য (refund) হিসাব করতে শেখো।",
+   "source": {
+    "name": "ANI",
+    "url": "https://www.aninews.in/news/business/gross-gst-collections-rise-24-yoy-to-rs-216-lakh-crore-in-dec-cross-rs-191-lakh-crore-in-apr-dec20270101123526/"
+   }
+  },
+  {
+   "id": "n3",
+   "category": "ভারত · শেয়ার বাজার",
+   "title": "2027-এর প্রথম ট্রেডিং দিনে Sensex 0.12% ও Nifty 0.14% কমে বন্ধ, চড়া crude আর ভূরাজনৈতিক উদ্বেগে চাপ",
+   "summary": "শুক্রবার, 2027-এর প্রথম সেশনে Sensex 94.64 পয়েন্ট (0.12%) কমে 82,154.55 এবং Nifty 34.40 পয়েন্ট (0.14%) কমে 25,275.50-এ বন্ধ হয়েছে। সেশনের মাঝে Sensex সর্বোচ্চ প্রায় 466 পয়েন্ট নেমে 81,782.66 ছুঁয়েছিল, পরে ক্ষতি অনেকটা পুষিয়ে নিয়েছে। Nifty PSU Bank ও Oil & Gas সূচক সবচেয়ে বেশি নেমেছে, Nifty Auto ছিল লাভের দিকে। কারণ হিসেবে বলা হয়েছে চড়া crude আর US-Iran উত্তেজনা।",
+   "why": "বাজারে দিনের ভেতরের ওঠানামা (intraday volatility) আর দিনের শেষ ক্লোজিং দুটো আলাদা তথ্য। Technical analysis-এ এর গুরুত্ব আছে, আর তেলের দাম কীভাবে sector-ভিত্তিক শেয়ারে প্রভাব ফেলে তাও এখানে দেখা যায়।",
+   "source": {
+    "name": "ANI",
+    "url": "https://www.aninews.in/news/business/sensex-nifty-erase-opening-losses-end-flat-on-first-trading-of-2027-amid-geopolitical-concerns-elevated-crude20270101154801"
+   }
+  },
+  {
+   "id": "n4",
+   "category": "ভারত · মুদ্রা",
+   "title": "নতুন বছরের প্রথম সেশনে রুপি 10 paise কমে $1 = ₹93.56, তেলের দাম আর ডলারের উদ্বেগে চাপ",
+   "summary": "শুক্রবার রুপি প্রায় 10 paise কমে 93.56 প্রতি ডলারে বন্ধ হয়েছে (provisional; কোনো কোনো রিপোর্টে 93.55)। সেশনে রুপি ₹93.16 থেকে ₹93.90-এর মধ্যে ওঠানামা করেছে। ব্যবসায়ীরা বলছেন, Iran-এ সম্ভাব্য মার্কিন সামরিক পদক্ষেপের খবরে তেলের দাম লাফানোয় আমদানি-খরচের আশঙ্কা রুপির ওপর চাপ ফেলেছে।",
+   "why": "তেল আমদানিকারক দেশে তেলের দাম বাড়লে ডলারের চাহিদা বাড়ে, ফলে মুদ্রা দুর্বল হয়। Exchange rate ও current account deficit-এর সম্পর্কটা এখান থেকে বোঝো।",
+   "source": {
+    "name": "ETV Bharat",
+    "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchnage-rate-on-january-1-2027-enn27010101067"
+   }
+  },
+  {
+   "id": "n5",
+   "category": "বিশ্ব · M&A",
+   "title": "Ares প্রায় $12.2 বিলিয়নের চুক্তিতে XPLR Infrastructure কিনছে, unit প্রতি $11 নগদ",
+   "summary": "24 ডিসেম্বর ঘোষিত চুক্তিতে Ares-এর একটি infrastructure fund XPLR Infrastructure (NYSE: XIFR)-এর common unitholder-দের unit প্রতি $11.00 নগদ দেবে। রিপোর্ট অনুযায়ী প্রায় $12.2 বিলিয়নের headline মূল্যে ঋণও ধরা আছে। চুক্তিতে 45 দিনের go-shop period আছে এবং 2027-এর দ্বিতীয় প্রান্তিকে শেষ হওয়ার আশা করা হচ্ছে, তবে unitholder-দের ভোট লাগবে। Ares operating company-তে প্রায় $1.5 বিলিয়ন equity ঢালবে, আর NextEra Energy Resources পোর্টফোলিও পরিচালনা করবে।",
+   "why": "এটি take-private M&A-র পাঠ্যবইয়ের মতো উদাহরণ: নগদ অফার, go-shop আর শেয়ারহোল্ডার ভোট। Valuation আর deal structure নিয়ে প্রশ্নে এই কাঠামো কাজে লাগবে।",
+   "source": {
+    "name": "XPLR Infrastructure (press release)",
+    "url": "https://www.investor.xplrinfrastructure.com/news-and-events/news-releases/2026/12-24-2026-123036446"
+   }
+  },
+  {
+   "id": "n6",
+   "category": "বিশ্ব · বাণিজ্য নীতি",
+   "title": "1 জানুয়ারি থেকে US-এ refined copper আমদানিতে 15% শুল্ক, 2028-এর 1 জানুয়ারি থেকে 30%",
+   "summary": "রিপোর্ট অনুযায়ী Section 232 ঘোষণার আওতায় 1 জানুয়ারি 2027 থেকে refined copper (cathode, wire bar, billet ও unwrought alloy) আমদানিতে 15% শুল্ক কার্যকর হয়েছে। এটি 1 জানুয়ারি 2028 থেকে বেড়ে 30% হবে। আকরিক (ore), concentrate ও scrap এর বাইরে। একই সঙ্গে চীন rare-earth নিয়ে পাল্টা ব্যবস্থার কথা ভাবছে বলে খবর। শুল্ক কার্যকর হওয়ার আইনি প্রক্রিয়া নিয়ে সূত্রগুলোর বর্ণনা একরকম নয়।",
+   "why": "শুল্ক (tariff) আমদানি-করা কাঁচামালের দাম বাড়ায় এবং নির্মাণ ও ইলেকট্রনিক্স শিল্পের খরচ চাপে ফেলে। International trade policy ও protectionism অধ্যায়ের প্রাসঙ্গিক উদাহরণ।",
+   "source": {
+    "name": "IBTimes",
+    "url": "https://mx.ibtimes.com/trump-copper-tariffs-china-rare-earths-9993"
+   }
+  },
+  {
+   "id": "n7",
+   "category": "বিশ্ব · অর্থনীতি",
+   "title": "ডিসেম্বরে চীনের official manufacturing PMI সামান্য বেড়ে 49.5, টানা তৃতীয় মাস 50-এর নিচে",
+   "summary": "চীনের National Bureau of Statistics-এর তথ্য অনুযায়ী ডিসেম্বরে official manufacturing PMI 49.4 থেকে বেড়ে 49.5 হয়েছে, তবু টানা তৃতীয় মাস সম্প্রসারণের সীমা 50-এর নিচে। উৎপাদন sub-index বেড়ে 51.2 (নভেম্বরে 50.5), কিন্তু নতুন অর্ডারের sub-index সামান্য কমে 49.3।",
+   "why": "PMI 50-এর ওপরে থাকলে কার্যকলাপ বাড়ছে, নিচে থাকলে কমছে বোঝায়। উৎপাদন বাড়লেও নতুন অর্ডার দুর্বল থাকলে চাহিদা-সমস্যার (weak demand) ইঙ্গিত মেলে।",
+   "source": {
+    "name": "Xinhua",
+    "url": "https://english.news.cn/20261231/64b40a5a12b349f387c595199e51de31/c.html"
+   }
+  },
+  {
+   "id": "n8",
+   "category": "বিশ্ব · শেয়ার বাজার",
+   "title": "S&P 500 টানা চার মাস কমে 2026 শেষ করেছে; Motley Fool বলছে এমন ঘটনা 1941-এর পর ঘটেনি",
+   "summary": "Motley Fool-এর প্রতিবেদন অনুযায়ী S&P 500 বছরের শেষ চার মাস টানা কমেছে। 31 ডিসেম্বর সূচক 0.9% কমে 7,265.61-এ বন্ধ হয়েছে, আর পুরো 2026-এ বেড়েছে প্রায় 6.1%। প্রতিবেদনগুলোতে তেলের দাম, মার্কিন বাণিজ্যনীতি আর বন্ডের yield বাড়ার উদ্বেগকে পতনের কারণ বলা হয়েছে। 1 জানুয়ারি US বাজার বন্ধ ছিল।",
+   "why": "Monthly return-এর ধারা (momentum) আর বার্ষিক return আলাদা জিনিস। বছরে লাভ থাকলেও শেষ দিকের টানা পতন বিনিয়োগকারীর মনোভাব আর asset allocation-এর সিদ্ধান্তে প্রভাব ফেলে।",
+   "source": {
+    "name": "The Motley Fool",
+    "url": "https://fool.com/investing/2027/01/01/the-s-and-p-500-just-fell-4-months-in-a-row-to-end-the-year-that-hasn-t-happened-since-1941"
+   }
+  }
+ ],
+ "market": {
+  "asOf": "US ও Brent: 31 ডিসেম্বর 2026-এর ক্লোজিং (1 জানুয়ারি ছুটি); Sensex, Nifty ও রুপি: ১ জানুয়ারি ২০২৭, শুক্রবারের ক্লোজিং",
+  "items": [
+   {
+    "name": "S&P 500",
+    "region": "US",
+    "value": "7,265.61",
+    "change": "-0.90%",
+    "dir": "down"
+   },
+   {
+    "name": "Dow Jones",
+    "region": "US",
+    "value": "49,520.78",
+    "change": "-0.88%",
+    "dir": "down"
+   },
+   {
+    "name": "Nasdaq",
+    "region": "US",
+    "value": "24,493.17",
+    "change": "-0.96%",
+    "dir": "down"
+   },
+   {
+    "name": "Sensex",
+    "region": "ভারত",
+    "value": "82,154.55",
+    "change": "-0.12%",
+    "dir": "down"
+   },
+   {
+    "name": "Nifty 50",
+    "region": "ভারত",
+    "value": "25,275.50",
+    "change": "-0.14%",
+    "dir": "down"
+   },
+   {
+    "name": "Brent Crude",
+    "region": "$ প্রতি ব্যারেল",
+    "value": "$90.33",
+    "change": "+7.1%",
+    "dir": "up"
+   },
+   {
+    "name": "USD/INR",
+    "region": "ভারত",
+    "value": "₹93.56",
+    "change": "+0.11%",
+    "dir": "up"
+   }
+  ]
+ },
+ "term": {
+  "term": "Go-Shop Period",
+  "bangla": "চুক্তির পরেও বিকল্প ক্রেতা খোঁজার সময়",
+  "definition": "M&A চুক্তি সই হওয়ার পর একটি নির্দিষ্ট সময় পর্যন্ত বিক্রেতা কোম্পানি অন্য সম্ভাব্য ক্রেতার কাছ থেকে আরও ভালো অফার চাইতে পারে। এই সময়কে go-shop period বলে। এতে বোর্ড দেখাতে পারে যে শেয়ারহোল্ডারদের জন্য সেরা দাম পাওয়ার চেষ্টা করা হয়েছে।",
+  "example": "Ares-XPLR Infrastructure চুক্তিতে 45 দিনের go-shop period আছে। এই সময়ে XPLR অন্য ক্রেতার অফার খুঁজতে পারবে।",
+  "formula": "",
+  "tip": "ইন্টারভিউতে বলো: go-shop বোর্ডের fiduciary duty পূরণে সাহায্য করে, আর প্রথম ক্রেতা সাধারণত break-up fee-র মাধ্যমে নিজের অবস্থান কিছুটা রক্ষা করে।"
+ },
+ "gd": {
+  "topic": "দক্ষিণ কোরিয়ার মতো দেশের রপ্তানি একটি পণ্যের (chip) ওপর নির্ভর করা কি বুদ্ধিমানের কৌশল?",
+  "context": "ডিসেম্বরে দক্ষিণ কোরিয়ার রপ্তানির 52.7% এসেছে semiconductor থেকে, আর রপ্তানি রেকর্ড $141.3 বিলিয়ন। একই দিনে চীনের কারখানা-সূচক 50-এর নিচে, আর US নতুন শুল্ক বসাচ্ছে।",
+  "for": [
+   "একটি খাতে বিশেষায়নে scale আর প্রযুক্তিগত দক্ষতা তৈরি হয়, যা রপ্তানি আয় বাড়ায়।",
+   "চিপের বিশ্বব্যাপী চাহিদা এখন প্রবল, তাই এই সুযোগ কাজে লাগানো যুক্তিসঙ্গত।",
+   "চিপ বাদ দিলেও রপ্তানি 23% বেড়েছে, অর্থাৎ অন্য খাতও সচল।"
+  ],
+  "against": [
+   "চিপের চক্র (cycle) নামলে পুরো অর্থনীতি ধাক্কা খাবে, এটি concentration risk।",
+   "শুল্ক ও বাণিজ্য-নিষেধাজ্ঞার মতো নীতিগত ঝুঁকি একটি খাতকে বেশি আঘাত করে।",
+   "বৈচিত্র্য (diversification) না থাকলে মুদ্রা ও কর্মসংস্থান দুটোই অস্থির হয়।"
+  ]
+ },
+ "blog": {
+  "title": "Take-private আর Go-Shop: Ares-XPLR চুক্তি থেকে M&A শেখা",
+  "topic": "M&A, take-private ও go-shop period",
+  "readMin": 4,
+  "body": [
+   "আজকের খবরের একটি বড় বিষয় Ares-এর XPLR Infrastructure কিনে নেওয়ার চুক্তি। এটি একটি take-private চুক্তি। চলো গোড়া থেকে বুঝি এর মানে কী, কীভাবে কাজ করে, আর কেন BBA ছাত্রছাত্রীর এটা জানা দরকার।",
+   "## Take-private মানে কী?",
+   "একটি কোম্পানির শেয়ার যখন স্টক এক্সচেঞ্জে কেনাবেচা হয়, তখন সেটি public company। কোনো ক্রেতা (সাধারণত private equity fund) যদি সব শেয়ার কিনে নিয়ে কোম্পানিকে এক্সচেঞ্জ থেকে সরিয়ে দেয়, সেটাকে take-private বলে। এরপর কোম্পানির মালিক হয় হাতে-গোনা কয়েকজন বিনিয়োগকারী, আর সাধারণ মানুষ আর শেয়ার কিনতে পারে না। কেন এমন করা হয়? Public company-কে প্রতি প্রান্তিকে ফল প্রকাশ করতে হয় এবং শেয়ারের দামের চাপ সামলাতে হয়। Private হয়ে গেলে মালিকেরা দীর্ঘমেয়াদি পরিকল্পনায় মন দিতে পারে।",
+   "## আজকের চুক্তির কাঠামো",
+   "Ares-এর একটি infrastructure fund XPLR Infrastructure-এর common unitholder-দের unit প্রতি $11.00 নগদ দেবে। রিপোর্টে headline মূল্য প্রায় $12.2 বিলিয়ন, যাতে ঋণও ধরা আছে। এখানে দুটো সংখ্যা আলাদা করে দেখতে শেখো: শেয়ারহোল্ডারদের প্রাপ্য equity value আর ঋণসহ মোট মূল্য (enterprise value)। Headline সংখ্যা দেখে চমকে না গিয়ে জিজ্ঞেস করো, এর মধ্যে কতটা ঋণ?",
+   "চুক্তিতে আরও কয়েকটি গুরুত্বপূর্ণ শর্ত আছে। প্রথমত, 45 দিনের go-shop period, যেখানে XPLR অন্য ক্রেতার কাছ থেকে ভালো অফার খুঁজতে পারে। দ্বিতীয়ত, unitholder-দের ভোট লাগবে। তৃতীয়ত, চুক্তি শেষ হওয়ার আশা করা হচ্ছে 2027-এর দ্বিতীয় প্রান্তিকে। এই সময়ের মধ্যে নিয়ন্ত্রক অনুমোদন ও অন্যান্য শর্ত পূরণ হতে হবে।",
+   "## Go-shop কেন থাকে?",
+   "কোম্পানির বোর্ডের একটি দায়িত্ব আছে, যাকে fiduciary duty বলে: শেয়ারহোল্ডারদের স্বার্থে সেরা দামটি নিশ্চিত করা। একজন ক্রেতার সঙ্গে আলাদাভাবে কথা বলে চুক্তি করলে প্রশ্ন ওঠে, আরও বেশি দিতে রাজি কেউ ছিল কি না। Go-shop period এই প্রশ্নের জবাব দেয়। বোর্ড চুক্তি সই করার পরেও কিছুদিন বাজারে ঘুরে দেখতে পারে কেউ আরও ভালো দাম দেয় কি না। অন্য কেউ এলে সাধারণত প্রথম ক্রেতাকে একটি break-up fee দিয়ে চুক্তি ভাঙা হয়, আর সেই fee প্রথম ক্রেতার প্রচেষ্টার ক্ষতিপূরণ হিসেবে কাজ করে।",
+   "## আজকের অন্য খবরের সঙ্গে সংযোগ",
+   "আজকের আরেকটি খবরে দেখা যাচ্ছে ব্যবসা-পরিবেশ কতটা অনিশ্চিত: নতুন বছরের প্রথম দিনেই US refined copper আমদানিতে 15% শুল্ক বসিয়েছে, তেলের দাম চড়া, আর Sensex-Nifty সামান্য নেমেছে। এমন পরিবেশে অধিগ্রহণকারী পক্ষ মূল্য ঠিক করার সময় ঝুঁকি আরও সতর্কভাবে হিসাব করে। একই সময়ে বিনিয়োগ তহবিলের হাতে নগদ থাকলে তারা সুযোগও খোঁজে, আর Ares-এর এই চুক্তি সেই প্রবণতারই উদাহরণ।",
+   "## M&A চুক্তিতে কী কী দেখতে হয়?",
+   "প্রথমে দাম: unit প্রতি কত, আর সেটা আগের ক্লোজিংয়ের চেয়ে কতটা বেশি (premium)। এরপর পেমেন্টের ধরন: নগদ না শেয়ার। তারপর শর্ত: ভোট, নিয়ন্ত্রক অনুমোদন, go-shop, break-up fee। শেষে অর্থায়ন: ক্রেতা কত equity দিচ্ছে আর কত ঋণ নিচ্ছে। এখানে Ares প্রায় $1.5 বিলিয়ন equity দিচ্ছে, সঙ্গে নতুন term loan আছে, আর NextEra Energy Resources পোর্টফোলিও পরিচালনা করবে বলে জানানো হয়েছে।",
+   "## Premium আর valuation",
+   "Take-private-এ ক্রেতা সাধারণত বাজারদরের চেয়ে বেশি দাম দেয়, কারণ শেয়ারহোল্ডারদের রাজি করাতে হয়। এই বাড়তি অংশকে acquisition premium বলে। একটি সূত্রে বলা হয়েছে এই চুক্তিতে premium প্রায় দ্বিগুণের কাছাকাছি, তবে সেটি একটিমাত্র সূত্রের তথ্য, তাই অন্য সূত্রে মিলিয়ে নেওয়া ভালো। Premium বেশি হলে শেয়ারহোল্ডার খুশি হয়, কিন্তু ক্রেতার জন্য খরচ বাড়ে, আর ক্রেতাকে ভবিষ্যৎ নগদ প্রবাহ (cash flow) দিয়ে সেই খরচ তুলতে হয়। তাই ক্রেতা আগে হিসাব করে দেখে কোম্পানির ভবিষ্যৎ আয় থেকে কত পাওয়া যাবে এবং ঋণের সুদ মিটিয়ে কতটা থাকবে। এই হিসাবকেই বলে valuation, আর M&A বিশ্লেষণের মূল কাজ এটাই।",
+   "## Shareholder ভোট কেন জরুরি?",
+   "Unitholder-রা ভোট না দিলে চুক্তি এগোয় না। অর্থাৎ বোর্ড রাজি হলেই হবে না, মালিকদেরও রাজি হতে হবে। ভোটে অনেক সময় বড় বিনিয়োগকারীরা দাম কম মনে করলে আপত্তি তোলে। এ কারণেই চুক্তির ঘোষণা আর বাস্তবে শেষ হওয়ার মধ্যে কয়েক মাসের ফারাক থাকে, আর এই সময়ে বাজারদর সাধারণত offer price-এর কাছাকাছি ঘোরে।",
+   "## BBA ছাত্রছাত্রীর জন্য ব্যবহারিক শিক্ষা",
+   "এক, কোনো M&A খবর পড়লে headline মূল্য আর equity value আলাদা করে দেখো। দুই, Deal structure-এ ভোট, go-shop আর break-up fee কার পক্ষে কাজ করে, তা খুঁজে বের করো। তিন, কেস স্টাডি বা ইন্টারভিউতে বলার সময় সবসময় সূত্র উল্লেখ করো, কারণ একই চুক্তির সংখ্যা সূত্রভেদে আলাদা হতে পারে। চার, খবরের সংখ্যা যাচাই করার অভ্যাস করো: আজকের চুক্তিতেই equity আর enterprise মূল্যের পার্থক্য আছে। এই চার অভ্যাস তোমাকে শুধু পরীক্ষায় নয়, ভবিষ্যতের পেশাদার বিশ্লেষণেও এগিয়ে রাখবে।"
+  ],
+  "takeaways": [
+   "Take-private মানে public company-র সব শেয়ার কিনে তাকে এক্সচেঞ্জ থেকে সরিয়ে private করা।",
+   "Go-shop period বোর্ডকে চুক্তির পরেও আরও ভালো অফার খোঁজার সুযোগ দেয়।",
+   "M&A-র headline মূল্য আর equity value আলাদা, তাই ঋণ কত তা সবসময় দেখো।"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "দক্ষিণ কোরিয়ার ডিসেম্বরের রপ্তানিতে semiconductor-এর অংশ প্রায় কত?",
+   "options": [
+    "32.7%",
+    "42.7%",
+    "52.7%",
+    "62.7%"
+   ],
+   "answer": 2,
+   "explain": "Semiconductor রপ্তানি প্রায় $74.45 বিলিয়ন, যা মোট রপ্তানির 52.7%।"
+  },
+  {
+   "q": "Go-shop period-এর উদ্দেশ্য কী?",
+   "options": [
+    "সাধারণ শেয়ারহোল্ডারদের ভোট নেওয়া",
+    "চুক্তির পরেও বিকল্প ক্রেতার অফার খোঁজা",
+    "কোম্পানির শেয়ার বাজারে তালিকাভুক্ত করা",
+    "ঋণ পরিশোধের সময় বাড়ানো"
+   ],
+   "answer": 1,
+   "explain": "Go-shop বোর্ডকে সই করা চুক্তির পরেও নির্দিষ্ট সময় অন্য ক্রেতার কাছ থেকে ভালো অফার খোঁজার সুযোগ দেয়।"
+  },
+  {
+   "q": "ডিসেম্বরে ভারতের gross GST সংগ্রহ আগের বছরের তুলনায় প্রায় কত বেড়েছে?",
+   "options": [
+    "12%",
+    "18%",
+    "20%",
+    "24%"
+   ],
+   "answer": 3,
+   "explain": "Gross GST সংগ্রহ প্রায় ₹2.16 লাখ কোটি, প্রায় 24% বেশি। Net বেড়েছে প্রায় 20%।"
+  },
+  {
+   "q": "চীনের official manufacturing PMI 49.5 হলে তা কী ইঙ্গিত দেয়?",
+   "options": [
+    "সম্প্রসারণ",
+    "সংকোচন (50-এর নিচে)",
+    "ঠিক 50-এর সমান",
+    "মুদ্রাস্ফীতি কমছে"
+   ],
+   "answer": 1,
+   "explain": "PMI 50-এর নিচে থাকলে কারখানার কার্যকলাপ সংকুচিত হচ্ছে বোঝায়।"
+  },
+  {
+   "q": "US-এর নতুন refined copper শুল্ক 2028-এর 1 জানুয়ারি থেকে কত হবে?",
+   "options": [
+    "10%",
+    "20%",
+    "30%",
+    "50%"
+   ],
+   "answer": 2,
+   "explain": "রিপোর্ট অনুযায়ী শুল্ক 2027-এ 15% এবং 2028-এর 1 জানুয়ারি থেকে 30%।"
+  }
+ ],
+ "en": {
+  "dateLabel": "Saturday, 2 January 2027",
+  "news": [
+   {
+    "id": "n1",
+    "category": "Global · Trade",
+    "title": "South Korea's December exports hit a record $141.3 billion; chip exports up 258.5% to about $74.45 billion",
+    "summary": "Preliminary data from South Korea's trade ministry show December exports rose 103.3% year on year to $141.3 billion, a monthly record. Semiconductor exports were about $74.45 billion, 52.7% of all exports. Full-year 2026 exports reached $1.19 trillion, passing $1 trillion for the first time. Excluding chips, exports still grew 23%. The figures are preliminary and may be revised.",
+    "why": "It shows how reliance on one product (concentration risk) can boost a country's trade and also raise its risk. Read it alongside international trade and comparative advantage.",
+    "source": {
+     "name": "The Korea Times",
+     "url": "https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales"
+    }
+   },
+   {
+    "id": "n2",
+    "category": "India · Economy",
+    "title": "India's gross GST collections rise 24% to Rs 2.16 lakh crore in December; import GST up 38%",
+    "summary": "Government data show gross GST collections in December 2026 were about Rs 2,16,363 crore, about 24% above Rs 1,74,550 crore a year earlier. Domestic transactions brought in about Rs 1.44 lakh crore (up about 18%) and imports Rs 71,887 crore (up about 38%). Refunds rose about 44% to over Rs 41,795 crore, so net collections grew about 20%. April–December gross collections were about Rs 19.10 lakh crore, up 15.8%. The data are provisional.",
+    "why": "GST is a quick gauge of economic activity and central to government revenue (fiscal policy). Learn to separate gross from net collections (refunds).",
+    "source": {
+     "name": "ANI",
+     "url": "https://www.aninews.in/news/business/gross-gst-collections-rise-24-yoy-to-rs-216-lakh-crore-in-dec-cross-rs-191-lakh-crore-in-apr-dec20270101123526/"
+    }
+   },
+   {
+    "id": "n3",
+    "category": "India · Stock Market",
+    "title": "Sensex falls 0.12% and Nifty 0.14% on the first trading day of 2027 as crude and geopolitical worries weigh",
+    "summary": "On Friday, the first session of 2027, the Sensex fell 94.64 points (0.12%) to 82,154.55 and the Nifty fell 34.40 points (0.14%) to 25,275.50. The Sensex dropped as much as about 466 points to 81,782.66 during the day before recovering most of the loss. Nifty PSU Bank and Oil & Gas indices fell the most, while Nifty Auto gained. Elevated crude and US-Iran tensions were cited.",
+    "why": "Intraday volatility and the closing level are different facts, which matters in technical analysis. It also shows how oil prices hit specific sectors.",
+    "source": {
+     "name": "ANI",
+     "url": "https://www.aninews.in/news/business/sensex-nifty-erase-opening-losses-end-flat-on-first-trading-of-2027-amid-geopolitical-concerns-elevated-crude20270101154801"
+    }
+   },
+   {
+    "id": "n4",
+    "category": "India · Currency",
+    "title": "Rupee slips 10 paise to 93.56 per dollar in the first session of 2027 on oil and dollar worries",
+    "summary": "The rupee closed about 10 paise lower at 93.56 per dollar on Friday (provisional; some reports say 93.55). It traded between 93.16 and 93.90 during the session. Traders said an oil spike on reports of possible US military action against Iran raised import-bill worries and pressured the rupee.",
+    "why": "For an oil-importing country, higher oil prices raise demand for dollars and weaken the currency. Use this for exchange rates and the current account deficit.",
+    "source": {
+     "name": "ETV Bharat",
+     "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchnage-rate-on-january-1-2027-enn27010101067"
+    }
+   },
+   {
+    "id": "n5",
+    "category": "Global · M&A",
+    "title": "Ares to buy XPLR Infrastructure in a roughly $12.2 billion deal at $11 per unit in cash",
+    "summary": "Under the deal announced on 24 December, an Ares infrastructure fund will pay XPLR Infrastructure (NYSE: XIFR) common unitholders $11.00 per unit in cash. Reports put the headline value at about $12.2 billion, including debt. The agreement has a 45-day go-shop period and is expected to close in the second quarter of 2027, subject to a unitholder vote. Ares will invest about $1.5 billion of equity in the operating company, and NextEra Energy Resources will run the portfolio.",
+    "why": "A textbook take-private M&A: an all-cash offer, a go-shop and a shareholder vote. Use this structure in valuation and deal-structure questions.",
+    "source": {
+     "name": "XPLR Infrastructure (press release)",
+     "url": "https://www.investor.xplrinfrastructure.com/news-and-events/news-releases/2026/12-24-2026-123036446"
+    }
+   },
+   {
+    "id": "n6",
+    "category": "Global · Trade Policy",
+    "title": "US puts a 15% tariff on refined copper imports from 1 January, rising to 30% on 1 January 2028",
+    "summary": "Reports say a 15% tariff on refined copper imports (cathodes, wire bars, billets and unwrought alloys) took effect on 1 January 2027 under a Section 232 proclamation. It rises to 30% on 1 January 2028. Ore, concentrate and scrap are excluded. China is reportedly weighing rare-earth retaliation. Sources differ on the legal mechanism behind the tariff.",
+    "why": "Tariffs raise the cost of imported inputs and squeeze construction and electronics. A good example for trade policy and protectionism.",
+    "source": {
+     "name": "IBTimes",
+     "url": "https://mx.ibtimes.com/trump-copper-tariffs-china-rare-earths-9993"
+    }
+   },
+   {
+    "id": "n7",
+    "category": "Global · Economy",
+    "title": "China's official manufacturing PMI edges up to 49.5 in December, below 50 for a third month",
+    "summary": "China's National Bureau of Statistics says the official manufacturing PMI rose from 49.4 to 49.5 in December, yet stayed below the 50 expansion line for a third straight month. The production sub-index rose to 51.2 from 50.5, while the new orders sub-index slipped to 49.3.",
+    "why": "A PMI above 50 signals expansion and below 50 contraction. Rising output with weak new orders hints at a demand problem.",
+    "source": {
+     "name": "Xinhua",
+     "url": "https://english.news.cn/20261231/64b40a5a12b349f387c595199e51de31/c.html"
+    }
+   },
+   {
+    "id": "n8",
+    "category": "Global · Stock Market",
+    "title": "S&P 500 ended 2026 with four straight monthly declines, which The Motley Fool says has not happened since 1941",
+    "summary": "The Motley Fool reports the S&P 500 fell in each of the last four months of the year. On 31 December it fell 0.9% to 7,265.61, and it gained about 6.1% for all of 2026. Reports blamed oil prices, US trade policy and rising bond yields. US markets were closed on 1 January.",
+    "why": "Monthly momentum differs from annual return. A run of late-year declines can shift investor sentiment and asset allocation even in a positive year.",
+    "source": {
+     "name": "The Motley Fool",
+     "url": "https://fool.com/investing/2027/01/01/the-s-and-p-500-just-fell-4-months-in-a-row-to-end-the-year-that-hasn-t-happened-since-1941"
+    }
+   }
+  ],
+  "market": {
+   "asOf": "US and Brent: close of 31 December 2026 (1 January holiday); Sensex, Nifty and rupee: close of Friday, 1 January 2027",
+   "items": [
+    {
+     "name": "S&P 500",
+     "region": "US",
+     "value": "7,265.61",
+     "change": "-0.90%",
+     "dir": "down"
+    },
+    {
+     "name": "Dow Jones",
+     "region": "US",
+     "value": "49,520.78",
+     "change": "-0.88%",
+     "dir": "down"
+    },
+    {
+     "name": "Nasdaq",
+     "region": "US",
+     "value": "24,493.17",
+     "change": "-0.96%",
+     "dir": "down"
+    },
+    {
+     "name": "Sensex",
+     "region": "India",
+     "value": "82,154.55",
+     "change": "-0.12%",
+     "dir": "down"
+    },
+    {
+     "name": "Nifty 50",
+     "region": "India",
+     "value": "25,275.50",
+     "change": "-0.14%",
+     "dir": "down"
+    },
+    {
+     "name": "Brent Crude",
+     "region": "$ per barrel",
+     "value": "$90.33",
+     "change": "+7.1%",
+     "dir": "up"
+    },
+    {
+     "name": "USD/INR",
+     "region": "India",
+     "value": "₹93.56",
+     "change": "+0.11%",
+     "dir": "up"
+    }
+   ]
+  },
+  "term": {
+   "term": "Go-Shop Period",
+   "bangla": "Time to seek rival bidders after signing",
+   "definition": "A window after an M&A agreement is signed during which the target company may actively look for a better offer from other buyers. It helps the board show it tried to get the best price for shareholders.",
+   "example": "The Ares–XPLR Infrastructure deal has a 45-day go-shop period, during which XPLR can seek rival offers.",
+   "formula": "",
+   "tip": "In interviews, say a go-shop helps the board meet its fiduciary duty, while the first buyer usually protects its position with a break-up fee."
+  },
+  "gd": {
+   "topic": "Is it smart for a country like South Korea to rely on one export product (chips)?",
+   "context": "Semiconductors made up 52.7% of South Korea's December exports, which hit a record $141.3 billion. Meanwhile China's factory index is below 50 and the US is adding new tariffs.",
+   "for": [
+    "Specialising in one sector builds scale and technical skill, which lifts export income.",
+    "Global chip demand is strong now, so using the opportunity is reasonable.",
+    "Even excluding chips, exports grew 23%, so other sectors are also active."
+   ],
+   "against": [
+    "If the chip cycle turns down, the whole economy takes a hit: that is concentration risk.",
+    "Policy risks such as tariffs and trade curbs hit a single sector harder.",
+    "Without diversification, both the currency and jobs become unstable."
+   ]
+  },
+  "blog": {
+   "title": "Take-Private and Go-Shop: Learning M&A from the Ares–XPLR Deal",
+   "topic": "M&A, take-private and go-shop period",
+   "readMin": 4,
+   "body": [
+    "One big story today is Ares buying XPLR Infrastructure. It is a take-private deal. Let's understand from scratch what that means, how it works, and why a BBA student should know it.",
+    "## What does take-private mean?",
+    "When a company's shares trade on a stock exchange, it is a public company. If a buyer (usually a private equity fund) buys all the shares and removes the company from the exchange, that is a take-private. Afterwards a handful of investors own the company and ordinary people can no longer buy its shares. Why do it? A public company must report results every quarter and handle share-price pressure. Once private, owners can focus on long-term plans.",
+    "## The structure of today's deal",
+    "An Ares infrastructure fund will pay XPLR Infrastructure common unitholders $11.00 per unit in cash. Reports put the headline value at about $12.2 billion, which includes debt. Learn to separate two numbers: the equity value owed to shareholders and the total value including debt (enterprise value). Don't be dazzled by a headline figure; ask how much of it is debt.",
+    "The deal has other key terms. First, a 45-day go-shop period, during which XPLR can look for a better offer. Second, a unitholder vote is needed. Third, closing is expected in the second quarter of 2027, after regulatory and other conditions are met.",
+    "## Why is there a go-shop?",
+    "A company's board has a duty, called fiduciary duty, to secure the best price for shareholders. If it negotiates privately with one buyer, people ask whether someone would have paid more. A go-shop answers that question. Even after signing, the board can test the market for a while. If a rival appears, the first buyer is usually paid a break-up fee and the deal is cancelled; that fee compensates the first buyer for its effort.",
+    "## Link to today's other news",
+    "Another story today shows how uncertain the business climate is: on the first day of the year the US put a 15% tariff on refined copper imports, oil is high, and the Sensex and Nifty dipped slightly. In such an environment acquirers price risk more carefully. At the same time, funds holding cash look for opportunities, and the Ares deal is an example of that trend.",
+    "## What to check in an M&A deal",
+    "First the price: how much per unit and how large the premium over the previous close. Then the form of payment: cash or shares. Then conditions: vote, regulatory approval, go-shop, break-up fee. Finally financing: how much equity the buyer puts in and how much debt it raises. Here Ares is putting in about $1.5 billion of equity, there is a new term loan, and NextEra Energy Resources is to run the portfolio.",
+    "## Premium and valuation",
+    "In a take-private the buyer usually pays more than the market price to win shareholders over. The extra amount is the acquisition premium. One source says the premium in this deal is close to double the last close, but that comes from a single source, so cross-check it. A high premium pleases shareholders but raises the buyer's cost, and the buyer must recover it from future cash flow. So the buyer first estimates what the company's future earnings can deliver and how much remains after interest on debt. That calculation is valuation, and it is the core of M&A analysis.",
+    "## Why the shareholder vote matters",
+    "Without a unitholder vote the deal cannot proceed. The board's agreement is not enough; owners must agree too. Large investors sometimes object if they think the price is low. That is why months can pass between announcement and completion, and during that time the market price usually hovers near the offer price.",
+    "## Practical lessons for BBA students",
+    "One: when you read an M&A story, separate the headline value from the equity value. Two: in deal structure, find out whom the vote, go-shop and break-up fee favour. Three: in case studies and interviews always cite your source, because figures for the same deal can differ by source. Four: build the habit of checking numbers; today's deal itself shows the gap between equity and enterprise value. These four habits will help you in exams and in professional analysis."
+   ],
+   "takeaways": [
+    "A take-private means buying all of a public company's shares and delisting it.",
+    "A go-shop period lets the board seek a better offer even after signing.",
+    "An M&A headline value differs from equity value, so always check how much is debt."
+   ]
+  },
+  "quiz": [
+   {
+    "q": "What share of South Korea's December exports came from semiconductors?",
+    "options": [
+     "32.7%",
+     "42.7%",
+     "52.7%",
+     "62.7%"
+    ],
+    "answer": 2,
+    "explain": "Chip exports of about $74.45 billion were 52.7% of total exports."
+   },
+   {
+    "q": "What is the purpose of a go-shop period?",
+    "options": [
+     "To take a shareholder vote",
+     "To seek rival buyers' offers after signing",
+     "To list the company on an exchange",
+     "To extend the time to repay debt"
+    ],
+    "answer": 1,
+    "explain": "A go-shop lets the board look for a better offer for a set time after signing."
+   },
+   {
+    "q": "By roughly how much did India's gross GST collections rise year on year in December?",
+    "options": [
+     "12%",
+     "18%",
+     "20%",
+     "24%"
+    ],
+    "answer": 3,
+    "explain": "Gross collections were about Rs 2.16 lakh crore, up about 24%; net rose about 20%."
+   },
+   {
+    "q": "What does China's official manufacturing PMI of 49.5 indicate?",
+    "options": [
+     "Expansion",
+     "Contraction (below 50)",
+     "Exactly 50",
+     "Falling inflation"
+    ],
+    "answer": 1,
+    "explain": "A PMI below 50 means factory activity is contracting."
+   },
+   {
+    "q": "What will the new US refined copper tariff be from 1 January 2028?",
+    "options": [
+     "10%",
+     "20%",
+     "30%",
+     "50%"
+    ],
+    "answer": 2,
+    "explain": "Reports say 15% in 2027 and 30% from 1 January 2028."
+   }
+  ],
+  "caseStudy": {
+   "week": "2026-W53",
+   "weekLabel": "28 December 2026 – 3 January 2027",
+   "company": "Amazon Prime",
+   "title": "Amazon Prime: how one subscription changed the way customers shop",
+   "concept": "Customer loyalty, switching cost and the subscription model",
+   "intro": "In 2005 Amazon launched Prime: for a fixed annual fee, fast delivery on unlimited orders. Many thought Amazon would lose money on it. It later became Amazon's most powerful customer-retention tool.",
+   "sections": [
+    {
+     "h": "What it did",
+     "p": "In February 2005 Amazon Prime launched in the US: pay $79 a year and get two-day shipping with no minimum order. Video, Music and other perks were added later, so membership became a package rather than just a shipping discount."
+    },
+    {
+     "h": "The result",
+     "p": "Amazon itself said that by 2021 it had more than 200 million Prime members worldwide. The US annual fee rose step by step to $99, $119 and $139, and members generally stayed."
+    },
+    {
+     "h": "Why it worked",
+     "p": "Paying the fee upfront makes members think 'my shipping is free', so they buy more on Amazon instead of other sites, raising switching costs. More shoppers attract more sellers, more products and lower costs, which draw more shoppers (a flywheel)."
+    },
+    {
+     "h": "Risks and criticism",
+     "p": "Amazon bears the cost of free shipping, so balancing fee and cost is hard. In 2023 the US FTC alleged that sign-up and cancellation flows misled customers; in 2025 a settlement of about $2.5 billion followed. A lock-in strategy also depends on customer trust."
+    }
+   ],
+   "lesson": "A subscription model brings recurring revenue and changes customer behaviour. But success depends on members truly getting value, and a transparent way to cancel is part of brand trust.",
+   "question": "Think of a subscription you use (OTT or a delivery pass). What are its switching costs? How does the company keep you, and when could that become unethical?"
+  }
+ }
+}

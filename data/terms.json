@@ -1,6 +1,23 @@
 {
  "terms": [
   {
+   "date": "2027-01-02",
+   "term": "Go-Shop Period",
+   "bangla": "চুক্তির পরেও বিকল্প ক্রেতা খোঁজার সময়",
+   "definition": "M&A চুক্তি সই হওয়ার পর একটি নির্দিষ্ট সময় পর্যন্ত বিক্রেতা কোম্পানি অন্য সম্ভাব্য ক্রেতার কাছ থেকে আরও ভালো অফার চাইতে পারে। এই সময়কে go-shop period বলে। এতে বোর্ড দেখাতে পারে যে শেয়ারহোল্ডারদের জন্য সেরা দাম পাওয়ার চেষ্টা করা হয়েছে।",
+   "example": "Ares-XPLR Infrastructure চুক্তিতে 45 দিনের go-shop period আছে। এই সময়ে XPLR অন্য ক্রেতার অফার খুঁজতে পারবে।",
+   "formula": "",
+   "tip": "ইন্টারভিউতে বলো: go-shop বোর্ডের fiduciary duty পূরণে সাহায্য করে, আর প্রথম ক্রেতা সাধারণত break-up fee-র মাধ্যমে নিজের অবস্থান কিছুটা রক্ষা করে।",
+   "en": {
+    "term": "Go-Shop Period",
+    "bangla": "Time to seek rival bidders after signing",
+    "definition": "A window after an M&A agreement is signed during which the target company may actively look for a better offer from other buyers. It helps the board show it tried to get the best price for shareholders.",
+    "example": "The Ares–XPLR Infrastructure deal has a 45-day go-shop period, during which XPLR can seek rival offers.",
+    "formula": "",
+    "tip": "In interviews, say a go-shop helps the board meet its fiduciary duty, while the first buyer usually protects its position with a break-up fee."
+   }
+  },
+  {
    "date": "2027-01-01",
    "term": "Safe-Haven Asset",
    "bangla": "নিরাপদ আশ্রয়ের সম্পদ",
